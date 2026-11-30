@@ -4,9 +4,22 @@
     <meta charset="UTF-8" />
     <link rel="icon" href="./favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      内容安全策略（CR 2.04 / CR 3.1）。
+      说明：
+      - vue-i18n 在运行时用 `new Function` 编译消息模板（message-compiler），
+        因此 script-src 必须放行 'unsafe-eval'，否则 `t()` 首次调用会抛 EvalError；
+      - 后续如引入 @intlify/unplugin-vue-i18n 做构建期消息预编译，
+        可移除 'unsafe-eval' 并按 ZLG 平台最终策略进一步收紧；
+      - 样式/图片允许内联与 blob（Element Plus、图表与导出下载需要）。
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' ws: wss:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
     <title>天合储能</title>
-    <script type="module" crossorigin src="./assets/index-D-g-Mj0Y.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DMQ1DIb4.css">
+    <script type="module" crossorigin src="./assets/index-Cgsde4_j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B1w7p8Wk.css">
   </head>
   <body>
     <div id="app"></div>

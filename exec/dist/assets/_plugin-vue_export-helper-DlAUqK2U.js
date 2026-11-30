@@ -1,1 +1,1 @@
-const s=(t,r)=>{const o=t.__vccOpts||t;for(const[c,e]of r)o[c]=e;return o};export{s as _};
+const s=(M,z)=>{const w=M['__vccOpts']||M;for(const [D,g]of z)w[D]=g;return w;};export{s as _};
