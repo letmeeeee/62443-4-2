@@ -100,65 +100,24 @@ PCS_VERSION_VERIFICATION = 223
 PCS_SAFETY_STANDARDS_VERIFICATION = 224
 PCS_MODE_VERIFICATION = 225
 
-SYSTEM_CONSISTENCY_CHECK = {
-    PCS_VERSION_VERIFICATION: {
-        0 : "history.table.pcsGroup.reserved",
-        1 : "history.table.pcsGroup.reserved",
-        2 : "history.table.pcsGroup.reserved",
-        3 : "history.table.pcsGroup.reserved",
-        4 : "history.table.pcsGroup.reserved",
-        5 : "history.table.pcsGroup.reserved",
-        6 : "history.table.pcsGroup.reserved",
-        7 : "history.table.pcsGroup.reserved",
-        8 : "alarm.HardwareVersionVerificationAlarm",
-        9 : "alarm.ProtocolVersionVerificationAlarm",
-        10: "alarm.PlatformVersionVerificationAlarm",
-        11: "alarm.SoftwarePackageVersionVerificationAlarm",
-        12: "alarm.ReleaseDateAlarm",
-        13: "history.table.pcsGroup.reserved",
-        14: "history.table.pcsGroup.reserved",
-        15: "history.table.pcsGroup.reserved"
-    },
-    PCS_SAFETY_STANDARDS_VERIFICATION: {
-        0 : "history.table.pcsGroup.reserved",
-        1 : "history.table.pcsGroup.reserved",
-        2 : "history.table.pcsGroup.reserved",
-        3 : "history.table.pcsGroup.reserved",
-        4 : "history.table.pcsGroup.reserved",
-        5 : "history.table.pcsGroup.reserved",
-        6 : "history.table.pcsGroup.reserved",
-        7 : "history.table.pcsGroup.reserved",
-        8 : "alarm.SafetyVersionVerificationAlarm",
-        9 : "alarm.RegionCodeVerificationAlarm",
-        10: "history.table.pcsGroup.reserved",
-        11: "history.table.pcsGroup.reserved",
-        12: "history.table.pcsGroup.reserved",
-        13: "history.table.pcsGroup.reserved",
-        14: "history.table.pcsGroup.reserved",
-        15: "history.table.pcsGroup.reserved"
-    },
-    PCS_MODE_VERIFICATION: {
-        0 : "alarm.BusModeVerificationAlarm",
-        1 : "alarm.On-grid/Off-grid SwitchVerificationAlarm",
-        2 : "alarm.OperationModeVerificationAlarm",
-        3 : "alarm.Master/Slave ModeVerification",
-        4 : "history.table.pcsGroup.reserved",
-        5 : "history.table.pcsGroup.reserved",
-        6 : "history.table.pcsGroup.reserved",
-        7 : "history.table.pcsGroup.reserved",
-        8 : "history.table.pcsGroup.reserved",
-        9 : "history.table.pcsGroup.reserved",
-        10: "history.table.pcsGroup.reserved",
-        11: "history.table.pcsGroup.reserved",
-        12: "history.table.pcsGroup.reserved",
-        13: "history.table.pcsGroup.reserved",
-        14: "history.table.pcsGroup.reserved",
-        15: "history.table.pcsGroup.reserved"
-    },
-}
+# Verification bit labels are derived from the Italy V0.16 catalog below.
 
 SYSTEM_CONSISTENCY_CHECK_LIST = [
     PCS_VERSION_VERIFICATION,
     PCS_SAFETY_STANDARDS_VERIFICATION,
     PCS_MODE_VERIFICATION
 ]
+
+# Italy V0.16: only named, non-reserved bits represent verification failures.
+from constent.italy_points import bit_catalog as _italy_bit_catalog
+
+SYSTEM_CONSISTENCY_CHECK = {}
+for _address, _word in zip(SYSTEM_CONSISTENCY_CHECK_LIST,
+                           ("Status Word 6", "Status Word 7", "Status Word 8")):
+    SYSTEM_CONSISTENCY_CHECK[_address] = {
+        entry["bit"]: entry["labels"][0]["en"]
+        for entry in _italy_bit_catalog()
+        if entry["sheet"].startswith("System Status&Alarm")
+        and entry["word"].startswith(_word)
+        and entry["labels"] and entry["labels"][0]["en"].lower() != "reserved"
+    }

@@ -17,6 +17,18 @@ from constent.dataset import TABLE_PREFIX_MAP, mysql_mapping
 from constent.device_info import DEVICE_TYPE, PCS_BRAND
 from constent.common import BMS_FAULT_STEP, PCS_FAULT_STEP, MV_FAULT_STEP
 from constent.paramType_list import PARAMS_BY_DATA_TYPE
+from constent.italy_points import (project_type as italy_project_type,
+                                  parameters as italy_parameters,
+                                  data_parameters as italy_data_parameters,
+                                  alarm_points as italy_alarm_points,
+                                  bms_alarm_points as italy_bms_alarm_points,
+                                  fault_bit_map as italy_fault_bit_map,
+                                  mv_alarm_points as italy_mv_alarm_points,
+                                  mv_fault_addresses as italy_mv_fault_addresses,
+                                  firmware_version_layout as italy_firmware_layout,
+                                  config_modules as italy_config_modules,
+                                  holding_address as italy_holding_address)
+from constent.italy_points import holding_limits as italy_holding_limits
 import constent.device_config_param  as device_config_param
 from constent.device_pcs_param import DEVICE_PCS_ALL_REGS
 from constent.device_bms_param import DEVICE_BMS_ALL_REGS
@@ -24,7 +36,7 @@ from constent.device_all_param import ALL_REG_LIST
 from constent.bms_fault import BMS_CHECK_ADDR_LIST, BMS_FAULT_ADDR_LIST, BMS_WARNING_ADDR_LIST
 from constent.pcs_fault import PCS_CHECK_ADDR_LIST, PCS_FAULT_ADDR_LIST, PCS_WARNING_ADDR_LIST
 from constent.mv_fault import MV_FAULT_ADDR_LIST
-from constent.device_info import SYSTEM_CONSISTENCY_CHECK_LIST
+from constent.device_info import SYSTEM_CONSISTENCY_CHECK_LIST, SYSTEM_CONSISTENCY_CHECK
 from utils.upgrade_index import UpgradePackageIndex
 import constent.fault_all as fault_all
 import constent.common as common
@@ -379,16 +391,15 @@ def get_pcs_verify():
     pcs/groups 必填，序号不重复且不超过配置容量；空字符串表示空列表。
     返回：{ok, sampledAt, data: {standards, groups, masterSlave}}。
 
-    安规码：FC3，12100 + (n-1)*700。
-    组状态：FC3，12000 + (n-1)*700 + 0~4。
-    主从机：FC3，12009 + (n-1)*700。
-    每组两台 PCS，+60 bit9 对应组内第一台，+62 bit14 对应第二台。
+    安规码从 PCS 输入区 +186 读取，主机设置从保持区 +24 读取。
+    组状态从 17060 + (group-1)*300 的状态字读取。
     任一读取失败时整体失败，不返回部分成功数据。
     """
     started = time.monotonic()
     try:
         _named_device_permission(PERMISSION_TABLE.get('data', []))
         pcs_num, sys_num = _named_device_counts()
+        project = italy_project_type(read_ini_all())
         pcs = _named_device_indices('pcs', pcs_num, 4)
         groups = _named_device_indices('groups', sys_num, 2)
         standards = []
@@ -404,13 +415,17 @@ def get_pcs_verify():
                 'DEVICE_UNAVAILABLE', 'Invalid PCS to group ratio', 503
             )
         # 1. 按选定 PCS 读取安规码和主从机角色。
+        pcs_input_base = 2600 if project == 1 else 5000
+        pcs_input_step = 300 if project == 1 else 600
+        pcs_hold_base = 12000 if project == 1 else 15000
+        pcs_hold_step = 300 if project == 1 else 600
         for number in pcs:
             code = _named_device_read(
-                common.PCS_VERIFY_STANDARD_ADDR + (number - 1) * common.PCS_VERIFY_PARAM_STEP,
-                1, READ_HOLD_REGISTER,
+                pcs_input_base + 186 + (number - 1) * pcs_input_step,
+                1, READ_INPUT_REGISTER,
             )[0]
             role = _named_device_read(
-                common.PCS_VERIFY_ROLE_ADDR + (number - 1) * common.PCS_VERIFY_PARAM_STEP,
+                pcs_hold_base + 24 + (number - 1) * pcs_hold_step,
                 1, READ_HOLD_REGISTER,
             )[0]
             standards.append({
@@ -425,17 +440,11 @@ def get_pcs_verify():
             })
 
         # 2. 合并读取每组状态区，在后端解析位域。
-        if (pcs_num//sys_num) == 2:
-            pcs_hold_step = common.PCS_GROUP_HOLD_STEP
-        elif (pcs_num//sys_num) == 1:
-            pcs_hold_step = common.PCS_HOLD_STEP
-        else:
+        if (pcs_num//sys_num) not in (1, 2):
             DPrint(f"[DEVICE] Invalid PCS to group ratio: pcs_num={pcs_num}, sys_num={sys_num}", level='ERROR')
             raise NamedDeviceError('DEVICE_UNAVAILABLE', 'Invalid PCS to group ratio', 503)
         for group in groups:
-            parallelMode = _named_device_read(common.PCS_BASE_HOLD_ADDRESS + (group - 1) * pcs_hold_step, 1, READ_HOLD_REGISTER)
-            gridMode = _named_device_read(common.PCS_BASE_HOLD_ADDRESS + (group - 1) * pcs_hold_step + 2, 1, READ_HOLD_REGISTER)
-            runMode = _named_device_read(common.PCS_BASE_HOLD_ADDRESS + (group - 1) * pcs_hold_step + 3, 1, READ_HOLD_REGISTER)
+            state_words = _named_device_read(17060 + (group - 1) * 300, 6)
             parallel = []
             for position in range(pcs_num//sys_num):
                 number = position + 1 + (group - 1) * (pcs_num//sys_num)
@@ -444,13 +453,15 @@ def get_pcs_verify():
                     break
                 parallel.append({
                     'pcs': number,
-                    'mode': common.PCS_VERIFY_PARALLEL_MODE_NAMES.get(parallelMode[0],None),
+                    'mode': ('double_bus' if state_words[0 if position == 0 else 2]
+                             & (1 << (9 if position == 0 else 14)) else 'single_bus'),
                 })
             group_data.append({
                 'group': group,
                 'parallelMode': parallel,
-                'gridMode': common.PCS_VERIFY_GRID_MODE_NAMES.get(gridMode[0],None),
-                'runMode': common.PCS_VERIFY_RUN_MODE_NAMES.get(runMode[0],None),
+                'gridMode': None,
+                'runMode': 'pq' if state_words[4] & 1 else 'black_start' if state_words[4] & (1 << 5) else None,
+                'stateWords': state_words,
             })
         return _named_device_success({
             'standards': standards, 'groups': group_data, 'masterSlave': master_slave,
@@ -475,6 +486,12 @@ def _format_pcs_firmware_version(word):
             f'-{sub_version}-{function_name}')
 
 
+def _read_italy_pcs_version(project, number, addresses):
+    step = 300 if project == 1 else 600
+    words = _named_device_read(addresses[0] + (number - 1) * step, len(addresses))
+    return 'V' + '.'.join(str(word) for word in words) if any(words) else None
+
+
 # PCS 固件完整版本查询
 @g3_bp.route('/api/device/pcs/versions', methods=['GET'])
 def get_pcs_firmware_versions():
@@ -482,27 +499,22 @@ def get_pcs_firmware_versions():
 
     示例：GET /api/device/pcs/versions?pcs=1,2,3,4
     返回：{ok, sampledAt, data: [{pcs, components: [{name, version}]}]}。
-    FC4 从 2600 + (n-1)*300 + 4 连续读取 8 字，每个组件一个 16 位字。
-    bit0～9：主版本值 /100；bit10～12：子版本；bit13～15：功能码。
-    例如 100 返回 V1.00-0-M；功能码 0/1/2 为 M/P/V，3～7 显示 RESERVED_n。
+    Italy V0.16 的各固件组件分别使用 3 或 5 个版本字，按点表地址读取。
     """
     started = time.monotonic()
     try:
         _named_device_permission((3, 4))
         pcs_num, _ = _named_device_counts()
         pcs = _named_device_indices('pcs', pcs_num, 4)
+        project = italy_project_type(read_ini_all())
+        layout = italy_firmware_layout(project)
         data = []
         for number in pcs:
-            words = _named_device_read(
-                common.PCS_BASE_ADDRESS + (number - 1) * common.PCS_FAULT_STEP
-                + common.PCS_FIRMWARE_VERSION_OFFSET,
-                len(common.PCS_FIRMWARE_COMPONENT_NAMES),
-            )
             components = []
-            for name, word in zip(common.PCS_FIRMWARE_COMPONENT_NAMES, words):
+            for name, addresses in layout.items():
                 components.append({
                     'name': name,
-                    'version': _format_pcs_firmware_version(word),
+                    'version': _read_italy_pcs_version(project, number, addresses),
                 })
             data.append({'pcs': number, 'components': components})
         return _named_device_success(data, started)
@@ -517,24 +529,20 @@ def get_system_versions():
     PCS控制程序版本号返回的是MS CDSP 板版本号
 
     返回 data：{protocolVersion, softwareVersion, patchNumber, pcs: [{pcs, version}]}。
-    FC4 的 1～5 为 LC 版本；每台 PCS 输入区 +5 为单字版本。
-    PCS 版本沿用固件接口位域格式（如 V1.00-0-M），零值仍返回 null。
+    FC4 的 1～5 为 LC 版本；PCS 使用对应型号的 Controller Version Word1～5。
     """
     started = time.monotonic()
     try:
         _named_device_permission(PERMISSION_TABLE.get('data', []))
         pcs_num, _ = _named_device_counts()
         words = _named_device_read(1, 5)
+        project = italy_project_type(read_ini_all())
+        controller_addresses = italy_firmware_layout(project)['controller']
         pcs = []
         for number in range(1, pcs_num + 1):
-            version = _named_device_read(
-                common.PCS_BASE_ADDRESS + (number - 1) * common.PCS_FAULT_STEP
-                + common.PCS_FIRMWARE_VERSION_OFFSET,
-                1,
-            )
             pcs.append({
                 'pcs': number,
-                'version': _format_pcs_firmware_version(version[0]) if version[0] != 0 else None,
+                'version': _read_italy_pcs_version(project, number, controller_addresses),
             })
         return _named_device_success({
             'protocolVersion': f'V{words[0] >> 8}.{words[0] & 0xff}',
@@ -663,7 +671,9 @@ def GetParams():
                 "error": "Missing dataType",
             }), 400
 
-        params_list = PARAMS_BY_DATA_TYPE.get(data_type)
+        params_list = italy_data_parameters(italy_project_type(read_ini_all()), data_type)
+        if params_list is None:
+            params_list = PARAMS_BY_DATA_TYPE.get(data_type)
 
         if params_list is None:
             return jsonify({
@@ -775,7 +785,9 @@ def GetDataByParams():
             }), 400
 
         # params_list = _build_params_list_for_data_type(data_type)
-        params_list = PARAMS_BY_DATA_TYPE.get(data_type)
+        params_list = italy_data_parameters(italy_project_type(read_ini_all()), data_type)
+        if params_list is None:
+            params_list = PARAMS_BY_DATA_TYPE.get(data_type)
 
         if params_list is None:
             return jsonify({
@@ -862,17 +874,20 @@ def MutiGetDataByParams():
         ini_data = read_ini_all()
         pcs_num = _ini_get_int(ini_data, "SYSTEM", "pcsNum", 0)
         bms_num = _ini_get_int(ini_data, "SYSTEM", "bmsNum", 0)
+        live_fault_map = italy_fault_bit_map(italy_project_type(ini_data))
 
         # Determine data_group based on data_type
         if data_type == "device-bms-info" or data_type == "systemView-bms":
             data_group = bms_num
             data_step = BMS_FAULT_STEP
         elif data_type == "device-pcs-master" or data_type == "device-pcs-slave":
-            data_group = pcs_num // 2  # 主从设备地址间隔为 2
-            data_step = PCS_FAULT_STEP * 2
+            project = italy_project_type(ini_data)
+            data_group = pcs_num // 2 if project == 1 else (
+                pcs_num if data_type == "device-pcs-master" else 0)
+            data_step = PCS_FAULT_STEP * 2 if project == 1 else 600
         elif data_type == "systemView-pcs":
             data_group = pcs_num
-            data_step = PCS_FAULT_STEP
+            data_step = 300 if italy_project_type(ini_data) == 1 else 600
         else:
             return jsonify({
                 "dataList": [],
@@ -891,7 +906,9 @@ def MutiGetDataByParams():
                 "error": "pcsNum/bmsNum cannot be negative"
             }), 400
 
-        base_params_list = PARAMS_BY_DATA_TYPE.get(data_type)
+        base_params_list = italy_data_parameters(italy_project_type(ini_data), data_type)
+        if base_params_list is None:
+            base_params_list = PARAMS_BY_DATA_TYPE.get(data_type)
 
         params_list = _build_params_list_for_data_type(base_params_list, data_type, data_group, data_step)
 
@@ -939,7 +956,7 @@ def MutiGetDataByParams():
                     else:
                         actual_value = param['valueMapping'].get(value, "unknown status")
             # 故障/告警寄存器
-            elif param["address"] in BMS_FAULT_ADDR_LIST + BMS_WARNING_ADDR_LIST + PCS_FAULT_ADDR_LIST + PCS_WARNING_ADDR_LIST + MV_FAULT_ADDR_LIST:
+            elif param["address"] in live_fault_map:
                 value = _read_param_value(param)
                 if value is None:
                     actual_value = "unknown status"
@@ -951,10 +968,10 @@ def MutiGetDataByParams():
                     actual_value = ""
                     for bit in range(DEFINE_16BIT):
                         if (value >> bit) & 1:
-                            if fault_all.FAULT_TABLE_ALL.get(param["address"]) is None:
+                            if live_fault_map.get(param["address"]) is None:
                                 _value = f"{param['address']}unknown status"
                             else:
-                                _value = fault_all.FAULT_TABLE_ALL.get(param["address"]).get(bit, "unknown status")
+                                _value = live_fault_map.get(param["address"]).get(bit, "unknown status")
                             if actual_value:
                                 actual_value += f",{_value}"
                             else:
@@ -1016,7 +1033,20 @@ def GetBmsAlarm():
     try:
         ini_data = read_ini_all()
         bms_num = _ini_get_int(ini_data, "SYSTEM", "bmsNum", 0)
-        alarmList = query_device_alarm_data(BMS_CHECK_ADDR_LIST, bms_num, BMS_FAULT_STEP, DEVICE_BMS_ALL_REGS)
+        alarmList = []
+        for index in range(1, bms_num + 1):
+            for point in italy_bms_alarm_points(italy_project_type(ini_data)):
+                address = point["address"] + (index - 1) * BMS_FAULT_STEP
+                registers = query_register_data(FIXED_DEVICE_ID, READ_INPUT_REGISTER, address, 1)
+                if not registers:
+                    continue
+                value = int(registers[0]) & 0xffff
+                for bit in range(16):
+                    if value & (1 << bit):
+                        label = point["bits"].get(bit, {})
+                        alarmList.append({"time": now_str(), "dataName": point["name"],
+                                          "alarmName": label.get("en") or f"{point['name']} bit{bit}",
+                                          "type": point["type"], "area": str(index)})
         return jsonify({
             "alarmList": alarmList
         }), 200
@@ -1064,7 +1094,28 @@ def GetPcsAlarm():
         
         ini_data = read_ini_all()
         pcs_num = _ini_get_int(ini_data, "SYSTEM", "pcsNum", 0)
-        alarmList = query_device_alarm_data(PCS_CHECK_ADDR_LIST, pcs_num // 2, PCS_FAULT_STEP * 2, DEVICE_PCS_ALL_REGS, data_type)
+        project = italy_project_type(ini_data)
+        if data_type not in ("device-pcs-master", "device-pcs-slave"):
+            return jsonify({"alarmList": [], "error": "unsupported dataType"}), 400
+        indices = (range(1, pcs_num + 1, 2) if data_type == "device-pcs-master" else
+                   range(2, pcs_num + 1, 2)) if project == 1 else (
+                   range(1, pcs_num + 1) if data_type == "device-pcs-master" else ())
+        step = 300 if project == 1 else 600
+        alarmList = []
+        for index in indices:
+            for point in italy_alarm_points(project):
+                address = point["address"] + (index - 1) * step
+                registers = query_register_data(FIXED_DEVICE_ID, READ_INPUT_REGISTER, address, 1)
+                if not registers:
+                    continue
+                value = int(registers[0]) & 0xffff
+                for bit in range(16):
+                    if not value & (1 << bit):
+                        continue
+                    label = point["bits"].get(bit, {})
+                    alarmList.append({"time": now_str(), "dataName": point["name"],
+                                      "alarmName": label.get("en") or f"{point['name']} bit{bit}",
+                                      "type": point["type"], "area": str(index)})
         return jsonify({
             "alarmList": alarmList
         }), 200
@@ -1180,6 +1231,19 @@ def GetFault():
         pcs_num = _ini_get_int(ini_data, "SYSTEM", "pcsNum", 0)
         bms_num = _ini_get_int(ini_data, "SYSTEM", "bmsNum", 0)
         mv_num = 1
+        project = italy_project_type(ini_data)
+        pcs_fault_addresses = [point["address"] for point in italy_alarm_points(project)
+                               if point["type"] == "fault"]
+        pcs_fault_step = 300 if project == 1 else 600
+        bit_map = italy_fault_bit_map(project)
+        pcs_registers = italy_data_parameters(project, "device-pcs-master")
+        bms_registers = italy_data_parameters(project, "device-bms-info")
+        mv_registers = sum((italy_data_parameters(project, key) for key in (
+            "electra-transformer", "electra-meter", "electra-hvip",
+            "electra-ups", "electra-mc")), [])
+        mv_fault_addresses = italy_mv_fault_addresses(project)
+        bms_fault_addresses = [point["address"] for point in italy_bms_alarm_points(project)
+                               if point["type"] == "fault"]
 
         if not begin_dt or not end_dt:
             return jsonify({"error": "Missing beginDt or endDt"}), 400
@@ -1221,15 +1285,15 @@ def GetFault():
         bms_regs = None
         if pcs_fault:
             pcs_regs = query_fault_poschange(table_name, begin_dt, end_dt, offset, 
-                                             page_size, PCS_FAULT_ADDR_LIST, 
-                                             PCS_FAULT_STEP, pcs_num)
+                                             page_size, pcs_fault_addresses,
+                                             pcs_fault_step, pcs_num)
         if mv_fault:
             mv_regs = query_fault_poschange(table_name, begin_dt, end_dt, offset, 
-                                            page_size, MV_FAULT_ADDR_LIST, 
+                                            page_size, mv_fault_addresses,
                                             MV_FAULT_STEP, mv_num)
         if bms_fault:
             bms_regs = query_fault_poschange(table_name, begin_dt, end_dt, offset, 
-                                             page_size, BMS_FAULT_ADDR_LIST, 
+                                             page_size, bms_fault_addresses, 
                                              BMS_FAULT_STEP, bms_num)
 
         if pcs_fault or mv_fault or bms_fault:
@@ -1246,18 +1310,24 @@ def GetFault():
             if (pcs_fault or 0) > 0:
                 register_row = pcs_regs[row_idx] if row_idx < len(pcs_regs) else None
                 total += row.pcsModel
-                for i in range(len(PCS_FAULT_ADDR_LIST)):
-                    fault_list.extend(makeFaultListFromMysqlHistoryReg(register_row, time_str, list(DEVICE_TYPE.keys())[4], PCS_FAULT_ADDR_LIST[i], PCS_FAULT_STEP, pcs_num))
+                for base_address in pcs_fault_addresses:
+                    fault_list.extend(makeFaultListFromMysqlHistoryReg(
+                        register_row, time_str, list(DEVICE_TYPE.keys())[4],
+                        base_address, pcs_fault_step, pcs_num, bit_map, pcs_registers))
             if (mv_fault or 0) > 0:
                 register_row = mv_regs[row_idx] if row_idx < len(mv_regs) else None
                 total += row.Mv
-                for i in range(len(MV_FAULT_ADDR_LIST)):
-                    fault_list.extend(makeFaultListFromMysqlHistoryReg(register_row, time_str, list(DEVICE_TYPE.keys())[5], MV_FAULT_ADDR_LIST[i], MV_FAULT_STEP, mv_num))
+                for base_address in mv_fault_addresses:
+                    fault_list.extend(makeFaultListFromMysqlHistoryReg(
+                        register_row, time_str, list(DEVICE_TYPE.keys())[5],
+                        base_address, MV_FAULT_STEP, mv_num, bit_map, mv_registers))
             if (bms_fault or 0) > 0:
                 register_row = bms_regs[row_idx] if row_idx < len(bms_regs) else None
                 total += row.bms
-                for i in range(len(BMS_FAULT_ADDR_LIST)):
-                    fault_list.extend(makeFaultListFromMysqlHistoryReg(register_row, time_str, list(DEVICE_TYPE.keys())[7], BMS_FAULT_ADDR_LIST[i], BMS_FAULT_STEP, bms_num))
+                for i in range(len(bms_fault_addresses)):
+                    fault_list.extend(makeFaultListFromMysqlHistoryReg(
+                        register_row, time_str, list(DEVICE_TYPE.keys())[7],
+                        bms_fault_addresses[i], BMS_FAULT_STEP, bms_num, bit_map, bms_registers))
             row_idx += 1
 
         return jsonify({
@@ -1381,7 +1451,17 @@ def GetDeviceData():
         datalist = []
         total = 0
         reg_map = {}        
-        reg_list = ALL_REG_LIST.get(device_type, [])
+        project = italy_project_type(ini_data)
+        if device_type == DEVICE_TYPE.get("G3_PCS"):
+            reg_list = italy_data_parameters(project, "device-pcs-master")
+        elif device_type == DEVICE_TYPE.get("MV"):
+            reg_list = sum((italy_data_parameters(project, key) for key in (
+                "electra-transformer", "electra-meter", "electra-hvip",
+                "electra-ups", "electra-mc")), [])
+        elif device_type == DEVICE_TYPE.get("BMS_BANK"):
+            reg_list = italy_data_parameters(project, "device-bms-info")
+        else:
+            reg_list = ALL_REG_LIST.get(device_type, [])
         # 相同设备类型的设备,在MySQL存储的字段不变,比如bms1和bms2都是用"Input2600、Input2601.."等字段存储的
         for reg in reg_list:
             addr = reg.get("address")
@@ -2722,7 +2802,8 @@ def SystemConsistencyCheck():
                 registers[0] = addr
             register_value = int(registers[0]) & 0xFFFF
             # 整体检查
-            if register_value != 0:
+            valid_mask = sum(1 << bit for bit in SYSTEM_CONSISTENCY_CHECK[addr])
+            if register_value & valid_mask:
                 check_list[index] = False
             # 细节点位检查
             # bit_mapping = SYSTEM_CONSISTENCY_CHECK_LIST.get(addr, {})
@@ -2799,7 +2880,9 @@ def getConfigParams():
             }), 400
         DPrint(f"调用[/api/paraConfig/getParams]接口,data_type--{data_type}")
 
-        params_list = CONFIG_PARAMS_BY_DATA_TYPE.get(data_type)
+        params_list = italy_config_modules(italy_project_type(read_ini_all()), data_type)
+        if params_list is None:
+            params_list = CONFIG_PARAMS_BY_DATA_TYPE.get(data_type)
 
         if params_list is None:
             return jsonify({
@@ -2847,7 +2930,10 @@ def getConfigDatafromParams():
         if not deviceid:
             return jsonify({"dataList": [], "error": "Missing deviceid",}), 400
         # params_list = _build_params_list_for_data_type(data_type)
-        params_list = CONFIG_PARAMS_BY_DATA_TYPE.get(data_type)
+        project = italy_project_type(read_ini_all())
+        params_list = italy_config_modules(project, data_type)
+        if params_list is None:
+            params_list = CONFIG_PARAMS_BY_DATA_TYPE.get(data_type)
         if params_list is None: 
             return jsonify({"dataList": [], "error": f"Unsupported dataType: {data_type}", }), 400
         # ----------------------------------
@@ -2857,31 +2943,33 @@ def getConfigDatafromParams():
         pcs_num = _ini_get_int(ini_data, "SYSTEM", "pcsNum", 0)
         device_info = None
         device_info = find_device(deviceid)
+        if not device_info:
+            return jsonify({"dataList": [], "error": f"设备不存在: id={deviceid}"}), 400
         device_type = device_info.get("deviceType")
         sort = device_info.get("sort")
         device_name = device_info.get("name")
         DPrint(f"device_type:{device_type},device_name:{device_name}")
-        if data_type in ["runParaSetting-pcsSetting", "runParaSetting-ParaCalibration"]:
+        if data_type in ["runParaSetting-pcsSetting", "runParaSetting-ParaCalibration", "runParaSetting-pcsGroup"]:
             DPrint(device_info)
             if not device_info:
                 return jsonify({"code": 1, "msg": f"设备不存在: id={deviceid}"})
-            if device_name not in ["G3_PCS"]:
+            if device_name not in (["G3_PCS_GROUP"] if data_type == "runParaSetting-pcsGroup" else ["G3_PCS"]):
                 return jsonify(
                     {"code": 1, "msg": f"不支持获取该设备参数: device_name={device_name} {sort}"})
-            elif (sort > pcs_num) or (sort < 1):
+            elif (sort > (_ini_get_int(ini_data, "SYSTEM", "sysNum", 1) if data_type == "runParaSetting-pcsGroup" else pcs_num)) or (sort < 1):
                 return jsonify(
                     {"code": 1, "msg": f"不支持获取该设备参数: device_name={device_name} {sort}"})
         DPrint(f"正在获取该设备参数: device_name={device_name} {sort}")
         data_list = []
         is_reac_mode = False
         # 读取寄存器值
-        if data_type in ["runParaSetting-pcsSetting", "runParaSetting-ParaCalibration"]:
+        if data_type in ["runParaSetting-pcsSetting", "runParaSetting-ParaCalibration", "runParaSetting-pcsGroup"]:
             for params in params_list:
                 for buttom in params.get("params").get("buttom",""):
                     buttom_t = buttom.copy()
                     if buttom_t["address"] == PCS_REACTIVE_POWER_MODE_ADDR:
                         is_reac_mode = True
-                    buttom_t["address"] += PCS_CONFIG_PARAM_GAP * (sort - 1)
+                    buttom_t["address"] = italy_holding_address(project, buttom_t["address"], sort)
                     actual_value = _read_param_value(buttom_t, functioncode = READ_HOLD_REGISTER)
                     # 分离按钮和文本值
                     if is_reac_mode:
@@ -2892,14 +2980,14 @@ def getConfigDatafromParams():
                     text_t = text.copy()
                     if text_t["address"] == PCS_REACTIVE_POWER_MODE_ADDR:
                         is_reac_mode = True
-                    text_t["address"] += PCS_CONFIG_PARAM_GAP * (sort - 1)
+                    text_t["address"] = italy_holding_address(project, text_t["address"], sort)
                     actual_value = _read_param_value(text_t, functioncode = READ_HOLD_REGISTER)
                     # 分离按钮和文本值
                     if is_reac_mode and (actual_value & 1) == 1:
                         actual_value -= 1
                         is_reac_mode = False
                     data_list.append(actual_value)
-        elif data_type in ["systemctl-power"]:
+        elif data_type in ["systemctl-power", "italy-mv-holding"]:
             for params in params_list:
                 for text in params.get("params").get("text",""):
                     text_t = text.copy()
@@ -3011,6 +3099,7 @@ def modifyConfigDatafromParams():
         # ----------------------------------
         ini_data = read_ini_all()
         pcs_num = _ini_get_int(ini_data, "SYSTEM", "pcsNum", 0)
+        sys_num = _ini_get_int(ini_data, "SYSTEM", "sysNum", 1)
         device_info = None
         device_info = find_device(deviceid)
         if not device_info:
@@ -3038,15 +3127,29 @@ def modifyConfigDatafromParams():
         # 提取寄存器信息
         modbus_value = int(value)
         DPrint(f"准备下发参数: device_name={device_name} {sort}, address={address}, value={modbus_value}")
-        target_item = get_addr_config(address)
-        regName = target_item.get("name", "unknown")
-        min_phy = target_item.get("min", None)
-        max_phy = target_item.get("max", None)
+        project = italy_project_type(ini_data)
+        if address < 2000:
+            source = italy_parameters(project, "System", "holding")
+        elif address >= 33000 and device_name == "MV":
+            source = italy_parameters(project, "MV System", "holding")
+        elif 27000 <= address < 27600 and device_name == "G3_PCS_GROUP":
+            source = italy_config_modules(project, "runParaSetting-pcsGroup")[0]["params"]["text"]
+        elif device_name == "G3_PCS":
+            source = italy_parameters(project, "PCS System", "holding")
+        else:
+            source = []
+        target_item = next((item for item in source if item["address"] == address), None)
+        if target_item is None or target_item["offset"] != 1:
+            return jsonify({"success": False, "msg": "Address is absent from Italy holding register table"}), 400
+        regName = target_item["name"]
+        min_phy, max_phy = italy_holding_limits(project, address)
         if not (min_phy <= modbus_value <= max_phy):
             raise ValueError(f"输入值超出配置范围，区间[{min_phy}, {max_phy}]，输入：{modbus_value}")
         # modbus点表映射地址
         if address < 65536:
-            if sort > pcs_num:
+            limit = (sys_num if device_name == "G3_PCS_GROUP" else
+                     pcs_num if device_name == "G3_PCS" else 1)
+            if sort > limit:
                 _result = operationLog.OperationResult.FAIL
                 remark = f"no device: device_name={device_name} {sort}"
                 return jsonify(
@@ -3063,7 +3166,7 @@ def modifyConfigDatafromParams():
             #     )
             #     if (registers & 1) == 1:
             #         modbus_value += 1
-            modbus_address = address + (sort - 1) * PCS_CONFIG_PARAM_GAP
+            modbus_address = italy_holding_address(project, address, sort)
             old_value = query_register_data(
             deviceid=FIXED_DEVICE_ID,
             functioncode = READ_HOLD_REGISTER,

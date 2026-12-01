@@ -1650,7 +1650,7 @@ def query_device_alarm_data(check_list, device_num, data_gap, device_reg_list, d
 
     return alarm_list
 
-def makeFaultListFromMysqlHistoryReg(register_row, time_str, device_type="BMS", reg_addr = 1, reg_offset = 100, reg_num = 1):
+def makeFaultListFromMysqlHistoryReg(register_row, time_str, device_type="BMS", reg_addr = 1, reg_offset = 100, reg_num = 1, fault_map=None, register_definitions=None):
     """
     根据MySQL中的历史故障寄存器值生成 fault_list 条目。
 
@@ -1694,10 +1694,14 @@ def makeFaultListFromMysqlHistoryReg(register_row, time_str, device_type="BMS", 
         # 无点位故障寄存器
         nobit_mv_start = MV_MC_Trip_Summary_ADDRESS + index * reg_offset
         nobit_mv_end   = MV_MC_PCS_FAULT4_BASE_ADDRESS + index * reg_offset
-        if (nobit_mv_start <= reg_index <= nobit_mv_end):
+        if (nobit_mv_start <= reg_index <= nobit_mv_end) or (device_type == "MV" and reg_index >= 27600):
             if register_value > 0:
                 # 查故障定义
-                fault_content = (FAULT_TABLE_ALL.get(reg_addr))
+                if register_definitions is not None:
+                    fault_content = next((item["name"] for item in register_definitions
+                                          if item["address"] == reg_addr), None)
+                else:
+                    fault_content = FAULT_TABLE_ALL.get(reg_addr)
                 # 找不到定义时给默认描述
                 if not fault_content:
                     fault_content = f"{column_name} 触发"
@@ -1711,7 +1715,8 @@ def makeFaultListFromMysqlHistoryReg(register_row, time_str, device_type="BMS", 
                 continue
         else:
             reg_map = {}        
-            reg_list = ALL_REG_LIST.get(DEVICE_TYPE.get(device_type), [])
+            reg_list = (register_definitions if register_definitions is not None
+                        else ALL_REG_LIST.get(DEVICE_TYPE.get(device_type), []))
             # 相同设备类型的设备,在MySQL存储的字段不变,比如bms1和bms2都是用"Input2600、Input2601.."等字段存储的
             for reg in reg_list:
                 addr = reg.get("address")
@@ -1723,7 +1728,8 @@ def makeFaultListFromMysqlHistoryReg(register_row, time_str, device_type="BMS", 
             for bit_index in range(DEFINE_16BIT):
                 if (register_value >> bit_index) & 1:
                     # 查故障定义
-                    fault_content = (FAULT_TABLE_ALL.get(reg_addr, {}).get(bit_index))
+                    definitions = fault_map if fault_map is not None else FAULT_TABLE_ALL
+                    fault_content = (definitions.get(reg_addr, {}).get(bit_index))
                     # 找不到定义时给默认描述
                     if not fault_content:
                         fault_content = f"{column_name} 位{bit_index} 触发"
