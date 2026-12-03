@@ -1,0 +1,3 @@
+logger/.deps/optee-arm64/include
+optee_ta_examples/ta/crypto_ta/include
+optee_ta_examples

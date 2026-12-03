@@ -1,0 +1,2 @@
+goose/goose_test/tests/bridge_harness.c
+logger/tests/test_modbus_tee.c

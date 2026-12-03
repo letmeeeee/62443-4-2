@@ -1,0 +1,44 @@
+[
+  {
+    "group": "logger",
+    "source_files": 109,
+    "returncode": 0,
+    "elapsed_seconds": 9.85
+  },
+  {
+    "group": "lc_data",
+    "source_files": 17,
+    "returncode": 0,
+    "elapsed_seconds": 0.33
+  },
+  {
+    "group": "goose_app",
+    "source_files": 9,
+    "returncode": 0,
+    "elapsed_seconds": 2.12
+  },
+  {
+    "group": "tee",
+    "source_files": 3,
+    "returncode": 0,
+    "elapsed_seconds": 0.03
+  },
+  {
+    "group": "tools",
+    "source_files": 3,
+    "returncode": 0,
+    "elapsed_seconds": 0.02
+  },
+  {
+    "group": "thirdparty_iec61850",
+    "source_files": 195,
+    "returncode": 0,
+    "elapsed_seconds": 7.36
+  },
+  {
+    "group": "tests",
+    "source_files": 2,
+    "returncode": 0,
+    "elapsed_seconds": 0.09
+  }
+]

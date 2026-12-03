@@ -1,0 +1,12 @@
+[
+  "2026-12-03 当前实现复核说明（ElecOS-LC400）",
+  "本次于2026-12-03依据当前工作区源码修订，产品名称统一为ElecOS-LC400。已实现指可定位的源码能力；不代表目标设备已部署、启用或通过验收。本次未重跑静态扫描、未连接实机、未执行升级或认证评估；硬件规格、历史扫描数字和风险评分须按各自证据使用。",
+  "本报告主体保留历史扫描统计、问题ID与文件行号；本次仅调整使用边界，不产生新的扫描通过率或修复结论。",
+  "源码依据（相对仓库根目录）：exec/app/utils/auth.py；exec/app/utils/security_store.py；exec/app/utils/access.py；exec/app/utils/security_audit.py；exec/app/routes/route_permission.py；exec/app/routes/route_g3.py；exec/app/routes/route_cert.py；exec/app/routes/route_security.py；exec/app/routes/route_system.py；exec/app/utils/method.py；exec/app/utils/upgrade_index.py；exec/app/script/upgrade.sh；exec/app/script/security_config.py；exec/app/script/session_config.py；exec/app/script/enable_https.sh；exec/app/sbom/README.md；logger/base/main.c；logger/lib/modbus_transport.c；logger/lib/modbus_transport.h；logger/whitelist/whitelist.c；logger/tcp_server/modbus_tcp_server.c；goose/goose_test/security/goose_security.c",
+  "2026-12-03 LC400 SBOM扫描材料分析补充",
+  "已接收2026-11-19 14:55:21由Organization: Moresec SCA生成的SPDX-2.2扫描导出。共49条包记录（含1条LC400扫描根对象及48条组件记录），28条关系（1条DESCRIBES、27条DEPENDS_ON），包含25个generic及23个NuGet purl；这是扫描识别结果，尚未证明覆盖ElecOS-LC400完整发布镜像或当前实机。",
+  "范围复核：23条NuGet包以及doxygen、swig、development、interpreter、goose_demo、libtest_sql等须区分运行、构建、测试和工具用途。导出只有根对象至27条组件的DEPENDS_ON关系，其他21条组件未在关系中连通；该图不能证明完整的传递依赖或部署路径。未列出的Linux/BSP、Python精确版本及Python包、Web依赖、数据库服务器和静态链接组件需另补证据；未出现不代表不存在。",
+  "输入依据：docs/LC400SBOM/495ba2fbb2b1229ed407846e74d856f2-20261119145521.json；文件SHA-256：e3830650eefab29bd4805cf2edc0a59a311f0827bf595e6574c9a6dc91194dc7。creationInfo.hash原值为6266c6a50ee32cf7d315e465b10d6240，原文件未声明其算法及覆盖对象，不作为固件摘要使用。创建时间字符串未带时区，本文照录，不推断UTC。",
+  "导出含3个CVE及1个Moresec安全引用：System.Text.RegularExpressions 4.3.0 → CVE-2019-0820；System.Net.Http 4.3.0 → CVE-2018-8292；openssl 1.1.1 → CVE-2023-5678、MORESEC-2024-8ce9a13e。此处只转录输入文件的关联，未查询实时漏洞库或确认可利用性；导出未提供严重度、CVSS、修复版本或VEX，不据此计算高危数量或宣告已修复/不受影响。",
+  "本次SBOM/SCA分析与2026-07-28 Cppcheck源代码扫描属于不同证据：49条包记录及4条安全引用不得与历史76条warning相加。本次未重跑Cppcheck，不更改其历史统计。"
+]

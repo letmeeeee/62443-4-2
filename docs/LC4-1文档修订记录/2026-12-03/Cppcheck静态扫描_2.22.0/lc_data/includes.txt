@@ -1,0 +1,5 @@
+lc_data/build_lc_data/include
+lc_data/build_lc_data/include/lib
+lc_data/build_lc_data/lc_data/include
+lc_data/build_lc_data/lc_data/include/lib
+logger/.deps/openssl-arm64/include

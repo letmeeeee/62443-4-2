@@ -1,0 +1,51 @@
+[
+  {
+    "file": "G2项目代码静态分析报告.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "media_preserved": true,
+    "sha256": "d9e1dbe9c3110048139907729e0514644c5e3835267f240390fe06a00cb55bbd"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "media_preserved": true,
+    "sha256": "7c72730315b500aa10f269b885c4b09866b2dbfa1e024213cd38b94f27545172"
+  },
+  {
+    "file": "MV_LOGGER_安全工程与风险分析报告_V1.2.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "media_preserved": true,
+    "sha256": "f018fc7f61b8974fce94abe62573367d31c4c1b16bf60a474eb9133d117ee3ed"
+  },
+  {
+    "file": "MV_LOGGER_安全操作与维护手册_V1.0_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "media_preserved": true,
+    "sha256": "4495fca270bb2c7d9849d81262a4f8b46b60050c3e1f698b2ec4515e6a5bc6c7"
+  },
+  {
+    "file": "MV_LOGGER_安全设计与实现说明书_V1.1_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "media_preserved": true,
+    "sha256": "8cb25da01e1bb4835798b470d14ee515da9792eb7a8ca03e0e5a8fa359f8119f"
+  },
+  {
+    "file": "MV_LOGGER_架构与系统设计说明书_V1.0_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "media_preserved": true,
+    "sha256": "172149253be34324f91492212bfd9db8fd1240be696ea7b33d7a5b76159176b8"
+  },
+  {
+    "file": "MV_LOGGER_用户与账号信息说明书_V1.2_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "media_preserved": true,
+    "sha256": "5453fca2a3bc987ee11551dce7377e03c66e253276e2d043d6b9732cfc2f3fe9"
+  }
+]

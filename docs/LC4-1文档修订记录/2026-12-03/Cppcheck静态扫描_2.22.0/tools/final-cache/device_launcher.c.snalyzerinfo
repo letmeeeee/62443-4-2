@@ -1,0 +1,1 @@
+main call:[access,calloc,execv,fprintf,free,getenv,perror,readlink,sizeof,strerror]

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.22.0"/>
+    <errors>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="optee_ta_examples/ta/crypto_ta/crypto_ta.c">
+            <location file="optee_ta_examples/ta/crypto_ta/crypto_ta.c" line="0" column="0"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;sess&apos; can be declared as pointer to const" verbose="Parameter &apos;sess&apos; can be declared as pointer to const" cwe="398" hash="6654800388057030254" file0="optee_ta_examples/ta/crypto_ta/crypto_ta.c">
+            <location file="optee_ta_examples/ta/crypto_ta/crypto_ta.c" line="489" column="38" info="Parameter &apos;sess&apos; can be declared as pointer to const"/>
+            <symbol>sess</symbol>
+        </error>
+        <error id="preprocessorErrorDirective" severity="error" msg="#error &quot;Required TEE_CORE_API_REQUIRED_MINOR_VERSION undefined&quot;" verbose="#error &quot;Required TEE_CORE_API_REQUIRED_MINOR_VERSION undefined&quot;">
+            <location file="optee_ta_examples/dev_kit/include/tee_api_defines.h" line="34" column="2"/>
+        </error>
+        <error id="preprocessorErrorDirective" severity="error" msg="#error &quot;Required TEE_CORE_API_REQUIRED_MAJOR_VERSION undefined&quot;" verbose="#error &quot;Required TEE_CORE_API_REQUIRED_MAJOR_VERSION undefined&quot;">
+            <location file="optee_ta_examples/dev_kit/include/tee_api_defines.h" line="38" column="2"/>
+        </error>
+        <error id="preprocessorErrorDirective" severity="error" msg="#error &quot;Required minor version not supported&quot;" verbose="#error &quot;Required minor version not supported&quot;">
+            <location file="optee_ta_examples/dev_kit/include/tee_api_defines.h" line="50" column="2"/>
+        </error>
+        <error id="preprocessorErrorDirective" severity="error" msg="#error &quot;&lt;tee_api_compat.h&gt; must not be included before &lt;tee_internal_api.h&gt;&quot;" verbose="#error &quot;&lt;tee_api_compat.h&gt; must not be included before &lt;tee_internal_api.h&gt;&quot;">
+            <location file="optee_ta_examples/dev_kit/include/tee_internal_api.h" line="11" column="2"/>
+        </error>
+        <error id="checkersReport" severity="information" msg="Active checkers: There was critical errors (use --checkers-report=&lt;filename&gt; to see details)" verbose="Active checkers: There was critical errors (use --checkers-report=&lt;filename&gt; to see details)"/>
+    </errors>
+</results>

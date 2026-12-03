@@ -1,0 +1,3 @@
+provisioning/ca_launcher.c
+provisioning/device_launcher.c
+tools/optee_persistence/crypto_persistence.c

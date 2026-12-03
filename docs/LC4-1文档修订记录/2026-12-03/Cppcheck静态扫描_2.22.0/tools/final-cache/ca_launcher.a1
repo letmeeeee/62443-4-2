@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="provisioning/ca_launcher.c">
+            <location file="provisioning/ca_launcher.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="provisioning/ca_launcher.c:17:12" my-argnr="2" my-argname="base" file="provisioning/ca_launcher.c" line="19" col="51" value="0"/>
+    <unsafe-usage my-id="provisioning/ca_launcher.c:17:12" my-argnr="3" my-argname="suffix" file="provisioning/ca_launcher.c" line="19" col="57" value="0"/>
+  </FileInfo>
+  <hash>12182585839728689648</hash>
+</analyzerinfo>

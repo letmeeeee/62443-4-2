@@ -1,0 +1,717 @@
+{
+  "date": "2026-12-01",
+  "basis": "当前工作区静态代码/项目文档；未连接设备，未运行认证/实机测试",
+  "scope": "TRF Worksheet!F2:F142",
+  "count": 141,
+  "backup": "docs/LC4-1文档修订记录/2026-12-01/TRF符合性陈述/iec62443_4_2b-worksheet (TRF) final_261201_填写前.xlsx",
+  "before_sha256": "019f38122993d092391e29fbbce21e30f7ac26a5c8e89ba28db50cec478ae25b",
+  "after_sha256": "6473d5b8df493e0db81f3f25173ddea530aec4877085b09ec2595990ac92177d",
+  "verification": "ZIP完整性通过；141项文字回读一致；除目标F单元格外sheet XML语义一致；其余ZIP成员逐字节一致",
+  "statements": [
+    {
+      "row": 2,
+      "id": "CCSC 1",
+      "statement": "部分具备。Web 认证、审计和资源监测与设备控制模块分开实现；审计异常有状态告警。尚无本次实机故障注入、通信压力及安全控制投入后基本控制功能持续运行的验证记录，不能据代码认定基本功能约束全部满足。\n核对依据：exec/app/main.py；utils/security_audit.py；logger；goose（utils 等短路径相对于 exec/app，下同）。"
+    },
+    {
+      "row": 3,
+      "id": "CCSC 2",
+      "statement": "部分具备。可利用外部管理网络隔离、受控运维工作站及物理访问限制补偿组件边界；当前证据未形成逐条缺口—补偿措施—集成条件—验证结果的完整交付说明，需在部署安全指南中落实。\n核对依据：62443-4-2开发者手册.md；provisioning/README.md。"
+    },
+    {
+      "row": 4,
+      "id": "CCSC 3",
+      "statement": "已实现 Web 能力点与角色等级映射，服务端限制账号管理、审计、升级、证书及恢复等操作，操作人取认证上下文。该矩阵为固定映射；平台账号、业务协议对象权限及整机最小权限仍需联合核验。\n核对依据：utils/access.py；utils/auth.py；utils/security_audit.py。"
+    },
+    {
+      "row": 5,
+      "id": "CCSC 4",
+      "statement": "已有安全管理、需求分析、设计、实现、测试、缺陷、更新和使用指南的流程文件及部分项目材料。模板或文件存在不等于流程执行有效，尚需项目评审、测试、漏洞处置和发布签署等客观记录闭环。\n核对依据：docs/LC4-1差距分析表格要求文件/01 安全管理 至 08 安全使用。"
+    },
+    {
+      "row": 6,
+      "id": "CR 1.01",
+      "statement": "Web 以独立用户名及密码认证，服务端建立 Bearer 会话并实施角色控制；首次登录及密码过期限制业务访问。SSH 另有配置与部署管理入口，但整机 SSH、串口、OS 账号的实际认证策略须依据交付设备核验。\n核对依据：routes/route_permission.py；utils/auth.py；routes/route_system.py。"
+    },
+    {
+      "row": 7,
+      "id": "CR 1.01 RE(1)",
+      "statement": "Web 用户名唯一，security_accounts 为账号分配 UUID，审计关联用户名和 UID。支持配置禁用指定开发账号；个人实名分配、共享账号清理及 OS 账号唯一性仍需交付清单和设备证据。\n核对依据：utils/security_store.py（ACCOUNT_STATE）；utils/auth.py；utils/security_audit.py。"
+    },
+    {
+      "row": 8,
+      "id": "CR 1.01 RE(2)",
+      "statement": "未见 Web 多因素认证实现。密码登录与独立 SSH 公钥认证不能合并宣称同一接口已具备多因素认证；如目标等级要求此增强项，需补充实现及验证。\n核对依据：routes/route_permission.py；utils/auth.py。"
+    },
+    {
+      "row": 9,
+      "id": "CR 1.02",
+      "statement": "已有 Modbus TCP TLS 对端证书校验及对端配置，GOOSE 安全模块有证书认证握手、会话密钥派生和安全报文处理；支持证书/对端状态查询。Modbus 是否实际启用 TLS、双方证书及 GOOSE 部署版本需实机确认，不能覆盖明文或未启用路径。\n核对依据：logger/lib/modbus_transport.c；logger/lib/modbus_peers.c；goose/goose_test/security/goose_security.c；routes/route_security.py。"
+    },
+    {
+      "row": 10,
+      "id": "CR 1.02 RE(1)",
+      "statement": "具备按证书及对端配置识别设备的基础；尚需设备/进程唯一身份分配台账、共享证书排除、注销及全通信方向测试，以证明每个软件进程和设备均唯一认证。\n核对依据：logger/lib/modbus_peers.c；goose/goose_test/security/goose_security.c；provisioning/README.md。"
+    },
+    {
+      "row": 11,
+      "id": "CR 1.03",
+      "statement": "Web 提供账号新增、删除、改密、管理员重置、启停和状态查询；本人改密校验旧密码，管理员操作受权限限制，凭据或账号状态变化关联会话失效。OS 账号仍由平台运维管理，需另行核验其生命周期。\n核对依据：routes/route_permission.py；utils/security_store.py；utils/auth.py。"
+    },
+    {
+      "row": 12,
+      "id": "CR 1.04",
+      "statement": "Web 通过唯一用户名和独立 UUID 管理标识，关联账户状态及审计追踪。需进一步规定已删除用户名重用、UUID 与历史审计保留关系及设备标识分配流程；Linux UID 管理由平台承担。\n核对依据：utils/security_store.py；routes/route_permission.py；utils/security_audit.py。"
+    },
+    {
+      "row": 13,
+      "id": "CR 1.05",
+      "statement": "Web 新密码采用 PBKDF2-HMAC-SHA256（600000 次、独立随机盐），服务端执行复杂度、历史口令及失败锁定策略；旧 MD5 摘要仅保留兼容验证及迁移路径，须核查存量迁移。证书支持 CSR、导入、更新、吊销管理；文件私钥与 TEE 私钥后端需分别确认实际配置。\n核对依据：utils/security_store.py；routes/route_permission.py；routes/route_cert.py；provisioning/README.md。"
+    },
+    {
+      "row": 14,
+      "id": "CR 1.05 RE(1)",
+      "statement": "部分具备。Modbus 支持 file/TEE 私钥后端，项目有 crypto_ta 及 RSA/CMAC 调用；Web 密码摘要和 HTTPS 文件私钥并非均由硬件保护。需核验目标设备 TEE 配置、私钥不可导出属性及要求覆盖范围。\n核对依据：provisioning/README.md；routes/route_tee.py；optee_ta_examples。"
+    },
+    {
+      "row": 15,
+      "id": "CR 1.06",
+      "statement": "适用性待确认。当前检查的产品业务以有线 Ethernet、GOOSE、Modbus 和 Web 管理为主，未见无线接入管理功能；须以交付硬件、驱动及接口清单确认无无线接口后方可判定不适用。\n核对依据：Product Interfaces Description_LC400.xlsx；exec/app 及 logger 接口实现。"
+    },
+    {
+      "row": 16,
+      "id": "CR 1.07",
+      "statement": "服务端强制密码长度 12–128，包含大小写字母、数字和特殊字符，禁止包含用户名；历史列表最多 5 项（当前及最多 4 个历史密码）用于防重用，摘要为 PBKDF2-HMAC-SHA256。不能沿用原表“最少8位”描述。\n核对依据：utils/security_store.py（PASSWORD_POLICY、validate_password）；routes/route_permission.py。"
+    },
+    {
+      "row": 17,
+      "id": "CR 1.07 RE(1)",
+      "statement": "已具备强密码校验、临时重置凭据及首次改密限制；新增/常规改密路径设置约 180 天有效期，临时重置流程另有交付有效期。旧账户到期字段及现场策略须复核，不能统一宣称90天。\n核对依据：routes/route_permission.py；utils/security_store.py；utils/auth.py。"
+    },
+    {
+      "row": 18,
+      "id": "CR 1.07 RE(2)",
+      "statement": "Web 人员密码有到期管理；软件进程、设备证书和 GOOSE 会话密钥采用各自生命周期机制。未见对所有主体统一执行密码寿命限制的完整证据，需结合实际使用密码的主体逐项判定覆盖范围。\n核对依据：routes/route_permission.py；routes/route_cert.py；goose/goose_test/security/goose_security.c。"
+    },
+    {
+      "row": 19,
+      "id": "CR 1.08",
+      "statement": "已有企业离线根/签发 CA、设备 CSR 与证书签发导入流程，并对证书链、有效期、用途及 CRL 等进行校验。各协议具体撤销策略有差异，Modbus 对部分 CRL 异常采用兼容策略；须核验实际根证书、CRL 更新和异常拒绝行为。PKI 能力不能代替安全启动证据。\n核对依据：provisioning/README.md；script/pki_common.py；script/crl_store.py；logger/lib/modbus_transport.c；goose/goose_test/security/goose_security.c。"
+    },
+    {
+      "row": 20,
+      "id": "CR 1.09",
+      "statement": "Modbus TLS 有证书链/用途及对端身份检查；GOOSE 使用 P-256 公钥验签与证书验证；Web HTTPS 由 Nginx 配置 TLS，升级包采用 RSA-PSS-SHA256 验签。应按实际协议分别核验密钥强度、信任配置和异常证书拒绝，不能混用引导链算法作认证结论。\n核对依据：logger/lib/modbus_transport.c；goose/goose_test/security/goose_security.c；script/enable_https.sh；utils/method.py。"
+    },
+    {
+      "row": 21,
+      "id": "CR 1.09 RE(1)",
+      "statement": "部分具备。Modbus 可选择 TEE 私钥实现，HTTPS 仍使用文件私钥；离线 CA 私钥由口令加密保护，当前管理工具不提供 HSM。不能宣称所有公钥认证均受硬件保护。\n核对依据：provisioning/README.md；routes/route_tee.py；logger/lib/modbus_transport.c。"
+    },
+    {
+      "row": 22,
+      "id": "CR 1.10",
+      "statement": "Web 主要无效凭据路径统一反馈，接口不应区分账号不存在和密码错误；账号列表不返回密码摘要，错误归一化提供通用信息和 trace_id。浏览器密码遮蔽及各登录异常路径仍需联调验证。\n核对依据：routes/route_permission.py；utils/security_audit.py。"
+    },
+    {
+      "row": 23,
+      "id": "CR 1.11",
+      "statement": "服务端按账号/来源生成尝试键并累计失败，达到5次后锁定300秒，有登录限流和审计。实际采用 security_auth_attempts 状态，并非原表所述 admin_user.failed_attempts、600秒；需实机核验跨进程并发与解锁行为。\n核对依据：utils/security_store.py（ATTEMPTS、record_attempt）；routes/route_permission.py。"
+    },
+    {
+      "row": 24,
+      "id": "CR 1.12",
+      "statement": "已有登录前可读的使用通知接口，管理员可受控修改文案，并记录审计。前端是否在登录前持续展示、是否有确认步骤及最终文案需依据交付页面核验，不能仅凭接口认定展示要求满足。\n核对依据：routes/route_security.py（/permission/login-notice）；utils/access.py。"
+    },
+    {
+      "row": 25,
+      "id": "CR 1.13",
+      "statement": "具备 HTTPS、认证、CSRF、权限及网络规则查询/管理基础；不直接将不可信网络访问标为不适用。若允许远程接入，应在集成边界配置防火墙/VPN/管理来源限制，并提供现场规则和访问测试证据。\n核对依据：utils/auth.py；script/enable_https.sh；routes/route_security.py；routes/route_system.py。"
+    },
+    {
+      "row": 26,
+      "id": "CR 1.14",
+      "statement": "GOOSE 安全会话通过 ECDH 与 HKDF-SHA256 派生128位会话密钥，AES-128-GCM 保护报文；TEE 有 AES-128 CMAC 调用。需分别核验随机数、密钥生命周期与认证用途；备份加密不能代替对称身份认证证明。\n核对依据：goose/goose_test/security/goose_security.c；routes/route_tee.py；optee_ta_examples。"
+    },
+    {
+      "row": 27,
+      "id": "CR 1.14 RE(1)",
+      "statement": "项目存在 TEE AES/CMAC 能力，但 GOOSE 会话密钥在应用内存中使用，不能推断所有对称鉴别密钥均受硬件保护。该增强项需明确主体、后端及硬件测试范围。\n核对依据：routes/route_tee.py；goose/goose_test/security/goose_security.c。"
+    },
+    {
+      "row": 28,
+      "id": "CR 2.01",
+      "statement": "Web 服务端按能力点实施授权，覆盖账户、参数、控制、升级、证书、审计、备份与退役，危险操作增加维护状态、确认和再认证。仍需覆盖全路由与 Modbus/GOOSE 对象操作的越权测试。\n核对依据：utils/access.py；utils/auth.py；routes/route_security.py。"
+    },
+    {
+      "row": 29,
+      "id": "CR 2.01 RE(1)",
+      "statement": "Web 人员已按角色授权，设备/进程有证书身份及对端配置基础；尚不能据 Web RBAC 认定所有软件进程和设备均有完整操作授权。需补齐协议命令/对象与主体权限映射及拒绝验证。\n核对依据：utils/access.py；logger/lib/modbus_peers.c；goose/goose_test/security/goose_security.c。"
+    },
+    {
+      "row": 30,
+      "id": "CR 2.01 RE(2)",
+      "statement": "已实现固定角色等级—能力点映射：账号/审计/证书/备份等管理能力为等级4，参数和控制为2/3/4，升级为3/4，业务日志为3/4。现状不支持任意编辑角色能力；原表角色名称须与实际前端及交付角色表对齐。\n核对依据：utils/access.py（ABILITIES）；routes/route_security.py（/api/security/roles）。"
+    },
+    {
+      "row": 31,
+      "id": "CR 2.01 RE(3)",
+      "statement": "未见专门的主管覆盖授权流程、限时覆盖及覆盖事件实现；管理员权限与主管覆盖不是同一机制。若目标要求此增强项，需补充设计及验证。\n核对依据：utils/access.py；routes/route_security.py。"
+    },
+    {
+      "row": 32,
+      "id": "CR 2.01 RE(4)",
+      "statement": "未见双人独立批准机制。危险操作的确认文本、维护模式及当前用户再认证属于单人操作保护，不能作为双重批准证据。\n核对依据：routes/route_security.py（_maintenance_confirmation）。"
+    },
+    {
+      "row": 33,
+      "id": "CR 2.02",
+      "statement": "适用性待确认。未见当前软件提供无线使用控制功能；须根据交付设备无线硬件/驱动及接口清单确认是否存在无线能力，不能仅因未配置无线而判不适用。\n核对依据：Product Interfaces Description_LC400.xlsx；exec/app、logger。"
+    },
+    {
+      "row": 34,
+      "id": "CR 2.03",
+      "statement": "适用性待确认。产品存在浏览器管理和运维接入场景；尚无便携/移动设备接入策略的完整实现及测试证据。需明确 USB、运维笔记本及移动终端接入边界和外部补偿措施。\n核对依据：Product Interfaces Description_LC400.xlsx；provisioning/SSH_DEPLOY.md。"
+    },
+    {
+      "row": 35,
+      "id": "CR 2.04",
+      "statement": "组件包含浏览器前端 JavaScript、Python 应用及签名升级入口，不能笼统宣称不存在任何可下载执行代码。已对升级包验签及路径/结构检查；需界定移动代码是否在被测组件内执行，再明确允许来源及执行控制。\n核对依据：exec/dist；utils/method.py；routes/route_g3.py。"
+    },
+    {
+      "row": 36,
+      "id": "CR 2.05",
+      "statement": "服务端支持会话锁定及口令解锁，按 last_activity 实施空闲超时；默认空闲900秒、绝对寿命1800秒（可由配置覆盖）。前端锁屏触发和显示需联调；不得沿用“3600秒即空闲时长”的陈述。\n核对依据：utils/auth.py；routes/route_permission.py（/permission/lock、verify）；script/security_config.py。"
+    },
+    {
+      "row": 37,
+      "id": "CR 2.06",
+      "statement": "用户退出撤销当前服务端会话，管理员可查询并撤销指定会话；超时、账号状态/凭据变化可使会话失效，并关联 Socket.IO 断开。支持同账号多会话，不宣称重新登录即撤销该账号全部会话。\n核对依据：utils/auth.py；routes/route_permission.py；main.py。"
+    },
+    {
+      "row": 38,
+      "id": "CR 2.07",
+      "statement": "具备登录会话容量及 Socket.IO 连接容量控制，达到上限拒绝新接入。具体上限及多进程/失效会话统计须按配置和实测确认；该项不是未实现，也不能把连接数上限等同请求限速。\n核对依据：utils/auth.py（login_capacity、establish_session）；main.py。"
+    },
+    {
+      "row": 39,
+      "id": "CR 2.08",
+      "statement": "安全审计独立于业务日志，记录认证、账户、会话、安全配置、证书、备份等事件；字段含操作人/UID、时间、目标、结果、来源IP、会话摘要、tab_id、变更摘要和 trace_id。需核查 OS 事件及业务协议事件是否全部纳入整机审计范围。\n核对依据：utils/security_audit.py；utils/operationLog.py；routes/route_security.py。"
+    },
+    {
+      "row": 40,
+      "id": "CR 2.09",
+      "statement": "安全审计写入 MySQL security_audit，按默认180天策略清理该表历史记录；状态接口提供事件数和配置文件系统的使用量。该容量是文件系统容量，非审计表专属配额；未证实原表64MB/512MB卷式归档及整机容量测算。\n核对依据：utils/security_audit.py（record_event、status）；script/security_config.py。"
+    },
+    {
+      "row": 41,
+      "id": "CR 2.09 RE(1)",
+      "statement": "已有容量阈值告警：配置文件系统使用量达到80%为高告警、95%为严重告警，由安全状态接口聚合。须确认 SECURITY_DISK_PATH 指向真实审计数据库所在文件系统，并验证前端提示/处置；不是独立审计表容量阈值。\n核对依据：utils/security_audit.py（capacity_alert）；routes/route_security.py。"
+    },
+    {
+      "row": 42,
+      "id": "CR 2.10",
+      "statement": "审计写失败会设置进程内及可持久化失败标志，安全状态提供 AUDIT_WRITE_FAILED 告警；部分关键危险操作在授权审计失败时拒绝执行。其余业务是否持续运行及故障恢复行为仍需满盘/只读/数据库故障测试，不能宣称任何审计故障均不影响所有业务。\n核对依据：utils/security_audit.py；routes/route_security.py。"
+    },
+    {
+      "row": 43,
+      "id": "CR 2.11",
+      "statement": "安全审计和业务日志具备日期时间字段，部分状态/备份报告使用UTC时间戳；平台时间策略由系统管理。各日志本地时间与UTC之间的时区契约、精度及时间修改审计需统一验证。\n核对依据：utils/security_audit.py；utils/operationLog.py；routes/route_security.py。"
+    },
+    {
+      "row": 44,
+      "id": "CR 2.11 RE(1)",
+      "statement": "安全状态查询 timedatectl 的 NTPSynchronized，并在配置摘要说明平台管理时间同步；该查询不是同步功能本身。原表“PCS与黑启动柜PTP对时”尚需设备PTP配置、拓扑及同步偏差记录证明。\n核对依据：routes/route_security.py（security_status、config_summary）。"
+    },
+    {
+      "row": 45,
+      "id": "CR 2.11 RE(2)",
+      "statement": "未见对所有时间源强制真实性/完整性验证的实现证据；NTP同步状态为已同步不等于时间源可信。需按部署方案核验认证时间源、授时网络隔离及篡改测试。\n核对依据：routes/route_security.py（timeSync）。"
+    },
+    {
+      "row": 46,
+      "id": "CR 2.12",
+      "statement": "具备账号/UID、会话摘要、来源和操作结果等可追溯字段；当前数据库审计未见逐条数字签名、可信时间戳或外部不可篡改保全机制。不能据个人账户和一般日志直接认定不可抵赖已满足。\n核对依据：utils/security_audit.py；utils/security_store.py。"
+    },
+    {
+      "row": 47,
+      "id": "CR 2.12 RE(1)",
+      "statement": "未形成对所有人员、进程及设备事件的不可抵赖证据链；需明确主体、签名/保全方式及独立验证机制后评估此增强项。\n核对依据：utils/security_audit.py；logger；goose。"
+    },
+    {
+      "row": 48,
+      "id": "CR 2.13",
+      "statement": "物理诊断/测试接口需以交付板卡和系统配置核验。原表UART关闭、JTAG焊接情况前后陈述不一致，当前仓库不能证明寄样硬件已去除或禁用；需接口照片、硬件版本、启动配置和接入测试。\n核对依据：本表CR 2.13与EDR 2.13原始陈述；Product Interfaces Description_LC400.xlsx。"
+    },
+    {
+      "row": 49,
+      "id": "CR 3.1",
+      "statement": "具备 HTTPS/TLS、启用后的 Modbus TLS 及 GOOSE AES-GCM 完整性保护；GOOSE 对序号有防重放检查。Modbus 可配置明文模式，实际通信端口、TLS使能、SSH策略及全部链路覆盖需实机核验。\n核对依据：script/enable_https.sh；logger/lib/modbus_transport.c；goose/goose_test/security/goose_security.c。"
+    },
+    {
+      "row": 50,
+      "id": "CR 3.1 RE(1)",
+      "statement": "Modbus TLS 双端配置均有证书校验，GOOSE 有证书及握手签名认证，Web HTTPS 提供服务器认证并结合账户登录。需分别确认各方向的对端身份绑定及证书部署；Web账户认证不等于浏览器客户端证书认证。\n核对依据：logger/lib/modbus_transport.c；goose/goose_test/security/goose_security.c；utils/auth.py。"
+    },
+    {
+      "row": 51,
+      "id": "CR 3.2",
+      "statement": "已通过升级签名验证、归档结构/路径校验和受控管理接口降低恶意代码引入风险。未见完整平台防恶意代码方案或可复核安全启动实现；需结合嵌入式边界、组件漏洞评估与受限安装策略补证。\n核对依据：utils/method.py（verify_upgrade_package）；routes/route_g3.py；deploy/PROTECTED_BUILD.md。"
+    },
+    {
+      "row": 52,
+      "id": "CR 3.3",
+      "statement": "具备安全状态聚合、证书检查/自检、INI完整性检查，以及认证/升级等现有自动化测试文件。状态读取不等于全部安全功能自检通过；需执行并归档设备上的自检、异常注入和恢复结果。\n核对依据：routes/route_security.py；utils/ini_integrity.py；exec/app/tests/test_certificate_self_test.py及其他tests。"
+    },
+    {
+      "row": 53,
+      "id": "CR 3.3 RE(1)",
+      "statement": "具备运行期间INI校验和安全状态查询，可发现部分配置、证书、资源与审计异常。尚需明确检查周期、触发方式、告警处置及对基本控制功能无影响的实机证据。\n核对依据：main.py；utils/ini_integrity.py；routes/route_security.py。"
+    },
+    {
+      "row": 54,
+      "id": "CR 3.4",
+      "statement": "应用升级包在安装前以 RSA-PSS-SHA256 验签；INI有SHA-256摘要基线校验。普通摘要不证明信息来源真实性；当前仓库未证实原表所述SPL写保护、RSA-4096引导链、14项清单及配置签名，须平台补证。\n核对依据：utils/method.py；utils/ini_integrity.py；62443-4-2开发者手册.md。"
+    },
+    {
+      "row": 55,
+      "id": "CR 3.4 RE(1)",
+      "statement": "升级包具备基于预置信任公钥的数字签名真实性检查；INI摘要基线只提供比对基础，不能等同签名真实性。对固件、启动镜像及安全配置的真实性覆盖需提供独立实现和测试证据。\n核对依据：utils/method.py（verify_upgrade_package）；utils/ini_integrity.py。"
+    },
+    {
+      "row": 56,
+      "id": "CR 3.4 RE(2)",
+      "statement": "安全状态接口在INI校验异常时产生 CONFIGURATION_INTEGRITY_FAILED 告警；实际主动通知、前端轮询及全部受保护对象的覆盖需验证，不能视为所有完整性违规均自动外发告警。\n核对依据：routes/route_security.py；utils/ini_integrity.py。"
+    },
+    {
+      "row": 57,
+      "id": "CR 3.5",
+      "statement": "已有参数类型/范围、JSON、协议批量数量与寄存器范围、网络地址、上传路径及包结构等检查；GOOSE安全层校验帧完整性和序号。工程值域、时间合理性及所有输入边界覆盖仍需专项用例，不沿用未经核实的全量GOOSE过程值校验陈述。\n核对依据：utils/access.py（validate_protocol_request）；routes/route_g2.py；routes/route_g3.py；utils/method.py；goose/goose_test/security/goose_security.c。"
+    },
+    {
+      "row": 58,
+      "id": "CR 3.6",
+      "statement": "项目有通信和控制模块，但未取得当前整机故障状态—预定输出—恢复条件的可验证矩阵。需依据控制/DSP设计及实机断链、故障注入确认确定性输出，不能仅据原表“故障停机”认定满足。\n核对依据：logger；lc_data；原表CR 3.6陈述。"
+    },
+    {
+      "row": 59,
+      "id": "CR 3.7",
+      "statement": "HTTP安全错误由统一处理提供通用message、code及trace_id，并在服务端保留诊断信息；已有输入错误和权限拒绝处理。需检查全路由、脚本输出及非HTTP接口，不能绝对宣称不存在任何敏感信息泄露。\n核对依据：utils/security_audit.py（init_security_http）；routes/route_security.py；utils/auth.py。"
+    },
+    {
+      "row": 60,
+      "id": "CR 3.8",
+      "statement": "Web会话使用随机32字节来源的Bearer令牌，数据库存令牌摘要，服务端检查绝对/空闲超时、锁定及凭据状态；退出撤销，写操作有来源/CSRF检查。默认1800秒绝对、900秒空闲，可配置；同账号多会话允许存在。\n核对依据：utils/auth.py；routes/route_permission.py；script/session_config.py。"
+    },
+    {
+      "row": 61,
+      "id": "CR 3.9",
+      "statement": "安全审计查询/导出受服务端管理员能力点限制，导出自身写审计，接口不提供普通用户任意修改审计能力。MySQL/OS特权用户仍可触及数据库；原表专用分区、不可改卷及摘要台账未得到验证，需平台访问控制与防篡改补证。\n核对依据：utils/access.py；utils/security_audit.py；routes/route_security.py。"
+    },
+    {
+      "row": 62,
+      "id": "CR 3.9 RE(1)",
+      "statement": "未见安全审计写入一次写介质或外部不可变存储的实现；当前MySQL审计不能作为一次写介质证据。\n核对依据：utils/security_audit.py。"
+    },
+    {
+      "row": 63,
+      "id": "CR 3.10",
+      "statement": "提供Web升级上传、包信息读取、启动、独立进度查询及回滚脚本，安装前验证内层tar的RSA-PSS-SHA256签名及包结构。需补齐机型/版本兼容、失败恢复及设备升级测试证据；不沿用原表固定签名槽与ECDSA算法描述。\n核对依据：routes/route_g3.py；utils/method.py；upgrade/upgrade.py；script/upgrade.sh；script/rollback.sh。"
+    },
+    {
+      "row": 64,
+      "id": "CR 3.11",
+      "statement": "适用性及实现待实物确认。原表称有防拆结构但未贴封条，未发现当前硬件的防拆检测和通知证据；需提供机柜/板卡照片、封签设计、硬件版本与测试记录。\n核对依据：原表CR 3.11及EDR 3.11陈述。"
+    },
+    {
+      "row": 65,
+      "id": "CR 3.12",
+      "statement": "应用升级验签有随应用部署的供应商公钥，CA工具提供受控签发流程；该公钥是应用更新信任根，不能代替硬件启动信任根。SPL/u-boot/FIT、公钥不可替换性和eMMC永久写保护须平台源码、配置及设备记录证明。\n核对依据：exec/app/keys/ota_public_key.pem；utils/method.py；provisioning/README.md。"
+    },
+    {
+      "row": 66,
+      "id": "CR 3.13",
+      "statement": "可通过受管理员权限保护的证书/CA导入及设备部署流程配置HTTPS、Modbus和GOOSE信任材料，并进行预检/应用。资产所有者根与供应商更新公钥、平台引导根属于不同边界，需分别核验授权、信任切换及失效恢复。\n核对依据：routes/route_cert.py；script/custom_pki.py；provisioning/README.md；goose/goose_test/security/goose_security.c。"
+    },
+    {
+      "row": 67,
+      "id": "CR 3.14",
+      "statement": "待平台补证。当前应用升级验签和INI摘要不能证明启动过程完整性；未取得本项目交付版本ROM/SPL/u-boot/FIT链、配置、公钥固化及篡改拒启记录。原表RSA-4096及eMMC写保护声明不作为本次已实现结论。\n核对依据：62443-4-2开发者手册.md；utils/method.py；utils/ini_integrity.py。"
+    },
+    {
+      "row": 68,
+      "id": "CR 4.1",
+      "statement": "Web新密码以PBKDF2-HMAC-SHA256摘要存储，私有文件目录/文件有访问权限限制，应用安全备份采用AES-GCM加密；HTTPS、Modbus TLS与GOOSE安全模式保护相应传输。HTTPS文件私钥与TEE后端需区分，明文协议模式和整机静态数据保护须核验。\n核对依据：utils/security_store.py；utils/security_files.py；utils/security_backup.py；logger/lib/modbus_transport.c；goose/goose_test/security/goose_security.c。"
+    },
+    {
+      "row": 69,
+      "id": "CR 4.2",
+      "statement": "已有应用身份退役接口，可清理账户/会话和部分私有文件；明确排除平台/TEE密钥、证书、业务库、配置及日志，且标记completeDeviceErasure=false。恢复出厂也非完整介质安全擦除；整机退役须补平台清理与残留验证。\n核对依据：routes/route_security.py（decommission、factory_reset）。"
+    },
+    {
+      "row": 70,
+      "id": "CR 4.2 RE(1)",
+      "statement": "未见对所有共享内存资源在重分配/释放时进行可验证擦除的实现证据。应用删库、删除文件或会话撤销不能代替共享内存清除验证。\n核对依据：routes/route_security.py；utils/security_backup.py。"
+    },
+    {
+      "row": 71,
+      "id": "CR 4.2 RE(2)",
+      "statement": "当前退役返回清理范围和失败信息，但未形成存储介质、TEE及共享内存残留信息的擦除后独立校验机制。需补充安全擦除方法、验证工具和结果。\n核对依据：routes/route_security.py（decommission）。"
+    },
+    {
+      "row": 72,
+      "id": "CR 4.3",
+      "statement": "实际使用PBKDF2-HMAC-SHA256密码派生、RSA-PSS-SHA256升级验签、TLS、GOOSE的P-256/ECDH/HKDF-SHA256/AES-128-GCM及备份AES-GCM；TEE另有RSA/CMAC能力。需归档各用途密钥长度、随机源、库版本及生命周期，不能用单一PKI条款概括全部密码机制。\n核对依据：utils/security_store.py；utils/method.py；utils/security_backup.py；logger/lib/modbus_transport.c；goose/goose_test/security/goose_security.c。"
+    },
+    {
+      "row": 73,
+      "id": "CR 5.1",
+      "statement": "具备多接口网络配置及firewalld规则管理/查询基础。不同网段地址本身不能证明隔离，需核验转发/桥接/路由、防火墙区域及跨口通信测试；原表第三网段板卡状态需按当前硬件确认。\n核对依据：routes/route_g2.py；routes/route_security.py（network_rules）；routes/route_system.py；Product Interfaces Description_LC400.xlsx。"
+    },
+    {
+      "row": 74,
+      "id": "CR 5.2",
+      "statement": "未将本控制器确认为网络区域边界设备。若由外部交换机/防火墙承担区域边界，应在集成说明中明确；若设备承担路由/边界控制，需按NDR 5.2提供默认拒绝、例外放行和故障行为证据。\n核对依据：routes/route_security.py（network_rules）；产品接口说明及部署拓扑待确认。"
+    },
+    {
+      "row": 75,
+      "id": "CR 5.3",
+      "statement": "未见产品提供通用人员间通信服务的业务需求，但应结合已安装软件/开放服务核验；如采用外部边界限制此类流量，需在部署要求中记录。当前不能单凭业务功能缺失认定网络层限制有效。\n核对依据：exec/app路由；组件清单及现场防火墙配置待核验。"
+    },
+    {
+      "row": 76,
+      "id": "CR 5.4",
+      "statement": "Web、设备通信和升级进度查询存在模块/进程划分；模块拆分不等于安全应用分区。尚需平台进程身份、文件权限、IPC及资源隔离配置和验证，确认不同信任域之间的隔离。\n核对依据：exec/app/main.py；exec/app/upgrade/upgrade.py；logger；goose；deploy。"
+    },
+    {
+      "row": 77,
+      "id": "CR 6.1",
+      "statement": "管理员可通过安全审计查询和CSV导出接口读取审计，支持筛选/分页并对导出记审计；业务日志另设权限。平台日志获取依赖OS授权与路径配置，需验证整机审计可访问性及导出完整性。\n核对依据：routes/route_security.py（getSecurityAudit、history/export）；utils/security_audit.py；utils/access.py。"
+    },
+    {
+      "row": 78,
+      "id": "CR 6.1 RE(1)",
+      "statement": "已有经认证及授权的HTTP审计查询/导出接口，支持程序化读取；需固化接口字段、分页/条数限制及调用身份，验证外部工具接入，不再仅填N/E。\n核对依据：routes/route_security.py；utils/security_audit.py（query、export）。"
+    },
+    {
+      "row": 79,
+      "id": "CR 6.2",
+      "statement": "安全状态聚合CPU、内存、磁盘、会话容量、审计、证书、INI完整性和时间同步，异常返回告警；平台TEE遥测明确未提供。接口采集须由客户端/运维系统持续调用并落实处置，不能把日志轮转等同完整持续监测。\n核对依据：routes/route_security.py（security_status）；utils/ini_integrity.py；main.py。"
+    },
+    {
+      "row": 80,
+      "id": "CR 7.1",
+      "statement": "已有HTTP请求准入/限流、登录失败锁定、会话和Socket.IO容量限制，以及Modbus握手超时等保护。默认HTTP每来源限流配置为3000次/分钟；原表各端口100连接/秒等数值未取得规则证据，需真实网络压测及基本功能持续性验证。\n核对依据：utils/security_store.py（admit_request）；utils/auth.py；script/security_config.py；main.py；logger/lib/modbus_transport.c。"
+    },
+    {
+      "row": 81,
+      "id": "CR 7.1 RE(1)",
+      "statement": "具备Web请求限流、批量协议请求数量及连接容量等约束；尚需验证组件自身发送流量、异常广播/重传及业务通信负荷控制，不能仅用入站限速证明该增强项全部满足。\n核对依据：utils/access.py；utils/security_store.py；main.py；logger；goose。"
+    },
+    {
+      "row": 82,
+      "id": "CR 7.2",
+      "statement": "已有请求大小/批量范围、会话与连接容量、部分子进程超时、备份数量/总量/文件大小限制及资源监测。资源高使用量可告警；尚需设备CPU/内存/磁盘压力测试及业务优先级/配额证据，不采用原表未核实的统一任务时限。\n核对依据：utils/auth.py；utils/access.py；utils/security_backup.py；routes/route_security.py；main.py。"
+    },
+    {
+      "row": 83,
+      "id": "CR 7.3",
+      "statement": "已有设备绑定的应用安全备份，包含账户、安全设置、设备INI及证书指纹引用，使用AES-GCM加密；不包含完整OS、固件、业务数据库、证书私钥或TEE密钥。升级回滚另有快照，不能宣称整机完整备份已具备。\n核对依据：utils/security_backup.py；routes/route_security.py；script/upgrade.sh；script/rollback.sh。"
+    },
+    {
+      "row": 84,
+      "id": "CR 7.3 RE(1)",
+      "statement": "应用安全备份校验SHA-256、AES-GCM认证标签、设备身份、产品/格式及证书引用等，校验通过后才进入受控恢复流程；实际算法不是原表SHA-256+ECDSA。需提供损坏、跨设备及错误摘要拒绝的设备验证记录。\n核对依据：utils/security_backup.py（read_backup、restore_backup）；routes/route_security.py。"
+    },
+    {
+      "row": 85,
+      "id": "CR 7.4",
+      "statement": "具备应用安全备份恢复和依赖预置基线的恢复出厂接口，执行需开关、维护模式、确认及再认证；恢复涉及会话撤销和重启提示。范围为应用安全，未证实全平台端口、SSH、硬件及业务数据完整恢复，需实机恢复演练。\n核对依据：routes/route_security.py（backup_restore、factory_reset）；utils/security_backup.py。"
+    },
+    {
+      "row": 86,
+      "id": "CR 7.5",
+      "statement": "适用性待确认。未见本次核对范围内的应急供电/电源切换实现及硬件测试证据；如由站级UPS或外部供电保障，应在安装条件中明确职责、断电保持与恢复行为，再决定是否不适用。\n核对依据：产品硬件/供电规格及现场部署条件待提供。"
+    },
+    {
+      "row": 87,
+      "id": "CR 7.6",
+      "statement": "具备Web网络参数、安全策略读取、证书/信任配置、SSH管理、firewalld规则与安全状态查询；部分启动策略由SESSION_CONFIG_FILE和SECURITY_CONFIG_FILE加载。配置权限和审计已有基础，推荐基线及实际生效状态需实机核验，不能固定宣称只使用8443/TLS1.3。\n核对依据：routes/route_security.py；routes/route_system.py；script/session_config.py；script/security_config.py；script/enable_https.sh。"
+    },
+    {
+      "row": 88,
+      "id": "CR 7.6 RE(1)",
+      "statement": "已有机器可读JSON安全配置摘要，输出账户启用/UID、角色能力、密码/会话策略、证书、审计、网络、组件及时间策略，不返回密码或私钥。需验证字段完整性、权限及与设备真实配置一致。\n核对依据：routes/route_security.py（/api/security/config-summary）；utils/access.py。"
+    },
+    {
+      "row": 89,
+      "id": "CR 7.7",
+      "statement": "已有角色限制、可控SSH与防火墙配置基础；实际还存在Web后端、独立升级查询及诊断路由，不能宣称整机仅开放22/502/8443。需按交付镜像核验监听地址/端口、服务、软件包及调试口，记录保留理由并关闭不必要功能。\n核对依据：main.py；upgrade/upgrade.py；routes/route_system.py；utils/access.py；script/enable_https.sh。"
+    },
+    {
+      "row": 90,
+      "id": "CR 7.8",
+      "statement": "已有组件清单接口，自动采集运行环境并可追加配置清单；firmwareInventoryComplete仅由外部清单是否非空判断，不证明整机真实完整。须核验ARM/DSP/FPGA、协议库及第三方组件的实际版本、供应商与校验值，不能以开发机版本代替交付设备。\n核对依据：routes/route_security.py（/api/system/components）；exec/app/sbom/components.json；script/security_config.py。"
+    },
+    {
+      "row": 91,
+      "id": "SAR 2.04",
+      "statement": "适用性待确认：当前按LC400嵌入式控制器核对，尚无独立软件应用组件认证边界声明。若将Web应用单独划为SAR，应评估浏览器脚本与服务端代码加载、来源和执行控制；不得以无JS引擎一概排除。\n核对依据：exec/dist；exec/app；CR 2.04本次陈述。"
+    },
+    {
+      "row": 92,
+      "id": "SAR 2.04 RE(1)",
+      "statement": "适用性待确认：如Web应用单独属于SAR，升级包验签可复用，但需确认移动代码下载/执行路径的真实性检查全覆盖；当前未形成该专项验证结论。\n核对依据：utils/method.py；exec/dist；CR 2.04本次陈述。"
+    },
+    {
+      "row": 93,
+      "id": "SAR 3.02",
+      "statement": "适用性待确认：若声明独立软件应用组件，应补充与宿主恶意代码防护的兼容性、安装配置及验证；当前已有升级验签基础，尚无完整SAR专项证据。\n核对依据：exec/app；utils/method.py；CR 3.2本次陈述。"
+    },
+    {
+      "row": 94,
+      "id": "EDR 2.04",
+      "statement": "嵌入式设备有应用升级入口及Python运行环境，前端JS在浏览器执行。已限制升级包格式/路径并验签；需进一步形成允许执行代码清单和来源策略，不沿用“不具备下载并执行代码通道”的原始陈述。\n核对依据：utils/method.py；routes/route_g3.py；exec/dist；deploy。"
+    },
+    {
+      "row": 95,
+      "id": "EDR 2.04 RE(1)",
+      "statement": "升级包加载前验证RSA-PSS-SHA256签名；若界定存在其他移动代码，还需验证其全部执行路径的真实性检查。前端脚本由Web服务提供，尚需固定交付哈希及篡改拒绝策略证据。\n核对依据：utils/method.py；routes/route_g3.py；exec/dist。"
+    },
+    {
+      "row": 96,
+      "id": "EDR 2.13",
+      "statement": "物理诊断/测试接口需以交付板卡和系统配置核验。原表UART关闭、JTAG焊接情况前后陈述不一致，当前仓库不能证明寄样硬件已去除或禁用；需接口照片、硬件版本、启动配置和接入测试。 需同时核验USB维护功能和禁用策略，原表“JTAG未焊接”不作为当前实物结论。\n核对依据：CR 2.13本次陈述；原表EDR 2.13；产品接口说明。"
+    },
+    {
+      "row": 97,
+      "id": "EDR 2.13 RE(1)",
+      "statement": "已有部分USB/网络事件监测基础，但未见针对所有UART/JTAG/USB诊断接口的连接尝试持续检测、告警与审计闭环。需按实物接口逐项说明主动监测能力及验证方法。\n核对依据：utils/port_monitor.py；CR 2.13及EDR 2.13本次陈述。"
+    },
+    {
+      "row": 98,
+      "id": "EDR 3.02",
+      "statement": "已通过升级签名验证、归档结构/路径校验和受控管理接口降低恶意代码引入风险。未见完整平台防恶意代码方案或可复核安全启动实现；需结合嵌入式边界、组件漏洞评估与受限安装策略补证。 对嵌入式平台的包安装工具、执行权限和外部介质接入仍需交付镜像核验。\n核对依据：utils/method.py；deploy；EDR硬件/系统交付配置待核验。"
+    },
+    {
+      "row": 99,
+      "id": "EDR 3.10",
+      "statement": "提供Web升级上传、包信息读取、启动、独立进度查询及回滚脚本，安装前验证内层tar的RSA-PSS-SHA256签名及包结构。需补齐机型/版本兼容、失败恢复及设备升级测试证据；不沿用原表固定签名槽与ECDSA算法描述。\n核对依据：对应CR条款本次陈述；routes/route_g3.py；utils/method.py；upgrade/upgrade.py；script/upgrade.sh；script/rollback.sh。"
+    },
+    {
+      "row": 100,
+      "id": "EDR 3.10 RE(1)",
+      "statement": "升级包具备基于预置信任公钥的数字签名真实性检查；INI摘要基线只提供比对基础，不能等同签名真实性。对固件、启动镜像及安全配置的真实性覆盖需提供独立实现和测试证据。\n核对依据：对应CR条款本次陈述；utils/method.py（verify_upgrade_package）；utils/ini_integrity.py。"
+    },
+    {
+      "row": 101,
+      "id": "EDR 3.11",
+      "statement": "适用性及实现待实物确认。原表称有防拆结构但未贴封条，未发现当前硬件的防拆检测和通知证据；需提供机柜/板卡照片、封签设计、硬件版本与测试记录。\n核对依据：对应CR条款本次陈述；原表CR 3.11及EDR 3.11陈述。"
+    },
+    {
+      "row": 103,
+      "id": "EDR 3.12",
+      "statement": "应用升级验签有随应用部署的供应商公钥，CA工具提供受控签发流程；该公钥是应用更新信任根，不能代替硬件启动信任根。SPL/u-boot/FIT、公钥不可替换性和eMMC永久写保护须平台源码、配置及设备记录证明。\n核对依据：对应CR条款本次陈述；exec/app/keys/ota_public_key.pem；utils/method.py；provisioning/README.md。"
+    },
+    {
+      "row": 104,
+      "id": "EDR 3.13",
+      "statement": "可通过受管理员权限保护的证书/CA导入及设备部署流程配置HTTPS、Modbus和GOOSE信任材料，并进行预检/应用。资产所有者根与供应商更新公钥、平台引导根属于不同边界，需分别核验授权、信任切换及失效恢复。\n核对依据：对应CR条款本次陈述；routes/route_cert.py；script/custom_pki.py；provisioning/README.md；goose/goose_test/security/goose_security.c。"
+    },
+    {
+      "row": 105,
+      "id": "EDR 3.14",
+      "statement": "待平台补证。当前应用升级验签和INI摘要不能证明启动过程完整性；未取得本项目交付版本ROM/SPL/u-boot/FIT链、配置、公钥固化及篡改拒启记录。原表RSA-4096及eMMC写保护声明不作为本次已实现结论。\n核对依据：对应CR条款本次陈述；62443-4-2开发者手册.md；utils/method.py；utils/ini_integrity.py。"
+    },
+    {
+      "row": 106,
+      "id": "EDR 3.14 RE(1)",
+      "statement": "待平台补证。当前应用升级验签和INI摘要不能证明启动过程完整性；未取得本项目交付版本ROM/SPL/u-boot/FIT链、配置、公钥固化及篡改拒启记录。原表RSA-4096及eMMC写保护声明不作为本次已实现结论。 本增强项还需证明启动各阶段的来源真实性，而非只有摘要比对。\n核对依据：对应CR条款本次陈述；62443-4-2开发者手册.md；utils/method.py；utils/ini_integrity.py。"
+    },
+    {
+      "row": 102,
+      "id": "EDR 3.11 RE(1)",
+      "statement": "未见机柜/板卡防拆传感器、拆机事件上报或持续告警的当前实现证据。封签仅提供可视痕迹，不能替代主动防拆尝试通知；需硬件设计和实机触发记录。\n核对依据：EDR 3.11本次陈述；硬件BOM及测试记录待提供。"
+    },
+    {
+      "row": 107,
+      "id": "HDR 2.04",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：组件包含浏览器前端 JavaScript、Python 应用及签名升级入口，不能笼统宣称不存在任何可下载执行代码。已对升级包验签及路径/结构检查；需界定移动代码是否在被测组件内执行，再明确允许来源及执行控制。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 108,
+      "id": "HDR 2.04 RE(1)",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：升级包加载前验证RSA-PSS-SHA256签名；若界定存在其他移动代码，还需验证其全部执行路径的真实性检查。前端脚本由Web服务提供，尚需固定交付哈希及篡改拒绝策略证据。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 109,
+      "id": "HDR 2.13",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：物理诊断/测试接口需以交付板卡和系统配置核验。原表UART关闭、JTAG焊接情况前后陈述不一致，当前仓库不能证明寄样硬件已去除或禁用；需接口照片、硬件版本、启动配置和接入测试。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 110,
+      "id": "HDR 2.13 RE(1)",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：已有部分USB/网络事件监测基础，但未见针对所有UART/JTAG/USB诊断接口的连接尝试持续检测、告警与审计闭环。需按实物接口逐项说明主动监测能力及验证方法。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 111,
+      "id": "HDR 3.02",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：已通过升级签名验证、归档结构/路径校验和受控管理接口降低恶意代码引入风险。未见完整平台防恶意代码方案或可复核安全启动实现；需结合嵌入式边界、组件漏洞评估与受限安装策略补证。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 113,
+      "id": "HDR 3.10",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：提供Web升级上传、包信息读取、启动、独立进度查询及回滚脚本，安装前验证内层tar的RSA-PSS-SHA256签名及包结构。需补齐机型/版本兼容、失败恢复及设备升级测试证据；不沿用原表固定签名槽与ECDSA算法描述。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 114,
+      "id": "HDR 3.10 RE(1)",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：升级包具备基于预置信任公钥的数字签名真实性检查；INI摘要基线只提供比对基础，不能等同签名真实性。对固件、启动镜像及安全配置的真实性覆盖需提供独立实现和测试证据。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 115,
+      "id": "HDR 3.11",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：适用性及实现待实物确认。原表称有防拆结构但未贴封条，未发现当前硬件的防拆检测和通知证据；需提供机柜/板卡照片、封签设计、硬件版本与测试记录。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 116,
+      "id": "HDR 3.11 RE(1)",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：未见机柜/板卡防拆传感器、拆机事件上报或持续告警的当前实现证据。封签仅提供可视痕迹，不能替代主动防拆尝试通知；需硬件设计和实机触发记录。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 117,
+      "id": "HDR 3.12",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：应用升级验签有随应用部署的供应商公钥，CA工具提供受控签发流程；该公钥是应用更新信任根，不能代替硬件启动信任根。SPL/u-boot/FIT、公钥不可替换性和eMMC永久写保护须平台源码、配置及设备记录证明。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 118,
+      "id": "HDR 3.13",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：可通过受管理员权限保护的证书/CA导入及设备部署流程配置HTTPS、Modbus和GOOSE信任材料，并进行预检/应用。资产所有者根与供应商更新公钥、平台引导根属于不同边界，需分别核验授权、信任切换及失效恢复。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 119,
+      "id": "HDR 3.14",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：待平台补证。当前应用升级验签和INI摘要不能证明启动过程完整性；未取得本项目交付版本ROM/SPL/u-boot/FIT链、配置、公钥固化及篡改拒启记录。原表RSA-4096及eMMC写保护声明不作为本次已实现结论。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 120,
+      "id": "HDR 3.14 RE(1)",
+      "statement": "组件类型适用性待确认：当前按LC400嵌入式控制器核对，未取得独立HDR主机设备边界声明。如确认属于HDR，应使用下述能力并补充主机专项证据：待平台补证。当前应用升级验签和INI摘要不能证明启动过程完整性；未取得本项目交付版本ROM/SPL/u-boot/FIT链、配置、公钥固化及篡改拒启记录。原表RSA-4096及eMMC写保护声明不作为本次已实现结论。 本增强项还需证明启动各阶段的来源真实性，而非只有摘要比对。\n核对依据：对应CR/EDR条款本次陈述；被测组件类型及交付配置待确认。"
+    },
+    {
+      "row": 112,
+      "id": "HDR 3.02 RE(1)",
+      "statement": "组件类型适用性待确认：若产品列为HDR，尚未见恶意代码防护工具及版本的专用上报能力。通用组件清单可提供已识别软件版本，但不等于恶意代码防护版本报告。\n核对依据：routes/route_security.py（components）；HDR组件边界待确认。"
+    },
+    {
+      "row": 121,
+      "id": "NDR 1.06",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：适用性待确认。当前检查的产品业务以有线 Ethernet、GOOSE、Modbus 和 Web 管理为主，未见无线接入管理功能；须以交付硬件、驱动及接口清单确认无无线接口后方可判定不适用。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 122,
+      "id": "NDR 1.06 RE(1)",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：具备按证书及对端配置识别设备的基础；尚需设备/进程唯一身份分配台账、共享证书排除、注销及全通信方向测试，以证明每个软件进程和设备均唯一认证。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 123,
+      "id": "NDR 1.13",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：具备 HTTPS、认证、CSRF、权限及网络规则查询/管理基础；不直接将不可信网络访问标为不适用。若允许远程接入，应在集成边界配置防火墙/VPN/管理来源限制，并提供现场规则和访问测试证据。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 125,
+      "id": "NDR 2.04",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：组件包含浏览器前端 JavaScript、Python 应用及签名升级入口，不能笼统宣称不存在任何可下载执行代码。已对升级包验签及路径/结构检查；需界定移动代码是否在被测组件内执行，再明确允许来源及执行控制。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 126,
+      "id": "NDR 2.04 RE(1)",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：升级包加载前验证RSA-PSS-SHA256签名；若界定存在其他移动代码，还需验证其全部执行路径的真实性检查。前端脚本由Web服务提供，尚需固定交付哈希及篡改拒绝策略证据。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 127,
+      "id": "NDR 2.13",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：物理诊断/测试接口需以交付板卡和系统配置核验。原表UART关闭、JTAG焊接情况前后陈述不一致，当前仓库不能证明寄样硬件已去除或禁用；需接口照片、硬件版本、启动配置和接入测试。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 128,
+      "id": "NDR 2.13 RE(1)",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：已有部分USB/网络事件监测基础，但未见针对所有UART/JTAG/USB诊断接口的连接尝试持续检测、告警与审计闭环。需按实物接口逐项说明主动监测能力及验证方法。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 129,
+      "id": "NDR 3.02",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：已通过升级签名验证、归档结构/路径校验和受控管理接口降低恶意代码引入风险。未见完整平台防恶意代码方案或可复核安全启动实现；需结合嵌入式边界、组件漏洞评估与受限安装策略补证。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 130,
+      "id": "NDR 3.10",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：提供Web升级上传、包信息读取、启动、独立进度查询及回滚脚本，安装前验证内层tar的RSA-PSS-SHA256签名及包结构。需补齐机型/版本兼容、失败恢复及设备升级测试证据；不沿用原表固定签名槽与ECDSA算法描述。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 131,
+      "id": "NDR 3.10 RE(1)",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：升级包具备基于预置信任公钥的数字签名真实性检查；INI摘要基线只提供比对基础，不能等同签名真实性。对固件、启动镜像及安全配置的真实性覆盖需提供独立实现和测试证据。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 132,
+      "id": "NDR 3.11",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：适用性及实现待实物确认。原表称有防拆结构但未贴封条，未发现当前硬件的防拆检测和通知证据；需提供机柜/板卡照片、封签设计、硬件版本与测试记录。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 133,
+      "id": "NDR 3.11 RE(1)",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：未见机柜/板卡防拆传感器、拆机事件上报或持续告警的当前实现证据。封签仅提供可视痕迹，不能替代主动防拆尝试通知；需硬件设计和实机触发记录。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 134,
+      "id": "NDR 3.12",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：应用升级验签有随应用部署的供应商公钥，CA工具提供受控签发流程；该公钥是应用更新信任根，不能代替硬件启动信任根。SPL/u-boot/FIT、公钥不可替换性和eMMC永久写保护须平台源码、配置及设备记录证明。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 135,
+      "id": "NDR 3.13",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：可通过受管理员权限保护的证书/CA导入及设备部署流程配置HTTPS、Modbus和GOOSE信任材料，并进行预检/应用。资产所有者根与供应商更新公钥、平台引导根属于不同边界，需分别核验授权、信任切换及失效恢复。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 136,
+      "id": "NDR 3.14",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：待平台补证。当前应用升级验签和INI摘要不能证明启动过程完整性；未取得本项目交付版本ROM/SPL/u-boot/FIT链、配置、公钥固化及篡改拒启记录。原表RSA-4096及eMMC写保护声明不作为本次已实现结论。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 137,
+      "id": "NDR 3.14 RE(1)",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：待平台补证。当前应用升级验签和INI摘要不能证明启动过程完整性；未取得本项目交付版本ROM/SPL/u-boot/FIT链、配置、公钥固化及篡改拒启记录。原表RSA-4096及eMMC写保护声明不作为本次已实现结论。 本增强项还需证明启动各阶段的来源真实性，而非只有摘要比对。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 138,
+      "id": "NDR 5.2",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：未将本控制器确认为网络区域边界设备。若由外部交换机/防火墙承担区域边界，应在集成说明中明确；若设备承担路由/边界控制，需按NDR 5.2提供默认拒绝、例外放行和故障行为证据。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 142,
+      "id": "NDR 5.3",
+      "statement": "组件类型适用性待确认：具备网口不等于承担NDR网络设备职责，当前按嵌入式控制器核对。如声明NDR边界，应进一步验证：未见产品提供通用人员间通信服务的业务需求，但应结合已安装软件/开放服务核验；如采用外部边界限制此类流量，需在部署要求中记录。当前不能单凭业务功能缺失认定网络层限制有效。\n核对依据：对应CR/EDR条款本次陈述；网络设备职责和部署拓扑待确认。"
+    },
+    {
+      "row": 124,
+      "id": "NDR 1.13 RE(1)",
+      "statement": "组件类型及接入边界待确认。当前Web权限、维护模式和确认机制不构成不可信网络连接前的显式逐次批准流程。若适用NDR此增强项，需实现批准/拒绝、撤销、有效期及审计。\n核对依据：utils/auth.py；routes/route_security.py；不可信网络接入设计待确认。"
+    },
+    {
+      "row": 139,
+      "id": "NDR 5.2 RE(1)",
+      "statement": "NDR适用性待确认。已有firewalld规则管理/查询基础，但未取得交付设备默认拒绝、按例外放行的完整规则集及双向测试。需覆盖IPv4/IPv6、各网口、转发和服务监听，不能由端口清单推断默认拒绝成立。\n核对依据：routes/route_security.py（network_rules）；exec/app/tests/test_firewalld_rules.py；现场规则待核验。"
+    },
+    {
+      "row": 140,
+      "id": "NDR 5.2 RE(2)",
+      "statement": "NDR适用性待确认。未见区域边界断开外部网络后仍维持区内基本运行的完整孤岛模式实现/切换证据；应用维护模式不是网络孤岛模式。需拓扑、边界控制策略及断网实测。\n核对依据：routes/route_security.py（maintenance）；系统集成与设备测试记录待提供。"
+    },
+    {
+      "row": 141,
+      "id": "NDR 5.2 RE(3)",
+      "statement": "NDR适用性待确认。未取得网络区域边界在控制功能失效、设备故障或规则加载失败时保持关闭的实现及测试。TLS握手失败拒绝业务连接不能替代整个区域边界失效关闭证明。\n核对依据：logger/lib/modbus_transport.c；网络边界设计/故障注入测试待提供。"
+    }
+  ]
+}

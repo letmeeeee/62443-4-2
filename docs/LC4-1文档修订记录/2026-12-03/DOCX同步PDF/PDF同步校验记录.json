@@ -1,0 +1,72 @@
+[
+  {
+    "docx": "G2项目代码静态分析报告.docx",
+    "pdf": "G2项目代码静态分析报告.pdf",
+    "pages": 5,
+    "docx_sha256": "0ce41ec116df211882ffb332f12a6998750d7d26b3c8be4855f61e8589012faa",
+    "pdf_sha256": "4cd51318d51a7f92731f27c2d26852c89fa31a69f52fb3eecc51b503aaa068ea",
+    "chinese_character_coverage": "100%",
+    "visual_sample_check": "封面、中间页、末页及证书/SBOM相关页面抽查",
+    "renderer": "LibreOffice Writer 6.4.7"
+  },
+  {
+    "docx": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "pdf": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.pdf",
+    "pages": 22,
+    "docx_sha256": "fe609c1648d8881bfdbd07910e0f7cadd92d79c87bce08d2b2a74ae13de522fc",
+    "pdf_sha256": "32ca9c9692bb8fd9046428522ee502149d4ee6a4ee111a11f62615eac3684b76",
+    "chinese_character_coverage": "100%",
+    "visual_sample_check": "封面、中间页、末页及证书/SBOM相关页面抽查",
+    "renderer": "LibreOffice Writer 6.4.7"
+  },
+  {
+    "docx": "MV_LOGGER_安全工程与风险分析报告_V1.2.docx",
+    "pdf": "MV_LOGGER_安全工程与风险分析报告_V1.2.pdf",
+    "pages": 24,
+    "docx_sha256": "adaf8c08a833ca8235c965016a30b6e4135ed5b8117c2d3e47907df51bf72e32",
+    "pdf_sha256": "806c198155bc6a206eef1743673ce392f9d8be99fab199d6d766d1ea4b39d399",
+    "chinese_character_coverage": "100%",
+    "visual_sample_check": "封面、中间页、末页及证书/SBOM相关页面抽查",
+    "renderer": "LibreOffice Writer 6.4.7"
+  },
+  {
+    "docx": "MV_LOGGER_安全操作与维护手册_V1.0_ElecOS-LC400.docx",
+    "pdf": "MV_LOGGER_安全操作与维护手册_V1.0_ElecOS-LC400.pdf",
+    "pages": 14,
+    "docx_sha256": "799f4e0d32a48fecb30177a8fd076470f710d59903a033ef8c22748ff05312f6",
+    "pdf_sha256": "4c42f702bd76754e1dfb615053497db20e52a65cb4238bfde0f7c7c68346de2f",
+    "chinese_character_coverage": "100%",
+    "visual_sample_check": "封面、中间页、末页及证书/SBOM相关页面抽查",
+    "renderer": "LibreOffice Writer 6.4.7"
+  },
+  {
+    "docx": "MV_LOGGER_安全设计与实现说明书_V1.1_ElecOS-LC400.docx",
+    "pdf": "MV_LOGGER_安全设计与实现说明书_V1.1_ElecOS-LC400.pdf",
+    "pages": 23,
+    "docx_sha256": "5b3b08fbef12dc4c672c54c2a039f65e2e401afe599e9ff3803f7eddb6c3dc69",
+    "pdf_sha256": "b6f5df89b4105910eb5e5f31e2e3bb64bc3dbf276c0ebca30c8307a679330d9c",
+    "chinese_character_coverage": "100%",
+    "visual_sample_check": "封面、中间页、末页及证书/SBOM相关页面抽查",
+    "renderer": "LibreOffice Writer 6.4.7"
+  },
+  {
+    "docx": "MV_LOGGER_架构与系统设计说明书_V1.0_ElecOS-LC400.docx",
+    "pdf": "MV_LOGGER_架构与系统设计说明书_V1.0_ElecOS-LC400.pdf",
+    "pages": 18,
+    "docx_sha256": "f5efc041aca522e37d4ed02a10e8e07c2428ce6d87581b7c7d2c912eafd94f77",
+    "pdf_sha256": "9e9df160967d57e94fcd2e69f2e7a17c692a7c49f4008fd949f3488444fd2beb",
+    "chinese_character_coverage": "100%",
+    "visual_sample_check": "封面、中间页、末页及证书/SBOM相关页面抽查",
+    "renderer": "LibreOffice Writer 6.4.7"
+  },
+  {
+    "docx": "MV_LOGGER_用户与账号信息说明书_V1.2_ElecOS-LC400.docx",
+    "pdf": "MV_LOGGER_用户与账号信息说明书_V1.2_ElecOS-LC400.pdf",
+    "pages": 4,
+    "docx_sha256": "d4ee7f5bc47962f7fc80bdeb17b8f84733ddaced01a9cfdaf5d7f7fefeefb48c",
+    "pdf_sha256": "e7a275c29200c0e05469fa907aa960bdbdcbbe18f696db18a89e532309bfc4d7",
+    "chinese_character_coverage": "100%",
+    "visual_sample_check": "封面、中间页、末页及证书/SBOM相关页面抽查",
+    "renderer": "LibreOffice Writer 6.4.7"
+  }
+]

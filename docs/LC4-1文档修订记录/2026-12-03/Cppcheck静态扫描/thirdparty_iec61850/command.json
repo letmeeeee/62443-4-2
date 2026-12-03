@@ -1,0 +1,18 @@
+[
+  "/tmp/g2-cppcheck/root/usr/bin/cppcheck",
+  "--enable=warning,style,performance,portability,information",
+  "--std=c99",
+  "--platform=unix64",
+  "--max-configs=12",
+  "--xml",
+  "--xml-version=2",
+  "--quiet",
+  "-j2",
+  "--file-list=/home/wx/WorkStation/ItemCode/62443-4-2/docs/LC4-1\u6587\u6863\u4fee\u8ba2\u8bb0\u5f55/2026-12-03/Cppcheck\u9759\u6001\u626b\u63cf/thirdparty_iec61850/files.txt",
+  "--includes-file=/home/wx/WorkStation/ItemCode/62443-4-2/docs/LC4-1\u6587\u6863\u4fee\u8ba2\u8bb0\u5f55/2026-12-03/Cppcheck\u9759\u6001\u626b\u63cf/thirdparty_iec61850/includes.txt",
+  "--cppcheck-build-dir=/home/wx/WorkStation/ItemCode/62443-4-2/docs/LC4-1\u6587\u6863\u4fee\u8ba2\u8bb0\u5f55/2026-12-03/Cppcheck\u9759\u6001\u626b\u63cf/thirdparty_iec61850/build-cache",
+  "--library=/tmp/g2-cppcheck/root/usr/lib/x86_64-linux-gnu/cppcheck/cfg/std.cfg",
+  "--library=/tmp/g2-cppcheck/root/usr/lib/x86_64-linux-gnu/cppcheck/cfg/posix.cfg",
+  "-D__linux__=1",
+  "-D__aarch64__=1"
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "paragraph": 150,
+    "old": "初步清单已形成，精确版本和哈希待补齐",
+    "new": "已提供Moresec SCA SPDX-2.2导出（49条包记录）；发布绑定、精确版本、哈希及范围完整性待核验"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "paragraph": 480,
+    "old": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。",
+    "new": "已接收2026-11-19 14:55:21由Organization: Moresec SCA生成的SPDX-2.2扫描导出。共49条包记录（含1条LC400扫描根对象及48条组件记录），28条关系（1条DESCRIBES、27条DEPENDS_ON），包含25个generic及23个NuGet purl；这是扫描识别结果，尚未证明覆盖ElecOS-LC400完整发布镜像或当前实机。 现有GET /api/system/components的COMPONENT_MANIFEST接收组件JSON数组，并不直接解析此SPDX文档。保留原始SPDX作审计证据；如需导入运行时组件接口，另行转换并人工筛选name/version/type/supplier/license/purl/sha256等字段；不得填造缺失哈希，也不能将firmwareInventoryComplete=true等同整机SBOM验收通过。"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "paragraph": 511,
+    "old": "7.3 当前初步SBOM结论",
+    "new": "7.3 已接收SBOM及分析结论"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "paragraph": 513,
+    "old": "当前已识别ElecOS-LC400平台固件V2.3.0、Linux内核基线6.1.119、Ubuntu 20.04 LTS构建虚拟机、aarch64-linux-gnu- 9.4.0，以及log_control、lc_data、WEB前端、WEB后端V01R01C01SPC140，并已确认MySQL 14.14和SQLAlchemy 2.0.40。运行时Ubuntu发行版、Bootloader、系统包、前后端其他第三方依赖、数据库构建信息、协议栈、文件哈希、许可证和依赖关系仍须从实际固件镜像、包管理器数据库、构建锁定文件和发布仓库中提取。",
+    "new": "扫描识别版本包括openssl 1.1.1、libssl/libcrypto 1.1、libz 1.2.11、libiec61850 1.6.1、crypto_ta_client 1.0、mysqlclient 20.3.22、libmysqlclient 20/20.3.14/20.3.22、libzlog 1/1.2。保留原始识别值：1.1和20可能仅为库ABI/SONAME，不能替代精确补丁版本或MySQL服务器版本；同名不同版本不得直接合并。 完整性与质量：11条versionInfo为NOASSERTION；49条均未提供checksums、downloadLocation及filesAnalyzed。许可证41条NOASSERTION、4条MIT、3条GPL-2.0，根对象未提供许可证；这些是扫描声明值，仍需与上游及分发物核对。根对象版本0.0.0不作为产品正式版本；libtest_sql的2_sessions.so与libtest_sql_cmds的1.so属于疑似文件名识别值，须人工纠正。 范围复核：23条NuGet包以及doxygen、swig、development、interpreter、goose_demo、libtest_sql等须区分运行、构建、测试和工具用途。导出只有根对象至27条组件的DEPENDS_ON关系，其他21条组件未在关系中连通；该图不能证明完整的传递依赖或部署路径。未列出的Linux/BSP、Python精确版本及Python包、Web依赖、数据库服务器和静态链接组件需另补证据；未出现不代表不存在。"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "paragraph": 518,
+    "old": "• 漏洞管理应基于SBOM持续执行CVE匹配、受影响判断、缓解/修复、回归验证和发布影响分析；SBOM本身不等同于漏洞已处置。",
+    "new": "• 导出含3个CVE及1个Moresec安全引用：System.Text.RegularExpressions 4.3.0 → CVE-2019-0820；System.Net.Http 4.3.0 → CVE-2018-8292；openssl 1.1.1 → CVE-2023-5678、MORESEC-2024-8ce9a13e。此处只转录输入文件的关联，未查询实时漏洞库或确认可利用性；导出未提供严重度、CVSS、修复版本或VEX，不据此计算高危数量或宣告已修复/不受影响。 处置与验收：先用扫描对象哈希、实际文件路径、构建清单和设备包数据库建立发布绑定；核实openssl完整版本/补丁及调用路径，核实两个.NET组件是否随产品发布、实际加载及适用运行平台，再逐项查证漏洞条件并形成VEX/整改记录。每条记录包含组件、漏洞ID、受影响结论及理由、负责人、期限、修复包/缓解措施、回归与复扫证据；未受影响也须留存依据。GPL-2.0和未知许可证另核查分发义务。"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "paragraph": 556,
+    "old": "初步清单，待从发布产物生成",
+    "new": "已接收2026-11-19 SPDX-2.2扫描导出；49条记录、28条关系；发布级完整性和漏洞适用性待复核"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "paragraph": 590,
+    "old": "本次依据GB/T 42456-2023/IEC 62443-4-2:2019对文档中的CR/EDR内容：MV LOGGER/ElecOS-LC400按嵌入式设备整体评估，CR作为通用要求，EDR作为追加要求；EDR 2.13、3.10、3.11、3.14仅列为当前材料重点项，并补充EDR 2.4、3.2、3.12、3.13的适用性与证据要求。各基础要求和增强要求须根据目标SL-C逐项确定。当前版本基线已确认，但完整镜像、生产签名包、受控测试包、发布级SBOM、CR/EDR适用性矩阵及相应测试证据仍待交付；证据闭环前不作符合性或认证声明。",
+    "new": "本次已依据当前代码及2026-11-19 Moresec SCA SPDX-2.2导出更新材料基线，扫描清单已提供，不再仅按初步模板处理。该导出缺少组件校验值、完整部署路径和发布绑定，并有版本/许可证缺项及4条待核实安全引用；完整镜像、正式发布物、组件适用性、漏洞处置和测试证据仍需闭环。历史平台和应用版本不得替代当前实机版本，不据此作符合性或认证结论。"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "paragraph": 592,
+    "old": "附录A 初步SBOM清单",
+    "new": "附录A 历史资料初步清单（本次扫描记录另见文末SBOM分析附录）"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "paragraph": 940,
+    "old": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。",
+    "new": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。 本次另已接收Moresec SCA SPDX-2.2扫描导出（49条包记录），与接口模板分开管理；导出分析及证据边界见文末补充。"
+  },
+  {
+    "file": "MV_LOGGER_安全工程与风险分析报告_V1.2.docx",
+    "paragraph": 711,
+    "old": "Linux、Vue3、SQLAlchemy、MySQL 等，版本可查看。",
+    "new": "已接收2026-11-19 14:55:21由Organization: Moresec SCA生成的SPDX-2.2扫描导出。共49条包记录（含1条LC400扫描根对象及48条组件记录），28条关系（1条DESCRIBES、27条DEPENDS_ON），包含25个generic及23个NuGet purl；这是扫描识别结果，尚未证明覆盖ElecOS-LC400完整发布镜像或当前实机。 导出含3个CVE及1个Moresec安全引用：System.Text.RegularExpressions 4.3.0 → CVE-2019-0820；System.Net.Http 4.3.0 → CVE-2018-8292；openssl 1.1.1 → CVE-2023-5678、MORESEC-2024-8ce9a13e。此处只转录输入文件的关联，未查询实时漏洞库或确认可利用性；导出未提供严重度、CVSS、修复版本或VEX，不据此计算高危数量或宣告已修复/不受影响。"
+  },
+  {
+    "file": "MV_LOGGER_安全工程与风险分析报告_V1.2.docx",
+    "paragraph": 715,
+    "old": "SBOM/版本台账；关闭无关服务；加固基线；补丁评估发布；EOL 跟踪；漏洞情报和应急升级。",
+    "new": "处置与验收：先用扫描对象哈希、实际文件路径、构建清单和设备包数据库建立发布绑定；核实openssl完整版本/补丁及调用路径，核实两个.NET组件是否随产品发布、实际加载及适用运行平台，再逐项查证漏洞条件并形成VEX/整改记录。每条记录包含组件、漏洞ID、受影响结论及理由、负责人、期限、修复包/缓解措施、回归与复扫证据；未受影响也须留存依据。GPL-2.0和未知许可证另核查分发义务。"
+  },
+  {
+    "file": "MV_LOGGER_安全工程与风险分析报告_V1.2.docx",
+    "paragraph": 904,
+    "old": "P0/P1：先封闭管理权限和升级链路，再完善 SBOM、补丁、配置与日志治理。",
+    "new": "P0/P1：管理权限和升级链路按现有实现验证；供应链已收到49条SPDX扫描记录，重点补齐发布绑定、组件/补丁版本、4条安全引用适用性和复扫闭环。"
+  },
+  {
+    "file": "MV_LOGGER_安全工程与风险分析报告_V1.2.docx",
+    "paragraph": 965,
+    "old": "SBOM 与补丁、账户生命周期、配置基线、备份恢复演练、事件响应、异常趋势和年度风险复评。",
+    "new": "已接收Moresec SCA SPDX导出；按组件实际发布范围维护SBOM、漏洞/VEX与补丁记录，并持续复核账户、配置、恢复和事件响应。"
+  },
+  {
+    "file": "MV_LOGGER_安全工程与风险分析报告_V1.2.docx",
+    "paragraph": 1100,
+    "old": "建立 SBOM/补丁、备份恢复、账户生命周期、介质管理、变更审批、事件响应和定期风险复评。",
+    "new": "基于已接收SPDX导出建立发布绑定、组件分类、漏洞适用性/VEX、补丁与复扫闭环；并维护备份恢复、账户生命周期、介质、变更和事件响应。"
+  },
+  {
+    "file": "MV_LOGGER_安全工程与风险分析报告_V1.2.docx",
+    "paragraph": 1263,
+    "old": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。",
+    "new": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。 本次另已接收Moresec SCA SPDX-2.2扫描导出（49条包记录），与接口模板分开管理；导出分析及证据边界见文末补充。"
+  },
+  {
+    "file": "MV_LOGGER_安全操作与维护手册_V1.0_ElecOS-LC400.docx",
+    "paragraph": 497,
+    "old": "3维护组件清单/SBOM、第三方依赖、版本、哈希、支持状态和漏洞处置记录。",
+    "new": "3.已接收2026-11-19 Moresec SCA SPDX-2.2清单（49条包记录）；按实际设备/发布包复核组件与4条安全引用，维护漏洞适用性、补丁、许可证和复扫证据，见文末SBOM分析补充。"
+  },
+  {
+    "file": "MV_LOGGER_安全操作与维护手册_V1.0_ElecOS-LC400.docx",
+    "paragraph": 573,
+    "old": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。",
+    "new": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。 本次另已接收Moresec SCA SPDX-2.2扫描导出（49条包记录），与接口模板分开管理；导出分析及证据边界见文末补充。"
+  },
+  {
+    "file": "MV_LOGGER_安全设计与实现说明书_V1.1_ElecOS-LC400.docx",
+    "paragraph": 937,
+    "old": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。",
+    "new": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。 本次另已接收Moresec SCA SPDX-2.2扫描导出（49条包记录），与接口模板分开管理；导出分析及证据边界见文末补充。"
+  },
+  {
+    "file": "MV_LOGGER_架构与系统设计说明书_V1.0_ElecOS-LC400.docx",
+    "paragraph": 365,
+    "old": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。",
+    "new": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。 本次另已接收Moresec SCA SPDX-2.2扫描导出（49条包记录），与接口模板分开管理；导出分析及证据边界见文末补充。"
+  },
+  {
+    "file": "MV_LOGGER_用户与账号信息说明书_V1.2_ElecOS-LC400.docx",
+    "paragraph": 213,
+    "old": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。",
+    "new": "GET /api/system/components采集运行环境组件并合并SECURITY_CONFIG_FILE所指JSON中的绝对路径COMPONENT_MANIFEST。清单为JSON数组（最大1 MiB），非空即可令firmwareInventoryComplete为true，此值不证明整机SBOM完整；exec/app/sbom/components.json是待核验模板。Python、MySQL客户端、服务端和应用链接库版本须分别以目标设备/构建产物确认。 本次另已接收Moresec SCA SPDX-2.2扫描导出（49条包记录），与接口模板分开管理；导出分析及证据边界见文末补充。"
+  }
+]

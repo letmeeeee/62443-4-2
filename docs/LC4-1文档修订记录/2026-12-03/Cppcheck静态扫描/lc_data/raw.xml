@@ -1,0 +1,793 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="1.90"/>
+    <errors>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="218" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="225" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="230" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="235" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="239" column="5"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ret&apos; can be reduced." verbose="The scope of the variable &apos;ret&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="49" column="9"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;ret&apos; is assigned a value that is never used." verbose="Variable &apos;ret&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="49" column="13"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;thread_ems_server&apos; is assigned a value that is never used." verbose="Variable &apos;thread_ems_server&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="201" column="33"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Datatemp1" verbose="Unused variable: Datatemp1" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="159" column="14"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3476" column="6"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3490" column="3"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3688" column="3"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3692" column="4"/>
+        </error>
+        <error id="invalidPrintfArgType_float" severity="warning" msg="%f in format string (no. 1) requires &apos;double&apos; but the argument type is &apos;unsigned int&apos;." verbose="%f in format string (no. 1) requires &apos;double&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1044" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_float" severity="warning" msg="%f in format string (no. 1) requires &apos;double&apos; but the argument type is &apos;signed int&apos;." verbose="%f in format string (no. 1) requires &apos;double&apos; but the argument type is &apos;signed int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1051" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_float" severity="warning" msg="%f in format string (no. 1) requires &apos;double&apos; but the argument type is &apos;unsigned int&apos;." verbose="%f in format string (no. 1) requires &apos;double&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1240" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1853" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2070" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2277" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2480" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2485" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2498" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2696" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 1) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2900" column="5"/>
+        </error>
+        <error id="invalidPrintfArgType_sint" severity="warning" msg="%d in format string (no. 4) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." verbose="%d in format string (no. 4) requires &apos;int&apos; but the argument type is &apos;unsigned int&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3439" column="3"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;isBreak&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;isBreak&apos; is reassigned a value before the old one has been used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3681" column="12" info="isBreak is overwritten"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3615" column="11" info="isBreak is assigned"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Same expression on both sides of &apos;||&apos; because &apos;BMS3_flag==1&apos; and &apos;BMS2_flag==1&apos; represent the same value." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3312" column="110"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3120" column="20" info="&apos;BMS2_flag&apos; is assigned value &apos;0&apos; here."/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3121" column="20" info="&apos;BMS3_flag&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Same expression on both sides of &apos;||&apos; because &apos;BMS4_flag==1&apos; and &apos;BMS3_flag==1&apos; represent the same value." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3312" column="126"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3121" column="20" info="&apos;BMS3_flag&apos; is assigned value &apos;0&apos; here."/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3122" column="20" info="&apos;BMS4_flag&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Same expression on both sides of &apos;||&apos; because &apos;BMS5_flag==1&apos; and &apos;BMS4_flag==1&apos; represent the same value." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3312" column="142"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3122" column="20" info="&apos;BMS4_flag&apos; is assigned value &apos;0&apos; here."/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3123" column="20" info="&apos;BMS5_flag&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1096" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1273" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1400" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1528" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1749" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1907" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2123" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2320" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2541" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2741" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2953" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;faildnum&apos; can be reduced." verbose="The scope of the variable &apos;faildnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3353" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;my_res&apos; can be reduced." verbose="The scope of the variable &apos;my_res&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3421" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;my_row&apos; can be reduced." verbose="The scope of the variable &apos;my_row&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3422" column="12"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sqlstrtemp&apos; can be reduced." verbose="The scope of the variable &apos;sqlstrtemp&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3425" column="7"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;res&apos; can be reduced." verbose="The scope of the variable &apos;res&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3426" column="6"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;rows&apos; can be reduced." verbose="The scope of the variable &apos;rows&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3427" column="6"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;is_done&apos; can be reduced." verbose="The scope of the variable &apos;is_done&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3431" column="14"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;res1&apos; can be reduced." verbose="The scope of the variable &apos;res1&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3537" column="6"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;isBreak&apos; can be reduced." verbose="The scope of the variable &apos;isBreak&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3538" column="7"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;key&apos; can be reduced." verbose="The scope of the variable &apos;key&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3539" column="10"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;waittime&apos; can be reduced." verbose="The scope of the variable &apos;waittime&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3544" column="22"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="234" column="13"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="270" column="9"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1351" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1345" column="7" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1375" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1368" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;numbytes&apos; can be reduced." verbose="The scope of the variable &apos;numbytes&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="33" column="9"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1479" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1473" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1607" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1600" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1647" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1600" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1700" column="20" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1694" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2198" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2191" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2395" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2388" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2435" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2388" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2670" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2662" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2874" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2866" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2927" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2866" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3072" column="11" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3065" column="6" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;key2&apos; shadows outer variable" verbose="Local variable &apos;key2&apos; shadows outer variable" cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3693" column="12" info="Shadow variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3539" column="15" info="Shadowed declaration"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;numbytes&apos; is assigned a value that is never used." verbose="Variable &apos;numbytes&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="33" column="18"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;MStar&apos; is assigned a value that is never used." verbose="Variable &apos;MStar&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="48" column="18"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dev_add&apos; is assigned a value that is never used." verbose="Variable &apos;dev_add&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="49" column="19"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: set_sub_half" verbose="Unused variable: set_sub_half" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="40" column="14"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: num" verbose="Unused variable: num" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="952" column="6"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;offset&apos; is assigned a value that is never used." verbose="Variable &apos;offset&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1068" column="9"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1091" column="23"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1088" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1090" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1092" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1092" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1093" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1094" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1095" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: num" verbose="Unused variable: num" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1166" column="7"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1270" column="23"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1267" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1269" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1272" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1345" column="7"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1347" column="12"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1368" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1370" column="12"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1394" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1396" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1397" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1397" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1399" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1473" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1475" column="12"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1497" column="12"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1522" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1524" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1525" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1525" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1527" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1600" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1694" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1696" column="12"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1719" column="12"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1743" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1745" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1746" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1746" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1748" column="11"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1902" column="23"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1899" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1901" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1903" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1903" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1904" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1905" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1906" column="11"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2118" column="23"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2115" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2117" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2119" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2119" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2120" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2121" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2122" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2191" column="6"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2315" column="23"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2322" column="19"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2312" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2314" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2316" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2316" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2317" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2318" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2319" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2388" column="6"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2536" column="23"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2533" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2535" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2537" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2537" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2538" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2539" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2540" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2662" column="6"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2735" column="23"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2743" column="19"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2732" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2734" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2736" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2736" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2737" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2738" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2740" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2866" column="6"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2948" column="23"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2955" column="19"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2945" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2947" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2949" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2949" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2950" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2951" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2952" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3065" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: fRegVal" verbose="Unused variable: fRegVal" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3069" column="11"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3110" column="19"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;zone&apos; is assigned a value that is never used." verbose="Variable &apos;zone&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3111" column="7"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcsmodel_flag&apos; is assigned a value that is never used." verbose="Variable &apos;pcsmodel_flag&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3317" column="17"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcsgroup_flag&apos; is assigned a value that is never used." verbose="Variable &apos;pcsgroup_flag&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3318" column="16"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;system_flag&apos; is assigned a value that is never used." verbose="Variable &apos;system_flag&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3319" column="14"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;MV_flag&apos; is assigned a value that is never used." verbose="Variable &apos;MV_flag&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3320" column="10"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;BMS1_flag&apos; is assigned a value that is never used." verbose="Variable &apos;BMS1_flag&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3321" column="12"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;BMS2_flag&apos; is assigned a value that is never used." verbose="Variable &apos;BMS2_flag&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3322" column="12"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;BMS3_flag&apos; is assigned a value that is never used." verbose="Variable &apos;BMS3_flag&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3323" column="13"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;BMS4_flag&apos; is assigned a value that is never used." verbose="Variable &apos;BMS4_flag&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3324" column="13"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;BMS5_flag&apos; is assigned a value that is never used." verbose="Variable &apos;BMS5_flag&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3325" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3105" column="12"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3348" column="23"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3355" column="19"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3345" column="13"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3347" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3349" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3350" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3351" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3352" column="11"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;res&apos; is assigned a value that is never used." verbose="Variable &apos;res&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3443" column="7"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3423" column="15"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3426" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3428" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: del_time" verbose="Unused variable: del_time" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3430" column="12"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3504" column="23"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;res1&apos; is assigned a value that is never used." verbose="Variable &apos;res1&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3506" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3505" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3505" column="11"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;size&apos; is assigned a value that is never used." verbose="Variable &apos;size&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3534" column="11"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;res1&apos; is assigned a value that is never used." verbose="Variable &apos;res1&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3537" column="11"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;isBreak&apos; is assigned a value that is never used." verbose="Variable &apos;isBreak&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3538" column="15"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bms_num&apos; is assigned a value that is never used." verbose="Variable &apos;bms_num&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3542" column="18"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;isBreak&apos; is assigned a value that is never used." verbose="Variable &apos;isBreak&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3681" column="12"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;isBreak&apos; is assigned a value that is never used." verbose="Variable &apos;isBreak&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3686" column="12"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: result" verbose="Unused variable: result" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3532" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3536" column="6"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3536" column="11"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: len" verbose="Unused variable: len" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3536" column="14"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Ram_id" verbose="Unused variable: Ram_id" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3536" column="19"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: key2" verbose="Unused variable: key2" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3539" column="15"/>
+        </error>
+        <error id="readdirCalled" severity="portability" msg="Non reentrant function &apos;readdir&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;readdir_r&apos;." verbose="Non reentrant function &apos;readdir&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;readdir_r&apos;." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/other_work.c" line="196" column="19"/>
+        </error>
+        <error id="memleak" severity="error" msg="Memory leak: addrbms" verbose="Memory leak: addrbms" cwe="401">
+            <location file="lc_data/build_lc_data/lc_data/share_ram.c" line="67" column="1"/>
+        </error>
+        <error id="memleak" severity="error" msg="Memory leak: addr" verbose="Memory leak: addr" cwe="401">
+            <location file="lc_data/build_lc_data/lc_data/share_ram.c" line="97" column="2"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/share_ram.c" line="109" column="23"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="141" column="9"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;curtime&apos; can be reduced." verbose="The scope of the variable &apos;curtime&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="68" column="12"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;timewarn&apos; can be reduced." verbose="The scope of the variable &apos;timewarn&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="69" column="12"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="47" column="11"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="115" column="11"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="116" column="22"/>
+        </error>
+        <error id="ftimeCalled" severity="style" msg="Obsolescent function &apos;ftime&apos; called. It is recommended to use &apos;time&apos;, &apos;gettimeofday&apos; or &apos;clock_gettime&apos; instead." verbose="Obsolescent function &apos;ftime&apos; called. It is recommended to use &apos;time&apos;, &apos;gettimeofday&apos; or &apos;clock_gettime&apos; instead." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="101" column="14"/>
+        </error>
+        <error id="localtimeCalled" severity="portability" msg="Non reentrant function &apos;localtime&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;localtime_r&apos;." verbose="Non reentrant function &apos;localtime&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;localtime_r&apos;." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="131" column="22"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="143" column="9"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="111" column="11"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;ret&apos; is assigned a value that is never used." verbose="Variable &apos;ret&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="111" column="20"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;longBuf&apos; is assigned a value that is never used." verbose="Variable &apos;longBuf&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="112" column="22"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;shortBuf&apos; is assigned a value that is never used." verbose="Variable &apos;shortBuf&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="112" column="42"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;timer&apos; is assigned a value that is never used." verbose="Variable &apos;timer&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="113" column="18"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="118" column="22"/>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Datatemp1" verbose="Unused variable: Datatemp1" cwe="563">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="117" column="14"/>
+        </error>
+        <error id="invalidScanfArgType_int" severity="warning" msg="%hd in format string (no. 1) requires &apos;short *&apos; but the argument type is &apos;unsigned short *&apos;." verbose="%hd in format string (no. 1) requires &apos;short *&apos; but the argument type is &apos;unsigned short *&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lib/app_config.c" line="45" column="11"/>
+        </error>
+        <error id="invalidScanfArgType_int" severity="warning" msg="%hd in format string (no. 2) requires &apos;short *&apos; but the argument type is &apos;unsigned short *&apos;." verbose="%hd in format string (no. 2) requires &apos;short *&apos; but the argument type is &apos;unsigned short *&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lib/app_config.c" line="45" column="11"/>
+        </error>
+        <error id="invalidScanfArgType_int" severity="warning" msg="%hd in format string (no. 3) requires &apos;short *&apos; but the argument type is &apos;unsigned short *&apos;." verbose="%hd in format string (no. 3) requires &apos;short *&apos; but the argument type is &apos;unsigned short *&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lib/app_config.c" line="45" column="11"/>
+        </error>
+        <error id="invalidScanfArgType_int" severity="warning" msg="%hd in format string (no. 4) requires &apos;short *&apos; but the argument type is &apos;unsigned short *&apos;." verbose="%hd in format string (no. 4) requires &apos;short *&apos; but the argument type is &apos;unsigned short *&apos;." cwe="686">
+            <location file="lc_data/build_lc_data/lib/app_config.c" line="45" column="11"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;uIndex&apos; can be reduced." verbose="The scope of the variable &apos;uIndex&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lib/assist_func.c" line="66" column="18"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lib/dio.c" line="125" column="3"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;ret&lt;0&apos; is always false" verbose="Condition &apos;ret&lt;0&apos; is always false" cwe="570">
+            <location file="lc_data/build_lc_data/lib/dio_zlg.c" line="107" column="16" info="Condition &apos;ret&lt;0&apos; is always false"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;buf&apos; can be reduced." verbose="The scope of the variable &apos;buf&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lib/dio_zlg.c" line="181" column="10"/>
+        </error>
+        <error id="pointerLessThanZero" severity="style" msg="A pointer can not be negative so it is either pointless or an error to check if it is." verbose="A pointer can not be negative so it is either pointless or an error to check if it is." cwe="570">
+            <location file="lc_data/build_lc_data/lib/dio_zlg.c" line="107" column="16" info="Pointer less than zero"/>
+        </error>
+        <error id="invalidscanf" severity="warning" msg="sscanf() without field width limits can crash with huge input data." verbose="sscanf() without field width limits can crash with huge input data. Add a field width specifier to fix this problem.\012\012Sample program that can crash:\012\012#include &lt;stdio.h&gt;\012int main()\012{\012    char c[5];\012    scanf(&quot;%s&quot;, c);\012    return 0;\012}\012\012Typing in 5 or more characters may make the program crash. The correct usage here is &apos;scanf(&quot;%4s&quot;, c);&apos;, as the maximum field width does not include the terminating null byte.\012Source: http://linux.die.net/man/3/scanf\012Source: http://www.opensource.apple.com/source/xnu/xnu-1456.1.26/libkern/stdio/scanf.c" cwe="119">
+            <location file="lc_data/build_lc_data/lib/ini.c" line="296" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;start&apos; can be reduced." verbose="The scope of the variable &apos;start&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lib/ini.c" line="90" column="11"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;c&apos; can be reduced." verbose="The scope of the variable &apos;c&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lib/ini.c" line="234" column="10"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;matched&apos; can be reduced." verbose="The scope of the variable &apos;matched&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="lc_data/build_lc_data/lib/ini.c" line="282" column="10"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="50" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="106" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="169" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="199" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="249" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="307" column="5"/>
+        </error>
+        <error id="invalidFunctionArg" severity="warning" msg="Either the condition &apos;(socket_fd=socket(AF_INET,SOCK_STREAM,0))==-1&apos; is redundant or close() argument nr 1 can have invalid value. The value is -1 but the valid values are &apos;0:&apos;." verbose="Either the condition &apos;(socket_fd=socket(AF_INET,SOCK_STREAM,0))==-1&apos; is redundant or close() argument nr 1 can have invalid value. The value is -1 but the valid values are &apos;0:&apos;." cwe="628">
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="25" column="15" info="Invalid argument"/>
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="22" column="55" info="Assuming that condition &apos;(socket_fd=socket(AF_INET,SOCK_STREAM,0))==-1&apos; is not redundant"/>
+        </error>
+        <error id="invalidFunctionArg" severity="warning" msg="Either the condition &apos;(socket_fd=socket(AF_INET,SOCK_STREAM,0))==-1&apos; is redundant or close() argument nr 1 can have invalid value. The value is -1 but the valid values are &apos;0:&apos;." verbose="Either the condition &apos;(socket_fd=socket(AF_INET,SOCK_STREAM,0))==-1&apos; is redundant or close() argument nr 1 can have invalid value. The value is -1 but the valid values are &apos;0:&apos;." cwe="628">
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="65" column="15" info="Invalid argument"/>
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="62" column="55" info="Assuming that condition &apos;(socket_fd=socket(AF_INET,SOCK_STREAM,0))==-1&apos; is not redundant"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;result&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;result&apos; is reassigned a value before the old one has been used." cwe="563">
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="174" column="16" info="result is overwritten"/>
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="165" column="20" info="result is assigned"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;result&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;result&apos; is reassigned a value before the old one has been used." cwe="563">
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="174" column="16" info="result is overwritten"/>
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="171" column="20" info="result is assigned"/>
+        </error>
+    </errors>
+</results>

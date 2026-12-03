@@ -1,0 +1,26 @@
+{
+  "report": "docs/输入材料G2_LC(EM1000)/G2项目代码静态分析报告.docx",
+  "project_candidates": 271,
+  "vendor_candidates": 54,
+  "test_candidates": 1,
+  "raw_error_warning": 326,
+  "known_tool_falsepositives": 1,
+  "pending_candidates": 325,
+  "source_hashes_unchanged": true,
+  "xml_valid": true,
+  "report_sha256": "7bf07f2b4248384c93123d95382862ea25464856fc2c39361b0016675fd68ab2",
+  "pdf": "docs/输入材料G2_LC(EM1000)/G2项目代码静态分析报告.pdf",
+  "pdf_sha256": "f1fa892ee2f8b0036b4375fb9bad58efe9a7d7775491939b5ad9f94db574705d",
+  "pdf_pages": 41,
+  "chinese_text_coverage": "100%",
+  "sample_visual_review_pages": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    37,
+    41
+  ],
+  "included_header_records": 1265
+}

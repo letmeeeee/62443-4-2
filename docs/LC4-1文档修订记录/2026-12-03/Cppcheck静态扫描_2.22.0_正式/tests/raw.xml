@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.22.0"/>
+    <errors>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/tests/bridge_harness.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;sys_per_num==2&apos; is always true" verbose="Condition &apos;sys_per_num==2&apos; is always true" cwe="571" hash="13575581894063345641" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="94" column="21" info="Condition &apos;sys_per_num==2&apos; is always true"/>
+            <location file="goose/goose_test/middle.c" line="93" column="40" info="Assignment &apos;sys_per_num=8/4&apos;, assigned value is 2"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;initModbusClient()!=0&apos; is always false" verbose="Condition &apos;initModbusClient()!=0&apos; is always false" cwe="570" hash="10365904012609582638" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="1032" column="28" info="Condition &apos;initModbusClient()!=0&apos; is always false"/>
+            <location file="goose/goose_test/middle.c" line="1032" column="25" info="Calling function &apos;initModbusClient&apos; returns 0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="15786836534673475118" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="210" column="13"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="12488993857889205372" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="500" column="17"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="7369727418715703968" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="517" column="9"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;i&apos; shadows outer variable" verbose="Local variable &apos;i&apos; shadows outer variable" cwe="398" hash="1192867641770927288" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="876" column="25" info="Shadow local variable"/>
+            <location file="goose/goose_test/middle.c" line="861" column="18" info="Shadowed variable"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;i&apos; shadows outer variable" verbose="Local variable &apos;i&apos; shadows outer variable" cwe="398" hash="13883742741133819760" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="907" column="25" info="Shadow local variable"/>
+            <location file="goose/goose_test/middle.c" line="891" column="18" info="Shadowed variable"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;dst&apos; can be declared as const array" verbose="Variable &apos;dst&apos; can be declared as const array" cwe="398" hash="16158153408778829537" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="679" column="13" info="Variable &apos;dst&apos; can be declared as const array"/>
+            <symbol>dst</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;dataSetValues&apos; can be declared as pointer to const" verbose="Variable &apos;dataSetValues&apos; can be declared as pointer to const" cwe="398" hash="13001415322537703973" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="763" column="15" info="Variable &apos;dataSetValues&apos; can be declared as pointer to const"/>
+            <symbol>dataSetValues</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;tmp&apos; can be declared as pointer to const" verbose="Variable &apos;tmp&apos; can be declared as pointer to const" cwe="398" hash="7490407892492307390" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="790" column="19" info="Variable &apos;tmp&apos; can be declared as pointer to const"/>
+            <symbol>tmp</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_group&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_group&apos; is assigned a value that is never used." cwe="563" hash="7558196320442178915" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="829" column="24"/>
+            <symbol>pcs_group</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;base_addr&apos; is assigned a value that is never used." verbose="Variable &apos;base_addr&apos; is assigned a value that is never used." cwe="563" hash="1401603700794174064" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="830" column="24"/>
+            <symbol>base_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;actual_addr&apos; is assigned a value that is never used." verbose="Variable &apos;actual_addr&apos; is assigned a value that is never used." cwe="563" hash="7204374286649504897" file0="goose/goose_test/tests/bridge_harness.c">
+            <location file="goose/goose_test/middle.c" line="831" column="26"/>
+            <symbol>actual_addr</symbol>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/tests/test_modbus_tee.c">
+            <location file="logger/tests/test_modbus_tee.c" line="0" column="0"/>
+        </error>
+        <error id="assertWithSideEffect" severity="warning" msg="Assert statement calls a function which may have desired side effects: &apos;snprintf&apos;." verbose="Non-pure function: &apos;snprintf&apos; is called inside assert statement. Assert statements are removed from release builds so the code inside assert statement is not executed. If the code is needed also in release builds, this is a bug." cwe="398" hash="4000583566897726157" file0="logger/tests/test_modbus_tee.c">
+            <location file="logger/tests/test_modbus_tee.c" line="41" column="16"/>
+            <symbol>snprintf</symbol>
+        </error>
+        <error id="checkersReport" severity="information" msg="Active checkers: 114/189 (use --checkers-report=&lt;filename&gt; to see details)" verbose="Active checkers: 114/189 (use --checkers-report=&lt;filename&gt; to see details)"/>
+    </errors>
+</results>

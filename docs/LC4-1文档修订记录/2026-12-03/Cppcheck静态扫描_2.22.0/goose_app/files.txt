@@ -1,0 +1,9 @@
+goose/goose_test/goose_multi_pub.c
+goose/goose_test/goose_multi_sub.c
+goose/goose_test/middle.c
+goose/goose_test/pub.c
+goose/goose_test/rpch_common.c
+goose/goose_test/security/goose_log.c
+goose/goose_test/security/goose_security.c
+goose/goose_test/security/goose_transport.c
+goose/goose_test/sub.c

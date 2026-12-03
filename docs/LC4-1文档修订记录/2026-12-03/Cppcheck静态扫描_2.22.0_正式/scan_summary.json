@@ -1,0 +1,162 @@
+{
+  "raw_by_profile": {
+    "goose_app": {
+      "information": 8,
+      "portability": 2,
+      "style": 36,
+      "error": 3
+    },
+    "lc_data": {
+      "style": 318,
+      "information": 11,
+      "portability": 12,
+      "warning": 12
+    },
+    "logger": {
+      "information": 79,
+      "error": 10,
+      "warning": 246,
+      "style": 1104,
+      "portability": 22
+    },
+    "logger_file_profile": {
+      "information": 2,
+      "style": 2
+    },
+    "tee_host": {
+      "information": 2
+    },
+    "tee_ta": {
+      "information": 2,
+      "style": 1
+    },
+    "tests": {
+      "information": 3,
+      "style": 13,
+      "warning": 1
+    },
+    "thirdparty_iec61850": {
+      "information": 72,
+      "style": 754,
+      "warning": 47,
+      "error": 7,
+      "portability": 1
+    },
+    "tools": {
+      "information": 4
+    }
+  },
+  "deduplicated_all": {
+    "information": 174,
+    "style": 2212,
+    "portability": 37,
+    "error": 20,
+    "warning": 306
+  },
+  "diagnostics": {
+    "checkersReport": 1,
+    "normalCheckLevelMaxBranches": 163,
+    "checkLevelNormal": 10
+  },
+  "code_findings": {
+    "project": {
+      "style": 1458,
+      "portability": 36,
+      "error": 13,
+      "warning": 258
+    },
+    "thirdparty": {
+      "style": 754,
+      "warning": 47,
+      "error": 7,
+      "portability": 1
+    },
+    "test": {
+      "warning": 1
+    }
+  },
+  "error_warning_by_id": {
+    "resourceLeak": 3,
+    "invalidPrintfArgType_sint": 1,
+    "nullPointerOutOfMemory": 25,
+    "invalidScanfArgType_int": 24,
+    "invalidscanf": 3,
+    "invalidFunctionArg": 7,
+    "arrayIndexOutOfBoundsCond": 205,
+    "nullPointer": 4,
+    "arrayIndexOutOfBounds": 2,
+    "uninitvar": 7,
+    "ctunullpointer": 5,
+    "nullPointerRedundantCheck": 34,
+    "missingReturn": 4,
+    "assertWithSideEffect": 1,
+    "memleak": 1
+  },
+  "module_error_warning": {
+    "goose_app": 3,
+    "lc_data": 12,
+    "logger": 256,
+    "tests": 1,
+    "thirdparty_iec61850": 54
+  },
+  "risk_candidates": 326,
+  "executions": [
+    {
+      "group": "goose_app",
+      "source_files": 9,
+      "returncode": 0,
+      "elapsed_seconds": 3.04
+    },
+    {
+      "group": "lc_data",
+      "source_files": 17,
+      "returncode": 0,
+      "elapsed_seconds": 1.78
+    },
+    {
+      "group": "logger",
+      "source_files": 109,
+      "returncode": 0,
+      "elapsed_seconds": 149.06
+    },
+    {
+      "group": "logger_file_profile",
+      "source_files": 1,
+      "returncode": 0,
+      "elapsed_seconds": 1.11
+    },
+    {
+      "group": "tee_host",
+      "source_files": 2,
+      "returncode": 0,
+      "elapsed_seconds": 0.06
+    },
+    {
+      "group": "tee_ta",
+      "source_files": 1,
+      "returncode": 0,
+      "elapsed_seconds": 0.14
+    },
+    {
+      "group": "tests",
+      "source_files": 2,
+      "returncode": 0,
+      "elapsed_seconds": 2.62
+    },
+    {
+      "group": "thirdparty_iec61850",
+      "source_files": 185,
+      "returncode": 0,
+      "elapsed_seconds": 26.75
+    },
+    {
+      "group": "tools",
+      "source_files": 3,
+      "returncode": 0,
+      "elapsed_seconds": 0.08
+    }
+  ],
+  "cppcheck_tag": "2.22.0",
+  "cppcheck_source_commit": "a436ca35ed1887bee789765122b65ed2d7a7e045",
+  "cppcheck_binary_sha256": "e88ce007357df06cf439fa8bf647c80162e5a3f23e52ff9ad82dc1aef45108a9"
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "版本边界：本文原列平台V2.3.0、内核6.1.119和应用版本V01R01C01属于历史资料，不能作为当前设备实测值。logger/base/main.c当前写入V01R01C01（协议15），也不能替代已安装二进制版本。各模块版本、BSP、内核、Build ID和文件摘要须按最终发布包及设备分别采集。",
+    "new": "当前应用版本：log_control、lc_data、WEB前端、WEB后端均为V01R01C01。平台固件、BSP、Linux内核、Build ID及文件摘要分别按正式发布清单和设备记录管理。"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "V01R01C01（历史资料值，部署版本待确认）",
+    "new": "V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "V01R01C01（历史资料值，部署版本待确认）",
+    "new": "V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "V01R01C01（历史资料值，部署版本待确认）",
+    "new": "V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "历史项目版本资料；实现版本与部署版本分别确认",
+    "new": "当前应用版本信息：V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "历史版本/哈希记录；须与正式发布包重新绑定",
+    "new": "当前应用版本为V01R01C01；文件哈希按正式发布包记录"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "V01R01C01（历史资料值，部署版本待确认）",
+    "new": "V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "历史项目版本资料；需当前发布包证据",
+    "new": "当前应用版本信息：V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "V01R01C01（历史资料值，部署版本待确认）",
+    "new": "V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "历史项目版本资料；需当前发布包证据",
+    "new": "当前应用版本信息：V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "V01R01C01（历史资料值，部署版本待确认）",
+    "new": "V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "历史项目版本资料；需当前发布包证据",
+    "new": "当前应用版本信息：V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "V01R01C01（历史资料值，部署版本待确认）",
+    "new": "V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "V01R01C01（历史资料值，部署版本待确认）",
+    "new": "V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "V01R01C01（历史资料值，部署版本待确认）",
+    "new": "V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "old": "V01R01C01（历史资料值，部署版本待确认）",
+    "new": "V01R01C01"
+  },
+  {
+    "file": "MV_LOGGER_用户与账号信息说明书_V1.2_ElecOS-LC400.docx",
+    "old": "各模块分别核验；原V01R01C01为历史材料，各模块版本以正式发布清单及设备记录为准",
+    "new": "log_control、lc_data、WEB前端、WEB后端当前版本均为V01R01C01"
+  }
+]

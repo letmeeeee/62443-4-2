@@ -1,0 +1,92 @@
+[
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "补充ElecOS-LC400开发环境、平台固件V2.3.0及历史版本；确认log_control、lc_data、WEB前端、WEB后端均为V01R01C01SPC140；同步更新SBOM、版本追溯和证据缺口。",
+    "new": "补充ElecOS-LC400开发环境、平台固件V2.3.0及历史版本；确认log_control、lc_data、WEB前端、WEB后端均为V01R01C01；同步更新SBOM、版本追溯和证据缺口。"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "版本边界：本文原列平台V2.3.0、内核6.1.119和应用SPC140属于历史资料，不能作为当前设备实测值。logger/base/main.c当前写入V1R1C1SPC104（协议15），也不能替代已安装二进制版本。各模块版本、BSP、内核、Build ID和文件摘要须按最终发布包及设备分别采集。",
+    "new": "版本边界：本文原列平台V2.3.0、内核6.1.119和应用版本V01R01C01属于历史资料，不能作为当前设备实测值。logger/base/main.c当前写入V01R01C01（协议15），也不能替代已安装二进制版本。各模块版本、BSP、内核、Build ID和文件摘要须按最终发布包及设备分别采集。"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140（历史资料值，部署版本待确认）",
+    "new": "V01R01C01（历史资料值，部署版本待确认）"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140（历史资料值，部署版本待确认）",
+    "new": "V01R01C01（历史资料值，部署版本待确认）"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140；后端框架及第三方依赖精确版本待补齐",
+    "new": "V01R01C01；后端框架及第三方依赖精确版本待补齐"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140；Vue确认主版本3，Axios及锁定依赖版本待补齐",
+    "new": "V01R01C01；Vue确认主版本3，Axios及锁定依赖版本待补齐"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140（历史资料值，部署版本待确认）",
+    "new": "V01R01C01（历史资料值，部署版本待确认）"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140（历史资料值，部署版本待确认）",
+    "new": "V01R01C01（历史资料值，部署版本待确认）"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140（历史资料值，部署版本待确认）",
+    "new": "V01R01C01（历史资料值，部署版本待确认）"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140（历史资料值，部署版本待确认）",
+    "new": "V01R01C01（历史资料值，部署版本待确认）"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140（历史资料值，部署版本待确认）",
+    "new": "V01R01C01（历史资料值，部署版本待确认）"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140（历史资料值，部署版本待确认）",
+    "new": "V01R01C01（历史资料值，部署版本待确认）"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140（历史资料值，部署版本待确认）",
+    "new": "V01R01C01（历史资料值，部署版本待确认）"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "V01R01C01SPC140（历史资料值，部署版本待确认）",
+    "new": "V01R01C01（历史资料值，部署版本待确认）"
+  },
+  {
+    "file": "MV_LOGGER_用户与账号信息说明书_V1.2_ElecOS-LC400.docx",
+    "part": "word/document.xml",
+    "old": "各模块分别核验；原V01R01C01/SPC140为历史材料，各模块版本以正式发布清单及设备记录为准",
+    "new": "各模块分别核验；原V01R01C01为历史材料，各模块版本以正式发布清单及设备记录为准"
+  }
+]

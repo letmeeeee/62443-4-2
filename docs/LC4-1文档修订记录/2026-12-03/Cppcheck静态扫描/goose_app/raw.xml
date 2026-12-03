@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="1.90"/>
+    <errors>
+        <error id="AssignmentAddressToInteger" severity="portability" msg="Assigning a pointer to an integer is not portable." verbose="Assigning a pointer to an integer (int/long/etc) is not portable across different platforms and compilers. For example in 32-bit Windows and linux they are same width, but in 64-bit Windows and linux they are of different width. In worst case you end up assigning 64-bit address to 32-bit integer. The safe way is to store addresses only in pointer types (or typedefs like uintptr_t)." cwe="758">
+            <location file="goose/goose_test/goose_multi_sub.c" line="32" column="15"/>
+        </error>
+        <error id="AssignmentAddressToInteger" severity="portability" msg="Assigning a pointer to an integer is not portable." verbose="Assigning a pointer to an integer (int/long/etc) is not portable across different platforms and compilers. For example in 32-bit Windows and linux they are same width, but in 64-bit Windows and linux they are of different width. In worst case you end up assigning 64-bit address to 32-bit integer. The safe way is to store addresses only in pointer types (or typedefs like uintptr_t)." cwe="758">
+            <location file="goose/goose_test/goose_multi_sub.c" line="72" column="11"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="goose/goose_test/goose_multi_pub.c" line="173" column="9"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;params&apos; shadows outer variable" verbose="Local variable &apos;params&apos; shadows outer variable" cwe="398">
+            <location file="goose/goose_test/goose_multi_pub.c" line="105" column="24" info="Shadow variable"/>
+            <location file="goose/goose_test/goose_multi_pub.c" line="67" column="16" info="Shadowed declaration"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="goose/goose_test/pub.c" line="124" column="9"/>
+        </error>
+        <error id="readdirCalled" severity="portability" msg="Non reentrant function &apos;readdir&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;readdir_r&apos;." verbose="Non reentrant function &apos;readdir&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;readdir_r&apos;." cwe="477">
+            <location file="goose/goose_test/rpch_common.c" line="192" column="19"/>
+        </error>
+        <error id="resourceLeak" severity="error" msg="Resource leak: fd" verbose="Resource leak: fd" cwe="775">
+            <location file="goose/goose_test/rpch_common.c" line="113" column="9"/>
+        </error>
+        <error id="resourceLeak" severity="error" msg="Resource leak: fd" verbose="Resource leak: fd" cwe="775">
+            <location file="goose/goose_test/rpch_common.c" line="137" column="9"/>
+        </error>
+        <error id="resourceLeak" severity="error" msg="Resource leak: fd" verbose="Resource leak: fd" cwe="775">
+            <location file="goose/goose_test/rpch_common.c" line="166" column="9"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;path_len&apos; is assigned a value that is never used." verbose="Variable &apos;path_len&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/rpch_common.c" line="178" column="18"/>
+        </error>
+        <error id="resourceLeak" severity="error" msg="Resource leak: fd" verbose="Resource leak: fd" cwe="775">
+            <location file="goose/goose_test/security/goose_log.c" line="56" column="1"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;path&apos; can be reduced." verbose="The scope of the variable &apos;path&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/security/goose_log.c" line="30" column="10"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="goose/goose_test/middle.c" line="210" column="13"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="goose/goose_test/middle.c" line="500" column="17"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="goose/goose_test/middle.c" line="517" column="9"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;sys_per_num==2&apos; is always true" verbose="Condition &apos;sys_per_num==2&apos; is always true" cwe="571">
+            <location file="goose/goose_test/middle.c" line="94" column="21" info="Condition &apos;sys_per_num==2&apos; is always true"/>
+            <location file="goose/goose_test/middle.c" line="93" column="40" info="Assignment &apos;sys_per_num=8/4&apos;, assigned value is 2"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;shm_goose_mapping_count&gt;128&apos; is always false" verbose="Condition &apos;shm_goose_mapping_count&gt;128&apos; is always false" cwe="570">
+            <location file="goose/goose_test/middle.c" line="703" column="33" info="Condition &apos;shm_goose_mapping_count&gt;128&apos; is always false"/>
+        </error>
+        <error id="memleak" severity="error" msg="Memory leak: map" verbose="Memory leak: map" cwe="401">
+            <location file="goose/goose_test/middle.c" line="481" column="5"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;i&apos; shadows outer variable" verbose="Local variable &apos;i&apos; shadows outer variable" cwe="398">
+            <location file="goose/goose_test/middle.c" line="876" column="25" info="Shadow variable"/>
+            <location file="goose/goose_test/middle.c" line="861" column="18" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;i&apos; shadows outer variable" verbose="Local variable &apos;i&apos; shadows outer variable" cwe="398">
+            <location file="goose/goose_test/middle.c" line="907" column="25" info="Shadow variable"/>
+            <location file="goose/goose_test/middle.c" line="891" column="18" info="Shadowed declaration"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_group&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_group&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/middle.c" line="829" column="24"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;base_addr&apos; is assigned a value that is never used." verbose="Variable &apos;base_addr&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/middle.c" line="830" column="24"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;actual_addr&apos; is assigned a value that is never used." verbose="Variable &apos;actual_addr&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/middle.c" line="831" column="26"/>
+        </error>
+    </errors>
+</results>

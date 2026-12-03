@@ -1,0 +1,26 @@
+[
+  {
+    "file": "MV_LOGGER_安全操作与维护手册_V1.0_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "sha256": "799f4e0d32a48fecb30177a8fd076470f710d59903a033ef8c22748ff05312f6"
+  },
+  {
+    "file": "MV_LOGGER_安全工程与风险分析报告_V1.2.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "sha256": "c2263d040afac52ccc39580f57bc2f5b2cdc99c012723bb23944f8cb693f8ffb"
+  },
+  {
+    "file": "MV_LOGGER_安全设计与实现说明书_V1.1_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "sha256": "5b3b08fbef12dc4c672c54c2a039f65e2e401afe599e9ff3803f7eddb6c3dc69"
+  },
+  {
+    "file": "MV_LOGGER_架构与系统设计说明书_V1.0_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "sha256": "f5efc041aca522e37d4ed02a10e8e07c2428ce6d87581b7c7d2c912eafd94f77"
+  }
+]

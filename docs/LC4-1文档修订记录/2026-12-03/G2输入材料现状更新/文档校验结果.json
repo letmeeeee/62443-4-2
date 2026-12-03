@@ -1,0 +1,79 @@
+[
+  {
+    "file": "MV_LOGGER_安全操作与维护手册_V1.0_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "no_old_model_in_xml": true,
+    "sha256": "2a2e06d93cbe8eb48a284475d7c025728d9692059898febce3599877f7f6654a",
+    "package_members_preserved": true,
+    "media_byte_identical": true,
+    "relationships_ok": true,
+    "render_check": "未完成：本机LibreOffice对原始及修订DOCX均报source file could not be loaded；不能视为排版通过"
+  },
+  {
+    "file": "G2项目代码静态分析报告.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "no_old_model_in_xml": true,
+    "sha256": "d501271581ffe5471aeadf1acbc2cd98ec66ed6b5aae97ba5653544a219603b1",
+    "package_members_preserved": true,
+    "media_byte_identical": true,
+    "relationships_ok": true,
+    "render_check": "未完成：本机LibreOffice对原始及修订DOCX均报source file could not be loaded；不能视为排版通过"
+  },
+  {
+    "file": "MV_LOGGER_固件和软件材料说明书_V1.2_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "no_old_model_in_xml": true,
+    "sha256": "795e9e8ca6bbaff7c816cd819533fcbc2657401d31bf24aa6d5da996be19b11d",
+    "package_members_preserved": true,
+    "media_byte_identical": true,
+    "relationships_ok": true,
+    "render_check": "未完成：本机LibreOffice对原始及修订DOCX均报source file could not be loaded；不能视为排版通过"
+  },
+  {
+    "file": "MV_LOGGER_安全工程与风险分析报告_V1.2.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "no_old_model_in_xml": true,
+    "sha256": "989a1165cf5886d48f23fa60da6ea02bb2266d5c4d92a0ec9332a0763135e977",
+    "package_members_preserved": true,
+    "media_byte_identical": true,
+    "relationships_ok": true,
+    "render_check": "未完成：本机LibreOffice对原始及修订DOCX均报source file could not be loaded；不能视为排版通过"
+  },
+  {
+    "file": "MV_LOGGER_安全设计与实现说明书_V1.1_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "no_old_model_in_xml": true,
+    "sha256": "7e324dbf3ba80ecdcca3b545210af2602bec0b98ecbf2d4d51a74f1949b468ff",
+    "package_members_preserved": true,
+    "media_byte_identical": true,
+    "relationships_ok": true,
+    "render_check": "未完成：本机LibreOffice对原始及修订DOCX均报source file could not be loaded；不能视为排版通过"
+  },
+  {
+    "file": "MV_LOGGER_架构与系统设计说明书_V1.0_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "no_old_model_in_xml": true,
+    "sha256": "516f7b6bca5f37997ccc323114ac5f7a89e2a429b6f1c40d6af3b1ef53626607",
+    "package_members_preserved": true,
+    "media_byte_identical": true,
+    "relationships_ok": true,
+    "render_check": "未完成：本机LibreOffice对原始及修订DOCX均报source file could not be loaded；不能视为排版通过"
+  },
+  {
+    "file": "MV_LOGGER_用户与账号信息说明书_V1.2_ElecOS-LC400.docx",
+    "zip_ok": true,
+    "xml_ok": true,
+    "no_old_model_in_xml": true,
+    "sha256": "22101df2fe364f206513b85acdeffe4d2d9dc12ea4e058bf2c78616615892163",
+    "package_members_preserved": true,
+    "media_byte_identical": true,
+    "relationships_ok": true,
+    "render_check": "未完成：本机LibreOffice对原始及修订DOCX均报source file could not be loaded；不能视为排版通过"
+  }
+]

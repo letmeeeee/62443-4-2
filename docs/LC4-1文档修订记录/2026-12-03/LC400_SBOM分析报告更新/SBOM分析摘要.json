@@ -1,0 +1,42 @@
+{
+  "source": "docs/LC400SBOM/495ba2fbb2b1229ed407846e74d856f2-20261119145521.json",
+  "source_sha256": "e3830650eefab29bd4805cf2edc0a59a311f0827bf595e6574c9a6dc91194dc7",
+  "packages": 49,
+  "components_excluding_root": 48,
+  "relationships": {
+    "DESCRIBES": 1,
+    "DEPENDS_ON": 27
+  },
+  "unknown_versions": 11,
+  "security_references": [
+    {
+      "component": "System.Text.RegularExpressions",
+      "version": "4.3.0",
+      "identifier": "CVE-2019-0820"
+    },
+    {
+      "component": "System.Net.Http",
+      "version": "4.3.0",
+      "identifier": "CVE-2018-8292"
+    },
+    {
+      "component": "openssl",
+      "version": "1.1.1",
+      "identifier": "CVE-2023-5678"
+    },
+    {
+      "component": "openssl",
+      "version": "1.1.1",
+      "identifier": "MORESEC-2024-8ce9a13e"
+    }
+  ],
+  "license_counts": {
+    "MISSING": 1,
+    "NOASSERTION": 41,
+    "GPL-2.0": 3,
+    "MIT": 4
+  },
+  "scope": "扫描导出分析；未查实时漏洞库、未确认目标设备部署或可利用性；未重跑Cppcheck",
+  "documents": 7,
+  "body_changes": 20
+}

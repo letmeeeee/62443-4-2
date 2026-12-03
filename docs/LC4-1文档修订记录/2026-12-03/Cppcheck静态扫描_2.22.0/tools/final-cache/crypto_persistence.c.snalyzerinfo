@@ -1,0 +1,3 @@
+invoke call:[TEEC_InvokeCommand,fprintf]
+verify_key call:[fflush,fprintf,invoke,memset,perror,printf,sizeof] noreturn:[printf]
+main call:[TEEC_CloseSession,TEEC_FinalizeContext,TEEC_InitializeContext,TEEC_OpenSession,fprintf,invoke,strcmp,verify_key]

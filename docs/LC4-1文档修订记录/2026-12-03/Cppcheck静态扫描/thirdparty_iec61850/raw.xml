@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="1.90"/>
+    <errors>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;link&apos; can be reduced." verbose="The scope of the variable &apos;link&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/hal/ethernet/bsd/ethernet_bsd.c" line="174" column="25"/>
+        </error>
+        <error id="readdirCalled" severity="portability" msg="Non reentrant function &apos;readdir&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;readdir_r&apos;." verbose="Non reentrant function &apos;readdir&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;readdir_r&apos;." cwe="477">
+            <location file="goose/goose_test/hal/filesystem/linux/file_provider_linux.c" line="128" column="11"/>
+        </error>
+        <error id="gethostbynameCalled" severity="style" msg="Obsolescent function &apos;gethostbyname&apos; called. It is recommended to use &apos;getaddrinfo&apos; instead." verbose="Obsolescent function &apos;gethostbyname&apos; called. It is recommended to use &apos;getaddrinfo&apos; instead." cwe="477">
+            <location file="goose/goose_test/hal/socket/bsd/socket_bsd.c" line="223" column="18"/>
+        </error>
+        <error id="resourceLeak" severity="error" msg="Resource leak: fd" verbose="Resource leak: fd" cwe="775">
+            <location file="goose/goose_test/hal/socket/bsd/socket_bsd.c" line="289" column="5"/>
+        </error>
+        <error id="resourceLeak" severity="error" msg="Resource leak: fd" verbose="Resource leak: fd" cwe="775">
+            <location file="goose/goose_test/hal/socket/linux/socket_linux.c" line="338" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="goose/goose_test/hal/thread/bsd/thread_bsd.c" line="107" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="goose/goose_test/hal/thread/linux/thread_linux.c" line="107" column="5"/>
+        </error>
+        <error id="gethostbynameCalled" severity="style" msg="Obsolescent function &apos;gethostbyname&apos; called. It is recommended to use &apos;getaddrinfo&apos; instead." verbose="Obsolescent function &apos;gethostbyname&apos; called. It is recommended to use &apos;getaddrinfo&apos; instead." cwe="477">
+            <location file="goose/goose_test/hal/socket/win32/socket_win32.c" line="186" column="18"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477">
+            <location file="goose/goose_test/hal/thread/macos/thread_macos.c" line="148" column="4"/>
+        </error>
+        <error id="resourceLeak" severity="error" msg="Resource leak: listen_socket" verbose="Resource leak: listen_socket" cwe="775">
+            <location file="goose/goose_test/hal/socket/win32/socket_win32.c" line="263" column="9"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;ret&apos; is assigned a value that is never used." verbose="Variable &apos;ret&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/hal/tls/mbedtls/tls_mbedtls.c" line="1175" column="27"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ap&apos; can be reduced." verbose="The scope of the variable &apos;ap&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="128" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;charOrder&apos; can be reduced." verbose="The scope of the variable &apos;charOrder&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="472" column="24"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;timeAllowedToLive&apos; can be reduced." verbose="The scope of the variable &apos;timeAllowedToLive&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/goose/goose_receiver.c" line="736" column="14"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;stNum&apos; can be reduced." verbose="The scope of the variable &apos;stNum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/goose/goose_receiver.c" line="737" column="14"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sqNum&apos; can be reduced." verbose="The scope of the variable &apos;sqNum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/goose/goose_receiver.c" line="738" column="14"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;confRev&apos; can be reduced." verbose="The scope of the variable &apos;confRev&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/goose/goose_receiver.c" line="739" column="14"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;simulation&apos; can be reduced." verbose="The scope of the variable &apos;simulation&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/goose/goose_receiver.c" line="740" column="10"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ndsCom&apos; can be reduced." verbose="The scope of the variable &apos;ndsCom&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/goose/goose_receiver.c" line="741" column="10"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;dataSetBufferLength&apos; can be reduced." verbose="The scope of the variable &apos;dataSetBufferLength&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/goose/goose_receiver.c" line="745" column="9"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;numberOfDatSetEntries&apos; can be reduced." verbose="The scope of the variable &apos;numberOfDatSetEntries&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/goose/goose_receiver.c" line="747" column="14"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;t&apos; is always true" verbose="Condition &apos;t&apos; is always true" cwe="571">
+            <location file="goose/goose_test/src/iec61850/client/client_control.c" line="197" column="9" info="Condition &apos;t&apos; is always true"/>
+            <location file="goose/goose_test/src/iec61850/client/client_control.c" line="172" column="32" info="Assuming that condition &apos;t==NULL&apos; is not redundant"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;domainIdBuffer&apos; can be reduced." verbose="The scope of the variable &apos;domainIdBuffer&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/client/ied_connection.c" line="4166" column="10"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;itemIdBuffer&apos; can be reduced." verbose="The scope of the variable &apos;itemIdBuffer&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/client/ied_connection.c" line="4167" column="10"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;domainIdBuffer&apos; can be reduced." verbose="The scope of the variable &apos;domainIdBuffer&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/client/ied_connection.c" line="4344" column="10"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;itemIdBuffer&apos; can be reduced." verbose="The scope of the variable &apos;itemIdBuffer&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/client/ied_connection.c" line="4345" column="10"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1343" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1345" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1378" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1381" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1408" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1411" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1466" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1469" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1497" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1500" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1528" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1531" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1560" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1562" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1599" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1602" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1630" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1633" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1661" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1664" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1689" column="19" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1694" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1690" column="29" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1694" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1691" column="38" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1694" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." verbose="Either the condition &apos;dataAttribute==NULL&apos; is redundant or there is possible null pointer dereference: dataAttribute." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1692" column="38" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/impl/ied_server.c" line="1694" column="24" info="Assuming that condition &apos;dataAttribute==NULL&apos; is not redundant"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;lnName==NULL&apos; is always false" verbose="Condition &apos;lnName==NULL&apos; is always false" cwe="570">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="527" column="16" info="Condition &apos;lnName==NULL&apos; is always false"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;lnName==NULL&apos; is always false" verbose="Condition &apos;lnName==NULL&apos; is always false" cwe="570">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="799" column="16" info="Condition &apos;lnName==NULL&apos; is always false"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;dataRef&apos; can be reduced." verbose="The scope of the variable &apos;dataRef&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1151" column="14"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;lnName==NULL&apos; is always false" verbose="Condition &apos;lnName==NULL&apos; is always false" cwe="570">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/control.c" line="2044" column="16" info="Condition &apos;lnName==NULL&apos; is always false"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;varName!=NULL&apos; is redundant or there is possible null pointer dereference: varName." verbose="Either the condition &apos;varName!=NULL&apos; is redundant or there is possible null pointer dereference: varName." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/control.c" line="1887" column="104" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/control.c" line="1855" column="51" info="Assignment &apos;varName=MmsMapping_getNextNameElement(objectName)&apos;, assigned value is 0"/>
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/control.c" line="1857" column="17" info="Assuming that condition &apos;varName!=NULL&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;varName!=NULL&apos; is redundant or there is possible null pointer dereference: varName." verbose="Either the condition &apos;varName!=NULL&apos; is redundant or there is possible null pointer dereference: varName." cwe="476">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/control.c" line="2084" column="98" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/control.c" line="2052" column="51" info="Assignment &apos;varName=MmsMapping_getNextNameElement(objectName)&apos;, assigned value is 0"/>
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/control.c" line="2054" column="17" info="Assuming that condition &apos;varName!=NULL&apos; is not redundant"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;lnName==NULL&apos; is always false" verbose="Condition &apos;lnName==NULL&apos; is always false" cwe="570">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/mms_sv.c" line="147" column="16" info="Condition &apos;lnName==NULL&apos; is always false"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;lnName==NULL&apos; is always false" verbose="Condition &apos;lnName==NULL&apos; is always false" cwe="570">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/mms_sv.c" line="251" column="16" info="Condition &apos;lnName==NULL&apos; is always false"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;lnName==NULL&apos; is always false" verbose="Condition &apos;lnName==NULL&apos; is always false" cwe="570">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c" line="2361" column="16" info="Condition &apos;lnName==NULL&apos; is always false"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;lnName==NULL&apos; is always false" verbose="Condition &apos;lnName==NULL&apos; is always false" cwe="570">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c" line="3083" column="16" info="Condition &apos;lnName==NULL&apos; is always false"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;accessType==MMS_VARLIST_READ&apos; is always false" verbose="Condition &apos;accessType==MMS_VARLIST_READ&apos; is always false" cwe="570">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c" line="3848" column="25" info="Condition &apos;accessType==MMS_VARLIST_READ&apos; is always false"/>
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c" line="3844" column="25" info="Assuming that condition &apos;accessType==MMS_VARLIST_READ&apos; is not redundant"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;journalName&apos; can be reduced." verbose="The scope of the variable &apos;journalName&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c" line="1859" column="22"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;str&apos; can be reduced." verbose="The scope of the variable &apos;str&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c" line="3388" column="18"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;str&apos; can be reduced." verbose="The scope of the variable &apos;str&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c" line="3422" column="18"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;lnName&apos; can be reduced." verbose="The scope of the variable &apos;lnName&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c" line="3882" column="26"/>
+        </error>
+        <error id="duplicateCondition" severity="style" msg="The if condition is the same as the previous if condition" verbose="The if condition is the same as the previous if condition" cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/reporting.c" line="2980" column="25" info="Second condition"/>
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/reporting.c" line="2966" column="25" info="First condition"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;datSet&apos; can be reduced." verbose="The scope of the variable &apos;datSet&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/reporting.c" line="372" column="22"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;datSet&apos; can be reduced." verbose="The scope of the variable &apos;datSet&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/reporting.c" line="446" column="22"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;datSet&apos; can be reduced." verbose="The scope of the variable &apos;datSet&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/reporting.c" line="505" column="22"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;datSet&apos; can be reduced." verbose="The scope of the variable &apos;datSet&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/reporting.c" line="561" column="22"/>
+        </error>
+        <error id="shadowFunction" severity="style" msg="Local variable &apos;purgeBuf&apos; shadows outer function" verbose="Local variable &apos;purgeBuf&apos; shadows outer function" cwe="398">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/reporting.c" line="4850" column="10" info="Shadow variable"/>
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/reporting.c" line="175" column="1" info="Shadowed declaration"/>
+        </error>
+        <error id="strtokCalled" severity="portability" msg="Non reentrant function &apos;strtok&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;strtok_r&apos;." verbose="Non reentrant function &apos;strtok&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;strtok_r&apos;." cwe="477">
+            <location file="goose/goose_test/src/iec61850/server/model/config_file_parser.c" line="453" column="25"/>
+        </error>
+        <error id="memleak" severity="error" msg="Memory leak: instanceData" verbose="Memory leak: instanceData" cwe="401">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="196" column="5"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;rc&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;rc&apos; is reassigned a value before the old one has been used." cwe="563">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="227" column="12" info="rc is overwritten"/>
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="225" column="12" info="rc is assigned"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;rc&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;rc&apos; is reassigned a value before the old one has been used." cwe="563">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="236" column="12" info="rc is overwritten"/>
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="234" column="12" info="rc is assigned"/>
+        </error>
+        <error id="shadowFunction" severity="style" msg="Local variable &apos;getEntryData&apos; shadows outer function" verbose="Local variable &apos;getEntryData&apos; shadows outer function" cwe="398">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="107" column="19" info="Shadow variable"/>
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="379" column="1" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowFunction" severity="style" msg="Local variable &apos;getEntriesCount&apos; shadows outer function" verbose="Local variable &apos;getEntriesCount&apos; shadows outer function" cwe="398">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="110" column="19" info="Shadow variable"/>
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="255" column="1" info="Shadowed declaration"/>
+        </error>
+        <error id="shadowArgument" severity="style" msg="Local variable &apos;entryID&apos; shadows outer argument" verbose="Local variable &apos;entryID&apos; shadows outer argument" cwe="398">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="537" column="18" info="Shadow variable"/>
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="520" column="83" info="Shadowed declaration"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;rc&apos; is assigned a value that is never used." verbose="Variable &apos;rc&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="264" column="8"/>
+        </error>
+        <error id="objectIndex" severity="warning" msg="The address of local variable &apos;value&apos; might be accessed at non-zero index." verbose="The address of local variable &apos;value&apos; might be accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="257" column="40"/>
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="249" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="warning" msg="The address of local variable &apos;value&apos; might be accessed at non-zero index." verbose="The address of local variable &apos;value&apos; might be accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="285" column="40"/>
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="277" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="warning" msg="The address of local variable &apos;value&apos; might be accessed at non-zero index." verbose="The address of local variable &apos;value&apos; might be accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="315" column="40"/>
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="307" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="warning" msg="The address of local variable &apos;value&apos; might be accessed at non-zero index." verbose="The address of local variable &apos;value&apos; might be accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="370" column="40"/>
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="362" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="warning" msg="The address of local variable &apos;value&apos; might be accessed at non-zero index." verbose="The address of local variable &apos;value&apos; might be accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="393" column="40"/>
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="385" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="warning" msg="The address of local variable &apos;valueCopy&apos; might be accessed at non-zero index." verbose="The address of local variable &apos;valueCopy&apos; might be accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="127" column="36"/>
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="117" column="39" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="warning" msg="The address of local variable &apos;valueCopy&apos; might be accessed at non-zero index." verbose="The address of local variable &apos;valueCopy&apos; might be accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="161" column="36"/>
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="151" column="39" info="Address of variable taken here."/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;!gt&apos; is always true" verbose="Condition &apos;!gt&apos; is always true" cwe="571">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/GeneralizedTime.c" line="280" column="6" info="Condition &apos;!gt&apos; is always true"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/GeneralizedTime.c" line="266" column="27" info="Assignment &apos;gt=NULL&apos;, assigned value is 0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;*(char*)&amp;littleEndian&apos; is always true" verbose="Condition &apos;*(char*)&amp;littleEndian&apos; is always true" cwe="571">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/INTEGER.c" line="814" column="5" info="Condition &apos;*(char*)&amp;littleEndian&apos; is always true"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/INTEGER.c" line="803" column="21" info="Assignment &apos;littleEndian=1&apos;, assigned value is 1"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/INTEGER.c" line="814" column="14" info="Address of variable taken here."/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;erval.failed_type&apos; is assigned a value that is never used." verbose="Variable &apos;erval.failed_type&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/NULL.c" line="46" column="21"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;erval.structure_ptr&apos; is assigned a value that is never used." verbose="Variable &apos;erval.structure_ptr&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/NULL.c" line="47" column="23"/>
+        </error>
+        <error id="uninitvar" severity="error" msg="Uninitialized variable: flags" verbose="Uninitialized variable: flags" cwe="908">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="100" column="9"/>
+        </error>
+        <error id="uninitvar" severity="error" msg="Uninitialized variable: ct" verbose="Uninitialized variable: ct" cwe="908">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="176" column="5"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;stck&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;stck&apos; is reassigned a value before the old one has been used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/OCTET_STRING.c" line="239" column="8" info="stck is overwritten"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/OCTET_STRING.c" line="217" column="10" info="stck is assigned"/>
+        </error>
+        <error id="clarifyCalculation" severity="style" msg="Clarify calculation precedence for &apos;&amp;&apos; and &apos;?&apos;." verbose="Suspicious calculation. Please use parentheses to clarify the code. The code &apos;&apos;a&amp;b?c:d&apos;&apos; should be written as either &apos;&apos;(a&amp;b)?c:d&apos;&apos; or &apos;&apos;a&amp;(b?c:d)&apos;&apos;." cwe="783">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/OCTET_STRING.c" line="1178" column="30"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;size&apos; is assigned a value that is never used." verbose="Variable &apos;size&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/OCTET_STRING.c" line="443" column="5"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;size&apos; is assigned a value that is never used." verbose="Variable &apos;size&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/OCTET_STRING.c" line="446" column="4"/>
+        </error>
+        <error id="nullPointerArithmetic" severity="error" msg="Pointer addition with NULL pointer." verbose="Pointer addition with NULL pointer." cwe="682">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/UTF8String.c" line="87" column="25" info="Null pointer addition"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/UTF8String.c" line="134" column="34" info="Calling function &apos;UTF8String__process&apos;, 2nd argument &apos;0&apos; value is 0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;tl&apos; can be reduced." verbose="The scope of the variable &apos;tl&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/ber_tlv_length.c" line="81" column="10"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;n&apos; can be reduced." verbose="The scope of the variable &apos;n&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="628" column="7"/>
+        </error>
+        <error id="clarifyCalculation" severity="style" msg="Clarify calculation precedence for &apos;&amp;&apos; and &apos;?&apos;." verbose="Suspicious calculation. Please use parentheses to clarify the code. The code &apos;&apos;a&amp;b?c:d&apos;&apos; should be written as either &apos;&apos;(a&amp;b)?c:d&apos;&apos; or &apos;&apos;a&amp;(b?c:d)&apos;&apos;." cwe="783">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1183" column="29"/>
+        </error>
+        <error id="clarifyCalculation" severity="style" msg="Clarify calculation precedence for &apos;&amp;&apos; and &apos;?&apos;." verbose="Suspicious calculation. Please use parentheses to clarify the code. The code &apos;&apos;a&amp;b?c:d&apos;&apos; should be written as either &apos;&apos;(a&amp;b)?c:d&apos;&apos; or &apos;&apos;a&amp;(b?c:d)&apos;&apos;." cwe="783">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE_OF.c" line="169" column="31"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;erval.failed_type&apos; is assigned a value that is never used." verbose="Variable &apos;erval.failed_type&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SET_OF.c" line="439" column="21"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;erval.structure_ptr&apos; is assigned a value that is never used." verbose="Variable &apos;erval.structure_ptr&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SET_OF.c" line="440" column="23"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;er.failed_type&apos; is assigned a value that is never used." verbose="Variable &apos;er.failed_type&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SET_OF.c" line="730" column="17"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;er.structure_ptr&apos; is assigned a value that is never used." verbose="Variable &apos;er.structure_ptr&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SET_OF.c" line="731" column="19"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;cb&apos; is always true" verbose="Condition &apos;cb&apos; is always true" cwe="571">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/der_encoder.c" line="138" column="3" info="Condition &apos;cb&apos; is always true"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/der_encoder.c" line="135" column="5" info="Assuming that condition &apos;!cb&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;!td&apos; is redundant or there is possible null pointer dereference: td." verbose="Either the condition &apos;!td&apos; is redundant or there is possible null pointer dereference: td." cwe="476">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c" line="17" column="3" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c" line="16" column="5" info="Assuming that condition &apos;!td&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;!td&apos; is redundant or there is possible null pointer dereference: td." verbose="Either the condition &apos;!td&apos; is redundant or there is possible null pointer dereference: td." cwe="476">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c" line="70" column="3" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c" line="69" column="5" info="Assuming that condition &apos;!td&apos; is not redundant"/>
+        </error>
+        <error id="shiftNegative" severity="error" msg="Shifting by a negative value is undefined behaviour" verbose="Shifting by a negative value is undefined behaviour" cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="230" column="24"/>
+        </error>
+        <error id="signConversionCond" severity="warning" msg="Expression &apos;obits&apos; can have a negative value. That is converted to an unsigned value and used in an unsigned calculation." verbose="Expression &apos;obits&apos; can have a negative value. That is converted to an unsigned value and used in an unsigned calculation." cwe="195">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="230" column="27" info="Negative value is converted to an unsigned value"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="256" column="36" info="Calling function &apos;per_put_few_bits&apos;, 3rd argument &apos;obits-24&apos; value is -47"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="256" column="36" info="Calling function &apos;per_put_few_bits&apos;, 3rd argument &apos;obits-24&apos; value is -23"/>
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="194" column="11" info="Assuming that condition &apos;obits&lt;=0&apos; is not redundant"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bufPos&apos; is assigned a value that is never used." verbose="Variable &apos;bufPos&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/client/mms_client_files.c" line="568" column="20"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bufPos&apos; is assigned a value that is never used." verbose="Variable &apos;bufPos&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/client/mms_client_files.c" line="615" column="20"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bufPos&apos; is assigned a value that is never used." verbose="Variable &apos;bufPos&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/client/mms_client_files.c" line="799" column="20"/>
+        </error>
+        <error id="autoVariables" severity="error" msg="Address of local auto-variable assigned to a function parameter." verbose="Dangerous assignment - the function parameter is assigned the address of a local auto-variable. Local auto-variables are reserved from the stack which is freed when the function ends. So the pointer to a local variable is invalid after the function ends." cwe="562">
+            <location file="goose/goose_test/src/mms/iso_mms/client/mms_client_connection.c" line="1883" column="5"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;componentNameBuffer&apos; can be reduced." verbose="The scope of the variable &apos;componentNameBuffer&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/mms/iso_mms/client/mms_client_named_variable_list.c" line="228" column="14"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_type_spec.c" line="215" column="11"/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;timestamp&apos; is accessed at non-zero index." verbose="The address of local variable &apos;timestamp&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1040" column="14"/>
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1036" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;timestamp&apos; is accessed at non-zero index." verbose="The address of local variable &apos;timestamp&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1041" column="14"/>
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1036" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;timestamp&apos; is accessed at non-zero index." verbose="The address of local variable &apos;timestamp&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1042" column="14"/>
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1036" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;daysDiff&apos; is accessed at non-zero index." verbose="The address of local variable &apos;daysDiff&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1827" column="39"/>
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1824" column="43" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;msSinceMidnight&apos; is accessed at non-zero index." verbose="The address of local variable &apos;msSinceMidnight&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1840" column="42"/>
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1837" column="46" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;msSinceMidnight&apos; is accessed at non-zero index." verbose="The address of local variable &apos;msSinceMidnight&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1841" column="42"/>
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1837" column="46" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;msSinceMidnight&apos; is accessed at non-zero index." verbose="The address of local variable &apos;msSinceMidnight&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1842" column="42"/>
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1837" column="46" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;timeval&apos; is accessed at non-zero index." verbose="The address of local variable &apos;timeval&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1975" column="30"/>
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1971" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;timeval&apos; is accessed at non-zero index." verbose="The address of local variable &apos;timeval&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1976" column="30"/>
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1971" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;timeval&apos; is accessed at non-zero index." verbose="The address of local variable &apos;timeval&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1977" column="30"/>
+            <location file="goose/goose_test/src/mms/iso_mms/common/mms_value.c" line="1971" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="invalidFunctionArg" severity="warning" msg="Either the condition &apos;tempCurPos&lt;0&apos; is redundant or memmove() argument nr 3 can have invalid value. The value is -30 but the valid values are &apos;0:&apos;." verbose="Either the condition &apos;tempCurPos&lt;0&apos; is redundant or memmove() argument nr 3 can have invalid value. The value is -30 but the valid values are &apos;0:&apos;." cwe="628">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_file_service.c" line="1105" column="53" info="Invalid argument"/>
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_file_service.c" line="1074" column="30" info="Assignment &apos;tempEncoded=tempCurPos-tempStartPos&apos;, assigned value is -30"/>
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_file_service.c" line="1064" column="17" info="Assuming that condition &apos;tempCurPos&lt;0&apos; is not redundant"/>
+        </error>
+        <error id="nullPointerRedundantCheck" severity="warning" msg="Either the condition &apos;directoryName&apos; is redundant or there is possible null pointer dereference: directoryName." verbose="Either the condition &apos;directoryName&apos; is redundant or there is possible null pointer dereference: directoryName." cwe="476">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_file_service.c" line="956" column="35" info="Null pointer dereference"/>
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_file_service.c" line="1062" column="82" info="Calling function &apos;addFileEntriesToResponse&apos;, 5th argument &apos;directoryName&apos; value is 0"/>
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_file_service.c" line="1051" column="10" info="Assuming that condition &apos;directoryName&apos; is not redundant"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;i&apos; can be reduced." verbose="The scope of the variable &apos;i&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_get_namelist_service.c" line="144" column="13"/>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="struct member &apos;sJournalVariable::tag&apos; is never used." verbose="struct member &apos;sJournalVariable::tag&apos; is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_journal_service.c" line="34" column="10"/>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="struct member &apos;sJournalVariable::tagSize&apos; is never used." verbose="struct member &apos;sJournalVariable::tagSize&apos; is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_journal_service.c" line="35" column="8"/>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="struct member &apos;sJournalVariable::data&apos; is never used." verbose="struct member &apos;sJournalVariable::data&apos; is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_journal_service.c" line="37" column="13"/>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="struct member &apos;sJournalVariable::dataSize&apos; is never used." verbose="struct member &apos;sJournalVariable::dataSize&apos; is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_journal_service.c" line="38" column="8"/>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="struct member &apos;sJournalVariable::next&apos; is never used." verbose="struct member &apos;sJournalVariable::next&apos; is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_journal_service.c" line="40" column="20"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;componentNameBuf&apos; can be reduced." verbose="The scope of the variable &apos;componentNameBuf&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_named_variable_list_service.c" line="363" column="8"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;componentIdCopyBuf&apos; can be reduced." verbose="The scope of the variable &apos;componentIdCopyBuf&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_value_cache.c" line="249" column="14"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pi&apos; can be reduced." verbose="The scope of the variable &apos;pi&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="38" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;param_len&apos; can be reduced." verbose="The scope of the variable &apos;param_len&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="39" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pgi&apos; can be reduced." verbose="The scope of the variable &apos;pgi&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="128" column="13"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;parameterLength&apos; can be reduced." verbose="The scope of the variable &apos;parameterLength&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="129" column="13"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;offset&apos; is assigned a value that is never used." verbose="Variable &apos;offset&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="470" column="12"/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/r_session/r_session.c" line="301" column="34"/>
+            <location file="goose/goose_test/src/r_session/r_session.c" line="298" column="38" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/r_session/r_session.c" line="317" column="34"/>
+            <location file="goose/goose_test/src/r_session/r_session.c" line="314" column="38" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/r_session/r_session.c" line="333" column="34"/>
+            <location file="goose/goose_test/src/r_session/r_session.c" line="330" column="38" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/r_session/r_session.c" line="334" column="34"/>
+            <location file="goose/goose_test/src/r_session/r_session.c" line="330" column="38" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/r_session/r_session.c" line="335" column="34"/>
+            <location file="goose/goose_test/src/r_session/r_session.c" line="330" column="38" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="213" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="210" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="229" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="226" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="230" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="226" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="231" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="226" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="249" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="246" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="250" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="246" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="251" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="246" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="269" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="266" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="270" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="266" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="271" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="266" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="272" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="266" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="273" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="266" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="274" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="266" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;value&apos; is accessed at non-zero index." verbose="The address of local variable &apos;value&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="275" column="34"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="266" column="37" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="warning" msg="The address of local variable &apos;value&apos; might be accessed at non-zero index." verbose="The address of local variable &apos;value&apos; might be accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="683" column="24"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="671" column="30" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="warning" msg="The address of local variable &apos;value&apos; might be accessed at non-zero index." verbose="The address of local variable &apos;value&apos; might be accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="710" column="24"/>
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="698" column="30" info="Address of variable taken here."/>
+        </error>
+        <error id="objectIndex" severity="error" msg="The address of local variable &apos;retVal&apos; is accessed at non-zero index." verbose="The address of local variable &apos;retVal&apos; is accessed at non-zero index." cwe="758">
+            <location file="goose/goose_test/src/sampled_values/sv_subscriber.c" line="805" column="13"/>
+            <location file="goose/goose_test/src/sampled_values/sv_subscriber.c" line="801" column="36" info="Address of variable taken here."/>
+        </error>
+        <error id="uninitvar" severity="error" msg="Uninitialized variable: to" verbose="Uninitialized variable: to" cwe="908">
+            <location file="goose/goose_test/src/sampled_values/sv_subscriber.c" line="907" column="20"/>
+            <location file="goose/goose_test/src/sampled_values/sv_subscriber.c" line="916" column="20" info="Calling function &apos;memcpy_reverse&apos;, 1st argument &apos;&amp;retVal&apos; value is &lt;Uninit&gt;"/>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="struct member &apos;NtpTime::coarse&apos; is never used." verbose="struct member &apos;NtpTime::coarse&apos; is never used." cwe="563">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="42" column="14"/>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="struct member &apos;NtpTime::fine&apos; is never used." verbose="struct member &apos;NtpTime::fine&apos; is never used." cwe="563">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="43" column="14"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;stratum&apos; is assigned a value that is never used." verbose="Variable &apos;stratum&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="160" column="20"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;precision&apos; is assigned a value that is never used." verbose="Variable &apos;precision&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="162" column="22"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bufPos&apos; is assigned a value that is never used." verbose="Variable &apos;bufPos&apos; is assigned a value that is never used." cwe="563">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="224" column="12"/>
+        </error>
+        <error id="ctunullpointer" severity="warning" msg="Null pointer dereference: self" verbose="Null pointer dereference: self" cwe="476">
+            <location file="goose/goose_test/src/common/byte_buffer.c" line="100" column="12" info="Dereferencing argument self that is null"/>
+            <location file="goose/goose_test/src/mms/iso_mms/client/mms_client_connection.c" line="1181" column="40" info="Calling function ByteBuffer_getBuffer, 1st argument is null"/>
+        </error>
+        <error id="ctunullpointer" severity="error" msg="Null pointer dereference: buffer" verbose="Null pointer dereference: buffer" cwe="476">
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="61" column="5" info="Dereferencing argument buffer that is null"/>
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_association_service.c" line="84" column="33" info="Calling function BerEncoder_encodeTL, 3rd argument is null"/>
+        </error>
+        <error id="ctunullpointer" severity="error" msg="Null pointer dereference: buffer" verbose="Null pointer dereference: buffer" cwe="476">
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="70" column="5" info="Dereferencing argument buffer that is null"/>
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_access_result.c" line="528" column="46" info="Calling function BerEncoder_encodeBoolean, 3rd argument is null"/>
+        </error>
+        <error id="ctunullpointer" severity="error" msg="Null pointer dereference: buffer" verbose="Null pointer dereference: buffer" cwe="476">
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="139" column="5" info="Dereferencing argument buffer that is null"/>
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_association_service.c" line="91" column="40" info="Calling function BerEncoder_encodeBitString, 4th argument is null"/>
+        </error>
+        <error id="ctunullpointer" severity="error" msg="Null pointer dereference: buffer" verbose="Null pointer dereference: buffer" cwe="476">
+            <location file="goose/goose_test/src/mms/asn1/ber_encoder.c" line="324" column="5" info="Dereferencing argument buffer that is null"/>
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_association_service.c" line="86" column="43" info="Calling function BerEncoder_encodeUInt32WithTL, 3rd argument is null"/>
+        </error>
+        <error id="ctunullpointer" severity="warning" msg="Null pointer dereference: directoryName" verbose="Null pointer dereference: directoryName" cwe="476">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_file_service.c" line="956" column="35" info="Dereferencing argument directoryName that is null"/>
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_file_service.c" line="1062" column="42" info="Calling function addFileEntriesToResponse, 5th argument is null"/>
+        </error>
+    </errors>
+</results>

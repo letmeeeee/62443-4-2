@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="1.90"/>
+    <errors>
+        <error id="preprocessorErrorDirective" severity="error" msg="#error Neither __ILP32__ nor __LP64__ is defined" verbose="#error Neither __ILP32__ nor __LP64__ is defined">
+            <location file="optee_ta_examples/dev_kit/include/stdint.h" line="33" column="0"/>
+        </error>
+    </errors>
+</results>
