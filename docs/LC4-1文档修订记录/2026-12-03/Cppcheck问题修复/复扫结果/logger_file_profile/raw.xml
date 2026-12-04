@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.22.0"/>
+    <errors>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/lib/modbus_identity.c">
+            <location file="logger/lib/modbus_identity.c" line="0" column="0"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;name&apos; can be declared as pointer to const" verbose="Variable &apos;name&apos; can be declared as pointer to const" cwe="398" hash="13053464718925217359" file0="logger/lib/modbus_identity.c">
+            <location file="logger/lib/modbus_identity.c" line="69" column="19" info="Variable &apos;name&apos; can be declared as pointer to const"/>
+            <symbol>name</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;value&apos; can be declared as pointer to const" verbose="Variable &apos;value&apos; can be declared as pointer to const" cwe="398" hash="1240376053842262917" file0="logger/lib/modbus_identity.c">
+            <location file="logger/lib/modbus_identity.c" line="69" column="39" info="Variable &apos;value&apos; can be declared as pointer to const"/>
+            <symbol>value</symbol>
+        </error>
+        <error id="checkersReport" severity="information" msg="Active checkers: 114/189 (use --checkers-report=&lt;filename&gt; to see details)" verbose="Active checkers: 114/189 (use --checkers-report=&lt;filename&gt; to see details)"/>
+    </errors>
+</results>

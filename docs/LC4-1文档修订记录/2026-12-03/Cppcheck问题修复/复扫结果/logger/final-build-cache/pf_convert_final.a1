@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/logic/pf_convert_final.c">
+            <location file="logger/logic/pf_convert_final.c" line="0" column="0"/>
+        </error>
+  <includes>
+    <filename>logger/logic/pf_convert_final.h</filename>
+  </includes>
+  <hash>1887608204060860635</hash>
+</analyzerinfo>

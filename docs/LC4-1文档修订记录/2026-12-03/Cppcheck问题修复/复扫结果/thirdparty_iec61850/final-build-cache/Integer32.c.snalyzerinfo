@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+Integer32_constraint call:[ctfailcb] noreturn:[ctfailcb]
+Integer32_1_inherit_TYPE_descriptor global:[asn_DEF_NativeInteger]
+Integer32_free call:[Integer32_1_inherit_TYPE_descriptor,free_struct] noreturn:[free_struct]
+Integer32_print call:[Integer32_1_inherit_TYPE_descriptor,print_struct] noreturn:[print_struct]
+Integer32_decode_ber call:[Integer32_1_inherit_TYPE_descriptor,ber_decoder] noreturn:[ber_decoder]
+Integer32_encode_der call:[Integer32_1_inherit_TYPE_descriptor,der_encoder] noreturn:[der_encoder]
+Integer32_decode_xer call:[Integer32_1_inherit_TYPE_descriptor,xer_decoder] noreturn:[xer_decoder]
+Integer32_encode_xer call:[Integer32_1_inherit_TYPE_descriptor,xer_encoder] noreturn:[xer_encoder]

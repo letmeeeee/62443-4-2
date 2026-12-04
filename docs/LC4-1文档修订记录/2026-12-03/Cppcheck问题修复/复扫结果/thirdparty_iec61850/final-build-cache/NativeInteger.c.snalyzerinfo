@@ -1,0 +1,7 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+NativeInteger_decode_ber call:[ASN_DEBUG,Memory_calloc,asn_INTEGER2long,ber_check_tags,sizeof]
+NativeInteger_encode_der call:[INTEGER_encode_der,assert,sizeof]
+NativeInteger_decode_uper global:[asn_DEF_INTEGER] call:[ASN_DEBUG,INTEGER_decode_uper,Memory_calloc,asn_INTEGER2long,free_struct,memset,sizeof,while] noreturn:[ASN_DEBUG,while]
+NativeInteger_encode_uper global:[asn_DEF_INTEGER] call:[ASN_DEBUG,INTEGER_encode_uper,asn_long2INTEGER,free_struct,memset,sizeof,while] noreturn:[while]
+NativeInteger_free call:[ASN_DEBUG,Memory_free] noreturn:[Memory_free]

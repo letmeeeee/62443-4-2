@@ -1,0 +1,428 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="0" column="0"/>
+        </error>
+        <error id="compareValueOutOfTypeRangeError" severity="style" msg="Comparing expression of type &apos;unsigned short&apos; against value 100000. Condition is always true." verbose="Comparing expression of type &apos;unsigned short&apos; against value 100000. Condition is always true." cwe="398" hash="15315962021220269011" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="108" column="44"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;read_recv_res==0&apos; is always true" verbose="Condition &apos;read_recv_res==0&apos; is always true" cwe="571" hash="13164070745593798982" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="501" column="36" info="Condition &apos;read_recv_res==0&apos; is always true"/>
+            <location file="logger/bms/bms_xieneng.c" line="497" column="36" info="Assuming that condition &apos;read_recv_res&gt;0&apos; is not redundant"/>
+            <location file="logger/bms/bms_xieneng.c" line="490" column="31" info="Assuming that condition &apos;read_recv_res&lt;0&apos; is not redundant"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;read_recv_res==0&apos; is always true" verbose="Condition &apos;read_recv_res==0&apos; is always true" cwe="571" hash="14605893293649739545" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="715" column="40" info="Condition &apos;read_recv_res==0&apos; is always true"/>
+            <location file="logger/bms/bms_xieneng.c" line="711" column="40" info="Assuming that condition &apos;read_recv_res&gt;0&apos; is not redundant"/>
+            <location file="logger/bms/bms_xieneng.c" line="703" column="35" info="Assuming that condition &apos;read_recv_res&lt;0&apos; is not redundant"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;read_recv_res==0&apos; is always true" verbose="Condition &apos;read_recv_res==0&apos; is always true" cwe="571" hash="1011682381313701676" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="962" column="43" info="Condition &apos;read_recv_res==0&apos; is always true"/>
+            <location file="logger/bms/bms_xieneng.c" line="957" column="40" info="Assuming that condition &apos;read_recv_res&gt;0&apos; is not redundant"/>
+            <location file="logger/bms/bms_xieneng.c" line="947" column="35" info="Assuming that condition &apos;read_recv_res&lt;0&apos; is not redundant"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="7363847911733070710" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="312" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="7546607617163157002" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="529" column="21"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="16341806877540541776" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="534" column="13"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="7503388256907539016" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="539" column="19"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="7445745546754660293" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="743" column="25"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="17309778369798644125" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="748" column="17"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="4118092307592975313" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="764" column="9"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="2666306017576998346" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="995" column="25"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="1863185015803607028" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="1000" column="17"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="13625264252077734292" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="1020" column="19"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;RegVal&apos; can be reduced." verbose="The scope of the variable &apos;RegVal&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="16372622172196807391" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="178" column="19"/>
+            <symbol>RegVal</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;i&apos; can be reduced." verbose="The scope of the variable &apos;i&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="10658494409074015" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="179" column="9"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sum&apos; can be reduced." verbose="The scope of the variable &apos;sum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="2360835072554963489" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="181" column="12"/>
+            <symbol>sum</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;dataddr&apos; can be reduced." verbose="The scope of the variable &apos;dataddr&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="5244386325495621758" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="183" column="12"/>
+            <symbol>dataddr</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;rackaddress&apos; can be reduced." verbose="The scope of the variable &apos;rackaddress&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="3209785405049489799" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="186" column="9"/>
+            <symbol>rackaddress</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;celladdress&apos; can be reduced." verbose="The scope of the variable &apos;celladdress&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="16231767360718051902" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="187" column="9"/>
+            <symbol>celladdress</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;is_ok&apos; can be reduced." verbose="The scope of the variable &apos;is_ok&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="216167562098019075" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="188" column="10"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;read_recv_res&apos; can be reduced." verbose="The scope of the variable &apos;read_recv_res&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="14770467092227348365" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="370" column="13"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;socket_Bank&apos; can be reduced." verbose="The scope of the variable &apos;socket_Bank&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="13588307863241343236" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="1043" column="9"/>
+            <symbol>socket_Bank</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;temp.D16&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;temp.D16&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="17169352961659093254" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="108" column="23" info="Unsigned positive"/>
+            <symbol>temp.D16</symbol>
+        </error>
+        <error id="redundantPointerOp" severity="style" msg="Redundant pointer operation on &apos;_num&apos; - it&apos;s already a pointer." verbose="Redundant pointer operation on &apos;_num&apos; - it&apos;s already a pointer." cwe="398" hash="4669581884337774149" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="275" column="27"/>
+            <symbol>_num</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;read_recv_res&apos; shadows outer variable" verbose="Local variable &apos;read_recv_res&apos; shadows outer variable" cwe="398" hash="649211571757494419" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="370" column="13" info="Shadow local variable"/>
+            <location file="logger/bms/bms_xieneng.c" line="331" column="9" info="Shadowed variable"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;read_recv_res&apos; shadows outer variable" verbose="Local variable &apos;read_recv_res&apos; shadows outer variable" cwe="398" hash="9208102769994445285" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="589" column="13" info="Shadow local variable"/>
+            <location file="logger/bms/bms_xieneng.c" line="557" column="9" info="Shadowed variable"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;read_recv_res&apos; shadows outer variable" verbose="Local variable &apos;read_recv_res&apos; shadows outer variable" cwe="398" hash="4115862380527629075" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="820" column="13" info="Shadow local variable"/>
+            <location file="logger/bms/bms_xieneng.c" line="785" column="9" info="Shadowed variable"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;Bank_XIE_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;Bank_XIE_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" hash="16799298955512510875" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="29" column="49" info="Parameter &apos;ptr&apos; can be declared as pointer to const"/>
+            <location file="logger/bms/bms_xieneng.c" line="488" column="87" info="You might need to cast the function pointer here"/>
+            <symbol>ptr</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="5305373086852375416" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="44" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;XIE_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;XIE_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" hash="8351379145599616037" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="173" column="44" info="Parameter &apos;ptr&apos; can be declared as pointer to const"/>
+            <location file="logger/bms/bms_xieneng.c" line="943" column="96" info="You might need to cast the function pointer here"/>
+            <symbol>ptr</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="13646225500235076322" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="190" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="17774850736577488537" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="277" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="10498633333023685296" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="35" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;val&apos; is assigned a value that is never used." verbose="Variable &apos;val&apos; is assigned a value that is never used." cwe="563" hash="7274605207443645064" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="36" column="16"/>
+            <symbol>val</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sum&apos; is assigned a value that is never used." verbose="Variable &apos;sum&apos; is assigned a value that is never used." cwe="563" hash="14116915544956203890" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="37" column="16"/>
+            <symbol>sum</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="8390197246431413498" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="38" column="22"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dataddr&apos; is assigned a value that is never used." verbose="Variable &apos;dataddr&apos; is assigned a value that is never used." cwe="563" hash="13554624222435459023" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="39" column="20"/>
+            <symbol>dataddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;str&apos; is assigned a value that is never used." verbose="Variable &apos;str&apos; is assigned a value that is never used." cwe="563" hash="433965000996088156" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="40" column="18"/>
+            <symbol>str</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;address&apos; is assigned a value that is never used." verbose="Variable &apos;address&apos; is assigned a value that is never used." cwe="563" hash="5509383112992063359" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="41" column="17"/>
+            <symbol>address</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="9155095741118243576" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="42" column="16"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="9213512128771601753" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="44" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;Rack_id&apos; is assigned a value that is never used." verbose="Variable &apos;Rack_id&apos; is assigned a value that is never used." cwe="563" hash="921697648174020248" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="46" column="13"/>
+            <symbol>Rack_id</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="4622044368070638760" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="54" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="4626816129395835682" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="96" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="6519640052843247538" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="179" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;val&apos; is assigned a value that is never used." verbose="Variable &apos;val&apos; is assigned a value that is never used." cwe="563" hash="17049185417924912010" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="180" column="16"/>
+            <symbol>val</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sum&apos; is assigned a value that is never used." verbose="Variable &apos;sum&apos; is assigned a value that is never used." cwe="563" hash="9639487259533054836" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="181" column="16"/>
+            <symbol>sum</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="11565503513347076348" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="182" column="22"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dataddr&apos; is assigned a value that is never used." verbose="Variable &apos;dataddr&apos; is assigned a value that is never used." cwe="563" hash="11454063236212198225" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="183" column="20"/>
+            <symbol>dataddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;str&apos; is assigned a value that is never used." verbose="Variable &apos;str&apos; is assigned a value that is never used." cwe="563" hash="12439162899656616030" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="184" column="18"/>
+            <symbol>str</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;rackaddress&apos; is assigned a value that is never used." verbose="Variable &apos;rackaddress&apos; is assigned a value that is never used." cwe="563" hash="14278584355670847364" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="186" column="21"/>
+            <symbol>rackaddress</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;celladdress&apos; is assigned a value that is never used." verbose="Variable &apos;celladdress&apos; is assigned a value that is never used." cwe="563" hash="11660700074141741157" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="187" column="20"/>
+            <symbol>celladdress</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="16926323323662171094" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="188" column="16"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;address&apos; is assigned a value that is never used." verbose="Variable &apos;address&apos; is assigned a value that is never used." cwe="563" hash="14268601933672897945" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="189" column="17"/>
+            <symbol>address</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="7128510720216833603" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="190" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="14676369276177720428" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="200" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="11321713771612937746" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="259" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="16648943175343624058" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="277" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;recv_bytes&apos; is assigned a value that is never used." verbose="Variable &apos;recv_bytes&apos; is assigned a value that is never used." cwe="563" hash="17524145544518531204" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="278" column="20"/>
+            <symbol>recv_bytes</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;server_addr&apos; is assigned a value that is never used." verbose="Variable &apos;server_addr&apos; is assigned a value that is never used." cwe="563" hash="486646961833899073" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="280" column="36"/>
+            <symbol>server_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bms_socket&apos; is assigned a value that is never used." verbose="Variable &apos;bms_socket&apos; is assigned a value that is never used." cwe="563" hash="7839028323782686626" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="281" column="20"/>
+            <symbol>bms_socket</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;connect_cnt&apos; is assigned a value that is never used." verbose="Variable &apos;connect_cnt&apos; is assigned a value that is never used." cwe="563" hash="5160017787740955000" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="283" column="22"/>
+            <symbol>connect_cnt</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: thread_rank0_5" verbose="Unused variable: thread_rank0_5" cwe="563" hash="14220925254129011416" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="295" column="28"/>
+            <symbol>thread_rank0_5</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: thread_rank6_10" verbose="Unused variable: thread_rank6_10" cwe="563" hash="652579341417285788" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="295" column="44"/>
+            <symbol>thread_rank6_10</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: thread_hb_bank" verbose="Unused variable: thread_hb_bank" cwe="563" hash="7199709785687632069" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="295" column="60"/>
+            <symbol>thread_hb_bank</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Bank&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Bank&apos; is assigned a value that is never used." cwe="563" hash="13294234991325393440" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="544" column="17"/>
+            <symbol>socket_Bank</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_jump&apos; is assigned a value that is never used." verbose="Variable &apos;is_jump&apos; is assigned a value that is never used." cwe="563" hash="7398552120969468855" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="330" column="11"/>
+            <symbol>is_jump</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;read_recv_res&apos; is assigned a value that is never used." verbose="Variable &apos;read_recv_res&apos; is assigned a value that is never used." cwe="563" hash="5711250865489080768" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="331" column="9"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="3239963039575881744" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="332" column="9"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: j" verbose="Unused variable: j" cwe="563" hash="8948745438299350057" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="332" column="12"/>
+            <symbol>j</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;Task_Is_Over&apos; is assigned a value that is never used." verbose="Variable &apos;Task_Is_Over&apos; is assigned a value that is never used." cwe="563" hash="11293096420021111313" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="339" column="11"/>
+            <symbol>Task_Is_Over</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: RegVal" verbose="Unused variable: RegVal" cwe="563" hash="4934187047474534880" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="342" column="14"/>
+            <symbol>RegVal</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Rack0_5&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Rack0_5&apos; is assigned a value that is never used." cwe="563" hash="9132513553382612192" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="771" column="20"/>
+            <symbol>socket_Rack0_5</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;read_recv_res&apos; is assigned a value that is never used." verbose="Variable &apos;read_recv_res&apos; is assigned a value that is never used." cwe="563" hash="8189419372085816917" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="557" column="9"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="15038955726840090351" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="558" column="9"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: j" verbose="Unused variable: j" cwe="563" hash="772732804297198638" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="558" column="12"/>
+            <symbol>j</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Rack6_10&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Rack6_10&apos; is assigned a value that is never used." cwe="563" hash="2452544553438540099" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="787" column="25"/>
+            <symbol>socket_Rack6_10</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Rack6_10&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Rack6_10&apos; is assigned a value that is never used." cwe="563" hash="10031098664012601457" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="1025" column="17"/>
+            <symbol>socket_Rack6_10</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;read_recv_res&apos; is assigned a value that is never used." verbose="Variable &apos;read_recv_res&apos; is assigned a value that is never used." cwe="563" hash="15407794120923228250" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="785" column="9"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="10934532431643108618" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="786" column="9"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: j" verbose="Unused variable: j" cwe="563" hash="12923823201879711537" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="786" column="11"/>
+            <symbol>j</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Bank&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Bank&apos; is assigned a value that is never used." cwe="563" hash="5894655099515308759" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="1043" column="21"/>
+            <symbol>socket_Bank</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Bank&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Bank&apos; is assigned a value that is never used." cwe="563" hash="2296930277915918861" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="1083" column="29"/>
+            <symbol>socket_Bank</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Bank&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Bank&apos; is assigned a value that is never used." cwe="563" hash="3167736506853012549" file0="logger/bms/bms_xieneng.c">
+            <location file="logger/bms/bms_xieneng.c" line="1112" column="29"/>
+            <symbol>socket_Bank</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="50" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="92" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="136" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="161" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="196" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="256" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="263" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="358" col="29" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="366" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="3" file="logger/bms/bms_xieneng.c" line="366" col="25" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="368" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/tcp_socket.h:110:5" call-funcname="Recv_Modbus_Back" call-argnr="1" file="logger/bms/bms_xieneng.c" line="488" col="45" call-argexpr="socket_Bank" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/bms/bms_xieneng.c" line="420" col="31" info="Assuming that condition &apos;socket_Bank&gt;0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="499" col="29" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="538" col="31" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="585" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="3" file="logger/bms/bms_xieneng.c" line="585" col="25" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="587" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="712" col="33" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="763" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="814" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="3" file="logger/bms/bms_xieneng.c" line="814" col="25" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="818" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="959" col="33" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="1019" col="29" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="1073" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="3" file="logger/bms/bms_xieneng.c" line="1073" col="25" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_xieneng.c" line="1075" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:154:7" call-funcname="Get_PCS_Comm" call-argnr="1" file="logger/bms/bms_xieneng.c" line="1095" col="48" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/bms/bms_xieneng.c:29:13" my-argnr="1" my-argname="ptr" file="logger/bms/bms_xieneng.c" line="45" col="18" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_xieneng.c:173:13" my-argnr="1" my-argname="ptr" file="logger/bms/bms_xieneng.c" line="191" col="18" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_xieneng.c:20:7" my-argnr="1" my-argname="arg" file="logger/bms/bms_xieneng.c" line="551" col="21" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/bms/bms_xieneng.c:29:13" my-argnr="1" my-argname="ptr" file="logger/bms/bms_xieneng.c" line="45" col="18" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_xieneng.c:173:13" my-argnr="1" my-argname="ptr" file="logger/bms/bms_xieneng.c" line="191" col="18" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_xieneng.c:18:7" my-argnr="1" my-argname="arg" file="logger/bms/bms_xieneng.c" line="324" col="28" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_xieneng.c:20:7" my-argnr="1" my-argname="arg" file="logger/bms/bms_xieneng.c" line="551" col="21" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_xieneng.c:22:7" my-argnr="1" my-argname="arg" file="logger/bms/bms_xieneng.c" line="777" col="28" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_xieneng.c:23:7" my-argnr="1" my-argname="arg" file="logger/bms/bms_xieneng.c" line="1033" col="28" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>9186039867100770987</hash>
+</analyzerinfo>

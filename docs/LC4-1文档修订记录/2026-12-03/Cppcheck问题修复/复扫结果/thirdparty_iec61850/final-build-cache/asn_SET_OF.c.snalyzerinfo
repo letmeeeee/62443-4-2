@@ -1,0 +1,5 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+asn_set_add call:[Memory_realloc,sizeof]
+asn_set_del call:[free] noreturn:[free]
+asn_set_empty call:[Memory_free,free] noreturn:[free]

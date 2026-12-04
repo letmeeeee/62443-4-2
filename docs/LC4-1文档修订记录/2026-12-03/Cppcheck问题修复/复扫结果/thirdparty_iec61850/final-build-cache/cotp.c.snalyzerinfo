@@ -1,0 +1,31 @@
+getUint16 call:[return]
+getUint8
+writeOptions call:[CotpConnection_getTpduSize,printf] noreturn:[printf]
+getOptionsLength
+writeStaticConnectResponseHeader
+writeRfc1006Header
+writeDataTpduHeader
+writeToSocket call:[Socket_write] noreturn:[Socket_write]
+flushBuffer call:[writeToSocket]
+sendBuffer call:[ByteBuffer_getBuffer,ByteBuffer_getSize,ByteBuffer_setSize,flushBuffer,writeToSocket] noreturn:[writeToSocket]
+CotpConnection_sendDataMessage call:[CotpConnection_getTpduSize,flushBuffer,printf,sendBuffer,writeDataTpduHeader,writeRfc1006Header] noreturn:[printf]
+allocateWriteBuffer call:[ByteBuffer_create,CotpConnection_getTpduSize] noreturn:[ByteBuffer_create]
+CotpConnection_sendConnectionRequestMessage call:[allocateWriteBuffer,getOptionsLength,sendBuffer,writeOptions,writeRfc1006Header]
+CotpConnection_sendConnectionResponseMessage call:[allocateWriteBuffer,getOptionsLength,sendBuffer,writeOptions,writeRfc1006Header,writeStaticConnectResponseHeader]
+parseOptions call:[CotpConnection_setTpduSize,printf] noreturn:[printf]
+CotpConnection_init call:[CotpConnection_resetPayload,CotpConnection_setTpduSize,Handleset_addSocket,Handleset_new]
+CotpConnection_getTpduSize call:[return] noreturn:[return]
+CotpConnection_setTpduSize
+CotpConnection_getPayload
+CotpConnection_getRemoteRef
+CotpConnection_getLocalRef
+parseConnectRequestTpdu call:[getUint16,getUint8,parseOptions] noreturn:[parseOptions]
+parseConnectConfirmTpdu call:[getUint16,getUint8,parseOptions] noreturn:[parseOptions]
+parseDataTpdu call:[getUint8]
+addPayloadToBuffer call:[memcpy,printf] noreturn:[printf]
+parseCotpMessage call:[addPayloadToBuffer,parseConnectConfirmTpdu,parseConnectRequestTpdu,parseDataTpdu,printf] noreturn:[printf]
+CotpConnection_parseIncomingMessage call:[parseCotpMessage]
+CotpConnection_resetPayload
+readFromSocket call:[Handleset_waitReady,Socket_read] noreturn:[Socket_read]
+CotpConnection_flushBuffer call:[flushBuffer] noreturn:[flushBuffer]
+CotpConnection_readToTpktBuffer call:[assert,flushBuffer,printf,readFromSocket] noreturn:[printf]

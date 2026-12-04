@@ -1,0 +1,12 @@
+is_contain_str call:[strlen]
+delete_char
+ensure_dir_exists call:[S_ISDIR,mkdir,stat]
+format_yyyymmdd call:[localtime_r,snprintf] noreturn:[snprintf]
+format_datetime_s call:[localtime_r,snprintf] noreturn:[snprintf]
+starts_with call:[strlen,strncmp]
+ends_with call:[strcmp,strlen]
+parse_date_from_filename call:[ends_with,memcpy,starts_with,strlen]
+cmp_by_date_asc call:[strcmp] noreturn:[strcmp]
+cleanup_old_logs call:[S_ISREG,closedir,free,opendir,parse_date_from_filename,qsort,readdir,realloc,remove,sizeof,snprintf,stat,strcmp] noreturn:[free,remove]
+open_daily_csv call:[access,fflush,fopen,fprintf,snprintf] noreturn:[fflush]
+other_task global:[RegM] call:[cleanup_old_logs,ensure_dir_exists,fclose,fflush,format_datetime_s,format_yyyymmdd,fprintf,open_daily_csv,sizeof,sleep,snprintf,strcmp,time] noreturn:[cleanup_old_logs,fclose,fflush]

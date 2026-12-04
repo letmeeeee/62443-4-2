@@ -288,13 +288,13 @@ prepare_zip() {
     return 1
   fi
   PREPARED_DIRS+=("$prepared")
-  if ! resolved=$(python3 - "$archive" "$prepared" <<'ZIP_PY'
+  if ! resolved=$(python3 - "$archive" "$prepared" "$label" <<'ZIP_PY'
 import stat
 import sys
 import zipfile
 from pathlib import Path, PurePosixPath
 
-archive, destination = sys.argv[1], Path(sys.argv[2])
+archive, destination, label = sys.argv[1], Path(sys.argv[2]), sys.argv[3]
 try:
     with zipfile.ZipFile(archive) as package:
         members = package.infolist()
@@ -312,6 +312,14 @@ try:
     selected = children[0] if len(children) == 1 and children[0].is_dir() else destination
     if not any(item.is_file() for item in selected.rglob('*')):
         raise ValueError("ZIP没有可安装的文件")
+    # zipfile不恢复Unix执行位。仅给已知辅助程序授权，避免对整个app递归加执行位。
+    if label == 'app':
+        for name in ('modbus_tee_identity', 'crypto_ta_client'):
+            executable = selected / 'bin' / name
+            if executable.exists():
+                if not executable.is_file() or executable.is_symlink():
+                    raise ValueError("辅助程序不是普通文件: %s" % executable)
+                executable.chmod(0o755)
     print(selected)
 except Exception as exc:
     print("ZIP校验/解压失败 %s: %s" % (archive, exc), file=sys.stderr)

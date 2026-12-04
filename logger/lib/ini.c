@@ -293,7 +293,7 @@ int ini_update(const char *section, const char *field, const char *value, const 
 	{
 		memset(bufferField, 0, sizeof(bufferField));
 		memset(bufferValue, 0, sizeof(bufferValue));
-		matched = sscanf(lineBuffer, "%[^=]=%[^=]", bufferField,bufferValue);
+		matched = sscanf(lineBuffer, "%511[^=]=%511[^=]", bufferField,bufferValue);
 
 		if(!strcmp(trim(fieldPtr), trim(bufferFieldPtr)))
 		{

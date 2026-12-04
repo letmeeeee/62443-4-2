@@ -1,0 +1,15 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+_search4tag
+CHOICE_decode_ber call:[Memory_calloc,_set_present_idx,ber_check_tags,ber_decoder,ber_fetch_tag,ber_skip_length,bsearch,sizeof,while] noreturn:[while]
+CHOICE_encode_der call:[ASN_DEBUG,_fetch_present_idx,der_encoder,der_write_tags,while] noreturn:[while]
+CHOICE_outmost_tag call:[_fetch_present_idx,asn_TYPE_outmost_tag,assert,return] noreturn:[asn_TYPE_outmost_tag]
+CHOICE_constraint call:[_fetch_present_idx,check_constraints,memb_constraints] noreturn:[memb_constraints]
+CHOICE_decode_xer call:[Memory_calloc,_fetch_present_idx,_set_present_idx,assert,while,xer_check_tag,xer_decoder,xer_next_token,xer_skip_unknown] noreturn:[while]
+CHOICE_encode_xer call:[ASN_DEBUG,_fetch_present_idx,cb,strlen,while,xer_encoder] noreturn:[while]
+CHOICE_decode_uper call:[ASN_DEBUG,Memory_calloc,_ASN_STACK_OVERFLOW_CHECK,_set_present_idx,per_get_few_bits,uper_decoder,uper_get_nsnnwn,while] noreturn:[while]
+CHOICE_encode_uper call:[ASN_DEBUG,_fetch_present_idx,per_put_few_bits,uper_encoder,uper_put_nsnnwn,while] noreturn:[uper_encoder,while]
+CHOICE_print call:[_fetch_present_idx,cb,print_struct,return,strlen] noreturn:[print_struct]
+CHOICE_free call:[Memory_free,_fetch_present_idx,free_struct] noreturn:[Memory_free,free_struct]
+_fetch_present_idx call:[assert,sizeof]
+_set_present_idx call:[assert,sizeof] noreturn:[assert]

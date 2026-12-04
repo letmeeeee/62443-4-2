@@ -1,0 +1,459 @@
+--- a/goose/libiec61850/src/iec61850/server/impl/ied_server.c
++++ b/goose/libiec61850/src/iec61850/server/impl/ied_server.c
+@@ -1338,13 +1338,13 @@
+ void
+ IedServer_updateAttributeValue(IedServer self, DataAttribute* dataAttribute, MmsValue* value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(self != NULL);
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MmsValue_getType(value));
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_equals(dataAttribute->mmsValue, value) == false)
+     {
+         if (dataAttribute->type == IEC61850_BOOLEAN)
+@@ -1374,13 +1374,13 @@
+ void
+ IedServer_updateFloatAttributeValue(IedServer self, DataAttribute* dataAttribute, float value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_FLOAT);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_FLOAT)
+         return;
+ 
+@@ -1404,13 +1404,13 @@
+ void
+ IedServer_updateInt32AttributeValue(IedServer self, DataAttribute* dataAttribute, int32_t value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_INTEGER);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_INTEGER)
+         return;
+ 
+@@ -1435,7 +1435,7 @@
+ void
+ IedServer_updateDbposValue(IedServer self, DataAttribute* dataAttribute, Dbpos value)
+ {
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+         return;
+ 
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BIT_STRING)
+@@ -1462,13 +1462,13 @@
+ void
+ IedServer_updateInt64AttributeValue(IedServer self, DataAttribute* dataAttribute, int64_t value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_INTEGER);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_INTEGER)
+         return;
+ 
+@@ -1493,13 +1493,13 @@
+ void
+ IedServer_updateUnsignedAttributeValue(IedServer self, DataAttribute* dataAttribute, uint32_t value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_UNSIGNED);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_UNSIGNED)
+         return;
+ 
+@@ -1524,13 +1524,13 @@
+ void
+ IedServer_updateBitStringAttributeValue(IedServer self, DataAttribute* dataAttribute, uint32_t value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_BIT_STRING);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BIT_STRING)
+         return;
+ 
+@@ -1555,13 +1555,13 @@
+ void
+ IedServer_updateBooleanAttributeValue(IedServer self, DataAttribute* dataAttribute, bool value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(self != NULL);
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_BOOLEAN);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BOOLEAN)
+         return;
+ 
+@@ -1595,13 +1595,13 @@
+ void
+ IedServer_updateVisibleStringAttributeValue(IedServer self, DataAttribute* dataAttribute, char *value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_VISIBLE_STRING);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_VISIBLE_STRING)
+         return;
+ 
+@@ -1626,13 +1626,13 @@
+ void
+ IedServer_updateUTCTimeAttributeValue(IedServer self, DataAttribute* dataAttribute, uint64_t value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_UTC_TIME);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_UTC_TIME)
+         return;
+ 
+@@ -1657,13 +1657,13 @@
+ void
+ IedServer_updateTimestampAttributeValue(IedServer self, DataAttribute* dataAttribute, Timestamp* timestamp)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_UTC_TIME);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_UTC_TIME)
+         return;
+ 
+@@ -1686,13 +1686,13 @@
+ void
+ IedServer_updateQuality(IedServer self, DataAttribute* dataAttribute, Quality quality)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(strcmp(dataAttribute->name, "q") == 0);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_BIT_STRING);
+     assert(MmsValue_getBitStringSize(dataAttribute->mmsValue) >= 12);
+     assert(MmsValue_getBitStringSize(dataAttribute->mmsValue) <= 15);
+-
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+ 
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BIT_STRING)
+         return;
+--- a/goose/libiec61850/src/iec61850/server/mms_mapping/control.c
++++ b/goose/libiec61850/src/iec61850/server/mms_mapping/control.c
+@@ -1884,7 +1884,7 @@
+     }
+ 
+     if (DEBUG_IED_SERVER)
+-        printf("IED_SERVER: read_access control object: objectName: (%s) varName: (%s)\n", objectName, varName);
++        printf("IED_SERVER: read_access control object: objectName: (%s) varName: (%s)\n", objectName, varName ? varName : "");
+ 
+     ControlObject* controlObject = Control_lookupControlObject(self, domain, lnName, objectName);
+ 
+@@ -2081,7 +2081,7 @@
+     }
+ 
+     if (DEBUG_IED_SERVER)
+-        printf("IED_SERVER: write access control: objectName: (%s) varName: (%s)\n", objectName, varName);
++        printf("IED_SERVER: write access control: objectName: (%s) varName: (%s)\n", objectName, varName ? varName : "");
+ 
+     if (varName == NULL)
+     {
+--- a/goose/libiec61850/src/iec61850/server/mms_mapping/mms_mapping.c
++++ b/goose/libiec61850/src/iec61850/server/mms_mapping/mms_mapping.c
+@@ -2848,8 +2848,11 @@
+                 }
+ 
+ #if (CONFIG_IEC61850_SERVICE_TRACKING == 1)
++                if (sg != NULL && sg->sgcb != NULL)
++                {
+                 copySGCBValuesToTrackingObject(self, sg->sgcb);
+                 updateGenericTrackingObjectValues(self, sg->sgcb, IEC61850_SERVICE_TYPE_SELECT_EDIT_SG, retVal);
++                }
+ #endif /* (CONFIG_IEC61850_SERVICE_TRACKING == 1) */
+                 return retVal;
+ 
+@@ -2895,8 +2898,11 @@
+                 }
+ 
+ #if (CONFIG_IEC61850_SERVICE_TRACKING == 1)
++                if (sg != NULL && sg->sgcb != NULL)
++                {
+                 copySGCBValuesToTrackingObject(self, sg->sgcb);
+                 updateGenericTrackingObjectValues(self, sg->sgcb, IEC61850_SERVICE_TYPE_CONFIRM_EDIT_SG_VALUES, retVal);
++                }
+ #endif /* (CONFIG_IEC61850_SERVICE_TRACKING == 1) */
+                 return retVal;
+             }
+--- a/goose/libiec61850/src/iec61850/server/mms_mapping/reporting.c
++++ b/goose/libiec61850/src/iec61850/server/mms_mapping/reporting.c
+@@ -1754,7 +1754,7 @@
+             {
+                 if (rc->resvTms != -1)
+                 {
+-                    uint8_t emptyAddr[1];
++                    uint8_t emptyAddr[1] = {0};
+                     MmsValue_setOctetString(owner, emptyAddr, 0);
+                 }
+                 else
+--- a/goose/libiec61850/src/logging/drivers/sqlite/log_storage_sqlite.c
++++ b/goose/libiec61850/src/logging/drivers/sqlite/log_storage_sqlite.c
+@@ -91,6 +91,9 @@
+ 
+     char* newString = (char*) malloc(newStringLength);
+ 
++    if (newString == NULL)
++        return NULL;
++
+     memcpy(newString, string, newStringLength);
+ 
+     return newString;
+@@ -99,6 +102,8 @@
+ LogStorage
+ SqliteLogStorage_createInstance(const char* filename)
+ {
++    LogStorage self = NULL;
++    SqliteLogStorage* instanceData = NULL;
+     sqlite3* db = NULL;
+     sqlite3_stmt* insertEntryStmt = NULL;
+     sqlite3_stmt* insertEntryDataStmt = NULL;
+@@ -113,6 +118,9 @@
+ 
+     char *zErrMsg = 0;
+ 
++    if (filename == NULL)
++        return NULL;
++
+     int rc = sqlite3_open(filename, &db);
+ 
+     if (rc != SQLITE_OK)
+@@ -166,11 +174,14 @@
+     if (rc != SQLITE_OK)
+         goto exit_with_error;
+ 
+-    LogStorage self = (LogStorage) calloc(1, sizeof(struct sLogStorage));
+-
+-    SqliteLogStorage* instanceData = (SqliteLogStorage*) calloc(1, sizeof(struct sSqliteLogStorage));
++    self = (LogStorage) calloc(1, sizeof(struct sLogStorage));
++    instanceData = (SqliteLogStorage*) calloc(1, sizeof(struct sSqliteLogStorage));
++    if (self == NULL || instanceData == NULL)
++        goto exit_with_error;
+ 
+     instanceData->filename = copyStringInternal(filename);
++    if (instanceData->filename == NULL)
++        goto exit_with_error;
+     instanceData->db = db;
+     instanceData->insertEntryStmt = insertEntryStmt;
+     instanceData->insertEntryDataStmt = insertEntryDataStmt;
+@@ -196,6 +207,23 @@
+     return self;
+ 
+ exit_with_error:
++    sqlite3_finalize(insertEntryStmt);
++    sqlite3_finalize(insertEntryDataStmt);
++    sqlite3_finalize(getEntriesWithRange);
++    sqlite3_finalize(getEntriesAfter);
++    sqlite3_finalize(getEntryData);
++    sqlite3_finalize(getOldEntry);
++    sqlite3_finalize(getNewEntry);
++    sqlite3_finalize(getEntriesCount);
++    sqlite3_finalize(deleteEntryData);
++    sqlite3_finalize(deleteEntry);
++    if (db != NULL)
++        sqlite3_close(db);
++    sqlite3_free(zErrMsg);
++    if (instanceData != NULL)
++        free(instanceData->filename);
++    free(instanceData);
++    free(self);
+     if (DEBUG_LOG_STORAGE_DRIVER)
+         printf("LOG_STORAGE_DRIVER: sqlite - failed to create LogStorage instance!\n");
+ 
+--- a/goose/libiec61850/src/mms/iso_mms/asn1c/BOOLEAN.c
++++ b/goose/libiec61850/src/mms/iso_mms/asn1c/BOOLEAN.c
+@@ -184,7 +184,7 @@
+ 	int ilevel, enum xer_encoder_flags_e flags,
+ 		asn_app_consume_bytes_f *cb, void *app_key) {
+ 	const BOOLEAN_t *st = (const BOOLEAN_t *)sptr;
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 
+ 	(void)ilevel;
+ 	(void)flags;
+@@ -272,7 +272,7 @@
+ BOOLEAN_encode_uper(asn_TYPE_descriptor_t *td,
+ 	asn_per_constraints_t *constraints, void *sptr, asn_per_outp_t *po) {
+ 	const BOOLEAN_t *st = (const BOOLEAN_t *)sptr;
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 
+ 	(void)constraints;
+ 
+--- a/goose/libiec61850/src/mms/iso_mms/asn1c/NativeEnumerated.c
++++ b/goose/libiec61850/src/mms/iso_mms/asn1c/NativeEnumerated.c
+@@ -147,7 +147,7 @@
+ 	long native, value;
+ 	asn_per_constraint_t *ct;
+ 	int inext = 0;
+-	asn_INTEGER_enum_map_t key;
++	asn_INTEGER_enum_map_t key = {0};
+ 	asn_INTEGER_enum_map_t *kf;
+ 
+ 	if(!sptr) _ASN_ENCODE_FAILED;
+--- a/goose/libiec61850/src/mms/iso_mms/asn1c/OCTET_STRING.c
++++ b/goose/libiec61850/src/mms/iso_mms/asn1c/OCTET_STRING.c
+@@ -475,7 +475,7 @@
+ OCTET_STRING_encode_der(asn_TYPE_descriptor_t *td, void *sptr,
+ 	int tag_mode, ber_tlv_tag_t tag,
+ 	asn_app_consume_bytes_f *cb, void *app_key) {
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 	asn_OCTET_STRING_specifics_t *specs = td->specifics
+ 				? (asn_OCTET_STRING_specifics_t *)td->specifics
+ 				: &asn_DEF_OCTET_STRING_specs;
+@@ -537,7 +537,7 @@
+ 		asn_app_consume_bytes_f *cb, void *app_key) {
+ 	static const char *h2c = "0123456789ABCDEF";
+ 	const OCTET_STRING_t *st = (const OCTET_STRING_t *)sptr;
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 	char scratch[16 * 3 + 4];
+ 	char *p = scratch;
+ 	uint8_t *buf;
+@@ -692,7 +692,7 @@
+ 	int ilevel, enum xer_encoder_flags_e flags,
+ 		asn_app_consume_bytes_f *cb, void *app_key) {
+ 	const OCTET_STRING_t *st = (const OCTET_STRING_t *)sptr;
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 	uint8_t *buf, *end;
+ 	uint8_t *ss;	/* Sequence start */
+ 	ssize_t encoded_len = 0;
+@@ -1258,7 +1258,7 @@
+ 					: &asn_DEF_OCTET_STRING_constraint);
+ 	const BIT_STRING_t *st = (const BIT_STRING_t *)sptr;
+ 	int unit_bits = (specs->subvariant != 1) * 7 + 1;
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 	int ct_extensible = ct->flags & APC_EXTENSIBLE;
+ 	int inext = 0;		/* Lies not within extension root */
+ 	int sizeinunits;
+--- a/goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs.h
++++ b/goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs.h
+@@ -62,7 +62,7 @@
+ 	tmp_error.encoded = -1;					\
+ 	tmp_error.failed_type = td;				\
+ 	tmp_error.structure_ptr = sptr;				\
+-	ASN_DEBUG("Failed to encode element %s", td->name);	\
++	ASN_DEBUG("Failed to encode element %s", td ? td->name : "<null>");	\
+ 	return tmp_error;					\
+ } while(0)
+ #define	_ASN_ENCODED_OK(rval) do {				\
+--- a/goose/libiec61850/src/mms/iso_mms/asn1c/constr_CHOICE.c
++++ b/goose/libiec61850/src/mms/iso_mms/asn1c/constr_CHOICE.c
+@@ -176,7 +176,7 @@
+ 
+ 		do {
+ 			asn_TYPE_tag2member_t *t2m;
+-			asn_TYPE_tag2member_t key;
++			asn_TYPE_tag2member_t key = {0};
+ 
+ 			key.el_tag = tlv_tag;
+ 			t2m = (asn_TYPE_tag2member_t *)bsearch(&key,
+--- a/goose/libiec61850/src/mms/iso_mms/asn1c/constr_SEQUENCE.c
++++ b/goose/libiec61850/src/mms/iso_mms/asn1c/constr_SEQUENCE.c
+@@ -299,7 +299,7 @@
+ 			 * sorted array of tags.
+ 			 */
+ 			asn_TYPE_tag2member_t *t2m;
+-			asn_TYPE_tag2member_t key;
++			asn_TYPE_tag2member_t key = {0};
+ 			key.el_tag = tlv_tag;
+ 			key.el_no = edx;
+ 			t2m = (asn_TYPE_tag2member_t *)bsearch(&key,
+--- a/goose/libiec61850/src/mms/iso_mms/client/mms_client_connection.c
++++ b/goose/libiec61850/src/mms/iso_mms/client/mms_client_connection.c
+@@ -1171,12 +1171,8 @@
+         return false;
+     }
+ 
+-    if (payload != NULL) 
+-    {
+-        if (ByteBuffer_getSize(payload) < 1) {
+-            return false;
+-        }
+-    }
++    if (payload == NULL || ByteBuffer_getSize(payload) < 1)
++        return false;
+ 
+     uint8_t* buf = ByteBuffer_getBuffer(payload);
+ 
+--- a/goose/libiec61850/src/mms/iso_mms/server/mms_association_service.c
++++ b/goose/libiec61850/src/mms/iso_mms/server/mms_association_service.c
+@@ -80,6 +80,9 @@
+ 
+     if (encode == false)
+         return initResponseDetailSize + 2;
++
++    if (buffer == NULL)
++        return -1;
+ 
+     bufPos = BerEncoder_encodeTL(0xa4, initResponseDetailSize, buffer, bufPos);
+ 

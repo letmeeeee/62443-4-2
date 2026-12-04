@@ -631,7 +631,7 @@ void* Pcs_Trina_Write_Task(void *arg)
     INT8U sysnum =0;
     SYS_State_ENUM state;
     // 防越界
-    if (pcs_num < 0 || pcs_num >= 10) {
+    if (pcs_num < 0 || pcs_num >= MAX_PCS_NUM) {
         LOG_INFO("PCS write task got invalid pcs_num=%d", pcs_num);
         return NULL;
     }
@@ -6134,7 +6134,7 @@ void PCS_TRina_write_Task(const char *_num)
 {
     const int pcs_num = (int)(unsigned char)(*_num);
 
-    if (pcs_num < 0 || pcs_num >= 10) {
+    if (pcs_num < 0 || pcs_num >= MAX_PCS_NUM) {
         LOG_INFO("PCS_write_task got invalid pcs_num=%d", pcs_num);
         return;
     }
@@ -6182,7 +6182,7 @@ sysPara *sys_cfg = SysConf_GetInfo();
     int pcs_num = (int)(intptr_t)arg;   
 
     // 防越界
-    if (pcs_num < 0 || pcs_num >= 10) {
+    if (pcs_num < 0 || pcs_num >= MAX_PCS_NUM) {
         LOG_INFO("PCS hb task got invalid pcs_num=%d", pcs_num);
         return NULL;
     }

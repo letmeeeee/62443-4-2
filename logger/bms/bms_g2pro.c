@@ -1229,7 +1229,7 @@ void* Bank_G2pro_HB_Task(const char *arg)
             //       break;
             //     }
 
-            usleep(1000 * 1000); // 1s 轮询
+            sleep(1); // 1s 轮询
         }
 
     }

@@ -1,0 +1,5 @@
+Timer_GetTick global:[Timer_Tick]
+Rset_Timer global:[TIMEOUT_TIMER] call:[Timer_GetTick] noreturn:[Timer_GetTick]
+Rset_All_Timer global:[TIMEOUT_TIMER] call:[Timer_GetTick] noreturn:[Timer_GetTick]
+Timer_Callback global:[Timer_Tick] call:[Rset_All_Timer,dzlog,sizeof,while] noreturn:[dzlog,while]
+Timer_Init call:[setitimer,signal]

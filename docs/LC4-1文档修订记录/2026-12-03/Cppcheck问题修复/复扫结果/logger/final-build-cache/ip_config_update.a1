@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/base/ip_config_update.c">
+            <location file="logger/base/ip_config_update.c" line="0" column="0"/>
+        </error>
+        <error id="localtimeCalled" severity="portability" msg="Non reentrant function &apos;localtime&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;localtime_r&apos;." verbose="Non reentrant function &apos;localtime&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;localtime_r&apos;." cwe="477" hash="15000888910246487689" file0="logger/base/ip_config_update.c">
+            <location file="logger/base/ip_config_update.c" line="46" column="26"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;time_st&apos; can be declared as pointer to const" verbose="Variable &apos;time_st&apos; can be declared as pointer to const" cwe="398" hash="8349193200880604044" file0="logger/base/ip_config_update.c">
+            <location file="logger/base/ip_config_update.c" line="46" column="16" info="Variable &apos;time_st&apos; can be declared as pointer to const"/>
+            <symbol>time_st</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;pstr1&apos; can be declared as pointer to const" verbose="Variable &apos;pstr1&apos; can be declared as pointer to const" cwe="398" hash="3202951701377000585" file0="logger/base/ip_config_update.c">
+            <location file="logger/base/ip_config_update.c" line="129" column="11" info="Variable &apos;pstr1&apos; can be declared as pointer to const"/>
+            <symbol>pstr1</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="1" file="logger/base/ip_config_update.c" line="351" col="37" call-argexpr="section" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="2" file="logger/base/ip_config_update.c" line="351" col="37" call-argexpr="field" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="3" file="logger/base/ip_config_update.c" line="351" col="37" call-argexpr="value" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="4" file="logger/base/ip_config_update.c" line="351" col="37" call-argexpr="fileName" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="1" file="logger/base/ip_config_update.c" line="383" col="37" call-argexpr="section" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="2" file="logger/base/ip_config_update.c" line="383" col="37" call-argexpr="field" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="3" file="logger/base/ip_config_update.c" line="383" col="37" call-argexpr="value" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="4" file="logger/base/ip_config_update.c" line="383" col="37" call-argexpr="fileName" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="1" file="logger/base/ip_config_update.c" line="415" col="37" call-argexpr="section" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="2" file="logger/base/ip_config_update.c" line="415" col="37" call-argexpr="field" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="3" file="logger/base/ip_config_update.c" line="415" col="37" call-argexpr="value" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="4" file="logger/base/ip_config_update.c" line="415" col="37" call-argexpr="fileName" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="1" file="logger/base/ip_config_update.c" line="448" col="37" call-argexpr="section" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="2" file="logger/base/ip_config_update.c" line="448" col="37" call-argexpr="field" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="3" file="logger/base/ip_config_update.c" line="448" col="37" call-argexpr="value" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:70:5" call-funcname="ini_update" call-argnr="4" file="logger/base/ip_config_update.c" line="448" col="37" call-argexpr="fileName" call-argvaluetype="7" call-argvalue="64" call-argvalue-ufr="0"/><function-call call-id="logger/base/ip_config_update.c:37:13" call-funcname="Get_SystemTime" call-argnr="1" file="logger/base/ip_config_update.c" line="478" col="27" call-argexpr="system_time" call-argvaluetype="7" call-argvalue="32" call-argvalue-ufr="0"/><function-call call-id="logger/base/main.h:360:6" call-funcname="Do_System" call-argnr="1" file="logger/base/ip_config_update.c" line="488" col="22" call-argexpr="backup_cmd" call-argvaluetype="7" call-argvalue="128" call-argvalue-ufr="0"/>  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ip_config_update.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>12023613984434721288</hash>
+</analyzerinfo>

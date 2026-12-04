@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/hal/ethernet/linux/ethernet_linux.c">
+            <location file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="0" column="0"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;destAddress&apos; can be declared as pointer to const" verbose="Parameter &apos;destAddress&apos; can be declared as pointer to const" cwe="398" hash="6061171983520318933" file0="goose/goose_test/hal/ethernet/linux/ethernet_linux.c">
+            <location file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="171" column="57" info="Parameter &apos;destAddress&apos; can be declared as pointer to const"/>
+            <symbol>destAddress</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;buffer&apos; can be declared as pointer to const" verbose="Parameter &apos;buffer&apos; can be declared as pointer to const" cwe="398" hash="11005439351399750111" file0="goose/goose_test/hal/ethernet/linux/ethernet_linux.c">
+            <location file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="342" column="51" info="Parameter &apos;buffer&apos; can be declared as pointer to const"/>
+            <symbol>buffer</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/hal/inc/hal_ethernet.h:137:1" call-funcname="Ethernet_setMode" call-argnr="2" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="212" col="25" call-argexpr="ETHERNET_SOCKET_MODE_PROMISC" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/ethernet/linux/ethernet_linux.c:127:1" call-funcname="getInterfaceIndex" call-argnr="2" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="190" col="23" my-id="goose/libiec61850/hal/inc/hal_ethernet.h:114:1" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Bounds checking">
+    <array-index>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:148:1" my-argnr="2" my-argname="multicastAddress" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="281" col="26" value="0"/>
+    </array-index>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:93:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="120" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/ethernet/linux/ethernet_linux.c:127:1" my-argnr="2" my-argname="deviceName" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="132" col="27" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:104:1" my-argnr="1" my-argname="interfaceId" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="156" col="30" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:148:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="278" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:148:1" my-argnr="2" my-argname="multicastAddress" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="281" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:172:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="330" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:125:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="344" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:125:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="344" col="29" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:93:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="120" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/ethernet/linux/ethernet_linux.c:127:1" my-argnr="2" my-argname="deviceName" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="132" col="27" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:104:1" my-argnr="1" my-argname="interfaceId" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="156" col="30" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:148:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="278" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:148:1" my-argnr="2" my-argname="multicastAddress" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="281" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:172:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="330" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_ethernet.h:125:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/ethernet/linux/ethernet_linux.c" line="344" col="12" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_ethernet.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>5702651131863430019</hash>
+</analyzerinfo>

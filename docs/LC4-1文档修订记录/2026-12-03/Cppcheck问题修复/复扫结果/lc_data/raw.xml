@@ -1,0 +1,1309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.22.0"/>
+    <errors>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="0" column="0"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;ptypeTime&apos; can be declared as pointer to const" verbose="Parameter &apos;ptypeTime&apos; can be declared as pointer to const" cwe="398" hash="2610868091013983383" file0="lc_data/build_lc_data/lc_data/db_work_ex.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="46" column="32" info="Parameter &apos;ptypeTime&apos; can be declared as pointer to const"/>
+            <symbol>ptypeTime</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;tblock&apos; can be declared as pointer to const" verbose="Variable &apos;tblock&apos; can be declared as pointer to const" cwe="398" hash="13891888183447794162" file0="lc_data/build_lc_data/lc_data/db_work_ex.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="77" column="20" info="Variable &apos;tblock&apos; can be declared as pointer to const"/>
+            <symbol>tblock</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: timer" verbose="Unused variable: timer" cwe="563" hash="5311012136718989700" file0="lc_data/build_lc_data/lc_data/db_work_ex.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="76" column="16"/>
+            <symbol>timer</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: tblock" verbose="Unused variable: tblock" cwe="563" hash="8745819250352676634" file0="lc_data/build_lc_data/lc_data/db_work_ex.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="77" column="20"/>
+            <symbol>tblock</symbol>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="9128233078064079710" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3476" column="6"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="2442224086968642016" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3490" column="3"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="16900056764480063415" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3688" column="3"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="10895798228386752003" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3692" column="4"/>
+        </error>
+        <error id="unreachableSwitchCase" severity="style" msg="Switch case &apos;TpyeLcShort&apos; can never be selected because the switch condition is known to be 50." verbose="Switch case &apos;TpyeLcShort&apos; can never be selected because the switch condition is known to be 50." cwe="561" hash="13841708081630162180" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3035" column="4"/>
+        </error>
+        <error id="unreachableSwitchCase" severity="style" msg="Switch case &apos;TpyeLcUnInt_H&apos; can never be selected because the switch condition is known to be 50." verbose="Switch case &apos;TpyeLcUnInt_H&apos; can never be selected because the switch condition is known to be 50." cwe="561" hash="6835992758288839095" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3038" column="4"/>
+        </error>
+        <error id="unreachableSwitchCase" severity="style" msg="Switch case &apos;TpyeLcUnInt_L&apos; can never be selected because the switch condition is known to be 50." verbose="Switch case &apos;TpyeLcUnInt_L&apos; can never be selected because the switch condition is known to be 50." cwe="561" hash="11963292533871350627" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3039" column="4"/>
+        </error>
+        <error id="unreachableSwitchCase" severity="style" msg="Switch case &apos;TpyeLcInt_H&apos; can never be selected because the switch condition is known to be 50." verbose="Switch case &apos;TpyeLcInt_H&apos; can never be selected because the switch condition is known to be 50." cwe="561" hash="10326928112286565526" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3042" column="4"/>
+        </error>
+        <error id="unreachableSwitchCase" severity="style" msg="Switch case &apos;TpyeLcInt_L&apos; can never be selected because the switch condition is known to be 50." verbose="Switch case &apos;TpyeLcInt_L&apos; can never be selected because the switch condition is known to be 50." cwe="561" hash="17770920011170857688" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3043" column="4"/>
+        </error>
+        <error id="unreachableSwitchCase" severity="style" msg="Switch case &apos;TpyeLcFloat_H&apos; can never be selected because the switch condition is known to be 50." verbose="Switch case &apos;TpyeLcFloat_H&apos; can never be selected because the switch condition is known to be 50." cwe="561" hash="15833299210079524847" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3046" column="4"/>
+        </error>
+        <error id="unreachableSwitchCase" severity="style" msg="Switch case &apos;TpyeLcFloat_L&apos; can never be selected because the switch condition is known to be 50." verbose="Switch case &apos;TpyeLcFloat_L&apos; can never be selected because the switch condition is known to be 50." cwe="561" hash="8107372488929939663" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3047" column="4"/>
+        </error>
+        <error id="unreachableSwitchCase" severity="style" msg="Switch case &apos;TpyeLcShort&apos; can never be selected because the switch condition is known to be 50." verbose="Switch case &apos;TpyeLcShort&apos; can never be selected because the switch condition is known to be 50." cwe="561" hash="15486809835308076954" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3080" column="4"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="18119856901681247076" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="218" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="3880215875622232328" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="225" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="8691594602705926062" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="230" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="8794872957144341922" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="235" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="6705680345853625638" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="239" column="5"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ret&apos; can be reduced." verbose="The scope of the variable &apos;ret&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="15779677971397392482" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="49" column="9"/>
+            <symbol>ret</symbol>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Same expression &apos;pcsgroup_flag==1&apos; found multiple times in chain of &apos;||&apos; operators because &apos;pcsgroup_flag==1&apos; and &apos;BMS2_flag==1&apos; represent the same value." verbose="Finding the same expression more than once in a condition is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="8673287321937139420" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3312" column="94"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3120" column="20" info="&apos;BMS2_flag&apos; is assigned value &apos;0&apos; here."/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3116" column="24" info="&apos;pcsgroup_flag&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;cmd&apos; can be declared as pointer to const" verbose="Parameter &apos;cmd&apos; can be declared as pointer to const" cwe="398" hash="1270458239916499548" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="46" column="22" info="Parameter &apos;cmd&apos; can be declared as pointer to const"/>
+            <symbol>cmd</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="14204867384614668833" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="185" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Same expression on both sides of &apos;||&apos; because &apos;BMS3_flag==1&apos; and &apos;BMS2_flag==1&apos; represent the same value." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="7636961615366949556" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3312" column="110"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3120" column="20" info="&apos;BMS2_flag&apos; is assigned value &apos;0&apos; here."/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3121" column="20" info="&apos;BMS3_flag&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Same expression on both sides of &apos;||&apos; because &apos;BMS4_flag==1&apos; and &apos;BMS3_flag==1&apos; represent the same value." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="15671702738359213432" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3312" column="126"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3121" column="20" info="&apos;BMS3_flag&apos; is assigned value &apos;0&apos; here."/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3122" column="20" info="&apos;BMS4_flag&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Same expression on both sides of &apos;||&apos; because &apos;BMS5_flag==1&apos; and &apos;BMS4_flag==1&apos; represent the same value." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="4407434813703706300" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3312" column="142"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3122" column="20" info="&apos;BMS4_flag&apos; is assigned value &apos;0&apos; here."/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3123" column="20" info="&apos;BMS5_flag&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;ret&apos; is assigned a value that is never used." verbose="Variable &apos;ret&apos; is assigned a value that is never used." cwe="563" hash="7994219493344119975" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="49" column="13"/>
+            <symbol>ret</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;thread_ems_server&apos; is assigned a value that is never used." verbose="Variable &apos;thread_ems_server&apos; is assigned a value that is never used." cwe="563" hash="6509334310755601426" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="201" column="33"/>
+            <symbol>thread_ems_server</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Datatemp1" verbose="Unused variable: Datatemp1" cwe="563" hash="14646460211071216872" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="159" column="14"/>
+            <symbol>Datatemp1</symbol>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;isBreak&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;isBreak&apos; is reassigned a value before the old one has been used." cwe="563" hash="13617944413208810652" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3681" column="12" info="isBreak is overwritten"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3615" column="11" info="isBreak is assigned"/>
+            <symbol>isBreak</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="14864854530740392010" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="954" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7326566064221261276" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1014" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="5610870252141481372" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1168" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7636832736843157321" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1208" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="14243587570704060518" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1822" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="14132546924778307371" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1977" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="1567622299504457898" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2039" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="17342300444658144862" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2193" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="2571057067562439348" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2246" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="4172606773263919138" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2390" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="12004723620798263085" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2452" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="13565347103173991622" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2611" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="13132863824017535252" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2664" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="6539626268255160293" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2807" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="457276272996423467" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2868" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="5020637465873294581" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3022" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;type&apos; can be reduced." verbose="The scope of the variable &apos;type&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="8733511615138533465" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3067" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;my_row&apos; can be reduced." verbose="The scope of the variable &apos;my_row&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="11180934251037162418" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3422" column="12"/>
+            <symbol>my_row</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sqlstrtemp&apos; can be reduced." verbose="The scope of the variable &apos;sqlstrtemp&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="15487915987407954112" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3425" column="7"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;res&apos; can be reduced." verbose="The scope of the variable &apos;res&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="10984308012523169565" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3426" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;rows&apos; can be reduced." verbose="The scope of the variable &apos;rows&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="5309462177853658588" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3427" column="6"/>
+            <symbol>rows</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;is_done&apos; can be reduced." verbose="The scope of the variable &apos;is_done&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="2836083710692350388" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3431" column="14"/>
+            <symbol>is_done</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;res1&apos; can be reduced." verbose="The scope of the variable &apos;res1&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="1238111047102583059" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3537" column="6"/>
+            <symbol>res1</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;isBreak&apos; can be reduced." verbose="The scope of the variable &apos;isBreak&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="4411945746553547677" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3538" column="7"/>
+            <symbol>isBreak</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;key&apos; can be reduced." verbose="The scope of the variable &apos;key&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="14232006523372956641" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3539" column="10"/>
+            <symbol>key</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;waittime&apos; can be reduced." verbose="The scope of the variable &apos;waittime&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="9656221612723470334" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3544" column="22"/>
+            <symbol>waittime</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="1995770264490336155" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1351" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1345" column="7" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="16817895390279741293" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1375" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1368" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="10887730422224405283" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1479" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1473" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="14179769912403735507" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1607" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1600" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="15515571066197052697" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1647" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1600" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="326022460159730081" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1700" column="20" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1694" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="14089080003800099999" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2198" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2191" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="6634263884299107567" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2395" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2388" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="1465927433007417981" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2435" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2388" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="17289723107072146361" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2670" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2662" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="2230750921596336149" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2874" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2866" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="2670408891798054197" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2927" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2866" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;z&apos; shadows outer variable" verbose="Local variable &apos;z&apos; shadows outer variable" cwe="398" hash="15709573941552747095" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3072" column="11" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3065" column="6" info="Shadowed variable"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;key2&apos; shadows outer variable" verbose="Local variable &apos;key2&apos; shadows outer variable" cwe="398" hash="16841348442147791992" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3693" column="12" info="Shadow local variable"/>
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3539" column="15" info="Shadowed variable"/>
+            <symbol>key2</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="2323219901775662964" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="955" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="2293753265562434121" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1098" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="11823184080871612402" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1169" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="5774181241046150295" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1211" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="11983174499546833960" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1603" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="7775388127028972566" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1909" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="102829907677388065" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1978" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="18099913425635468345" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2125" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="11309595103234265820" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2194" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="5469257562922243223" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2322" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="11114277341879941412" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2391" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="13516377300522585695" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2455" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="5076092198186829025" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2543" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="14367975278137609296" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2612" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="4498036497233805410" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2667" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="14145573933566589005" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2743" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="4558561263151295343" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2808" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="12298879100884315001" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2871" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="3008886030928576802" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2955" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="11164217920318195839" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3023" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="1597356954529168267" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3070" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="7815745122258054094" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3110" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="3505009318557800599" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3355" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="14228695510530215437" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3424" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;errmsg&apos; can be declared as pointer to const" verbose="Variable &apos;errmsg&apos; can be declared as pointer to const" cwe="398" hash="5288380826384433190" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3533" column="8" info="Variable &apos;errmsg&apos; can be declared as pointer to const"/>
+            <symbol>errmsg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="2997528782361037226" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3545" column="11" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;arg&apos; can be declared as pointer to const" verbose="Parameter &apos;arg&apos; can be declared as pointer to const" cwe="398" hash="16145146293665421810" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3713" column="21" info="Parameter &apos;arg&apos; can be declared as pointer to const"/>
+            <symbol>arg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: num" verbose="Unused variable: num" cwe="563" hash="7407129749707881106" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="952" column="6"/>
+            <symbol>num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="11543165882547248577" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="955" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;offset&apos; is assigned a value that is never used." verbose="Variable &apos;offset&apos; is assigned a value that is never used." cwe="563" hash="11440025230554671330" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1068" column="9"/>
+            <symbol>offset</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563" hash="11333546931524136737" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1091" column="23"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="4625936338789906248" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1088" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="5378464624559842486" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1090" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="15496177393765598153" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1092" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="3806426906534654962" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1092" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563" hash="1708561007219130780" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1093" column="6"/>
+            <symbol>rows</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563" hash="12325264912025423352" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1094" column="6"/>
+            <symbol>cols</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="9663991118331794507" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1095" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: num" verbose="Unused variable: num" cwe="563" hash="563777998096679252" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1166" column="7"/>
+            <symbol>num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="11672750506575789157" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1169" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="5095953064964402532" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1211" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563" hash="7431744092879326700" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1270" column="23"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="11367263568968975877" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1267" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="9152562426229707031" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1269" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="20396271390830466" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1272" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563" hash="9878343954889087225" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1345" column="7"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563" hash="10151653963012415487" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1347" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563" hash="4355694675190063248" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1368" column="6"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563" hash="10598763081879385238" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1370" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="17711700842716543758" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1394" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="2624175554341807904" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1396" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="64310915887811151" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1397" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="12084781372469073638" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1397" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="3338594076229776931" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1399" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563" hash="17558358931193538101" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1473" column="6"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563" hash="17831668939316866363" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1475" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563" hash="3653694451140361750" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1497" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="15458350214737134982" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1522" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="370824926362399128" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1524" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="16257704361617953991" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1525" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="9831430744489664862" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1525" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="1085243448250368155" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1527" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563" hash="16353276875555361178" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1600" column="6"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcsModelNumIni&apos; is assigned a value that is never used." verbose="Variable &apos;pcsModelNumIni&apos; is assigned a value that is never used." cwe="563" hash="9279907753767580774" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1604" column="16"/>
+            <symbol>pcsModelNumIni</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563" hash="16373053978361685111" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1694" column="6"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563" hash="11656658892417312125" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1696" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563" hash="13976430872072146500" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1719" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="14538207523761614922" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1743" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="11920954620999525980" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1745" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="5447666210446269579" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1746" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="4177375253867791394" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1746" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="1417121885339864159" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1748" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563" hash="2226353196338575598" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1902" column="23"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="7878265515505021973" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1899" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="12086076872890197891" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1901" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="12676100762262705558" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1903" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="17544943089339785919" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1903" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563" hash="5962837481910198889" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1904" column="6"/>
+            <symbol>rows</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563" hash="9670620545003502277" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1905" column="6"/>
+            <symbol>cols</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="7128024291474329624" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1906" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcsGroupNumIni&apos; is assigned a value that is never used." verbose="Variable &apos;pcsGroupNumIni&apos; is assigned a value that is never used." cwe="563" hash="7172388930756374061" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="1979" column="16"/>
+            <symbol>pcsGroupNumIni</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563" hash="12550878494945071377" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2118" column="23"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="18202790814111517752" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2115" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="3963858097787142054" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2117" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="4553881987159649721" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2119" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="9422724314236730082" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2119" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563" hash="16287362780516694668" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2120" column="6"/>
+            <symbol>rows</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563" hash="1548401769900446440" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2121" column="6"/>
+            <symbol>cols</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="17452549590080825403" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2122" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563" hash="16943016259095683050" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2191" column="6"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="1569445568222672207" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2194" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;meterNumIni&apos; is assigned a value that is never used." verbose="Variable &apos;meterNumIni&apos; is assigned a value that is never used." cwe="563" hash="10361076713451610076" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2195" column="16"/>
+            <symbol>meterNumIni</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563" hash="12299428167337483631" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2315" column="23"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="14608535829892051082" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2322" column="19"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="1179636902338478614" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2312" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="6101891229148518532" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2314" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="404670133525880343" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2316" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="6776433993318664640" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2316" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563" hash="11567529368138310250" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2317" column="6"/>
+            <symbol>rows</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563" hash="5761579542983164102" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2318" column="6"/>
+            <symbol>cols</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="12321821267444174233" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2319" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563" hash="6301106065405537686" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2388" column="6"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sydyNumIni&apos; is assigned a value that is never used." verbose="Variable &apos;sydyNumIni&apos; is assigned a value that is never used." cwe="563" hash="4985661803031994804" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2392" column="16"/>
+            <symbol>sydyNumIni</symbol>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="0" column="0"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="2791103966829736530" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2455" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563" hash="16288931598756115977" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2536" column="23"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="8125114100424000930" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2533" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="9613643018078179252" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2535" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="18306658799220136801" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2537" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="18180260145781950328" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2537" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563" hash="10754615485451204686" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2538" column="6"/>
+            <symbol>rows</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563" hash="3360054713505118962" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2539" column="6"/>
+            <symbol>cols</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="14054920331141984095" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2540" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="17533081311890051869" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2612" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563" hash="7562869527244772488" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2662" column="6"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="15456575369058370863" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2667" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563" hash="14171225111934702325" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2735" column="23"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="7512107821974711322" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2743" column="19"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="13617567773617436430" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2732" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="7687073701973383712" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2734" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="8182721629658227789" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2736" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="5644549635073463268" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2736" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563" hash="14633438722138152890" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2737" column="6"/>
+            <symbol>rows</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563" hash="7996173577583760478" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2738" column="6"/>
+            <symbol>cols</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="16114697774277513423" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2740" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="583221322136452156" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2808" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563" hash="5952459884450318495" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2866" column="6"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="7076711325422975942" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2871" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563" hash="7270490645635597818" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2948" column="23"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="1452066383238394005" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2955" column="19"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="5900374487242846241" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2945" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="8017168532004135311" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2947" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="11016413667697592994" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2949" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="17531416047682975947" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2949" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563" hash="4519090017108972149" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2950" column="6"/>
+            <symbol>rows</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563" hash="7874623310660413137" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2951" column="6"/>
+            <symbol>cols</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="6897772218461861668" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="2952" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="15718254556363594060" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3023" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: z" verbose="Unused variable: z" cwe="563" hash="14412738553160680421" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3065" column="6"/>
+            <symbol>z</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: fRegVal" verbose="Unused variable: fRegVal" cwe="563" hash="15466374470902418554" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3069" column="11"/>
+            <symbol>fRegVal</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="9732737739269484670" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3070" column="11"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="10117825333125285549" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3110" column="19"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;zone&apos; is assigned a value that is never used." verbose="Variable &apos;zone&apos; is assigned a value that is never used." cwe="563" hash="2202738036556698117" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3111" column="7"/>
+            <symbol>zone</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcsmodel_flag&apos; is assigned a value that is never used." verbose="Variable &apos;pcsmodel_flag&apos; is assigned a value that is never used." cwe="563" hash="4818984408998389073" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3317" column="17"/>
+            <symbol>pcsmodel_flag</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcsgroup_flag&apos; is assigned a value that is never used." verbose="Variable &apos;pcsgroup_flag&apos; is assigned a value that is never used." cwe="563" hash="4498200444858884511" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3318" column="16"/>
+            <symbol>pcsgroup_flag</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;system_flag&apos; is assigned a value that is never used." verbose="Variable &apos;system_flag&apos; is assigned a value that is never used." cwe="563" hash="4956779392716515079" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3319" column="14"/>
+            <symbol>system_flag</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;MV_flag&apos; is assigned a value that is never used." verbose="Variable &apos;MV_flag&apos; is assigned a value that is never used." cwe="563" hash="12328650701449296365" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3320" column="10"/>
+            <symbol>MV_flag</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;BMS1_flag&apos; is assigned a value that is never used." verbose="Variable &apos;BMS1_flag&apos; is assigned a value that is never used." cwe="563" hash="830483026954056953" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3321" column="12"/>
+            <symbol>BMS1_flag</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;BMS2_flag&apos; is assigned a value that is never used." verbose="Variable &apos;BMS2_flag&apos; is assigned a value that is never used." cwe="563" hash="2983861107604457576" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3322" column="12"/>
+            <symbol>BMS2_flag</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;BMS3_flag&apos; is assigned a value that is never used." verbose="Variable &apos;BMS3_flag&apos; is assigned a value that is never used." cwe="563" hash="10020771957841983641" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3323" column="13"/>
+            <symbol>BMS3_flag</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;BMS4_flag&apos; is assigned a value that is never used." verbose="Variable &apos;BMS4_flag&apos; is assigned a value that is never used." cwe="563" hash="5250522588427571596" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3324" column="13"/>
+            <symbol>BMS4_flag</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;BMS5_flag&apos; is assigned a value that is never used." verbose="Variable &apos;BMS5_flag&apos; is assigned a value that is never used." cwe="563" hash="9575355458961350465" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3325" column="13"/>
+            <symbol>BMS5_flag</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: type" verbose="Unused variable: type" cwe="563" hash="11992431730022822816" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3105" column="12"/>
+            <symbol>type</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563" hash="2827861926362915183" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3348" column="23"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="16799589023108445322" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3355" column="19"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_res" verbose="Unused variable: my_res" cwe="563" hash="16844706885476926998" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3345" column="13"/>
+            <symbol>my_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="9962530273329683588" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3347" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="1914561007239564736" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3349" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: rows" verbose="Unused variable: rows" cwe="563" hash="2166739161473508970" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3350" column="6"/>
+            <symbol>rows</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563" hash="5554106526262969542" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3351" column="6"/>
+            <symbol>cols</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Index" verbose="Unused variable: Index" cwe="563" hash="15107552971549053337" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3352" column="11"/>
+            <symbol>Index</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;res&apos; is assigned a value that is never used." verbose="Variable &apos;res&apos; is assigned a value that is never used." cwe="563" hash="8681217842204841872" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3443" column="7"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: my_field" verbose="Unused variable: my_field" cwe="563" hash="11895479296393451716" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3423" column="15"/>
+            <symbol>my_field</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="17693601251315292544" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3426" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: cols" verbose="Unused variable: cols" cwe="563" hash="11704050890331897902" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3428" column="6"/>
+            <symbol>cols</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: del_time" verbose="Unused variable: del_time" cwe="563" hash="16700568525871434966" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3430" column="12"/>
+            <symbol>del_time</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." verbose="Variable &apos;sqlstrtemp&apos; is assigned a value that is never used." cwe="563" hash="1423015134321633060" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3504" column="23"/>
+            <symbol>sqlstrtemp</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;res1&apos; is assigned a value that is never used." verbose="Variable &apos;res1&apos; is assigned a value that is never used." cwe="563" hash="17140131568630597290" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3506" column="11"/>
+            <symbol>res1</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="4685189546459790796" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3505" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="8584752135827484533" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3505" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;size&apos; is assigned a value that is never used." verbose="Variable &apos;size&apos; is assigned a value that is never used." cwe="563" hash="7797340121030142458" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3534" column="11"/>
+            <symbol>size</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;res1&apos; is assigned a value that is never used." verbose="Variable &apos;res1&apos; is assigned a value that is never used." cwe="563" hash="9581840160225187338" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3537" column="11"/>
+            <symbol>res1</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;isBreak&apos; is assigned a value that is never used." verbose="Variable &apos;isBreak&apos; is assigned a value that is never used." cwe="563" hash="6818975680540110896" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3538" column="15"/>
+            <symbol>isBreak</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bms_num&apos; is assigned a value that is never used." verbose="Variable &apos;bms_num&apos; is assigned a value that is never used." cwe="563" hash="10364679224423154642" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3542" column="18"/>
+            <symbol>bms_num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;isBreak&apos; is assigned a value that is never used." verbose="Variable &apos;isBreak&apos; is assigned a value that is never used." cwe="563" hash="15542198397032410544" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3681" column="12"/>
+            <symbol>isBreak</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;isBreak&apos; is assigned a value that is never used." verbose="Variable &apos;isBreak&apos; is assigned a value that is never used." cwe="563" hash="6977988310152629780" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3686" column="12"/>
+            <symbol>isBreak</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: result" verbose="Unused variable: result" cwe="563" hash="12124318783361554919" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3532" column="6"/>
+            <symbol>result</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;errmsg&apos; is assigned a value that is never used." verbose="Variable &apos;errmsg&apos; is assigned a value that is never used." cwe="563" hash="10047720126953582259" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3533" column="8"/>
+            <symbol>errmsg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: res" verbose="Unused variable: res" cwe="563" hash="6784884070106500766" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3536" column="6"/>
+            <symbol>res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="11791858490001838881" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3536" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: len" verbose="Unused variable: len" cwe="563" hash="5073675459598917935" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3536" column="14"/>
+            <symbol>len</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Ram_id" verbose="Unused variable: Ram_id" cwe="563" hash="15526027835292901840" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3536" column="19"/>
+            <symbol>Ram_id</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: key2" verbose="Unused variable: key2" cwe="563" hash="7589062478494416769" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3539" column="15"/>
+            <symbol>key2</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;key1&apos; is assigned a value that is never used." verbose="Variable &apos;key1&apos; is assigned a value that is never used." cwe="563" hash="18390834631762294347" file0="lc_data/build_lc_data/lc_data/db_work.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work.c" line="3541" column="17"/>
+            <symbol>key1</symbol>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="8119578233757501339" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="232" column="13"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="10863334960359649505" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="268" column="9"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;pConnectID&apos; can be declared as pointer to const" verbose="Variable &apos;pConnectID&apos; can be declared as pointer to const" cwe="398" hash="9097041118193048032" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="72" column="19" info="Variable &apos;pConnectID&apos; can be declared as pointer to const"/>
+            <symbol>pConnectID</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;pserver_fd&apos; can be declared as pointer to const" verbose="Parameter &apos;pserver_fd&apos; can be declared as pointer to const" cwe="398" hash="5055484889709996098" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="201" column="40" info="Parameter &apos;pserver_fd&apos; can be declared as pointer to const"/>
+            <symbol>pserver_fd</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="6722248166360690494" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="241" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;numbytes&apos; is assigned a value that is never used." verbose="Variable &apos;numbytes&apos; is assigned a value that is never used." cwe="563" hash="14896544533814111151" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="33" column="18"/>
+            <symbol>numbytes</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;MStar&apos; is assigned a value that is never used." verbose="Variable &apos;MStar&apos; is assigned a value that is never used." cwe="563" hash="10539400448295075391" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="48" column="18"/>
+            <symbol>MStar</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dev_add&apos; is assigned a value that is never used." verbose="Variable &apos;dev_add&apos; is assigned a value that is never used." cwe="563" hash="17607146045753477423" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="49" column="19"/>
+            <symbol>dev_add</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: set_sub_half" verbose="Unused variable: set_sub_half" cwe="563" hash="6758264385301687894" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="40" column="14"/>
+            <symbol>set_sub_half</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_sub&apos; is assigned a value that is never used." verbose="Variable &apos;is_sub&apos; is assigned a value that is never used." cwe="563" hash="10677186006447294957" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="41" column="10"/>
+            <symbol>is_sub</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_print&apos; is assigned a value that is never used." verbose="Variable &apos;is_print&apos; is assigned a value that is never used." cwe="563" hash="4839495801349501230" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="42" column="10"/>
+            <symbol>is_print</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;j&apos; is assigned a value that is never used." verbose="Variable &apos;j&apos; is assigned a value that is never used." cwe="563" hash="18134004199555875092" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="44" column="12"/>
+            <symbol>j</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;AddrStar&apos; is assigned a value that is never used." verbose="Variable &apos;AddrStar&apos; is assigned a value that is never used." cwe="563" hash="14167872390264137341" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="46" column="12"/>
+            <symbol>AddrStar</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;year&apos; is assigned a value that is never used." verbose="Variable &apos;year&apos; is assigned a value that is never used." cwe="563" hash="14373435803437804789" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="12"/>
+            <symbol>year</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;month&apos; is assigned a value that is never used." verbose="Variable &apos;month&apos; is assigned a value that is never used." cwe="563" hash="1668003128942215518" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="22"/>
+            <symbol>month</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;day&apos; is assigned a value that is never used." verbose="Variable &apos;day&apos; is assigned a value that is never used." cwe="563" hash="16077135440446971202" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="33"/>
+            <symbol>day</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;hour&apos; is assigned a value that is never used." verbose="Variable &apos;hour&apos; is assigned a value that is never used." cwe="563" hash="17302372689209373356" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="42"/>
+            <symbol>hour</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;min&apos; is assigned a value that is never used." verbose="Variable &apos;min&apos; is assigned a value that is never used." cwe="563" hash="8677847589832079308" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="52"/>
+            <symbol>min</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;second&apos; is assigned a value that is never used." verbose="Variable &apos;second&apos; is assigned a value that is never used." cwe="563" hash="13055576854917128788" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="61"/>
+            <symbol>second</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;MLen&apos; is assigned a value that is never used." verbose="Variable &apos;MLen&apos; is assigned a value that is never used." cwe="563" hash="16103028596212156620" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="48" column="23"/>
+            <symbol>MLen</symbol>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lc_data/other_work.c">
+            <location file="lc_data/build_lc_data/lc_data/other_work.c" line="0" column="0"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;s&apos; can be declared as pointer to const" verbose="Parameter &apos;s&apos; can be declared as pointer to const" cwe="398" hash="11690778618681455716" file0="lc_data/build_lc_data/lc_data/other_work.c">
+            <location file="lc_data/build_lc_data/lc_data/other_work.c" line="40" column="27" info="Parameter &apos;s&apos; can be declared as pointer to const"/>
+            <symbol>s</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;c&apos; can be declared as pointer to const" verbose="Parameter &apos;c&apos; can be declared as pointer to const" cwe="398" hash="9732503311888620956" file0="lc_data/build_lc_data/lc_data/other_work.c">
+            <location file="lc_data/build_lc_data/lc_data/other_work.c" line="40" column="36" info="Parameter &apos;c&apos; can be declared as pointer to const"/>
+            <symbol>c</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ent&apos; can be declared as pointer to const" verbose="Variable &apos;ent&apos; can be declared as pointer to const" cwe="398" hash="14212154929411523767" file0="lc_data/build_lc_data/lc_data/other_work.c">
+            <location file="lc_data/build_lc_data/lc_data/other_work.c" line="195" column="20" info="Variable &apos;ent&apos; can be declared as pointer to const"/>
+            <symbol>ent</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="7914772383378245287" file0="lc_data/build_lc_data/lc_data/share_ram.c">
+            <location file="lc_data/build_lc_data/lc_data/share_ram.c" line="109" column="15" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="11520921909929269658" file0="lc_data/build_lc_data/lc_data/share_ram.c">
+            <location file="lc_data/build_lc_data/lc_data/share_ram.c" line="109" column="23"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lc_data/timed_check.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="3066410362273792951" file0="lc_data/build_lc_data/lc_data/timed_check.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="141" column="9"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;curtime&apos; can be reduced." verbose="The scope of the variable &apos;curtime&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="13184816119092993613" file0="lc_data/build_lc_data/lc_data/timed_check.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="68" column="12"/>
+            <symbol>curtime</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;timewarn&apos; can be reduced." verbose="The scope of the variable &apos;timewarn&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="13015782209704464693" file0="lc_data/build_lc_data/lc_data/timed_check.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="69" column="12"/>
+            <symbol>timewarn</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="2220381114854819418" file0="lc_data/build_lc_data/lc_data/timed_check.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="116" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="14984554110079567696" file0="lc_data/build_lc_data/lc_data/timed_check.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="47" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="15627282411332279050" file0="lc_data/build_lc_data/lc_data/timed_check.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="115" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="11007059974843581627" file0="lc_data/build_lc_data/lc_data/timed_check.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_check.c" line="116" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="0" column="0"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lib/app_config.c">
+            <location file="lc_data/build_lc_data/lib/app_config.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;strDateH&lt;strDateBeginH&apos; is always true" verbose="Condition &apos;strDateH&lt;strDateBeginH&apos; is always true" cwe="571" hash="6724999291563574144" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="47" column="56" info="Condition &apos;strDateH&lt;strDateBeginH&apos; is always true"/>
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="47" column="27" info="Assuming that condition &apos;strDateH==strDateEndH&apos; is not redundant"/>
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="43" column="37" info="Assuming condition is false"/>
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="41" column="20" info="Assuming that condition &apos;strDateEndH&lt;strDateBeginH&apos; is not redundant"/>
+        </error>
+        <error id="ftimeCalled" severity="style" msg="Obsolescent function &apos;ftime&apos; called. It is recommended to use &apos;time&apos;, &apos;gettimeofday&apos; or &apos;clock_gettime&apos; instead." verbose="Obsolescent function &apos;ftime&apos; called. It is recommended to use &apos;time&apos;, &apos;gettimeofday&apos; or &apos;clock_gettime&apos; instead." cwe="477" hash="14281964307448131586" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="101" column="14"/>
+        </error>
+        <error id="localtimeCalled" severity="portability" msg="Non reentrant function &apos;localtime&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;localtime_r&apos;." verbose="Non reentrant function &apos;localtime&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;localtime_r&apos;." cwe="477" hash="16587421048145965728" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="131" column="22"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="2215740757917512785" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="143" column="9"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;p&apos; can be declared as pointer to const" verbose="Parameter &apos;p&apos; can be declared as pointer to const" cwe="398" hash="18403653741690761653" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="26" column="84" info="Parameter &apos;p&apos; can be declared as pointer to const"/>
+            <symbol>p</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;tblock&apos; can be declared as pointer to const" verbose="Variable &apos;tblock&apos; can be declared as pointer to const" cwe="398" hash="3143996503455536313" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="115" column="16" info="Variable &apos;tblock&apos; can be declared as pointer to const"/>
+            <symbol>tblock</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="2530561459451224474" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="118" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="3030728550597429206" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="111" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;ret&apos; is assigned a value that is never used." verbose="Variable &apos;ret&apos; is assigned a value that is never used." cwe="563" hash="5958045166708883886" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="111" column="20"/>
+            <symbol>ret</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;longBuf&apos; is assigned a value that is never used." verbose="Variable &apos;longBuf&apos; is assigned a value that is never used." cwe="563" hash="730375925685023124" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="112" column="22"/>
+            <symbol>longBuf</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;shortBuf&apos; is assigned a value that is never used." verbose="Variable &apos;shortBuf&apos; is assigned a value that is never used." cwe="563" hash="7266332137769788842" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="112" column="42"/>
+            <symbol>shortBuf</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;timer&apos; is assigned a value that is never used." verbose="Variable &apos;timer&apos; is assigned a value that is never used." cwe="563" hash="8820452248316001766" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="113" column="18"/>
+            <symbol>timer</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="9345443465425018107" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="118" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;current_period&apos; is assigned a value that is never used." verbose="Variable &apos;current_period&apos; is assigned a value that is never used." cwe="563" hash="914287388387280628" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="116" column="26"/>
+            <symbol>current_period</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;current_period_pre&apos; is assigned a value that is never used." verbose="Variable &apos;current_period_pre&apos; is assigned a value that is never used." cwe="563" hash="4934867076181815040" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="116" column="46"/>
+            <symbol>current_period_pre</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Datatemp1" verbose="Unused variable: Datatemp1" cwe="563" hash="13458284715728559985" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="117" column="14"/>
+            <symbol>Datatemp1</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;uIndex&apos; can be reduced." verbose="The scope of the variable &apos;uIndex&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7615227026329564208" file0="lc_data/build_lc_data/lib/assist_func.c">
+            <location file="lc_data/build_lc_data/lib/assist_func.c" line="66" column="18"/>
+            <symbol>uIndex</symbol>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lib/dio.c">
+            <location file="lc_data/build_lc_data/lib/dio.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="16006074578964457251" file0="lc_data/build_lc_data/lib/dio.c">
+            <location file="lc_data/build_lc_data/lib/dio.c" line="125" column="3"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;puchMsg&apos; can be declared as pointer to const" verbose="Parameter &apos;puchMsg&apos; can be declared as pointer to const" cwe="398" hash="5035610949868176176" file0="lc_data/build_lc_data/lib/assist_func.c">
+            <location file="lc_data/build_lc_data/lib/assist_func.c" line="62" column="37" info="Parameter &apos;puchMsg&apos; can be declared as pointer to const"/>
+            <symbol>puchMsg</symbol>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lib/dio_zlg.c">
+            <location file="lc_data/build_lc_data/lib/dio_zlg.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;buf&apos; can be reduced." verbose="The scope of the variable &apos;buf&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="4723244370618013360" file0="lc_data/build_lc_data/lib/dio_zlg.c">
+            <location file="lc_data/build_lc_data/lib/dio_zlg.c" line="181" column="10"/>
+            <symbol>buf</symbol>
+        </error>
+        <error id="pointerLessThanZero" severity="style" msg="A pointer can not be negative so it is either pointless or an error to check if it is." verbose="A pointer can not be negative so it is either pointless or an error to check if it is." cwe="570" hash="17918438330340251821" file0="lc_data/build_lc_data/lib/dio_zlg.c">
+            <location file="lc_data/build_lc_data/lib/dio_zlg.c" line="107" column="16" info="Pointer less than zero"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lib/ini.c">
+            <location file="lc_data/build_lc_data/lib/ini.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;c&apos; can be reduced." verbose="The scope of the variable &apos;c&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="8964810299813984826" file0="lc_data/build_lc_data/lib/ini.c">
+            <location file="lc_data/build_lc_data/lib/ini.c" line="234" column="10"/>
+            <symbol>c</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;matched&apos; can be reduced." verbose="The scope of the variable &apos;matched&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="15366798168538522559" file0="lc_data/build_lc_data/lib/ini.c">
+            <location file="lc_data/build_lc_data/lib/ini.c" line="282" column="10"/>
+            <symbol>matched</symbol>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;result&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;result&apos; is reassigned a value before the old one has been used." cwe="563" hash="3160659602137155798" file0="lc_data/build_lc_data/lib/tcp_socket.c">
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="172" column="16" info="result is overwritten"/>
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="163" column="20" info="result is assigned"/>
+            <symbol>result</symbol>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;result&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;result&apos; is reassigned a value before the old one has been used." cwe="563" hash="10754342027064856730" file0="lc_data/build_lc_data/lib/tcp_socket.c">
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="172" column="16" info="result is overwritten"/>
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="169" column="20" info="result is assigned"/>
+            <symbol>result</symbol>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="3056841212976426495" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="50" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="17069857595723758224" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="106" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="11262364514782506429" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="169" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="7124635181972617656" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="199" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="16621087011133860783" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="249" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="16613986001386867638" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="307" column="5"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;pbuf&apos; can be declared as pointer to const" verbose="Parameter &apos;pbuf&apos; can be declared as pointer to const" cwe="398" hash="2195589477494566912" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="119" column="114" info="Parameter &apos;pbuf&apos; can be declared as pointer to const"/>
+            <symbol>pbuf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;pbuf&apos; can be declared as pointer to const" verbose="Parameter &apos;pbuf&apos; can be declared as pointer to const" cwe="398" hash="6301364227965411874" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="262" column="115" info="Parameter &apos;pbuf&apos; can be declared as pointer to const"/>
+            <symbol>pbuf</symbol>
+        </error>
+        <error id="checkersReport" severity="information" msg="Active checkers: 114/189 (use --checkers-report=&lt;filename&gt; to see details)" verbose="Active checkers: 114/189 (use --checkers-report=&lt;filename&gt; to see details)"/>
+    </errors>
+</results>

@@ -1,0 +1,111 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/lib/modbus_peers.c">
+            <location file="logger/lib/modbus_peers.c" line="0" column="0"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;peer&apos; can be declared as pointer to const" verbose="Variable &apos;peer&apos; can be declared as pointer to const" cwe="398" hash="12906462772789443910" file0="logger/lib/modbus_peers.c">
+            <location file="logger/lib/modbus_peers.c" line="82" column="16" info="Variable &apos;peer&apos; can be declared as pointer to const"/>
+            <symbol>peer</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;entry&apos; can be declared as pointer to const" verbose="Variable &apos;entry&apos; can be declared as pointer to const" cwe="398" hash="1365713566310887549" file0="logger/lib/modbus_peers.c">
+            <location file="logger/lib/modbus_peers.c" line="124" column="20" info="Variable &apos;entry&apos; can be declared as pointer to const"/>
+            <symbol>entry</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;peer&apos; can be declared as pointer to const" verbose="Variable &apos;peer&apos; can be declared as pointer to const" cwe="398" hash="13357782568475026897" file0="logger/lib/modbus_peers.c">
+            <location file="logger/lib/modbus_peers.c" line="129" column="20" info="Variable &apos;peer&apos; can be declared as pointer to const"/>
+            <symbol>peer</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;ssl&apos; can be declared as pointer to const" verbose="Parameter &apos;ssl&apos; can be declared as pointer to const" cwe="398" hash="8929131731075980604" file0="logger/lib/modbus_peers.c">
+            <location file="logger/lib/modbus_peers.c" line="275" column="48" info="Parameter &apos;ssl&apos; can be declared as pointer to const"/>
+            <symbol>ssl</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/lib/modbus_peers.c:94:13" call-funcname="filename" call-argnr="2" file="logger/lib/modbus_peers.c" line="130" col="37" call-argexpr="name" call-argvaluetype="7" call-argvalue="160" call-argvalue-ufr="0"/><function-call call-id="logger/cJSON/cJSON.h:165:20" call-funcname="cJSON_Delete" call-argnr="1" file="logger/lib/modbus_peers.c" line="141" col="40" call-argexpr="root" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/lib/modbus_peers.c" line="141" col="9" info="Assuming that condition &apos;!root&apos; is not redundant"/>
+</function-call><function-call call-id="logger/cJSON/cJSON.h:165:20" call-funcname="cJSON_Delete" call-argnr="1" file="logger/lib/modbus_peers.c" line="141" col="60" call-argexpr="array" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/lib/modbus_peers.c" line="141" col="18" info="Assuming that condition &apos;!array&apos; is not redundant"/>
+</function-call><function-call call-id="logger/lib/modbus_peers.c:59:13" call-funcname="timestamp" call-argnr="2" file="logger/lib/modbus_peers.c" line="143" col="28" call-argexpr="now" call-argvaluetype="7" call-argvalue="32" call-argvalue-ufr="0"/><function-call call-id="logger/cJSON/cJSON.h:269:22" call-funcname="cJSON_AddStringToObject" call-argnr="3" file="logger/lib/modbus_peers.c" line="147" col="28" call-argexpr="instance" call-argvaluetype="7" call-argvalue="96" call-argvalue-ufr="0"/><function-call call-id="logger/cJSON/cJSON.h:269:22" call-funcname="cJSON_AddStringToObject" call-argnr="3" file="logger/lib/modbus_peers.c" line="150" col="28" call-argexpr="ticks" call-argvaluetype="7" call-argvalue="32" call-argvalue-ufr="0"/><function-call call-id="logger/cJSON/cJSON.h:269:22" call-funcname="cJSON_AddStringToObject" call-argnr="3" file="logger/lib/modbus_peers.c" line="151" col="28" call-argexpr="now" call-argvaluetype="7" call-argvalue="32" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_peers.c:94:13" call-funcname="filename" call-argnr="2" file="logger/lib/modbus_peers.c" line="160" col="57" call-argexpr="name" call-argvaluetype="7" call-argvalue="160" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/bio.h:550:5" call-funcname="BIO_free" call-argnr="1" file="logger/lib/modbus_peers.c" line="166" col="25" call-argexpr="pem" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/lib/modbus_peers.c" line="165" col="17" info="Assuming that condition &apos;!pem&apos; is not redundant"/>
+</function-call><function-call call-id="logger/.deps/openssl-arm64/include/openssl/bio.h:566:6" call-funcname="BIO_ctrl" call-argnr="3" file="logger/lib/modbus_peers.c" line="168" col="27" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_peers.c:99:12" call-funcname="atomic_file" call-argnr="2" file="logger/lib/modbus_peers.c" line="169" col="43" call-argexpr="name" call-argvaluetype="7" call-argvalue="160" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_peers.c:59:13" call-funcname="timestamp" call-argnr="2" file="logger/lib/modbus_peers.c" line="177" col="18" call-argexpr="connected" call-argvaluetype="7" call-argvalue="32" call-argvalue-ufr="0"/><function-call call-id="logger/cJSON/cJSON.h:269:22" call-funcname="cJSON_AddStringToObject" call-argnr="3" file="logger/lib/modbus_peers.c" line="178" col="32" call-argexpr="id" call-argvaluetype="7" call-argvalue="128" call-argvalue-ufr="0"/><function-call call-id="logger/cJSON/cJSON.h:269:22" call-funcname="cJSON_AddStringToObject" call-argnr="3" file="logger/lib/modbus_peers.c" line="185" col="32" call-argexpr="connected" call-argvaluetype="7" call-argvalue="32" call-argvalue-ufr="0"/><function-call call-id="logger/cJSON/cJSON.h:269:22" call-funcname="cJSON_AddStringToObject" call-argnr="3" file="logger/lib/modbus_peers.c" line="186" col="32" call-argexpr="name" call-argvaluetype="7" call-argvalue="160" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_peers.c:119:13" call-funcname="cleanup" call-argnr="2" file="logger/lib/modbus_peers.c" line="212" col="12" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_peers.c:77:14" call-funcname="copy_list" call-argnr="1" file="logger/lib/modbus_peers.c" line="218" col="35" call-argexpr="&amp;complete" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_peers.c:77:14" call-funcname="copy_list" call-argnr="1" file="logger/lib/modbus_peers.c" line="218" col="35" call-argexpr="complete" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_peers.c:119:13" call-funcname="cleanup" call-argnr="2" file="logger/lib/modbus_peers.c" line="236" col="12" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:75:7" call-funcname="OPENSSL_LH_insert" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:76:7" call-funcname="OPENSSL_LH_delete" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:77:7" call-funcname="OPENSSL_LH_retrieve" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:91:6" call-funcname="OPENSSL_LH_node_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:92:6" call-funcname="OPENSSL_LH_node_usage_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:90:6" call-funcname="OPENSSL_LH_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:75:7" call-funcname="OPENSSL_LH_insert" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:76:7" call-funcname="OPENSSL_LH_delete" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:77:7" call-funcname="OPENSSL_LH_retrieve" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:91:6" call-funcname="OPENSSL_LH_node_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:92:6" call-funcname="OPENSSL_LH_node_usage_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:90:6" call-funcname="OPENSSL_LH_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/ssl.h:1678:14" call-funcname="SSL_get_peer_certificate" call-argnr="1" file="logger/lib/modbus_peers.c" line="278" col="25" my-id="logger/lib/modbus_peers.h:7:6" my-argnr="3"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/lib/modbus_peers.c:59:13" my-argnr="2" my-argname="output" file="logger/lib/modbus_peers.c" line="63" col="14" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_peers.c:77:14" my-argnr="1" my-argname="complete" file="logger/lib/modbus_peers.c" line="81" col="6" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_peers.c:94:13" my-argnr="1" my-argname="peer" file="logger/lib/modbus_peers.c" line="96" col="56" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_peers.c:94:13" my-argnr="2" my-argname="output" file="logger/lib/modbus_peers.c" line="96" col="14" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/lib/modbus_peers.c:94:13" my-argnr="1" my-argname="peer" file="logger/lib/modbus_peers.c" line="96" col="56" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/.deps/openssl-arm64/include/openssl/asn1.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/asn1err.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/async.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/asyncerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/bio.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/bioerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/bn.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/bnerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/buffer.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/buffererr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/comp.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/comperr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/crypto.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/cryptoerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/ct.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/cterr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/dh.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/dherr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/dsa.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/dsaerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/dtls1.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/e_os2.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/ec.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/ecerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/evp.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/evperr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/hmac.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/lhash.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/obj_mac.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/objects.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/objectserr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/opensslconf.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/opensslv.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/ossl_typ.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/pem.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/pemerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/pkcs7.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/pkcs7err.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/rsa.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/rsaerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/safestack.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/sha.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/srtp.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/ssl.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/ssl2.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/ssl3.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/sslerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/stack.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/symhacks.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/tls1.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/x509.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/x509_vfy.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/x509err.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/lib/modbus_peers.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+  </includes>
+  <hash>1692722945514791854</hash>
+</analyzerinfo>

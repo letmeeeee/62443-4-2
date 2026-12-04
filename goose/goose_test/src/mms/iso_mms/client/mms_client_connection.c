@@ -1171,12 +1171,8 @@ mmsIsoCallback(IsoIndication indication, void* parameter, ByteBuffer* payload)
         return false;
     }
 
-    if (payload != NULL) 
-    {
-        if (ByteBuffer_getSize(payload) < 1) {
-            return false;
-        }
-    }
+    if (payload == NULL || ByteBuffer_getSize(payload) < 1)
+        return false;
 
     uint8_t* buf = ByteBuffer_getBuffer(payload);
 

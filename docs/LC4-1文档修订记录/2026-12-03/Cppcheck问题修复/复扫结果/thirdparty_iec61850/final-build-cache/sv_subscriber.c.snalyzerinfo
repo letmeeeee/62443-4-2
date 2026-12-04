@@ -1,0 +1,50 @@
+SVReceiver_create call:[LinkedList_create,Memory_calloc,Memory_malloc,Semaphore_create,sizeof]
+SVReceiver_setInterfaceId call:[Memory_free,StringUtils_copyString] noreturn:[Memory_free,StringUtils_copyString]
+SVReceiver_disableDestAddrCheck
+SVReceiver_enableDestAddrCheck
+SVReceiver_addSubscriber call:[LinkedList_add,Semaphore_post,Semaphore_wait] noreturn:[Semaphore_post]
+SVReceiver_removeSubscriber call:[LinkedList_remove,Semaphore_post,Semaphore_wait] noreturn:[Semaphore_post]
+svReceiverLoop call:[EthernetHandleSet_addSocket,EthernetHandleSet_destroy,EthernetHandleSet_new,EthernetHandleSet_waitReady,SVReceiver_tick,printf] noreturn:[EthernetHandleSet_destroy,SVReceiver_tick,printf]
+SVReceiver_start call:[SVReceiver_startThreadless,Thread_create,Thread_start,printf] noreturn:[Thread_start,printf]
+SVReceiver_isRunning
+SVReceiver_stop call:[SVReceiver_stopThreadless,Thread_destroy] noreturn:[SVReceiver_stopThreadless]
+SVReceiver_destroy call:[LinkedList_destroyDeep,Memory_free,SVReceiver_stop,Semaphore_destroy,Thread_destroy] noreturn:[Memory_free]
+SVReceiver_startThreadless call:[Ethernet_createSocket,Ethernet_setProtocolFilter] noreturn:[Ethernet_createSocket]
+SVReceiver_stopThreadless call:[Ethernet_destroySocket] noreturn:[Ethernet_destroySocket]
+parseASDU call:[BerDecoder_decodeLength,SVSubscriber_ASDU_getConfRev,SVSubscriber_ASDU_getRefrTmAsNs,SVSubscriber_ASDU_getSmpCnt,SVSubscriber_ASDU_getSmpMod,SVSubscriber_ASDU_getSmpRate,SVSubscriber_ASDU_hasDatSet,SVSubscriber_ASDU_hasRefrTm,SVSubscriber_ASDU_hasSmpMod,SVSubscriber_ASDU_hasSmpRate,listener,memset,printf,sizeof] noreturn:[listener,printf]
+parseSequenceOfASDU call:[BerDecoder_decodeLength,parseASDU,printf] noreturn:[printf]
+parseSVPayload call:[BerDecoder_decodeLength,parseSequenceOfASDU,printf] noreturn:[printf]
+handleSVApdu call:[LinkedList_getData,LinkedList_getNext,Semaphore_post,Semaphore_wait,memcmp,parseSVPayload,printf] noreturn:[LinkedList_getNext,parseSVPayload,printf]
+parseSVMessage call:[handleSVApdu,printf] noreturn:[handleSVApdu,printf]
+SVReceiver_tick call:[Ethernet_receivePacket,parseSVMessage]
+SVSubscriber_create call:[Memory_calloc,memcpy,sizeof] noreturn:[memcpy]
+SVSubscriber_destroy call:[Memory_free] noreturn:[Memory_free]
+SVSubscriber_setListener
+SVSubscriber_ASDU_getSmpSynch
+SVSubscriber_ASDU_getSmpCnt
+decodeUtcTimeToNsTime
+SVSubscriber_ASDU_getRefrTmAsMs call:[decodeUtcTimeToNsTime,return] noreturn:[decodeUtcTimeToNsTime,return]
+SVSubscriber_ASDU_getRefrTmAsNs call:[decodeUtcTimeToNsTime] noreturn:[decodeUtcTimeToNsTime]
+SVSubscriber_ASDU_hasRefrTm call:[return] noreturn:[return]
+SVSubscriber_ASDU_hasDatSet call:[return] noreturn:[return]
+SVSubscriber_ASDU_hasSmpRate call:[return] noreturn:[return]
+SVSubscriber_ASDU_hasSmpMod call:[return] noreturn:[return]
+SVSubscriber_ASDU_getSvId
+SVSubscriber_ASDU_getDatSet
+memcpy_reverse
+SVSubscriber_ASDU_getConfRev call:[memcpy_reverse,sizeof]
+SVSubscriber_ASDU_getSmpMod
+SVSubscriber_ASDU_getSmpRate call:[memcpy_reverse,sizeof]
+SVSubscriber_ASDU_getINT8
+SVSubscriber_ASDU_getINT16 call:[memcpy_reverse,sizeof]
+SVSubscriber_ASDU_getINT32 call:[memcpy_reverse,sizeof]
+SVSubscriber_ASDU_getINT64 call:[memcpy_reverse,sizeof]
+SVSubscriber_ASDU_getINT8U
+SVSubscriber_ASDU_getINT16U call:[memcpy_reverse,sizeof]
+SVSubscriber_ASDU_getINT32U call:[memcpy_reverse,sizeof]
+SVSubscriber_ASDU_getINT64U call:[memcpy_reverse,sizeof]
+SVSubscriber_ASDU_getFLOAT32 call:[memcpy_reverse,sizeof]
+SVSubscriber_ASDU_getFLOAT64 call:[memcpy_reverse,sizeof]
+SVSubscriber_ASDU_getTimestamp call:[memcpy,sizeof]
+SVSubscriber_ASDU_getQuality
+SVSubscriber_ASDU_getDataSize

@@ -1,0 +1,29 @@
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/aarch64-linux-gnu-gcc
+-- Check for working C compiler: /usr/bin/aarch64-linux-gnu-gcc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/aarch64-linux-gnu-g++
+-- Check for working CXX compiler: /usr/bin/aarch64-linux-gnu-g++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE  
+-- Modbus target OpenSSL headers: /home/wx/WorkStation/ItemCode/62443-4-2/logger/.deps/openssl-arm64/include
+-- Performing Test MODBUS_OPENSSL_HEADERS_OK
+-- Performing Test MODBUS_OPENSSL_HEADERS_OK - Success
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /tmp/g2-staticfix-logger-build

@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:35:1" call-funcname="StringUtils_copyString" call-argnr="1" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="122" col="33" my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:241:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/src/iec61850/server/impl/ied_server_config.c:275:1" call-funcname="configureSetting" call-argnr="1" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="293" col="5" my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:424:1" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:148:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="84" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:156:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="90" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:164:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="96" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:172:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="102" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:180:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="108" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:188:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="114" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:241:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="121" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:247:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="133" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:255:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="139" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:263:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="145" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:271:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="151" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:279:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="157" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:290:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="163" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:298:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="169" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:306:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="175" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:314:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="181" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:326:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="187" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:334:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="193" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:342:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="199" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:353:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="205" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:363:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="211" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:371:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="217" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:379:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="223" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:387:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="229" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:395:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="235" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:405:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="241" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:413:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="247" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:199:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="253" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:207:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="259" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:219:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="265" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:231:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="271" col="12" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:156:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="90" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:172:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="102" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:188:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="114" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:247:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="133" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:263:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="145" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:279:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="157" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:298:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="169" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:314:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="181" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:334:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="193" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:379:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="223" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:395:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="235" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:413:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="247" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:207:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="259" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:231:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="271" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:434:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/ied_server_config.c" line="304" col="13" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_filesystem.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_ciphers.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_config.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_cdc.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_common.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_config_file_parser.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_dynamic_model.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_model.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_server.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/iso_connection_parameters.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_server.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>9264039893517287541</hash>
+</analyzerinfo>

@@ -4,16 +4,16 @@
 
 ## 1. 功能与算法
 
-| 功能 | 实现 |
-|---|---|
-| 服务器 CA 初始化 | 生成 CA 私钥、自签根证书和初始 CRL，禁止覆盖已有 CA |
-| CA 算法 | P-256（prime256v1）或 RSA-2048/3072/4096 |
-| 自动签发 | 根据设备信息生成新设备私钥 → 对应 CSR → 校验 CSR → CA 签发证书 → 保存台账 |
-| 设备算法 | P-256 或 RSA-2048/3072/4096，与 CA 算法独立选择 |
-| 用途 | GOOSE、TLS 服务器、TLS 客户端；GOOSE 固定 P-256 |
-| 导出 | 单独下载证书、CSR；ZIP 下载设备私钥、CSR、证书、根证书和当前 CRL |
-| 私钥保管 | CA、设备私钥加密 PKCS#8 入库；设备导出可另设口令，也可明确选择未加密 PEM |
-| 运维 | 签发记录分页、锁定/解锁、证书吊销、递增 CRL 编号、操作记录 |
+| 功能             | 实现                                                                          |
+| ---------------- | ----------------------------------------------------------------------------- |
+| 服务器 CA 初始化 | 生成 CA 私钥、自签根证书和初始 CRL，禁止覆盖已有 CA                           |
+| CA 算法          | P-256（prime256v1）或 RSA-2048/3072/4096                                      |
+| 自动签发         | 根据设备信息生成新设备私钥 → 对应 CSR → 校验 CSR → CA 签发证书 → 保存台账 |
+| 设备算法         | P-256 或 RSA-2048/3072/4096，与 CA 算法独立选择                               |
+| 用途             | GOOSE、TLS 服务器、TLS 客户端；GOOSE 固定 P-256                               |
+| 导出             | 单独下载证书、CSR；ZIP 下载设备私钥、CSR、证书、根证书和当前 CRL              |
+| 私钥保管         | CA、设备私钥加密 PKCS#8 入库；设备导出可另设口令，也可明确选择未加密 PEM      |
+| 运维             | 签发记录分页、锁定/解锁、证书吊销、递增 CRL 编号、操作记录                    |
 
 CA 使用什么算法，决定证书的签发签名算法；设备选择什么算法，决定设备证书里的公钥类型。例如 RSA CA 可以签发 P-256 GOOSE 证书，也可以签发 RSA TLS 证书。
 
@@ -93,24 +93,24 @@ CRL 默认有效 30 天，刷新时保留全部吊销记录并增加编号。页
 
 所有路径属于这个独立 CA 服务，不属于 EMS 的 `/api/cert/*`。JSON 成功响应不含 EMS 的 `status=3` 外壳；错误统一为 `{"error":"...","message":"..."}`。除获取页面、静态资源、会话信息和登录外均需登录。所有 POST（包括登录）需要会话 Cookie 和 `X-CSRF-Token`。
 
-| 方法 | 路径 | 用途 |
-|---|---|---|
-| GET | `/api/session` | 获取登录状态和 CSRF token |
-| POST | `/api/login` | 管理员登录，返回新的 token |
-| POST | `/api/logout` | 注销当前会话，同时锁定 CA |
-| GET / POST | `/api/ca` | 查看状态 / 首次生成 CA |
-| POST | `/api/ca/unlock` | 使用 CA 保护口令解锁 |
-| POST | `/api/ca/lock` | 锁定 CA |
-| GET | `/api/ca/certificate` | 下载根证书 |
-| GET | `/api/ca/crl` | 下载当前 CRL |
-| POST | `/api/ca/crl/refresh` | 更新 CRL |
-| GET | `/api/devices?limit=20&offset=0` | 分页查询记录；每页最多 200 条 |
-| POST | `/api/devices` | 生成设备密钥、CSR 并签发，需 `Idempotency-Key` |
-| GET | `/api/devices/{id}/certificate` | 下载设备证书 |
-| GET | `/api/devices/{id}/csr` | 下载设备 CSR |
-| POST | `/api/devices/{id}/export` | 下载 ZIP；含设备私钥 |
-| POST | `/api/devices/{id}/revoke` | 吊销设备证书并更新 CRL |
-| GET | `/api/events` | 最近 200 条操作记录 |
+| 方法       | 路径                               | 用途                                             |
+| ---------- | ---------------------------------- | ------------------------------------------------ |
+| GET        | `/api/session`                   | 获取登录状态和 CSRF token                        |
+| POST       | `/api/login`                     | 管理员登录，返回新的 token                       |
+| POST       | `/api/logout`                    | 注销当前会话，同时锁定 CA                        |
+| GET / POST | `/api/ca`                        | 查看状态 / 首次生成 CA                           |
+| POST       | `/api/ca/unlock`                 | 使用 CA 保护口令解锁                             |
+| POST       | `/api/ca/lock`                   | 锁定 CA                                          |
+| GET        | `/api/ca/certificate`            | 下载根证书                                       |
+| GET        | `/api/ca/crl`                    | 下载当前 CRL                                     |
+| POST       | `/api/ca/crl/refresh`            | 更新 CRL                                         |
+| GET        | `/api/devices?limit=20&offset=0` | 分页查询记录；每页最多 200 条                    |
+| POST       | `/api/devices`                   | 生成设备密钥、CSR 并签发，需 `Idempotency-Key` |
+| GET        | `/api/devices/{id}/certificate`  | 下载设备证书                                     |
+| GET        | `/api/devices/{id}/csr`          | 下载设备 CSR                                     |
+| POST       | `/api/devices/{id}/export`       | 下载 ZIP；含设备私钥                             |
+| POST       | `/api/devices/{id}/revoke`       | 吊销设备证书并更新 CRL                           |
+| GET        | `/api/events`                    | 最近 200 条操作记录                              |
 
 CA 初始化示例（P-256；CA 自身也可指定 RSA 和 rsa_bits）：
 

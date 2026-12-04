@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.22.0"/>
+    <errors>
+        <error id="nullPointer" severity="error" msg="Null pointer dereference" verbose="Null pointer dereference" cwe="476" hash="1779981415823207370" file0="docs/LC4-1文档修订记录/2026-12-03/Cppcheck静态扫描_2.22.0_正式/model_validation/pthread_cond_init_null_attr.c">
+            <location file="docs/LC4-1文档修订记录/2026-12-03/Cppcheck静态扫描_2.22.0_正式/model_validation/pthread_cond_init_null_attr.c" line="2" column="55" info="Null pointer dereference"/>
+        </error>
+    </errors>
+</results>

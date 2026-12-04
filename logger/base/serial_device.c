@@ -107,7 +107,16 @@ start_routine = (void *)MV_UPS_Task;
 
 LOG_INFO("创建中的是%d",dev_group->dev_fd );
 // 创建任务线程
-pthread_create(&thread_id, &thread_attr, start_routine, (void *)dev_group);
+if (start_routine == NULL)
+{
+    LOG_INFO("Unsupported serial device type: %d", dev_group->dev_type);
+    continue;
+}
+if (pthread_create(&thread_id, &thread_attr, start_routine, (void *)dev_group) != 0)
+{
+    LOG_INFO("Serial device thread creation failed: %d", dev_group->dev_type);
+    continue;
+}
 do
 {
 usleep(100);

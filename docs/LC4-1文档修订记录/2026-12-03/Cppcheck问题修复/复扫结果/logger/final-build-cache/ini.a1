@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/lib/ini.c">
+            <location file="logger/lib/ini.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;c&apos; can be reduced." verbose="The scope of the variable &apos;c&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="8964810299813984826" file0="logger/lib/ini.c">
+            <location file="logger/lib/ini.c" line="234" column="10"/>
+            <symbol>c</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;matched&apos; can be reduced." verbose="The scope of the variable &apos;matched&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="15366798168538522559" file0="logger/lib/ini.c">
+            <location file="logger/lib/ini.c" line="282" column="10"/>
+            <symbol>matched</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/lib/ini.c:64:14" call-funcname="strncpy0" call-argnr="1" file="logger/lib/ini.c" line="160" col="25" call-argexpr="section" call-argvaluetype="7" call-argvalue="50" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.c:46:14" call-funcname="find_chars_or_comment" call-argnr="2" file="logger/lib/ini.c" line="176" col="44" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.c:64:14" call-funcname="strncpy0" call-argnr="1" file="logger/lib/ini.c" line="184" col="25" call-argexpr="prev_name" call-argvaluetype="7" call-argvalue="50" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:61:5" call-funcname="ini_parse_stream" call-argnr="2" file="logger/lib/ini.c" line="260" col="28" call-argexpr="&amp;ctx" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.c:36:14" call-funcname="lskip" call-argnr="1" file="logger/lib/ini.c" line="309" col="61" call-argexpr="bufferValue" call-argvaluetype="7" call-argvalue="512" call-argvalue-ufr="0"/><function-call call-id="logger/lib/ini.h:61:5" call-funcname="ini_parse_stream" call-argnr="2" file="logger/lib/ini.c" line="210" col="12" my-id="logger/lib/ini.h:56:5" my-argnr="1"/>
+<function-call call-id="logger/lib/ini.h:61:5" call-funcname="ini_parse_stream" call-argnr="3" file="logger/lib/ini.c" line="210" col="12" my-id="logger/lib/ini.h:56:5" my-argnr="2"/>
+<function-call call-id="logger/lib/ini.h:61:5" call-funcname="ini_parse_stream" call-argnr="4" file="logger/lib/ini.c" line="210" col="12" my-id="logger/lib/ini.h:56:5" my-argnr="3"/>
+<function-call call-id="logger/lib/ini.h:56:5" call-funcname="ini_parse_file" call-argnr="2" file="logger/lib/ini.c" line="222" col="13" my-id="logger/lib/ini.h:52:5" my-argnr="2"/>
+<function-call call-id="logger/lib/ini.h:56:5" call-funcname="ini_parse_file" call-argnr="3" file="logger/lib/ini.c" line="222" col="13" my-id="logger/lib/ini.h:52:5" my-argnr="3"/>
+<function-call call-id="logger/lib/ini.h:61:5" call-funcname="ini_parse_stream" call-argnr="3" file="logger/lib/ini.c" line="260" col="12" my-id="logger/lib/ini.h:67:5" my-argnr="2"/>
+<function-call call-id="logger/lib/ini.h:61:5" call-funcname="ini_parse_stream" call-argnr="4" file="logger/lib/ini.c" line="260" col="12" my-id="logger/lib/ini.h:67:5" my-argnr="3"/>
+<function-call call-id="logger/lib/ini.c:27:14" call-funcname="rstrip" call-argnr="1" file="logger/lib/ini.c" line="266" col="28" my-id="logger/lib/ini.c:264:14" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/lib/ini.c:36:14" my-argnr="1" my-argname="s" file="logger/lib/ini.c" line="38" col="13" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.c:46:14" my-argnr="1" my-argname="s" file="logger/lib/ini.c" line="50" col="13" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.c:64:14" my-argnr="1" my-argname="dest" file="logger/lib/ini.c" line="66" col="13" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.c:64:14" my-argnr="2" my-argname="src" file="logger/lib/ini.c" line="66" col="19" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.h:61:5" my-argnr="1" my-argname="reader" file="logger/lib/ini.c" line="111" col="12" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.h:52:5" my-argnr="1" my-argname="filename" file="logger/lib/ini.c" line="219" col="18" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.h:70:5" my-argnr="4" my-argname="file" file="logger/lib/ini.c" line="284" col="19" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/lib/ini.c:36:14" my-argnr="1" my-argname="s" file="logger/lib/ini.c" line="38" col="13" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.c:46:14" my-argnr="1" my-argname="s" file="logger/lib/ini.c" line="50" col="13" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.c:64:14" my-argnr="2" my-argname="src" file="logger/lib/ini.c" line="66" col="19" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.h:61:5" my-argnr="1" my-argname="reader" file="logger/lib/ini.c" line="111" col="12" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.h:52:5" my-argnr="1" my-argname="filename" file="logger/lib/ini.c" line="219" col="18" value="0"/>
+    <unsafe-usage my-id="logger/lib/ini.h:70:5" my-argnr="4" my-argname="file" file="logger/lib/ini.c" line="284" col="19" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/lib/ini.h</filename>
+  </includes>
+  <hash>14928188437991032096</hash>
+</analyzerinfo>

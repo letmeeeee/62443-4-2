@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/security/goose_log.c">
+            <location file="goose/goose_test/security/goose_log.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;path&apos; can be reduced." verbose="The scope of the variable &apos;path&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7516783657601141270" file0="goose/goose_test/security/goose_log.c">
+            <location file="goose/goose_test/security/goose_log.c" line="30" column="10"/>
+            <symbol>path</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;entry&apos; can be reduced." verbose="The scope of the variable &apos;entry&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="17431179638121101616" file0="goose/goose_test/security/goose_log.c">
+            <location file="goose/goose_test/security/goose_log.c" line="61" column="14"/>
+            <symbol>entry</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/security/goose_log.c:28:13" call-funcname="write_record" call-argnr="1" file="goose/goose_test/security/goose_log.c" line="80" col="25" call-argexpr="warning" call-argvaluetype="7" call-argvalue="160" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_log.h:5:6" call-funcname="goose_log_write" call-argnr="8" file="goose/goose_test/security/goose_log.c" line="128" col="20" call-argexpr="shown" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/security/goose_log.c" line="127" col="9" info="Assuming that condition &apos;!shown&apos; is not redundant"/>
+</function-call><function-call call-id="goose/goose_test/security/goose_log.h:5:6" call-funcname="goose_log_write" call-argnr="9" file="goose/goose_test/security/goose_log.c" line="128" col="20" call-argexpr="hex" call-argvaluetype="7" call-argvalue="193" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_log.c:28:13" call-funcname="write_record" call-argnr="1" file="goose/goose_test/security/goose_log.c" line="170" col="17" call-argexpr="record" call-argvaluetype="7" call-argvalue="2400" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_log.c:28:13" call-funcname="write_record" call-argnr="2" file="goose/goose_test/security/goose_log.c" line="170" col="17" call-argexpr="day" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_log.h:5:6" call-funcname="goose_log_write" call-argnr="1" file="goose/goose_test/security/goose_log.c" line="128" col="5" my-id="goose/goose_test/security/goose_log.h:14:6" my-argnr="1"/>
+<function-call call-id="goose/goose_test/security/goose_log.h:5:6" call-funcname="goose_log_write" call-argnr="3" file="goose/goose_test/security/goose_log.c" line="128" col="5" my-id="goose/goose_test/security/goose_log.h:14:6" my-argnr="3"/>
+<function-call call-id="goose/goose_test/security/goose_log.h:5:6" call-funcname="goose_log_write" call-argnr="6" file="goose/goose_test/security/goose_log.c" line="128" col="5" my-id="goose/goose_test/security/goose_log.h:14:6" my-argnr="4"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/security/goose_log.c:28:13" my-argnr="1" my-argname="record" file="goose/goose_test/security/goose_log.c" line="33" col="11" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/security/goose_log.h:5:6" my-argnr="1" my-argname="file" file="goose/goose_test/security/goose_log.c" line="152" col="32" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/security/goose_log.h:5:6" my-argnr="3" my-argname="func" file="goose/goose_test/security/goose_log.c" line="154" col="72" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/security/goose_log.h:5:6" my-argnr="4" my-argname="level" file="goose/goose_test/security/goose_log.c" line="154" col="78" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/security/goose_log.c:28:13" my-argnr="1" my-argname="record" file="goose/goose_test/security/goose_log.c" line="33" col="11" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/security/goose_log.h:5:6" my-argnr="1" my-argname="file" file="goose/goose_test/security/goose_log.c" line="152" col="32" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>goose/goose_test/security/goose_log.h</filename>
+  </includes>
+  <hash>9227630190226843746</hash>
+</analyzerinfo>

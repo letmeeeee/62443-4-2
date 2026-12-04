@@ -1,0 +1,3 @@
+crc16 global:[auchCRCHi,auchCRCLo] call:[return] noreturn:[return]
+FAULT_Mask_Check call:[SysConf_GetInfo]
+LOGIC_Mask_Check call:[SysConf_GetInfo]

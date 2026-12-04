@@ -1,0 +1,246 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;is_Fault==IsNoFault&apos; is always true" verbose="Condition &apos;is_Fault==IsNoFault&apos; is always true" cwe="571" hash="1037018957771685711" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="282" column="19" info="Condition &apos;is_Fault==IsNoFault&apos; is always true"/>
+            <location file="logger/logic/blackstart_sys.c" line="274" column="23" info="Assignment &apos;is_Fault=IsNoFault&apos;, assigned value is 0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_num&apos; can be reduced." verbose="The scope of the variable &apos;pcs_num&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="17108194778361736131" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="272" column="9"/>
+            <symbol>pcs_num</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_addr&apos; can be reduced." verbose="The scope of the variable &apos;pcs_addr&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="3539882327607924750" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="273" column="9"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_num&apos; can be reduced." verbose="The scope of the variable &apos;pcs_num&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7234792681842015004" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="343" column="13"/>
+            <symbol>pcs_num</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_addr&apos; can be reduced." verbose="The scope of the variable &apos;pcs_addr&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="12240310049652915507" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="344" column="13"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_num&apos; can be reduced." verbose="The scope of the variable &apos;pcs_num&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="11081989764801067627" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="390" column="9"/>
+            <symbol>pcs_num</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_addr&apos; can be reduced." verbose="The scope of the variable &apos;pcs_addr&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="6614394819334550198" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="391" column="9"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="shadowArgument" severity="style" msg="Local variable &apos;sys_num&apos; shadows outer argument" verbose="Local variable &apos;sys_num&apos; shadows outer argument" cwe="398" hash="13518027299478431041" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="1251" column="21" info="Shadow local variable"/>
+            <location file="logger/logic/blackstart_sys.c" line="1211" column="69" info="Shadowed argument"/>
+            <symbol>sys_num</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="12180489733343215535" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="254" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="2374631754471964003" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="338" column="15" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="17671103824450594334" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="485" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="9072856120013743678" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="545" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="10939021213659617000" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="569" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="17119253548802567364" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="851" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;cfg&apos; can be declared as pointer to const" verbose="Variable &apos;cfg&apos; can be declared as pointer to const" cwe="398" hash="7894953562501725164" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="943" column="14" info="Variable &apos;cfg&apos; can be declared as pointer to const"/>
+            <symbol>cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="8814575802032115940" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="1213" column="16" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="2690661027191451900" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="254" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: state" verbose="Unused variable: state" cwe="563" hash="16168707408033487114" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="252" column="20"/>
+            <symbol>state</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_num&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_num&apos; is assigned a value that is never used." cwe="563" hash="13057888037325738928" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="272" column="16"/>
+            <symbol>pcs_num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="15216828507566917891" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="273" column="17"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="10525723438987680095" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="285" column="18"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="591390442657383748" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="338" column="23"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;all_close&apos; is assigned a value that is never used." verbose="Variable &apos;all_close&apos; is assigned a value that is never used." cwe="563" hash="10663073810989528960" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="339" column="26"/>
+            <symbol>all_close</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_sys_state&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_sys_state&apos; is assigned a value that is never used." cwe="563" hash="16934133951536951334" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="340" column="29"/>
+            <symbol>pcs_sys_state</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;flag_set_start&apos; is assigned a value that is never used." verbose="Variable &apos;flag_set_start&apos; is assigned a value that is never used." cwe="563" hash="4404945170993357668" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="341" column="33"/>
+            <symbol>flag_set_start</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;flag_timer_started&apos; is assigned a value that is never used." verbose="Variable &apos;flag_timer_started&apos; is assigned a value that is never used." cwe="563" hash="17870961486208812702" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="342" column="34"/>
+            <symbol>flag_timer_started</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_num&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_num&apos; is assigned a value that is never used." cwe="563" hash="12526279860974428141" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="343" column="20"/>
+            <symbol>pcs_num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="15092738631427877586" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="344" column="21"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="10554174018514198836" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="350" column="18"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_num&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_num&apos; is assigned a value that is never used." cwe="563" hash="18268463388334569048" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="390" column="16"/>
+            <symbol>pcs_num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="8521877067172091819" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="391" column="17"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="11902704449292451225" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="397" column="18"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;master_no_run&apos; is assigned a value that is never used." verbose="Variable &apos;master_no_run&apos; is assigned a value that is never used." cwe="563" hash="15606931096573658458" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="424" column="27"/>
+            <symbol>master_no_run</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;all_safe&apos; is assigned a value that is never used." verbose="Variable &apos;all_safe&apos; is assigned a value that is never used." cwe="563" hash="3088021528788123066" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="521" column="20"/>
+            <symbol>all_safe</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sub_end&apos; is assigned a value that is never used." verbose="Variable &apos;sub_end&apos; is assigned a value that is never used." cwe="563" hash="10496986005767509535" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="523" column="21"/>
+            <symbol>sub_end</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="11617607752549756209" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="545" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_no_run&apos; is assigned a value that is never used." verbose="Variable &apos;is_no_run&apos; is assigned a value that is never used." cwe="563" hash="3228417823228783293" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="546" column="21"/>
+            <symbol>is_no_run</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="10929311414602889783" file0="logger/logic/blackstart_sys.c">
+            <location file="logger/logic/blackstart_sys.c" line="851" column="14"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/logic/blackstart_sys.c" line="295" col="9" call-argexpr="pcs_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/logic/blackstart_sys.c" line="284" col="33" info="Assignment &apos;pcs_num=(sys_num!=0)?2:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="2" file="logger/logic/blackstart_sys.c" line="296" col="40" call-argexpr="&amp;pcsreq" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/logic/blackstart_sys.c" line="307" col="9" call-argexpr="pcs_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/logic/blackstart_sys.c" line="298" col="18" info="Assuming that condition &apos;pcs_num&gt;=0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="2" file="logger/logic/blackstart_sys.c" line="308" col="40" call-argexpr="&amp;pcsreq" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/logic/blackstart_sys.c" line="360" col="9" call-argexpr="pcs_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/logic/blackstart_sys.c" line="349" col="33" info="Assignment &apos;pcs_num=(sys_num!=0)?2:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="2" file="logger/logic/blackstart_sys.c" line="361" col="40" call-argexpr="&amp;pcsreq" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/logic/blackstart_sys.c" line="407" col="9" call-argexpr="pcs_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/logic/blackstart_sys.c" line="396" col="33" info="Assignment &apos;pcs_num=(sys_num!=0)?2:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="2" file="logger/logic/blackstart_sys.c" line="408" col="40" call-argexpr="&amp;pcsreq" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:164:7" call-funcname="SUB_ENABLED_SYS" call-argnr="2" file="logger/logic/blackstart_sys.c" line="495" col="33" call-argexpr="sub" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:164:7" call-funcname="SUB_ENABLED_SYS" call-argnr="2" file="logger/logic/blackstart_sys.c" line="579" col="29" call-argexpr="sub" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:154:7" call-funcname="Get_PCS_Comm" call-argnr="1" file="logger/logic/blackstart_sys.c" line="680" col="39" call-argexpr="pcs" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/logic/blackstart_sys.c" line="692" col="20" info="Assuming that condition &apos;pcs==0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/logic/blackstart_sys.c:10:13" call-funcname="slave_pcs_clear_points_on_fault" call-argnr="1" file="logger/logic/blackstart_sys.c" line="689" col="43" call-argexpr="pcs" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/logic/blackstart_sys.c" line="692" col="20" info="Assuming that condition &apos;pcs==0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/logic/blackstart_sys.c:11:13" call-funcname="pcs_clear_points_on_fault" call-argnr="1" file="logger/logic/blackstart_sys.c" line="700" col="43" call-argexpr="sys_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/logic/blackstart_sys.c" line="697" col="42" info="Assignment &apos;sys_num=(pcs==2)?1:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="8" file="logger/logic/blackstart_sys.c" line="709" col="13" call-argexpr="pcs" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/logic/blackstart_sys.c" line="692" col="20" info="Assuming that condition &apos;pcs==0&apos; is not redundant"/>
+</function-call>  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/blackstart_sys.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>9406176858600568753</hash>
+</analyzerinfo>

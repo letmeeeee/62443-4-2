@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/goose_multi_sub.c">
+            <location file="goose/goose_test/goose_multi_sub.c" line="0" column="0"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e&apos; can be declared as pointer to const" verbose="Variable &apos;e&apos; can be declared as pointer to const" cwe="398" hash="3357694816367477136" file0="goose/goose_test/goose_multi_sub.c">
+            <location file="goose/goose_test/goose_multi_sub.c" line="40" column="19" info="Variable &apos;e&apos; can be declared as pointer to const"/>
+            <symbol>e</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:1004:1" call-funcname="MmsValue_printToBuffer" call-argnr="2" file="goose/goose_test/goose_multi_sub.c" line="32" col="47" call-argexpr="buf" call-argvaluetype="7" call-argvalue="128" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:1004:1" call-funcname="MmsValue_printToBuffer" call-argnr="2" file="goose/goose_test/goose_multi_sub.c" line="72" col="43" call-argexpr="buf" call-argvaluetype="7" call-argvalue="256" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:84:1" call-funcname="GooseSubscriber_create" call-argnr="2" file="goose/goose_test/goose_multi_sub.c" line="120" col="53" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:171:1" call-funcname="GooseSubscriber_setListener" call-argnr="3" file="goose/goose_test/goose_multi_sub.c" line="127" col="36" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:100:1" call-funcname="GooseSubscriber_getGoCbRef" call-argnr="1" file="goose/goose_test/goose_multi_sub.c" line="86" col="23" my-id="goose/goose_test/goose_multi_sub.c:82:13" my-argnr="1"/>
+  </FileInfo>
+  <includes>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_ethernet.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_receiver.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_subscriber.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/r_session/r_session.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>13243823067414505880</hash>
+</analyzerinfo>

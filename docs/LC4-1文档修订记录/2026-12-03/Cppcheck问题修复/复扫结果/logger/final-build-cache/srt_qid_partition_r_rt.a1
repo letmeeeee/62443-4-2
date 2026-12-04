@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/dsp/dspsrt_rt.h:241:21" my-argnr="1" my-argname="qid_array" file="logger/sort/srt_qid_partition_r_rt.c" line="17" col="23" value="0"/>
+    <unsafe-usage my-id="logger/dsp/dspsrt_rt.h:241:21" my-argnr="2" my-argname="qid_index" file="logger/sort/srt_qid_partition_r_rt.c" line="17" col="37" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/dsp/dsp_iso_math_rt.h</filename>
+    <filename>logger/dsp/dsp_rt.h</filename>
+    <filename>logger/dsp/dspsrt_rt.h</filename>
+    <filename>logger/dsp/libmw_src_util.h</filename>
+    <filename>logger/logic/rtwtypes.h</filename>
+  </includes>
+  <hash>17101898432069122485</hash>
+</analyzerinfo>

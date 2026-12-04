@@ -1,0 +1,1 @@
+PASS: file CSR/CA-chain import, independent persisted keys, mutual TLS Modbus exchange, RSA-2048/3072 mixed-size peers and existing-key reuse, peer IP SAN rejection, no self-signing/fallback, missing/mismatched/insecure keys rejected; live peer snapshot/Flask read, disconnect cleanup, crash recovery and I/O failure isolation

@@ -1,0 +1,4 @@
+Get_SystemTime call:[localtime,sprintf,time] noreturn:[sprintf]
+GetDIsignalUsedStatus
+interfaces_update global:[NetworkTotalData,g_log_mutex] call:[close,dzlog,fclose,fopen,fprintf,lseek,memset,open,pthread_mutex_lock,pthread_mutex_unlock,read,sizeof,sleep,sprintf,strcat,strcpy,strlen,strstr,while] noreturn:[pthread_mutex_unlock,while]
+IP_Config_Update_Task global:[BMS_IP,DI_IGNORE,E1210_IP,E1214_IP,LOCAL_IP,NetworkTotalData,PCS_IP,g_log_mutex] call:[Do_System,Get_SystemTime,SysConf_GetInfo,close,dzlog,ini_update,interfaces_update,lseek,memset,open,pthread_mutex_lock,pthread_mutex_unlock,read,sizeof,sleep,sprintf,sscanf,strstr,while] noreturn:[Do_System,pthread_mutex_unlock,sleep]

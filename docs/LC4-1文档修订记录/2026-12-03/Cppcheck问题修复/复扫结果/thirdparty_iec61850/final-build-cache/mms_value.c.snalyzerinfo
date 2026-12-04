@@ -1,0 +1,106 @@
+bitStringByteSize call:[return]
+MmsValue_getBitStringByteSize call:[bitStringByteSize] noreturn:[bitStringByteSize]
+updateStructuredComponent call:[MmsValue_update]
+MmsValue_newIntegerFromBerInteger call:[Memory_calloc,sizeof]
+MmsValue_newUnsignedFromBerInteger call:[Memory_calloc,sizeof]
+MmsValue_equals call:[Asn1PrimitivaValue_compare,MmsValue_equals,bitStringByteSize,memcmp,strcmp]
+MmsValue_equalTypes call:[MmsValue_equalTypes]
+MmsValue_update call:[BerInteger_setFromBerInteger,Memory_free,Memory_malloc,MmsValue_getBitStringBit,MmsValue_setBitStringBit,MmsValue_setMmsString,MmsValue_setVisibleString,abs,bitStringByteSize,memcpy,updateStructuredComponent] noreturn:[MmsValue_setBitStringBit,memcpy]
+MmsValue_newDataAccessError call:[Memory_calloc,sizeof]
+MmsValue_newBitString call:[Memory_calloc,Memory_free,abs,bitStringByteSize,sizeof]
+getBitStringByteSize
+MmsValue_deleteAllBitStringBits call:[getBitStringByteSize]
+MmsValue_setAllBitStringBits call:[getBitStringByteSize]
+MmsValue_getBitStringSize
+MmsValue_getNumberOfSetBits call:[getBitStringByteSize]
+MmsValue_setBitStringBit
+MmsValue_getBitStringBit
+MmsValue_getBitStringAsInteger call:[MmsValue_getBitStringBit]
+MmsValue_setBitStringFromInteger call:[MmsValue_setBitStringBit] noreturn:[MmsValue_setBitStringBit]
+MmsValue_getBitStringAsIntegerBigEndian call:[MmsValue_getBitStringBit]
+MmsValue_setBitStringFromIntegerBigEndian call:[MmsValue_setBitStringBit] noreturn:[MmsValue_setBitStringBit]
+MmsValue_newFloat call:[Memory_malloc,memcpy,sizeof] noreturn:[memcpy]
+MmsValue_setFloat call:[memcpy,sizeof] noreturn:[memcpy]
+MmsValue_setDouble call:[memcpy,sizeof] noreturn:[memcpy]
+MmsValue_newDouble call:[Memory_calloc,memcpy,sizeof] noreturn:[memcpy]
+MmsValue_newIntegerFromInt8 call:[BerInteger_createFromInt32,Memory_calloc,Memory_free,sizeof]
+MmsValue_newIntegerFromInt16 call:[BerInteger_createFromInt32,Memory_calloc,Memory_free,sizeof]
+MmsValue_setInt8 call:[Asn1PrimitiveValue_getMaxSize,BerInteger_setInt32] noreturn:[BerInteger_setInt32]
+MmsValue_setInt16 call:[Asn1PrimitiveValue_getMaxSize,BerInteger_setInt32] noreturn:[BerInteger_setInt32]
+MmsValue_setInt32 call:[Asn1PrimitiveValue_getMaxSize,BerInteger_setInt32] noreturn:[BerInteger_setInt32]
+MmsValue_setInt64 call:[Asn1PrimitiveValue_getMaxSize,BerInteger_setInt64] noreturn:[BerInteger_setInt64]
+MmsValue_setUint32 call:[Asn1PrimitiveValue_getMaxSize,BerInteger_setUint32] noreturn:[BerInteger_setUint32]
+MmsValue_setUint16 call:[Asn1PrimitiveValue_getMaxSize,BerInteger_setUint16] noreturn:[BerInteger_setUint16]
+MmsValue_setUint8 call:[Asn1PrimitiveValue_getMaxSize,BerInteger_setUint8] noreturn:[BerInteger_setUint8]
+MmsValue_setBoolean
+MmsValue_getBoolean
+MmsValue_setUtcTime call:[memcpyReverseByteOrder]
+setUtcTimeMs call:[memcpyReverseByteOrder]
+MmsValue_setUtcTimeMs call:[setUtcTimeMs]
+MmsValue_setUtcTimeMsEx call:[setUtcTimeMs]
+MmsValue_setUtcTimeQuality
+MmsValue_getUtcTimeQuality
+MmsValue_setUtcTimeByBuffer
+MmsValue_getUtcTimeBuffer
+MmsValue_getUtcTimeInMs call:[memcpyReverseByteOrder]
+MmsValue_getUtcTimeInMsWithUs call:[memcpyReverseByteOrder]
+MmsValue_newIntegerFromInt32 call:[BerInteger_createFromInt32,Memory_calloc,Memory_free,sizeof]
+MmsValue_newUnsignedFromUint32 call:[BerInteger_createFromUint32,Memory_calloc,Memory_free,sizeof]
+MmsValue_newIntegerFromInt64 call:[BerInteger_createFromInt64,Memory_calloc,Memory_free,sizeof]
+MmsValue_toInt32 call:[BerInteger_toInt32] noreturn:[BerInteger_toInt32]
+MmsValue_toUint32 call:[BerInteger_toUint32] noreturn:[BerInteger_toUint32]
+MmsValue_toInt64 call:[BerInteger_toInt64] noreturn:[BerInteger_toInt64]
+MmsValue_toFloat call:[memcpy,return,sizeof]
+MmsValue_toDouble call:[memcpy,return,sizeof]
+MmsValue_toUnixTimestamp
+MmsValue_getSizeInMemory call:[MemoryAllocator_getAlignedSize,MmsValue_getSizeInMemory,abs,bitStringByteSize,sizeof,strlen] noreturn:[MmsValue_getSizeInMemory]
+MmsValue_cloneToBuffer call:[MemoryAllocator_getAlignedSize,MmsValue_cloneToBuffer,StringUtils_copyStringMax,abs,bitStringByteSize,memcpy,sizeof,strlen] noreturn:[MemoryAllocator_getAlignedSize,MmsValue_cloneToBuffer]
+MmsValue_clone call:[Asn1PrimitiveValue_clone,Memory_calloc,Memory_free,Memory_malloc,MmsValue_clone,MmsValue_delete,StringUtils_copyStringMax,abs,bitStringByteSize,memcpy,sizeof] noreturn:[StringUtils_copyStringMax,memcpy]
+MmsValue_getArraySize
+MmsValue_delete call:[Asn1PrimitiveValue_destroy,Memory_free,MmsValue_delete] noreturn:[Memory_free,MmsValue_delete]
+MmsValue_deleteConditional call:[Asn1PrimitiveValue_destroy,Memory_free,MmsValue_deleteConditional] noreturn:[Memory_free,MmsValue_deleteConditional]
+MmsValue_newInteger call:[BerInteger_createInt32,BerInteger_createInt64,Memory_calloc,Memory_free,sizeof] noreturn:[BerInteger_createInt32,BerInteger_createInt64]
+MmsValue_newUnsigned call:[BerInteger_createInt32,BerInteger_createInt64,Memory_calloc,Memory_free,sizeof] noreturn:[BerInteger_createInt32,BerInteger_createInt64]
+MmsValue_newBoolean call:[Memory_calloc,sizeof]
+MmsValue_newOctetString call:[Memory_calloc,Memory_free,abs,sizeof]
+MmsValue_setOctetString call:[abs,memcpy]
+MmsValue_setOctetStringOctet call:[abs]
+MmsValue_getOctetStringSize
+MmsValue_getOctetStringMaxSize call:[abs] noreturn:[abs]
+MmsValue_getOctetStringBuffer
+MmsValue_getOctetStringOctet
+MmsValue_newStructure call:[Memory_calloc,Memory_free,MmsValue_delete,MmsValue_newDefaultValue,sizeof]
+MmsValue_newDefaultValue call:[Memory_calloc,Memory_free,MmsValue_createArray,MmsValue_newBinaryTime,MmsValue_newBoolean,MmsValue_newInteger,MmsValue_newMmsStringWithSize,MmsValue_newStructure,MmsValue_newUnsigned,MmsValue_newVisibleStringWithSize,abs,memset,sizeof] noreturn:[Memory_calloc,MmsValue_newBinaryTime]
+setVisibleStringValue call:[Memory_free,Memory_malloc,StringUtils_copyStringMax,strlen] noreturn:[StringUtils_copyStringMax]
+MmsValue_newString call:[Memory_calloc,Memory_free,Memory_malloc,setVisibleStringValue,sizeof,strlen] noreturn:[setVisibleStringValue]
+MmsValue_newVisibleString call:[MmsValue_newString] noreturn:[MmsValue_newString]
+MmsValue_newStringWithSize call:[Memory_calloc,Memory_free,Memory_malloc,sizeof]
+MmsValue_newVisibleStringWithSize call:[MmsValue_newStringWithSize] noreturn:[MmsValue_newStringWithSize]
+MmsValue_newMmsString call:[MmsValue_newString] noreturn:[MmsValue_newString]
+MmsValue_newMmsStringWithSize call:[MmsValue_newStringWithSize] noreturn:[MmsValue_newStringWithSize]
+MmsValue_newBinaryTime call:[Memory_calloc,sizeof]
+MmsValue_setBinaryTime
+MmsValue_getBinaryTimeAsUtcMs
+MmsValue_getDataAccessError
+MmsValue_setMmsString call:[setVisibleStringValue] noreturn:[setVisibleStringValue]
+MmsValue_newStringFromByteArray call:[Memory_calloc,Memory_free,StringUtils_createStringFromBuffer,sizeof]
+MmsValue_newVisibleStringFromByteArray call:[MmsValue_newStringFromByteArray] noreturn:[MmsValue_newStringFromByteArray]
+MmsValue_newMmsStringFromByteArray call:[MmsValue_newStringFromByteArray] noreturn:[MmsValue_newStringFromByteArray]
+MmsValue_setVisibleString call:[setVisibleStringValue] noreturn:[setVisibleStringValue]
+MmsValue_toString
+MmsValue_getStringSize
+MmsValue_newUtcTime call:[Memory_calloc,sizeof]
+MmsValue_newUtcTimeByMsTime call:[Memory_calloc,MmsValue_setUtcTimeMs,sizeof]
+MmsValue_createArray call:[Memory_calloc,Memory_free,MmsValue_delete,MmsValue_newDefaultValue,sizeof]
+MmsValue_createEmptyArray call:[Memory_calloc,Memory_free,sizeof]
+MmsValue_createEmptyStructure call:[MmsValue_createEmptyArray]
+MmsValue_setElement
+MmsValue_getElement
+MmsValue_setDeletable
+MmsValue_setDeletableRecursive call:[MmsValue_getArraySize,MmsValue_getElement,MmsValue_getType,MmsValue_setDeletable,MmsValue_setDeletableRecursive] noreturn:[MmsValue_setDeletable,MmsValue_setDeletableRecursive]
+MmsValue_isDeletable
+MmsValue_getType
+MmsValue_getSubElement call:[MmsVariableSpecification_getChildValue] noreturn:[MmsVariableSpecification_getChildValue]
+MmsValue_getTypeString call:[MmsValue_getType]
+MmsValue_printToBuffer call:[Conversions_msTimeToGeneralizedTime,MmsValue_getArraySize,MmsValue_getBinaryTimeAsUtcMs,MmsValue_getBitStringBit,MmsValue_getBitStringSize,MmsValue_getBoolean,MmsValue_getElement,MmsValue_getOctetStringSize,MmsValue_getType,MmsValue_getUtcTimeInMs,MmsValue_printToBuffer,MmsValue_toFloat,MmsValue_toInt64,MmsValue_toString,MmsValue_toUint32,StringUtils_copyStringMax,memset,snprintf,strnlen] noreturn:[StringUtils_copyStringMax,snprintf]
+MmsError_toString

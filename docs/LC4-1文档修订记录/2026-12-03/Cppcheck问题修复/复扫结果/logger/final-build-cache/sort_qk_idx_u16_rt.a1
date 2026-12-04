@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/sort/sort_qk_idx_u16_rt.c">
+            <location file="logger/sort/sort_qk_idx_u16_rt.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/sort/sort_qk_idx_u16_rt.c:20:18" call-funcname="findPivot" call-argnr="5" file="logger/sort/sort_qk_idx_u16_rt.c" line="75" col="18" call-argexpr="&amp;pivot" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="logger/sort/sort_qk_idx_u16_rt.c:20:18" call-funcname="findPivot" call-argnr="5" file="logger/sort/sort_qk_idx_u16_rt.c" line="75" col="18" call-argexpr="pivot" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/sort/sort_qk_idx_u16_rt.c:20:18" call-funcname="findPivot" call-argnr="1" file="logger/sort/sort_qk_idx_u16_rt.c" line="75" col="9" my-id="logger/dsp/dspsrt_rt.h:88:20" my-argnr="1"/>
+<function-call call-id="logger/sort/sort_qk_idx_u16_rt.c:20:18" call-funcname="findPivot" call-argnr="2" file="logger/sort/sort_qk_idx_u16_rt.c" line="75" col="9" my-id="logger/dsp/dspsrt_rt.h:88:20" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/sort/sort_qk_idx_u16_rt.c:20:18" my-argnr="1" my-argname="dataArray" file="logger/sort/sort_qk_idx_u16_rt.c" line="27" col="5" value="0"/>
+    <unsafe-usage my-id="logger/sort/sort_qk_idx_u16_rt.c:20:18" my-argnr="2" my-argname="idxArray" file="logger/sort/sort_qk_idx_u16_rt.c" line="27" col="5" value="0"/>
+    <unsafe-usage my-id="logger/sort/sort_qk_idx_u16_rt.c:50:14" my-argnr="1" my-argname="dataArray" file="logger/sort/sort_qk_idx_u16_rt.c" line="53" col="23" value="0"/>
+    <unsafe-usage my-id="logger/sort/sort_qk_idx_u16_rt.c:50:14" my-argnr="2" my-argname="idxArray" file="logger/sort/sort_qk_idx_u16_rt.c" line="53" col="37" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/dsp/dsp_iso_math_rt.h</filename>
+    <filename>logger/dsp/dsp_rt.h</filename>
+    <filename>logger/dsp/dspsrt_rt.h</filename>
+    <filename>logger/dsp/libmw_src_util.h</filename>
+    <filename>logger/logic/rtwtypes.h</filename>
+  </includes>
+  <hash>7270748339729391808</hash>
+</analyzerinfo>

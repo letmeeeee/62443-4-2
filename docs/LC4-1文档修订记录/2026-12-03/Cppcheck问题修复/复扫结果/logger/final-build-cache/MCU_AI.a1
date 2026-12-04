@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="checkLevelNormal" severity="information" msg="Limiting ValueFlow analysis in function &apos;MCU_AI_step&apos; since it is too complex. Please specify --check-level=exhaustive to perform full analysis." verbose="Limiting ValueFlow analysis in function &apos;MCU_AI_step&apos; since it is too complex. Please specify --check-level=exhaustive to perform full analysis." file0="logger/logic/MCU_AI.c">
+            <location file="logger/logic/MCU_AI.c" line="88" column="1"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/logic/MCU_AI.c">
+            <location file="logger/logic/MCU_AI.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/dsp/dspsrt_rt.h:67:20" call-funcname="MWDSP_Sort_Qk_Idx_R" call-argnr="3" file="logger/logic/MCU_AI.c" line="1253" col="28" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/dsp/dspsrt_rt.h:78:20" call-funcname="MWDSP_Sort_Qk_Idx_U32" call-argnr="3" file="logger/logic/MCU_AI.c" line="5910" col="30" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/dsp/dspsrt_rt.h:67:20" call-funcname="MWDSP_Sort_Qk_Idx_R" call-argnr="3" file="logger/logic/MCU_AI.c" line="6535" col="28" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/dsp/dspsrt_rt.h:78:20" call-funcname="MWDSP_Sort_Qk_Idx_U32" call-argnr="3" file="logger/logic/MCU_AI.c" line="8042" col="30" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/logic/MCU_AI.c:33:13" my-argnr="3" my-argname="rty_Out1" file="logger/logic/MCU_AI.c" line="54" col="6" value="0"/>
+    <unsafe-usage my-id="logger/logic/MCU_AI.c:33:13" my-argnr="4" my-argname="rty_Out2" file="logger/logic/MCU_AI.c" line="57" col="6" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/dsp/dsp_iso_math_rt.h</filename>
+    <filename>logger/dsp/dsp_rt.h</filename>
+    <filename>logger/dsp/dspsrt_rt.h</filename>
+    <filename>logger/dsp/libmw_src_util.h</filename>
+    <filename>logger/logic/MCU_AI.h</filename>
+    <filename>logger/logic/MCU_AI_types.h</filename>
+    <filename>logger/logic/global_mcu_ai.h</filename>
+    <filename>logger/logic/rtwtypes.h</filename>
+  </includes>
+  <hash>11802090465393657815</hash>
+</analyzerinfo>

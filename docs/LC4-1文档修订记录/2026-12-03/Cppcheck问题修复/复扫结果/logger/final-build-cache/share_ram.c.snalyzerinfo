@@ -1,0 +1,5 @@
+share_Bms_ram_init global:[Ram_Bms] call:[close,exit,ftruncate,mmap,perror,printf,shm_open,sizeof] noreturn:[exit,printf]
+share_Logger_ram_init global:[Ram_Logger] call:[close,exit,ftruncate,mmap,perror,printf,shm_open,sizeof] noreturn:[exit,printf]
+Task_share_ram global:[Ram_Bms,Ram_Logger,pRankM,pRegM,ram_mutex] call:[SysConf_GetInfo,pthread_mutex_lock,pthread_mutex_unlock,share_Bms_ram_init,share_Logger_ram_init,sizeof,sleep] noreturn:[pthread_mutex_unlock]
+get_logger_shared_ram global:[Ram_Logger]
+get_rack_shared_ram global:[Ram_Bms]

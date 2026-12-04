@@ -1,0 +1,4 @@
+file_size call:[stat]
+lTimeToStamp global:[st_ucMonthDays]
+flash_local_Time_stamp global:[Time_stamp,ttvalue] call:[lTimeToStamp,sprintf]
+now_to_stamp global:[Time_stamp]

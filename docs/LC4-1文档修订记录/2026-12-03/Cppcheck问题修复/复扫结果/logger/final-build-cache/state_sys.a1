@@ -1,0 +1,358 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="0" column="0"/>
+        </error>
+        <error id="multiCondition" severity="style" msg="Expression is always false because &apos;else if&apos; condition matches previous condition at line 337." verbose="Expression is always false because &apos;else if&apos; condition matches previous condition at line 337." cwe="398" hash="575412912767957391" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="363" column="28"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;!is_warn_no_stop&apos; is always true" verbose="Condition &apos;!is_warn_no_stop&apos; is always true" cwe="571" hash="12634257252291558882" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1059" column="9" info="Condition &apos;!is_warn_no_stop&apos; is always true"/>
+            <location file="logger/logic/state_sys.c" line="1039" column="60" info="Assuming condition is false"/>
+            <location file="logger/logic/state_sys.c" line="1034" column="34" info="Assuming condition is false"/>
+            <location file="logger/logic/state_sys.c" line="1023" column="29" info="Assignment &apos;is_warn_no_stop=0&apos;, assigned value is 0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;is_no_run == 0&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="10576926702626024312" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2319" column="22"/>
+            <location file="logger/logic/state_sys.c" line="2313" column="23" info="&apos;is_no_run&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;is_no_run == 0&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="17943764674053363318" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2359" column="24"/>
+            <location file="logger/logic/state_sys.c" line="2353" column="23" info="&apos;is_no_run&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;is_no_run == 0&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="11584552464922060100" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2370" column="24"/>
+            <location file="logger/logic/state_sys.c" line="2353" column="23" info="&apos;is_no_run&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;0 == is_no_run&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="13236119735995415874" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2641" column="11"/>
+            <location file="logger/logic/state_sys.c" line="2635" column="23" info="&apos;is_no_run&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;s_warn_stable_prev&apos; can be reduced." verbose="The scope of the variable &apos;s_warn_stable_prev&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="8885087153752332976" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1116" column="19"/>
+            <symbol>s_warn_stable_prev</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_sys_state&apos; can be reduced." verbose="The scope of the variable &apos;pcs_sys_state&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="3274788026254224893" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1448" column="16"/>
+            <symbol>pcs_sys_state</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;flag_set_start&apos; can be reduced." verbose="The scope of the variable &apos;flag_set_start&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="17925050989176364497" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1449" column="18"/>
+            <symbol>flag_set_start</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;flag_timer_started&apos; can be reduced." verbose="The scope of the variable &apos;flag_timer_started&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="14325316448332272073" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1450" column="15"/>
+            <symbol>flag_timer_started</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_num&apos; can be reduced." verbose="The scope of the variable &apos;pcs_num&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="10790410204714602060" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1645" column="8"/>
+            <symbol>pcs_num</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_addr&apos; can be reduced." verbose="The scope of the variable &apos;pcs_addr&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="60008107230282391" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1646" column="9"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_num&apos; can be reduced." verbose="The scope of the variable &apos;pcs_num&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="6178256461231499718" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1926" column="9"/>
+            <symbol>pcs_num</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs_addr&apos; can be reduced." verbose="The scope of the variable &apos;pcs_addr&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="12452935970669006353" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1927" column="9"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;pcs_mask_raw&apos; shadows outer variable" verbose="Local variable &apos;pcs_mask_raw&apos; shadows outer variable" cwe="398" hash="664253432869648390" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="550" column="20" info="Shadow local variable"/>
+            <location file="logger/logic/state_sys.c" line="28" column="7" info="Shadowed variable"/>
+            <symbol>pcs_mask_raw</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;bms_mask_raw&apos; shadows outer variable" verbose="Local variable &apos;bms_mask_raw&apos; shadows outer variable" cwe="398" hash="12195128030061115186" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="551" column="20" info="Shadow local variable"/>
+            <location file="logger/logic/state_sys.c" line="29" column="7" info="Shadowed variable"/>
+            <symbol>bms_mask_raw</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;pcs_mask_raw&apos; shadows outer variable" verbose="Local variable &apos;pcs_mask_raw&apos; shadows outer variable" cwe="398" hash="5472352371868193102" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="599" column="20" info="Shadow local variable"/>
+            <location file="logger/logic/state_sys.c" line="28" column="7" info="Shadowed variable"/>
+            <symbol>pcs_mask_raw</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;bms_mask_raw&apos; shadows outer variable" verbose="Local variable &apos;bms_mask_raw&apos; shadows outer variable" cwe="398" hash="18439479509971673210" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="600" column="20" info="Shadow local variable"/>
+            <location file="logger/logic/state_sys.c" line="29" column="7" info="Shadowed variable"/>
+            <symbol>bms_mask_raw</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;warningflag&apos; shadows outer variable" verbose="Local variable &apos;warningflag&apos; shadows outer variable" cwe="398" hash="5393172783826073482" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1177" column="11" info="Shadow local variable"/>
+            <location file="logger/logic/state_sys.c" line="988" column="23" info="Shadowed variable"/>
+            <symbol>warningflag</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Argument &apos;event_id&apos; shadows outer variable" verbose="Argument &apos;event_id&apos; shadows outer variable" cwe="398" hash="12935789006560570432" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2631" column="41" info="Shadow argument"/>
+            <location file="logger/logic/state_sys.c" line="640" column="24" info="Shadowed variable"/>
+            <symbol>event_id</symbol>
+        </error>
+        <error id="shadowArgument" severity="style" msg="Local variable &apos;sys_num&apos; shadows outer argument" verbose="Local variable &apos;sys_num&apos; shadows outer argument" cwe="398" hash="3325445500281383241" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="3172" column="21" info="Shadow local variable"/>
+            <location file="logger/logic/state_sys.c" line="3132" column="58" info="Shadowed argument"/>
+            <symbol>sys_num</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="10939021213659617000" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="948" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="9582946813909695160" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1019" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="3207478109123598857" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1179" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="9365142700899477179" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1262" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="14997216888790229309" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1446" column="15" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="7550732690668169262" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1981" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="7416888166971408070" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2056" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="13294828076047783244" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2224" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="6092883157167974030" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2248" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="11244987330539911015" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2312" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="2956296277809004470" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2352" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="6393021232113623731" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2410" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="2847870779960783092" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2459" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="13936439566552404185" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2636" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="17119253548802567364" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2761" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;cfg&apos; can be declared as pointer to const" verbose="Variable &apos;cfg&apos; can be declared as pointer to const" cwe="398" hash="7894953562501725164" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2853" column="14" info="Variable &apos;cfg&apos; can be declared as pointer to const"/>
+            <symbol>cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="253958183500911078" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="3134" column="17" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_warn_no_stop&apos; is assigned a value that is never used." verbose="Variable &apos;is_warn_no_stop&apos; is assigned a value that is never used." cwe="563" hash="6683749656043206453" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1097" column="29"/>
+            <symbol>is_warn_no_stop</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="2547058716204789419" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1019" column="14"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sub_in_sys&apos; is assigned a value that is never used." verbose="Variable &apos;sub_in_sys&apos; is assigned a value that is never used." cwe="563" hash="15722695682013285597" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1032" column="15"/>
+            <symbol>sub_in_sys</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="12577906807660472316" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1179" column="14"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="17772238298592046088" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1262" column="14"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;flag_set_start&apos; is assigned a value that is never used." verbose="Variable &apos;flag_set_start&apos; is assigned a value that is never used." cwe="563" hash="10403844625157354174" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1449" column="33"/>
+            <symbol>flag_set_start</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;flag_set_start&apos; is assigned a value that is never used." verbose="Variable &apos;flag_set_start&apos; is assigned a value that is never used." cwe="563" hash="13724632492271075096" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1471" column="36"/>
+            <symbol>flag_set_start</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_num&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_num&apos; is assigned a value that is never used." cwe="563" hash="17126799568260214329" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1645" column="15"/>
+            <symbol>pcs_num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="6420163938874305420" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1646" column="17"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="11795099105409659760" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1657" column="18"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;master_no_run&apos; is assigned a value that is never used." verbose="Variable &apos;master_no_run&apos; is assigned a value that is never used." cwe="563" hash="15606931096573658458" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1685" column="27"/>
+            <symbol>master_no_run</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="7064062971885877539" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1858" column="18"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_num&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_num&apos; is assigned a value that is never used." cwe="563" hash="13273531034965842355" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1926" column="16"/>
+            <symbol>pcs_num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="3763786306122401542" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1927" column="17"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_addr&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_addr&apos; is assigned a value that is never used." cwe="563" hash="12809658935307926194" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="1942" column="18"/>
+            <symbol>pcs_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;all_safe&apos; is assigned a value that is never used." verbose="Variable &apos;all_safe&apos; is assigned a value that is never used." cwe="563" hash="15106251678154200095" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2017" column="20"/>
+            <symbol>all_safe</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sub_end&apos; is assigned a value that is never used." verbose="Variable &apos;sub_end&apos; is assigned a value that is never used." cwe="563" hash="8330264787970574074" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2019" column="21"/>
+            <symbol>sub_end</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="2618055085220625171" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2056" column="14"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sub_in_sys&apos; is assigned a value that is never used." verbose="Variable &apos;sub_in_sys&apos; is assigned a value that is never used." cwe="563" hash="7361682230896875401" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2068" column="15"/>
+            <symbol>sub_in_sys</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="17212368996981652205" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2248" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bms_online_mask&apos; is assigned a value that is never used." verbose="Variable &apos;bms_online_mask&apos; is assigned a value that is never used." cwe="563" hash="6295621322005973662" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2253" column="28"/>
+            <symbol>bms_online_mask</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="7474286140057393992" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2312" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="16899109001721970581" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2352" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;t&apos; is assigned a value that is never used." verbose="Variable &apos;t&apos; is assigned a value that is never used." cwe="563" hash="7812952621254886786" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2633" column="15"/>
+            <symbol>t</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="17022419492655326758" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2636" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: sub_num" verbose="Unused variable: sub_num" cwe="563" hash="10339330624955677662" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2634" column="11"/>
+            <symbol>sub_num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="10929311414602889783" file0="logger/logic/state_sys.c">
+            <location file="logger/logic/state_sys.c" line="2761" column="14"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/logic/state_sys.h:164:7" call-funcname="SUB_ENABLED_SYS" call-argnr="2" file="logger/logic/state_sys.c" line="958" col="29" call-argexpr="sub" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/logic/state_sys.c" line="1667" col="9" call-argexpr="pcs_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/logic/state_sys.c" line="1656" col="33" info="Assignment &apos;pcs_num=(sys_num!=0)?2:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="2" file="logger/logic/state_sys.c" line="1668" col="40" call-argexpr="&amp;pcsreq" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/logic/state_sys.c" line="1868" col="9" call-argexpr="pcs_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/logic/state_sys.c" line="1857" col="31" info="Assignment &apos;pcs_num=(sys_num!=0)?2:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="2" file="logger/logic/state_sys.c" line="1869" col="40" call-argexpr="&amp;pcsreq" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/logic/state_sys.c" line="1952" col="9" call-argexpr="pcs_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/logic/state_sys.c" line="1941" col="33" info="Assignment &apos;pcs_num=(sys_num!=0)?2:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="2" file="logger/logic/state_sys.c" line="1953" col="40" call-argexpr="&amp;pcsreq" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:164:7" call-funcname="SUB_ENABLED_SYS" call-argnr="2" file="logger/logic/state_sys.c" line="1991" col="33" call-argexpr="sub" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:164:7" call-funcname="SUB_ENABLED_SYS" call-argnr="2" file="logger/logic/state_sys.c" line="2230" col="33" call-argexpr="sub" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sub.h:95:16" call-funcname="Get_State_Sub" call-argnr="2" file="logger/logic/state_sys.c" line="2258" col="31" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sub.h:95:16" call-funcname="Get_State_Sub" call-argnr="2" file="logger/logic/state_sys.c" line="2270" col="31" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:164:7" call-funcname="SUB_ENABLED_SYS" call-argnr="2" file="logger/logic/state_sys.c" line="2417" col="29" call-argexpr="sub" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sub.h:95:16" call-funcname="Get_State_Sub" call-argnr="2" file="logger/logic/state_sys.c" line="2465" col="41" call-argexpr="sub" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:154:7" call-funcname="Get_PCS_Comm" call-argnr="1" file="logger/logic/state_sys.c" line="2570" col="39" call-argexpr="pcs" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/logic/state_sys.c" line="2582" col="20" info="Assuming that condition &apos;pcs==0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/logic/state_sys.c:10:13" call-funcname="slave_pcs_clear_points_on_fault" call-argnr="1" file="logger/logic/state_sys.c" line="2579" col="43" call-argexpr="pcs" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/logic/state_sys.c" line="2582" col="20" info="Assuming that condition &apos;pcs==0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/logic/state_sys.c:11:13" call-funcname="pcs_clear_points_on_fault" call-argnr="1" file="logger/logic/state_sys.c" line="2590" col="43" call-argexpr="sys_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/logic/state_sys.c" line="2587" col="42" info="Assignment &apos;sys_num=(pcs==2)?1:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="8" file="logger/logic/state_sys.c" line="2599" col="13" call-argexpr="pcs" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/logic/state_sys.c" line="2582" col="20" info="Assuming that condition &apos;pcs==0&apos; is not redundant"/>
+</function-call>  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>17479293406359169012</hash>
+</analyzerinfo>

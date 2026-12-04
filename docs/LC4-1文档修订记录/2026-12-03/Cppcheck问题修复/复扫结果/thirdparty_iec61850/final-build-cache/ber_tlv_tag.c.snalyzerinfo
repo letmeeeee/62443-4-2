@@ -1,0 +1,4 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+ber_fetch_tag call:[sizeof]
+ber_tlv_tag_serialize call:[sizeof]

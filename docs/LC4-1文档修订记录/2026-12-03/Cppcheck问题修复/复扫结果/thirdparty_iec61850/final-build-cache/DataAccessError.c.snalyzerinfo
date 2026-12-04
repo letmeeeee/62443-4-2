@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+DataAccessError_constraint global:[asn_DEF_INTEGER] call:[check_constraints] noreturn:[check_constraints]
+DataAccessError_1_inherit_TYPE_descriptor global:[asn_DEF_INTEGER]
+DataAccessError_free call:[DataAccessError_1_inherit_TYPE_descriptor,free_struct] noreturn:[free_struct]
+DataAccessError_print call:[DataAccessError_1_inherit_TYPE_descriptor,print_struct] noreturn:[print_struct]
+DataAccessError_decode_ber call:[DataAccessError_1_inherit_TYPE_descriptor,ber_decoder] noreturn:[ber_decoder]
+DataAccessError_encode_der call:[DataAccessError_1_inherit_TYPE_descriptor,der_encoder] noreturn:[der_encoder]
+DataAccessError_decode_xer call:[DataAccessError_1_inherit_TYPE_descriptor,xer_decoder] noreturn:[xer_decoder]
+DataAccessError_encode_xer call:[DataAccessError_1_inherit_TYPE_descriptor,xer_encoder] noreturn:[xer_encoder]

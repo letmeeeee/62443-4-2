@@ -1,0 +1,4 @@
+onSig global:[g_running]
+print_dataset_all call:[MmsValue_getArraySize,MmsValue_getBoolean,MmsValue_getElement,MmsValue_getType,MmsValue_printToBuffer,MmsValue_toDouble,MmsValue_toInt32,MmsValue_toUint32,printf,sizeof,strcpy] noreturn:[strcpy]
+onGoose call:[GooseSubscriber_getDataSetValues,GooseSubscriber_getGoCbRef,GooseSubscriber_getSqNum,GooseSubscriber_getStNum,GooseSubscriber_getTimeAllowedToLive,print_dataset_all,printf] noreturn:[print_dataset_all]
+main global:[g_running,kGoCBs,kIface] call:[GooseReceiver_addSubscriber,GooseReceiver_create,GooseReceiver_destroy,GooseReceiver_setInterfaceId,GooseReceiver_start,GooseReceiver_stop,GooseSubscriber_create,GooseSubscriber_destroy,GooseSubscriber_setListener,fprintf,printf,signal,sizeof,sleep] noreturn:[GooseSubscriber_destroy,printf,sleep]

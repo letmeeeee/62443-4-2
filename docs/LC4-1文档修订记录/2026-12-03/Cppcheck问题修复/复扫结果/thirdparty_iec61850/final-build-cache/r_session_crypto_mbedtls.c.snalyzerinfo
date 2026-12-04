@@ -1,0 +1,4 @@
+RSessionCrypto_createHMAC call:[mbedtls_md_free,mbedtls_md_hmac_finish,mbedtls_md_hmac_starts,mbedtls_md_hmac_update,mbedtls_md_info_from_type,mbedtls_md_init,mbedtls_md_setup,printf] noreturn:[printf]
+RSessionCrypto_gcmEncryptAndTag call:[mbedtls_gcm_crypt_and_tag,mbedtls_gcm_free,mbedtls_gcm_init,mbedtls_gcm_setkey,printf] noreturn:[printf]
+RSessionCrypto_gcmAuthAndDecrypt call:[mbedtls_gcm_auth_decrypt,mbedtls_gcm_free,mbedtls_gcm_init,mbedtls_gcm_setkey,printf] noreturn:[printf]
+RSessionCrypto_createRandomData call:[mbedtls_ctr_drbg_init,mbedtls_ctr_drbg_random,mbedtls_ctr_drbg_seed,mbedtls_entropy_init,printf] noreturn:[printf]

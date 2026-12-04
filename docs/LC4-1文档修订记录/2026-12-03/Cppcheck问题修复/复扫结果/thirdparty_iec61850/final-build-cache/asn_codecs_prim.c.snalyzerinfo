@@ -1,0 +1,8 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+ber_decode_primitive call:[ASN_DEBUG,Memory_calloc,Memory_malloc,ber_check_tags,memcpy,sizeof,while] noreturn:[while]
+der_encode_primitive call:[ASN_DEBUG,assert,cb,der_write_tags,while] noreturn:[assert,while]
+ASN__PRIMITIVE_TYPE_free call:[ASN_DEBUG,Memory_free] noreturn:[Memory_free]
+xer_decode__unexpected_tag call:[prim_body_decoder,xer_is_whitespace]
+xer_decode__body call:[prim_body_decoder,xer_is_whitespace]
+xer_decode_primitive call:[ASN_DEBUG,Memory_calloc,memset,prim_body_decoder,sizeof,while,xer_decode_general] noreturn:[while]

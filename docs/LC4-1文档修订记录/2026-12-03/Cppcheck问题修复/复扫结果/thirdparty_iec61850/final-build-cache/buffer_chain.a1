@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/buffer_chain.h:40:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/buffer_chain.c" line="31" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/buffer_chain.h:49:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/buffer_chain.c" line="41" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/buffer_chain.h:52:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/buffer_chain.c" line="49" col="10" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/buffer_chain.h:52:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/buffer_chain.c" line="49" col="10" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/buffer_chain.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>8766978282218366606</hash>
+</analyzerinfo>

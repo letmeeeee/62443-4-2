@@ -1,0 +1,1565 @@
+diff --git a/goose/goose_test/goose_multi_sub.c b/goose/goose_test/goose_multi_sub.c
+index 966f6ac..983d181 100644
+--- a/goose/goose_test/goose_multi_sub.c
++++ b/goose/goose_test/goose_multi_sub.c
+@@ -29,8 +29,8 @@ static void print_dataset_all(const MmsValue* arr)
+     if (MmsValue_getType((MmsValue*)arr) != MMS_ARRAY) {
+   
+         char buf[128];
+-        int n = MmsValue_printToBuffer((MmsValue*)arr, buf, sizeof(buf));
+-        if (n < 0) strcpy(buf, "<print failed>");
++        const char *n = MmsValue_printToBuffer((MmsValue*)arr, buf, sizeof(buf));
++        if (n == NULL) strcpy(buf, "<print failed>");
+         printf("  data = %s (type=%d)\n", buf, (int)MmsValue_getType((MmsValue*)arr));
+         return;
+     }
+@@ -69,8 +69,8 @@ case MMS_BIT_STRING:
+ default: {
+ 
+     char buf[256];
+-    int n = MmsValue_printToBuffer(e, buf, sizeof(buf));
+-    if (n < 0) strcpy(buf, "<print failed>");
++    const char *n = MmsValue_printToBuffer(e, buf, sizeof(buf));
++    if (n == NULL) strcpy(buf, "<print failed>");
+     printf("  data[%d]=%s (type=%d)\n", i, buf, (int)MmsValue_getType(e));
+     break;
+ }
+diff --git a/goose/goose_test/rpch_common.c b/goose/goose_test/rpch_common.c
+index 24d86bf..7c4925b 100644
+--- a/goose/goose_test/rpch_common.c
++++ b/goose/goose_test/rpch_common.c
+@@ -108,6 +108,9 @@ int bind_rpmsg_chrdev(const char *rpmsg_dev_name)
+     ret = write(fd, rpmsg_chdrv, strlen(rpmsg_chdrv) + 1);
+ 
+     if (ret < 0) {
++        int saved_errno = errno;
++        close(fd);
++        errno = saved_errno;
+         fprintf(stderr, "Failed to write %s to %s, %s\n",
+                 rpmsg_chdrv, fpath, strerror(errno));
+         return -EINVAL;
+@@ -128,6 +131,9 @@ int bind_rpmsg_chrdev(const char *rpmsg_dev_name)
+     ret = write(fd, rpmsg_dev_name, strlen(rpmsg_dev_name) + 1);
+ 
+     if (ret < 0) {
++        int saved_errno = errno;
++        close(fd);
++        errno = saved_errno;
+         fprintf(stderr, "Failed to write %s to %s, %s\n",
+                 rpmsg_dev_name, fpath, strerror(errno));
+         fprintf(stderr,
+@@ -161,6 +167,9 @@ int unbind_rpmsg_chrdev(const char *rpmsg_dev_name)
+     ret = write(fd, rpmsg_dev_name, strlen(rpmsg_dev_name) + 1);
+ 
+     if (ret < 0) {
++        int saved_errno = errno;
++        close(fd);
++        errno = saved_errno;
+         fprintf(stderr, "Failed to write %s to %s, %s\n",
+                 rpmsg_dev_name, fpath, strerror(errno));
+         return -EINVAL;
+diff --git a/goose/goose_test/src/iec61850/server/impl/ied_server.c b/goose/goose_test/src/iec61850/server/impl/ied_server.c
+index 9b00d33..61616b1 100644
+--- a/goose/goose_test/src/iec61850/server/impl/ied_server.c
++++ b/goose/goose_test/src/iec61850/server/impl/ied_server.c
+@@ -1338,13 +1338,13 @@ checkForChangedTriggers(IedServer self, DataAttribute* dataAttribute)
+ void
+ IedServer_updateAttributeValue(IedServer self, DataAttribute* dataAttribute, MmsValue* value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(self != NULL);
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MmsValue_getType(value));
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_equals(dataAttribute->mmsValue, value) == false)
+     {
+         if (dataAttribute->type == IEC61850_BOOLEAN)
+@@ -1374,13 +1374,13 @@ IedServer_updateAttributeValue(IedServer self, DataAttribute* dataAttribute, Mms
+ void
+ IedServer_updateFloatAttributeValue(IedServer self, DataAttribute* dataAttribute, float value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_FLOAT);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_FLOAT)
+         return;
+ 
+@@ -1404,13 +1404,13 @@ IedServer_updateFloatAttributeValue(IedServer self, DataAttribute* dataAttribute
+ void
+ IedServer_updateInt32AttributeValue(IedServer self, DataAttribute* dataAttribute, int32_t value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_INTEGER);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_INTEGER)
+         return;
+ 
+@@ -1435,7 +1435,7 @@ IedServer_updateInt32AttributeValue(IedServer self, DataAttribute* dataAttribute
+ void
+ IedServer_updateDbposValue(IedServer self, DataAttribute* dataAttribute, Dbpos value)
+ {
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+         return;
+ 
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BIT_STRING)
+@@ -1462,13 +1462,13 @@ IedServer_updateDbposValue(IedServer self, DataAttribute* dataAttribute, Dbpos v
+ void
+ IedServer_updateInt64AttributeValue(IedServer self, DataAttribute* dataAttribute, int64_t value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_INTEGER);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_INTEGER)
+         return;
+ 
+@@ -1493,13 +1493,13 @@ IedServer_updateInt64AttributeValue(IedServer self, DataAttribute* dataAttribute
+ void
+ IedServer_updateUnsignedAttributeValue(IedServer self, DataAttribute* dataAttribute, uint32_t value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_UNSIGNED);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_UNSIGNED)
+         return;
+ 
+@@ -1524,13 +1524,13 @@ IedServer_updateUnsignedAttributeValue(IedServer self, DataAttribute* dataAttrib
+ void
+ IedServer_updateBitStringAttributeValue(IedServer self, DataAttribute* dataAttribute, uint32_t value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_BIT_STRING);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BIT_STRING)
+         return;
+ 
+@@ -1555,13 +1555,13 @@ IedServer_updateBitStringAttributeValue(IedServer self, DataAttribute* dataAttri
+ void
+ IedServer_updateBooleanAttributeValue(IedServer self, DataAttribute* dataAttribute, bool value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(self != NULL);
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_BOOLEAN);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BOOLEAN)
+         return;
+ 
+@@ -1595,13 +1595,13 @@ IedServer_updateBooleanAttributeValue(IedServer self, DataAttribute* dataAttribu
+ void
+ IedServer_updateVisibleStringAttributeValue(IedServer self, DataAttribute* dataAttribute, char *value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_VISIBLE_STRING);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_VISIBLE_STRING)
+         return;
+ 
+@@ -1626,13 +1626,13 @@ IedServer_updateVisibleStringAttributeValue(IedServer self, DataAttribute* dataA
+ void
+ IedServer_updateUTCTimeAttributeValue(IedServer self, DataAttribute* dataAttribute, uint64_t value)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_UTC_TIME);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_UTC_TIME)
+         return;
+ 
+@@ -1657,13 +1657,13 @@ IedServer_updateUTCTimeAttributeValue(IedServer self, DataAttribute* dataAttribu
+ void
+ IedServer_updateTimestampAttributeValue(IedServer self, DataAttribute* dataAttribute, Timestamp* timestamp)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(dataAttribute != NULL);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_UTC_TIME);
+     assert(self != NULL);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_UTC_TIME)
+         return;
+ 
+@@ -1686,14 +1686,14 @@ IedServer_updateTimestampAttributeValue(IedServer self, DataAttribute* dataAttri
+ void
+ IedServer_updateQuality(IedServer self, DataAttribute* dataAttribute, Quality quality)
+ {
++    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
++        return;
++
+     assert(strcmp(dataAttribute->name, "q") == 0);
+     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_BIT_STRING);
+     assert(MmsValue_getBitStringSize(dataAttribute->mmsValue) >= 12);
+     assert(MmsValue_getBitStringSize(dataAttribute->mmsValue) <= 15);
+ 
+-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+-        return;
+-
+     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BIT_STRING)
+         return;
+ 
+diff --git a/goose/goose_test/src/iec61850/server/mms_mapping/control.c b/goose/goose_test/src/iec61850/server/mms_mapping/control.c
+index db74139..f3420f5 100644
+--- a/goose/goose_test/src/iec61850/server/mms_mapping/control.c
++++ b/goose/goose_test/src/iec61850/server/mms_mapping/control.c
+@@ -1884,7 +1884,7 @@ Control_readAccessControlObject(MmsMapping* self, MmsDomain* domain, char* varia
+     }
+ 
+     if (DEBUG_IED_SERVER)
+-        printf("IED_SERVER: read_access control object: objectName: (%s) varName: (%s)\n", objectName, varName);
++        printf("IED_SERVER: read_access control object: objectName: (%s) varName: (%s)\n", objectName, varName ? varName : "");
+ 
+     ControlObject* controlObject = Control_lookupControlObject(self, domain, lnName, objectName);
+ 
+@@ -2081,7 +2081,7 @@ Control_writeAccessControlObject(MmsMapping* self, MmsDomain* domain, const char
+     }
+ 
+     if (DEBUG_IED_SERVER)
+-        printf("IED_SERVER: write access control: objectName: (%s) varName: (%s)\n", objectName, varName);
++        printf("IED_SERVER: write access control: objectName: (%s) varName: (%s)\n", objectName, varName ? varName : "");
+ 
+     if (varName == NULL)
+     {
+diff --git a/goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c b/goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c
+index e5e6b03..e5a6e29 100644
+--- a/goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c
++++ b/goose/goose_test/src/iec61850/server/mms_mapping/mms_mapping.c
+@@ -2848,8 +2848,11 @@ mmsWriteHandler(void* parameter, MmsDomain* domain,
+                 }
+ 
+ #if (CONFIG_IEC61850_SERVICE_TRACKING == 1)
++                if (sg != NULL && sg->sgcb != NULL)
++                {
+                 copySGCBValuesToTrackingObject(self, sg->sgcb);
+                 updateGenericTrackingObjectValues(self, sg->sgcb, IEC61850_SERVICE_TYPE_SELECT_EDIT_SG, retVal);
++                }
+ #endif /* (CONFIG_IEC61850_SERVICE_TRACKING == 1) */
+                 return retVal;
+ 
+@@ -2895,8 +2898,11 @@ mmsWriteHandler(void* parameter, MmsDomain* domain,
+                 }
+ 
+ #if (CONFIG_IEC61850_SERVICE_TRACKING == 1)
++                if (sg != NULL && sg->sgcb != NULL)
++                {
+                 copySGCBValuesToTrackingObject(self, sg->sgcb);
+                 updateGenericTrackingObjectValues(self, sg->sgcb, IEC61850_SERVICE_TYPE_CONFIRM_EDIT_SG_VALUES, retVal);
++                }
+ #endif /* (CONFIG_IEC61850_SERVICE_TRACKING == 1) */
+                 return retVal;
+             }
+diff --git a/goose/goose_test/src/iec61850/server/mms_mapping/reporting.c b/goose/goose_test/src/iec61850/server/mms_mapping/reporting.c
+index 2a230c2..0e9c7ca 100644
+--- a/goose/goose_test/src/iec61850/server/mms_mapping/reporting.c
++++ b/goose/goose_test/src/iec61850/server/mms_mapping/reporting.c
+@@ -1754,7 +1754,7 @@ updateOwner(ReportControl* rc, MmsServerConnection connection)
+             {
+                 if (rc->resvTms != -1)
+                 {
+-                    uint8_t emptyAddr[1];
++                    uint8_t emptyAddr[1] = {0};
+                     MmsValue_setOctetString(owner, emptyAddr, 0);
+                 }
+                 else
+diff --git a/goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c b/goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c
+index 68d945c..c4aa7e8 100644
+--- a/goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c
++++ b/goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c
+@@ -91,6 +91,9 @@ copyStringInternal(const char* string)
+ 
+     char* newString = (char*) malloc(newStringLength);
+ 
++    if (newString == NULL)
++        return NULL;
++
+     memcpy(newString, string, newStringLength);
+ 
+     return newString;
+@@ -99,6 +102,8 @@ copyStringInternal(const char* string)
+ LogStorage
+ SqliteLogStorage_createInstance(const char* filename)
+ {
++    LogStorage self = NULL;
++    SqliteLogStorage* instanceData = NULL;
+     sqlite3* db = NULL;
+     sqlite3_stmt* insertEntryStmt = NULL;
+     sqlite3_stmt* insertEntryDataStmt = NULL;
+@@ -113,6 +118,9 @@ SqliteLogStorage_createInstance(const char* filename)
+ 
+     char *zErrMsg = 0;
+ 
++    if (filename == NULL)
++        return NULL;
++
+     int rc = sqlite3_open(filename, &db);
+ 
+     if (rc != SQLITE_OK)
+@@ -166,11 +174,14 @@ SqliteLogStorage_createInstance(const char* filename)
+     if (rc != SQLITE_OK)
+         goto exit_with_error;
+ 
+-    LogStorage self = (LogStorage) calloc(1, sizeof(struct sLogStorage));
+-
+-    SqliteLogStorage* instanceData = (SqliteLogStorage*) calloc(1, sizeof(struct sSqliteLogStorage));
++    self = (LogStorage) calloc(1, sizeof(struct sLogStorage));
++    instanceData = (SqliteLogStorage*) calloc(1, sizeof(struct sSqliteLogStorage));
++    if (self == NULL || instanceData == NULL)
++        goto exit_with_error;
+ 
+     instanceData->filename = copyStringInternal(filename);
++    if (instanceData->filename == NULL)
++        goto exit_with_error;
+     instanceData->db = db;
+     instanceData->insertEntryStmt = insertEntryStmt;
+     instanceData->insertEntryDataStmt = insertEntryDataStmt;
+@@ -196,6 +207,23 @@ SqliteLogStorage_createInstance(const char* filename)
+     return self;
+ 
+ exit_with_error:
++    sqlite3_finalize(insertEntryStmt);
++    sqlite3_finalize(insertEntryDataStmt);
++    sqlite3_finalize(getEntriesWithRange);
++    sqlite3_finalize(getEntriesAfter);
++    sqlite3_finalize(getEntryData);
++    sqlite3_finalize(getOldEntry);
++    sqlite3_finalize(getNewEntry);
++    sqlite3_finalize(getEntriesCount);
++    sqlite3_finalize(deleteEntryData);
++    sqlite3_finalize(deleteEntry);
++    if (db != NULL)
++        sqlite3_close(db);
++    sqlite3_free(zErrMsg);
++    if (instanceData != NULL)
++        free(instanceData->filename);
++    free(instanceData);
++    free(self);
+     if (DEBUG_LOG_STORAGE_DRIVER)
+         printf("LOG_STORAGE_DRIVER: sqlite - failed to create LogStorage instance!\n");
+ 
+diff --git a/goose/goose_test/src/mms/iso_mms/asn1c/BOOLEAN.c b/goose/goose_test/src/mms/iso_mms/asn1c/BOOLEAN.c
+index 2472a78..968bec6 100644
+--- a/goose/goose_test/src/mms/iso_mms/asn1c/BOOLEAN.c
++++ b/goose/goose_test/src/mms/iso_mms/asn1c/BOOLEAN.c
+@@ -184,7 +184,7 @@ BOOLEAN_encode_xer(asn_TYPE_descriptor_t *td, void *sptr,
+ 	int ilevel, enum xer_encoder_flags_e flags,
+ 		asn_app_consume_bytes_f *cb, void *app_key) {
+ 	const BOOLEAN_t *st = (const BOOLEAN_t *)sptr;
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 
+ 	(void)ilevel;
+ 	(void)flags;
+@@ -272,7 +272,7 @@ asn_enc_rval_t
+ BOOLEAN_encode_uper(asn_TYPE_descriptor_t *td,
+ 	asn_per_constraints_t *constraints, void *sptr, asn_per_outp_t *po) {
+ 	const BOOLEAN_t *st = (const BOOLEAN_t *)sptr;
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 
+ 	(void)constraints;
+ 
+diff --git a/goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c b/goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c
+index 3afa5ee..c4c7df1 100644
+--- a/goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c
++++ b/goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c
+@@ -147,7 +147,7 @@ NativeEnumerated_encode_uper(asn_TYPE_descriptor_t *td,
+ 	long native, value;
+ 	asn_per_constraint_t *ct;
+ 	int inext = 0;
+-	asn_INTEGER_enum_map_t key;
++	asn_INTEGER_enum_map_t key = {0};
+ 	asn_INTEGER_enum_map_t *kf;
+ 
+ 	if(!sptr) _ASN_ENCODE_FAILED;
+diff --git a/goose/goose_test/src/mms/iso_mms/asn1c/OCTET_STRING.c b/goose/goose_test/src/mms/iso_mms/asn1c/OCTET_STRING.c
+index 3a12b4d..4549010 100644
+--- a/goose/goose_test/src/mms/iso_mms/asn1c/OCTET_STRING.c
++++ b/goose/goose_test/src/mms/iso_mms/asn1c/OCTET_STRING.c
+@@ -475,7 +475,7 @@ asn_enc_rval_t
+ OCTET_STRING_encode_der(asn_TYPE_descriptor_t *td, void *sptr,
+ 	int tag_mode, ber_tlv_tag_t tag,
+ 	asn_app_consume_bytes_f *cb, void *app_key) {
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 	asn_OCTET_STRING_specifics_t *specs = td->specifics
+ 				? (asn_OCTET_STRING_specifics_t *)td->specifics
+ 				: &asn_DEF_OCTET_STRING_specs;
+@@ -537,7 +537,7 @@ OCTET_STRING_encode_xer(asn_TYPE_descriptor_t *td, void *sptr,
+ 		asn_app_consume_bytes_f *cb, void *app_key) {
+ 	static const char *h2c = "0123456789ABCDEF";
+ 	const OCTET_STRING_t *st = (const OCTET_STRING_t *)sptr;
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 	char scratch[16 * 3 + 4];
+ 	char *p = scratch;
+ 	uint8_t *buf;
+@@ -692,7 +692,7 @@ OCTET_STRING_encode_xer_utf8(asn_TYPE_descriptor_t *td, void *sptr,
+ 	int ilevel, enum xer_encoder_flags_e flags,
+ 		asn_app_consume_bytes_f *cb, void *app_key) {
+ 	const OCTET_STRING_t *st = (const OCTET_STRING_t *)sptr;
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 	uint8_t *buf, *end;
+ 	uint8_t *ss;	/* Sequence start */
+ 	ssize_t encoded_len = 0;
+@@ -1258,7 +1258,7 @@ OCTET_STRING_encode_uper(asn_TYPE_descriptor_t *td,
+ 					: &asn_DEF_OCTET_STRING_constraint);
+ 	const BIT_STRING_t *st = (const BIT_STRING_t *)sptr;
+ 	int unit_bits = (specs->subvariant != 1) * 7 + 1;
+-	asn_enc_rval_t er;
++	asn_enc_rval_t er = {0};
+ 	int ct_extensible = ct->flags & APC_EXTENSIBLE;
+ 	int inext = 0;		/* Lies not within extension root */
+ 	int sizeinunits;
+diff --git a/goose/goose_test/src/mms/iso_mms/asn1c/asn_codecs.h b/goose/goose_test/src/mms/iso_mms/asn1c/asn_codecs.h
+index 4a251d9..551a595 100644
+--- a/goose/goose_test/src/mms/iso_mms/asn1c/asn_codecs.h
++++ b/goose/goose_test/src/mms/iso_mms/asn1c/asn_codecs.h
+@@ -62,7 +62,7 @@ typedef struct asn_enc_rval_s {
+ 	tmp_error.encoded = -1;					\
+ 	tmp_error.failed_type = td;				\
+ 	tmp_error.structure_ptr = sptr;				\
+-	ASN_DEBUG("Failed to encode element %s", td->name);	\
++	ASN_DEBUG("Failed to encode element %s", td ? td->name : "<null>");	\
+ 	return tmp_error;					\
+ } while(0)
+ #define	_ASN_ENCODED_OK(rval) do {				\
+diff --git a/goose/goose_test/src/mms/iso_mms/asn1c/constr_CHOICE.c b/goose/goose_test/src/mms/iso_mms/asn1c/constr_CHOICE.c
+index dd5d241..16d849b 100644
+--- a/goose/goose_test/src/mms/iso_mms/asn1c/constr_CHOICE.c
++++ b/goose/goose_test/src/mms/iso_mms/asn1c/constr_CHOICE.c
+@@ -176,7 +176,7 @@ CHOICE_decode_ber(asn_codec_ctx_t *opt_codec_ctx, asn_TYPE_descriptor_t *td,
+ 
+ 		do {
+ 			asn_TYPE_tag2member_t *t2m;
+-			asn_TYPE_tag2member_t key;
++			asn_TYPE_tag2member_t key = {0};
+ 
+ 			key.el_tag = tlv_tag;
+ 			t2m = (asn_TYPE_tag2member_t *)bsearch(&key,
+diff --git a/goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c b/goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c
+index a665e8a..b1a33dc 100644
+--- a/goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c
++++ b/goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c
+@@ -299,7 +299,7 @@ SEQUENCE_decode_ber(asn_codec_ctx_t *opt_codec_ctx, asn_TYPE_descriptor_t *td,
+ 			 * sorted array of tags.
+ 			 */
+ 			asn_TYPE_tag2member_t *t2m;
+-			asn_TYPE_tag2member_t key;
++			asn_TYPE_tag2member_t key = {0};
+ 			key.el_tag = tlv_tag;
+ 			key.el_no = edx;
+ 			t2m = (asn_TYPE_tag2member_t *)bsearch(&key,
+diff --git a/goose/goose_test/src/mms/iso_mms/client/mms_client_connection.c b/goose/goose_test/src/mms/iso_mms/client/mms_client_connection.c
+index 3522fda..854f9d3 100644
+--- a/goose/goose_test/src/mms/iso_mms/client/mms_client_connection.c
++++ b/goose/goose_test/src/mms/iso_mms/client/mms_client_connection.c
+@@ -1171,12 +1171,8 @@ mmsIsoCallback(IsoIndication indication, void* parameter, ByteBuffer* payload)
+         return false;
+     }
+ 
+-    if (payload != NULL) 
+-    {
+-        if (ByteBuffer_getSize(payload) < 1) {
+-            return false;
+-        }
+-    }
++    if (payload == NULL || ByteBuffer_getSize(payload) < 1)
++        return false;
+ 
+     uint8_t* buf = ByteBuffer_getBuffer(payload);
+ 
+diff --git a/goose/goose_test/src/mms/iso_mms/server/mms_association_service.c b/goose/goose_test/src/mms/iso_mms/server/mms_association_service.c
+index 667f365..f7398dc 100644
+--- a/goose/goose_test/src/mms/iso_mms/server/mms_association_service.c
++++ b/goose/goose_test/src/mms/iso_mms/server/mms_association_service.c
+@@ -81,6 +81,9 @@ encodeInitResponseDetail(MmsServerConnection self, uint8_t* buffer, int bufPos,
+     if (encode == false)
+         return initResponseDetailSize + 2;
+ 
++    if (buffer == NULL)
++        return -1;
++
+     bufPos = BerEncoder_encodeTL(0xa4, initResponseDetailSize, buffer, bufPos);
+ 
+     bufPos = BerEncoder_encodeUInt32WithTL(0x80, 1, buffer, bufPos); /* negotiated protocol version */
+diff --git a/lc_data/build_lc_data/lc_data/db_work.c b/lc_data/build_lc_data/lc_data/db_work.c
+index 53c4b81..ff0b33f 100644
+--- a/lc_data/build_lc_data/lc_data/db_work.c
++++ b/lc_data/build_lc_data/lc_data/db_work.c
+@@ -1041,14 +1041,14 @@ static void bms_InsertSqlstr(int num)
+ 			case TpyeXieUnInt_L:
+ 				fRegVal.D16[0] = GET_INPUT(add + offset);
+ 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
+-				sprintf(sqlstrtemp, ",%f\0", fRegVal.D32);
++				sprintf(sqlstrtemp, ",%f\0", (double)fRegVal.D32);
+ 				break;
+ 			case TpyeXieInt_H:
+ 				break;
+ 			case TpyeXieInt_L:
+ 				fRegVal.D16[0] = GET_INPUT(add + offset);
+ 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
+-				sprintf(sqlstrtemp, ",%f\0", fRegVal.DS32);
++				sprintf(sqlstrtemp, ",%f\0", (double)fRegVal.DS32);
+ 				break;				
+ 			case TpyeXieFloat_H:
+ 				break;
+@@ -1237,7 +1237,7 @@ static void rack_InsertSqlstr(uint8_t bms_num, uint8_t Rack_id)
+ 			case TpyeXieUnInt_L:
+ 				fRegVal.D16[0] = GET_INPUT(add + offset);
+ 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
+-				sprintf(sqlstrtemp, ",%f\0", fRegVal.D32);
++				sprintf(sqlstrtemp, ",%f\0", (double)fRegVal.D32);
+ 				break;
+ 			case TpyeXieFloat_H:
+ 
+@@ -1850,7 +1850,7 @@ static void pcsModel_InsertSqlstr(int num)
+ 			case TpyeLcUnInt_L:
+ 				fRegVal.D16[0] = GET_INPUT(add + offset);
+ 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
+-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
++				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+ 				break;
+ 
+ 			case TpyeLcInt_H:
+@@ -2067,7 +2067,7 @@ static void pcsGroup_InsertSqlstr(int num)
+ 			case TpyeLcUnInt_L:
+ 				fRegVal.D16[0] = GET_INPUT(add + offset);
+ 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
+-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
++				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+ 				break;
+ 			case TpyeLcInt_H:
+ 
+@@ -2274,7 +2274,7 @@ static void meter_InsertSqlstr(int num)
+ 			case TpyeLcUnInt_L:
+ 				fRegVal.D16[0] = GET_INPUT(add + offset);
+ 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
+-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
++				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+ 				break;
+ 			case TpyeLcInt_H:
+ 
+@@ -2477,12 +2477,12 @@ static void sydy_InsertSqlstr(int num)
+ 				break;
+ 			case TpyeLcUnInt_H:
+ 				fRegVal.D32 = 0;
+-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
++				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+ 				break;
+ 			case TpyeLcUnInt_L:
+ 				fRegVal.D16[0] = GET_INPUT(add + offset);
+ 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
+-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
++				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+ 				break;
+ 			case TpyeLcInt_H:
+ 				fRegVal.DS32 = 0;
+@@ -2495,7 +2495,7 @@ static void sydy_InsertSqlstr(int num)
+ 				break;
+ 			case TpyeLcFloat_H:
+ 				fRegVal.D32 = 0;
+-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
++				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+ 				break;
+ 			case TpyeLcFloat_L:
+ 				fRegVal.D16[0] = GET_INPUT(add + offset);
+@@ -2693,7 +2693,7 @@ static void mv_InsertSqlstr(void)
+ 			case TpyeLcUnInt_L:
+ 				fRegVal.D16[0] = GET_INPUT(add + offset);
+ 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
+-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
++				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+ 				break;
+ 			case TpyeLcFloat_H:
+ 
+@@ -2897,7 +2897,7 @@ static void system_InsertSqlstr(void)
+ 			case TpyeLcUnInt_L:
+ 				fRegVal.D16[0] = GET_INPUT(add + offset);
+ 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
+-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
++				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+ 				break;
+ 			case TpyeLcInt_H:
+ 
+@@ -3436,9 +3436,9 @@ static void Del_Expire_Table(MYSQL *pmysql)
+ 
+ 		bzero_all(sqlstrtemp);
+ 		bzero_all(sqlstr);
+-		sprintf(sqlstr, "SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA = 'log_db' AND CREATE_TIME < DATE_SUB('%04d-%02d-%02d', INTERVAL %d DAY);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
++		sprintf(sqlstr, "SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA = 'log_db' AND CREATE_TIME < DATE_SUB('%04d-%02d-%02d', INTERVAL %u DAY);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
+ 
+-		// sprintf(sqlstr, "select * from Name_Table where DATE_SUB('%04d-%02d-%02d', INTERVAL %d DAY) > date(Time);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
++		// sprintf(sqlstr, "select * from Name_Table where DATE_SUB('%04d-%02d-%02d', INTERVAL %u DAY) > date(Time);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
+ 		printf("sqlstr = %s\n", sqlstr);
+ 		res = mysql_query(pmysql, sqlstr);
+ 		my_res = mysql_store_result(pmysql);
+@@ -3480,7 +3480,7 @@ static void Del_Expire_Table(MYSQL *pmysql)
+ 			mysql_free_result(my_res);
+ 			// usleep(300 * 1000);
+ 			// bzero_all(sqlstr);
+-			// sprintf(sqlstr, "delete from Name_Table where DATE_SUB('%04d-%02d-%02d', INTERVAL %d DAY) > date(Time);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
++			// sprintf(sqlstr, "delete from Name_Table where DATE_SUB('%04d-%02d-%02d', INTERVAL %u DAY) > date(Time);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
+ 			// res = mysql_query(pmysql, sqlstr);
+ 		}
+ 		else
+diff --git a/lc_data/build_lc_data/lc_data/modbus_ems_server.c b/lc_data/build_lc_data/lc_data/modbus_ems_server.c
+index 1340a40..6b2a582 100644
+--- a/lc_data/build_lc_data/lc_data/modbus_ems_server.c
++++ b/lc_data/build_lc_data/lc_data/modbus_ems_server.c
+@@ -66,10 +66,10 @@ static void server_handle_data(void)
+     connect_num++;
+     connect_time++;
+     LOG_INFO("EMS Client[%d] new connect success! (fd:%d) ", connect_num, new_fd_thread);
+-    unsigned short *pTimeCnt = malloc(sizeof(unsigned short));
+-    *pTimeCnt = 0;
+-    unsigned int *pConnectID = malloc(sizeof(unsigned int));
+-    *pConnectID = connect_time;
++    unsigned short time_count = 0;
++    unsigned int connection_id = connect_time;
++    unsigned short *pTimeCnt = &time_count;
++    unsigned int *pConnectID = &connection_id;
+     while (1)
+     {
+         if ((*pConnectID) < connect_ID_min)
+@@ -192,8 +192,6 @@ static void server_handle_data(void)
+         }
+     }
+     connect_ID_min = UINT_MAX;
+-    free(pTimeCnt);
+-    free(pConnectID);
+ }
+ /**
+  * @brief 创建本地服务端的客户通信线程
+diff --git a/lc_data/build_lc_data/lib/app_config.c b/lc_data/build_lc_data/lib/app_config.c
+index 0a3a7d0..105356d 100644
+--- a/lc_data/build_lc_data/lib/app_config.c
++++ b/lc_data/build_lc_data/lib/app_config.c
+@@ -42,7 +42,7 @@ int fill_period(const char* str, period* p_period)
+     int active_power;
+     int reactive_power;
+     int ret = 0;
+-    ret = sscanf(str, "%hd:%hd:%hd:%hd:%d:%d", &bh, &bm, &eh, &em, &active_power, &reactive_power);
++    ret = sscanf(str, "%hu:%hu:%hu:%hu:%d:%d", &bh, &bm, &eh, &em, &active_power, &reactive_power);
+     if(ret != 6)
+     {
+         return -1;
+diff --git a/lc_data/build_lc_data/lib/ini.c b/lc_data/build_lc_data/lib/ini.c
+index bbcabf8..7252f3a 100644
+--- a/lc_data/build_lc_data/lib/ini.c
++++ b/lc_data/build_lc_data/lib/ini.c
+@@ -293,7 +293,7 @@ int ini_update(const char *section, const char *field, const char *value, const
+ 	{
+ 		memset(bufferField, 0, sizeof(bufferField));
+ 		memset(bufferValue, 0, sizeof(bufferValue));
+-		matched = sscanf(lineBuffer, "%[^=]=%[^=]", bufferField,bufferValue);
++		matched = sscanf(lineBuffer, "%511[^=]=%511[^=]", bufferField,bufferValue);
+ 
+ 		if(!strcmp(trim(fieldPtr), trim(bufferFieldPtr)))
+ 		{
+diff --git a/lc_data/build_lc_data/lib/tcp_socket.c b/lc_data/build_lc_data/lib/tcp_socket.c
+index f476662..0392b45 100644
+--- a/lc_data/build_lc_data/lib/tcp_socket.c
++++ b/lc_data/build_lc_data/lib/tcp_socket.c
+@@ -22,7 +22,6 @@ int Create_Client_Socket(struct sockaddr_in server_addr, struct timeval time_out
+     if ((socket_fd = socket(AF_INET, SOCK_STREAM, 0)) == -1)
+     {
+         DebugPrint("Create client socket Error : %s\n", strerror(errno));
+-        close(socket_fd);
+         socket_fd = -1;
+         return socket_fd;
+     }
+@@ -62,7 +61,6 @@ int Create_Server_Socket(in_port_t sin_port, int connections)
+     if ((socket_fd = socket(AF_INET, SOCK_STREAM, 0)) == -1)
+     {
+         DebugPrint("Create server socket Error : %s\n", strerror(errno));
+-        close(socket_fd);
+         socket_fd = -1;
+         return socket_fd;
+     }
+diff --git a/logger/base/address_map.h b/logger/base/address_map.h
+index 47f4bb2..a629b13 100644
+--- a/logger/base/address_map.h
++++ b/logger/base/address_map.h
+@@ -421,13 +421,13 @@ int CEM9000_HOLD(INT16S value);
+ /************************************************************************************************** */
+  #define GET_INPUT(address) \
+  ({ \
+-     (address >= 0 && address < 100000) ? \
++     ((address) >= 0 && (address) < INPUT_SIZE) ? \
+      RegM.Input[address] : 0; \
+  })
+  
+  #define SET_INPUT(address, val) \
+  ({ \
+-     if (address >= 0 && address < 100000) \
++     if ((address) >= 0 && (address) < INPUT_SIZE) \
+       RegM.Input[address] = (val); \
+  })
+ 
+diff --git a/logger/base/ip_config_update.c b/logger/base/ip_config_update.c
+index 386d4ef..945b12d 100644
+--- a/logger/base/ip_config_update.c
++++ b/logger/base/ip_config_update.c
+@@ -114,7 +114,6 @@ static int interfaces_update(int fragment, const char* file)
+     if( fd < 0 )
+     {
+         LOG_INFO("NET_PATH open for updating failed!");
+-        close(fd);
+         return -1;
+     }
+     lseek(fd, 0, SEEK_SET);
+@@ -220,7 +219,7 @@ void IP_Config_Update_Task()
+     {
+         if((NetworkTotalData[Addr(0)].D16 == 0) && (NetworkTotalData[Addr(1)].D16 == 0))
+         {
+-            sscanf((char*)sys_cfg->bms_ip[i], "%d.%d.%d.%d", &BMS_IP[i][0], &BMS_IP[i][1], &BMS_IP[i][2], &BMS_IP[i][3]);
++            sscanf((char*)sys_cfg->bms_ip[i], "%u.%u.%u.%u", &BMS_IP[i][0], &BMS_IP[i][1], &BMS_IP[i][2], &BMS_IP[i][3]);
+             NetworkTotalData[Addr(0)].D8[1] = BMS_IP[i][0];
+             NetworkTotalData[Addr(0)].D8[0] = BMS_IP[i][1];
+             NetworkTotalData[Addr(1)].D8[1] = BMS_IP[i][2];
+@@ -233,7 +232,7 @@ void IP_Config_Update_Task()
+     {
+         if( NetworkTotalData[Addr(20)].D16 == 0 && NetworkTotalData[Addr(21)].D16 == 0 )
+         {
+-            sscanf((char*)sys_cfg->pcs_ip[i], "%d.%d.%d.%d", &PCS_IP[i][0], &PCS_IP[i][1], &PCS_IP[i][2], &PCS_IP[i][3]);
++            sscanf((char*)sys_cfg->pcs_ip[i], "%u.%u.%u.%u", &PCS_IP[i][0], &PCS_IP[i][1], &PCS_IP[i][2], &PCS_IP[i][3]);
+             NetworkTotalData[Addr(20)].D8[1] = PCS_IP[i][0];
+             NetworkTotalData[Addr(20)].D8[0] = PCS_IP[i][1];
+             NetworkTotalData[Addr(21)].D8[1] = PCS_IP[i][2];
+@@ -246,7 +245,7 @@ void IP_Config_Update_Task()
+     {
+         if( NetworkTotalData[Addr(40)].D16 == 0 && NetworkTotalData[Addr(41)].D16 == 0 )
+         {
+-            sscanf((char*)sys_cfg->di_ip[i], "%d.%d.%d.%d", &E1210_IP[i][0], &E1210_IP[i][1], &E1210_IP[i][2], &E1210_IP[i][3]);
++            sscanf((char*)sys_cfg->di_ip[i], "%u.%u.%u.%u", &E1210_IP[i][0], &E1210_IP[i][1], &E1210_IP[i][2], &E1210_IP[i][3]);
+             NetworkTotalData[Addr(40)].D8[1] = E1210_IP[i][0];
+             NetworkTotalData[Addr(40)].D8[0] = E1210_IP[i][1];
+             NetworkTotalData[Addr(41)].D8[1] = E1210_IP[i][2];
+@@ -259,7 +258,7 @@ void IP_Config_Update_Task()
+     {
+         if( NetworkTotalData[Addr(60)].D16 == 0 && NetworkTotalData[Addr(61)].D16 == 0 )
+         {
+-            sscanf((char*)sys_cfg->dido_ip[i], "%d.%d.%d.%d", &E1214_IP[i][0], &E1214_IP[i][1], &E1214_IP[i][2], &E1214_IP[i][3]);
++            sscanf((char*)sys_cfg->dido_ip[i], "%u.%u.%u.%u", &E1214_IP[i][0], &E1214_IP[i][1], &E1214_IP[i][2], &E1214_IP[i][3]);
+             NetworkTotalData[Addr(60)].D8[1] = E1214_IP[i][0];
+             NetworkTotalData[Addr(60)].D8[0] = E1214_IP[i][1];
+             NetworkTotalData[Addr(61)].D8[1] = E1214_IP[i][2];
+@@ -303,7 +302,7 @@ void IP_Config_Update_Task()
+             sprintf(iface_buf, "%s", strstr(file_buf, keyword));
+             sprintf(addr_buff, "%s", strstr(iface_buf, "address"));
+             //提取IP的数据
+-            sscanf(addr_buff, "address %d.%d.%d.%d", &LOCAL_IP[i][0], &LOCAL_IP[i][1], &LOCAL_IP[i][2], &LOCAL_IP[i][3]);
++            sscanf(addr_buff, "address %u.%u.%u.%u", &LOCAL_IP[i][0], &LOCAL_IP[i][1], &LOCAL_IP[i][2], &LOCAL_IP[i][3]);
+             NetworkTotalData[Addr(80)].D8[1] = LOCAL_IP[i][0];
+             NetworkTotalData[Addr(80)].D8[0] = LOCAL_IP[i][1];
+             NetworkTotalData[Addr(81)].D8[1] = LOCAL_IP[i][2];
+@@ -312,7 +311,7 @@ void IP_Config_Update_Task()
+     }
+ 
+     //!读取DI故障屏蔽信息
+-    for(i = 0; i < MAX_DISIG_NUM; i++)
++    for(i = 0; i < FAULT_IGNORE_NUM; i++)
+     {
+         DI_IGNORE[i] = sys_cfg->fault_ignore[i];
+     }
+@@ -347,7 +346,7 @@ void IP_Config_Update_Task()
+                     BMS_IP[i][3] = NetworkTotalData[Addr(1)].D8[0];
+ 
+                     sprintf(field, "bms%d_ip", i + 1);
+-                    sprintf(value, "%d.%d.%d.%d", BMS_IP[i][0], BMS_IP[i][1], BMS_IP[i][2], BMS_IP[i][3]);
++                    sprintf(value, "%u.%u.%u.%u", BMS_IP[i][0], BMS_IP[i][1], BMS_IP[i][2], BMS_IP[i][3]);
+ 
+                     ret = ini_update(section, field, value, fileName);
+                     if(ret < 0)
+@@ -379,7 +378,7 @@ void IP_Config_Update_Task()
+                     PCS_IP[i][3] = NetworkTotalData[Addr(21)].D8[0];
+ 
+                     sprintf(field, "pcs%d_ip", i + 1);
+-                    sprintf(value, "%d.%d.%d.%d", PCS_IP[i][0], PCS_IP[i][1], PCS_IP[i][2], PCS_IP[i][3]);
++                    sprintf(value, "%u.%u.%u.%u", PCS_IP[i][0], PCS_IP[i][1], PCS_IP[i][2], PCS_IP[i][3]);
+ 
+                     ret = ini_update(section, field, value, fileName);
+                     if(ret < 0)
+@@ -411,7 +410,7 @@ void IP_Config_Update_Task()
+                     E1210_IP[i][3] = NetworkTotalData[Addr(41)].D8[0];
+ 
+                     sprintf(field, "di%d_ip", i + 1);
+-                    sprintf(value, "%d.%d.%d.%d", E1210_IP[i][0], E1210_IP[i][1], E1210_IP[i][2], E1210_IP[i][3]);
++                    sprintf(value, "%u.%u.%u.%u", E1210_IP[i][0], E1210_IP[i][1], E1210_IP[i][2], E1210_IP[i][3]);
+ 
+                     ret = ini_update(section, field, value, fileName);
+                     if(ret < 0)
+@@ -444,7 +443,7 @@ void IP_Config_Update_Task()
+                     E1214_IP[i][3] = NetworkTotalData[Addr(61)].D8[0];
+ 
+                     sprintf(field, "dido%d_ip", i + 1);
+-                    sprintf(value, "%d.%d.%d.%d", E1214_IP[i][0], E1214_IP[i][1], E1214_IP[i][2], E1214_IP[i][3]);
++                    sprintf(value, "%u.%u.%u.%u", E1214_IP[i][0], E1214_IP[i][1], E1214_IP[i][2], E1214_IP[i][3]);
+ 
+                     ret = ini_update(section, field, value, fileName);
+                     if(ret < 0)
+@@ -511,7 +510,7 @@ void IP_Config_Update_Task()
+ /*         //!更新DI屏蔽配置信息
+         memset(section, 0, sizeof(section));
+         sprintf(section, "DI_CHANNELS");
+-        for(i = 0; i < MAX_DISIG_NUM; i++)
++        for(i = 0; i < FAULT_IGNORE_NUM; i++)
+         {
+             if(DI_IGNORE[i] != DITotalIgnoration[i])
+             {
+diff --git a/logger/base/log_printf.c b/logger/base/log_printf.c
+index dcab4e2..2080887 100644
+--- a/logger/base/log_printf.c
++++ b/logger/base/log_printf.c
+@@ -504,7 +504,9 @@ char pcs_trina_fault[16*MAX_GROUP_NUM][64]=
+ // void BMS_Warn_Printf(INT16U lv_lbit,INT16U lv_hbit,INT8U bms_num,INT8U level,char generated_buf[][64],char removal_buf[][64])
+ void BMS_Warn_Printf(INT16U lv_lbit,INT16U lv_hbit,INT8U bms_num,INT8U level)
+ {
+-    static INT32U lv_fualt[MAX_BMS_NUM][3]={0};
++    static INT32U lv_fualt[MAX_BMS_NUM][4]={0};
++    if (bms_num >= MAX_BMS_NUM || level >= 4)
++        return;
+     INT32U lv_bit = 0;
+     INT32U resault = 0;
+     lv_bit=(lv_hbit<<16)|(lv_lbit<<0);
+diff --git a/logger/base/serial_device.c b/logger/base/serial_device.c
+index 37bda5e..df51afe 100644
+--- a/logger/base/serial_device.c
++++ b/logger/base/serial_device.c
+@@ -107,7 +107,16 @@ start_routine = (void *)MV_UPS_Task;
+ 
+ LOG_INFO("创建中的是%d",dev_group->dev_fd );
+ // 创建任务线程
+-pthread_create(&thread_id, &thread_attr, start_routine, (void *)dev_group);
++if (start_routine == NULL)
++{
++    LOG_INFO("Unsupported serial device type: %d", dev_group->dev_type);
++    continue;
++}
++if (pthread_create(&thread_id, &thread_attr, start_routine, (void *)dev_group) != 0)
++{
++    LOG_INFO("Serial device thread creation failed: %d", dev_group->dev_type);
++    continue;
++}
+ do
+ {
+ usleep(100);
+diff --git a/logger/bms/bms_g2pro.c b/logger/bms/bms_g2pro.c
+index 969ddb4..5a9b287 100644
+--- a/logger/bms/bms_g2pro.c
++++ b/logger/bms/bms_g2pro.c
+@@ -1229,7 +1229,7 @@ void* Bank_G2pro_HB_Task(const char *arg)
+             //       break;
+             //     }
+ 
+-            usleep(1000 * 1000); // 1s 轮询
++            sleep(1); // 1s 轮询
+         }
+ 
+     }
+diff --git a/logger/bms/bms_xieneng.c b/logger/bms/bms_xieneng.c
+index 3fd4a86..ddf3057 100644
+--- a/logger/bms/bms_xieneng.c
++++ b/logger/bms/bms_xieneng.c
+@@ -323,7 +323,7 @@ void* Bank_XIE_Read_Task(const char *arg) {
+ 
+     int bms_num = *((int *)arg);  // 获取值
+ 
+-    INT8U hb;
++    INT8U hb = 0;
+     LOG_INFO("Bank task started for BMS-%d", bms_num);
+     INT8U loop = 0;
+     INT8U Bank_id = 1;
+@@ -1113,7 +1113,7 @@ void* Bank_XIE_HB_Task(const char *arg)
+                   break;
+                 }
+ 
+-            usleep(1000 * 1000); // 1s 轮询
++            sleep(1); // 1s 轮询
+         }
+ 
+     }
+diff --git a/logger/cJSON/cJSON.c b/logger/cJSON/cJSON.c
+index c65b83c..3c5aa19 100644
+--- a/logger/cJSON/cJSON.c
++++ b/logger/cJSON/cJSON.c
+@@ -296,7 +296,11 @@ typedef struct
+ /* check if the given size is left to read in a given parse buffer (starting with 1) */
+ #define can_read(buffer, size) ((buffer != NULL) && (((buffer)->offset + size) <= (buffer)->length))
+ /* check if the buffer can be accessed at the given index (starting with 0) */
+-#define can_access_at_index(buffer, index) ((buffer != NULL) && (((buffer)->offset + index) < (buffer)->length))
++static cJSON_bool can_access_at_index(const parse_buffer *buffer, size_t index)
++{
++    return (buffer != NULL) && (buffer->offset < buffer->length)
++        && (index < (buffer->length - buffer->offset));
++}
+ #define cannot_access_at_index(buffer, index) (!can_access_at_index(buffer, index))
+ /* get a pointer to the buffer at the position */
+ #define buffer_at_offset(buffer) ((buffer)->content + (buffer)->offset)
+@@ -772,6 +776,11 @@ fail:
+ /* Parse the input text into an unescaped cinput, and populate item. */
+ static cJSON_bool parse_string(cJSON * const item, parse_buffer * const input_buffer)
+ {
++    if (item == NULL || input_buffer == NULL || input_buffer->content == NULL || input_buffer->offset >= input_buffer->length)
++    {
++        return false;
++    }
++
+     const unsigned char *input_pointer = buffer_at_offset(input_buffer) + 1;
+     const unsigned char *input_end = buffer_at_offset(input_buffer) + 1;
+     unsigned char *output_pointer = NULL;
+@@ -1437,6 +1446,11 @@ static cJSON_bool print_value(const cJSON * const item, printbuffer * const outp
+ /* Build an array from input text. */
+ static cJSON_bool parse_array(cJSON * const item, parse_buffer * const input_buffer)
+ {
++    if (item == NULL || input_buffer == NULL || input_buffer->content == NULL || input_buffer->offset >= input_buffer->length)
++    {
++        return false;
++    }
++
+     cJSON *head = NULL; /* head of the linked list */
+     cJSON *current_item = NULL;
+ 
+@@ -1597,6 +1611,11 @@ static cJSON_bool print_array(const cJSON * const item, printbuffer * const outp
+ /* Build an object from the text. */
+ static cJSON_bool parse_object(cJSON * const item, parse_buffer * const input_buffer)
+ {
++    if (item == NULL || input_buffer == NULL || input_buffer->content == NULL || input_buffer->offset >= input_buffer->length)
++    {
++        return false;
++    }
++
+     cJSON *head = NULL; /* linked list head */
+     cJSON *current_item = NULL;
+ 
+diff --git a/logger/lib/app_config.c b/logger/lib/app_config.c
+index e809097..8c2b2e3 100644
+--- a/logger/lib/app_config.c
++++ b/logger/lib/app_config.c
+@@ -53,7 +53,7 @@ int fill_period(const char* str, period* p_period)
+     int active_power;
+     int reactive_power;
+     int ret = 0;
+-    ret = sscanf(str, "%hd:%hd:%hd:%hd:%d:%d", &bh, &bm, &eh, &em, &active_power, &reactive_power);
++    ret = sscanf(str, "%hu:%hu:%hu:%hu:%d:%d", &bh, &bm, &eh, &em, &active_power, &reactive_power);
+     if (ret != 6) {
+         return -1;
+     }
+diff --git a/logger/lib/ini.c b/logger/lib/ini.c
+index a932b18..31a0b1d 100644
+--- a/logger/lib/ini.c
++++ b/logger/lib/ini.c
+@@ -293,7 +293,7 @@ int ini_update(const char *section, const char *field, const char *value, const
+ 	{
+ 		memset(bufferField, 0, sizeof(bufferField));
+ 		memset(bufferValue, 0, sizeof(bufferValue));
+-		matched = sscanf(lineBuffer, "%[^=]=%[^=]", bufferField,bufferValue);
++		matched = sscanf(lineBuffer, "%511[^=]=%511[^=]", bufferField,bufferValue);
+ 
+ 		if(!strcmp(trim(fieldPtr), trim(bufferFieldPtr)))
+ 		{
+diff --git a/logger/lib/tcp_socket.c b/logger/lib/tcp_socket.c
+index a5de69c..cbf6222 100644
+--- a/logger/lib/tcp_socket.c
++++ b/logger/lib/tcp_socket.c
+@@ -34,7 +34,6 @@ int Create_Client_Socket(struct sockaddr_in server_addr, struct timeval time_out
+     if ((socket_fd = socket(AF_INET, SOCK_STREAM, 0)) == -1)
+     { // AF_INET IPv4协议,SOCK_STREAM TCP协议
+         tcp_socket_printf("Create client socket Error : %s\n", strerror(errno));
+-        close(socket_fd);
+         socket_fd = -1;
+         return socket_fd;
+     }
+@@ -85,7 +84,6 @@ int Create_Server_Socket(in_port_t sin_port, int connections)
+     if ((socket_fd = socket(AF_INET, SOCK_STREAM, 0)) == -1)
+     { // AF_INET IPv4协议,SOCK_STREAM TCP协议
+         tcp_socket_printf("[%s:%d]  Create server socket Error : %s\n", __FUNCTION__, __LINE__, strerror(errno));
+-        close(socket_fd);
+         socket_fd = -1;
+         return socket_fd;
+     }
+diff --git a/logger/logic/blackstart_sys.c b/logger/logic/blackstart_sys.c
+index 0754fc3..51e78f7 100644
+--- a/logger/logic/blackstart_sys.c
++++ b/logger/logic/blackstart_sys.c
+@@ -843,7 +843,7 @@ static INT8U severity_rank(INT16U st)
+  *          - 若为0xF、0x5、0x13或0x7（PCS断连情况），返回SYSInit
+  *          - 否则返回ALARM
+  *       2. SYSWarnRun状态单独映射为WARN
+- *       3. 函数中未处理的输入状态将返回未定义值
++ *       3. 未列出的输入状态原样返回
+  */
+ static INT16U calc_sys_status_out(INT8U sys_num, INT16U now_state)
+ {
+@@ -917,6 +917,7 @@ static INT16U calc_sys_status_out(INT8U sys_num, INT16U now_state)
+         return SYSZEROPOWER;
+   
+     }
++    return now_state;
+ }
+ 
+ 
+diff --git a/logger/logic/state_sub.c b/logger/logic/state_sub.c
+index 55d3e02..8a139b2 100644
+--- a/logger/logic/state_sub.c
++++ b/logger/logic/state_sub.c
+@@ -1371,7 +1371,7 @@ else if(sys_cfg->pcsNum==4)
+ 
+     const char *time_str = get_current_time();
+ int ret = sscanf(time_str,
+-                 "%u-%u-%u %u:%u:%u",
++                 "%hu-%hu-%hu %hu:%hu:%hu",
+                  &year,
+                  &month,
+                  &day,
+@@ -2237,7 +2237,7 @@ INT32U AC_Daily_Cap_Reactive_Energy =
+ ///
+     const char *time_str = get_current_time();
+ int ret = sscanf(time_str,
+-                 "%u-%u-%u %u:%u:%u",
++                 "%hu-%hu-%hu %hu:%hu:%hu",
+                  &year,
+                  &month,
+                  &day,
+diff --git a/logger/logic/state_sys.c b/logger/logic/state_sys.c
+index 1fa2de4..5ca097e 100644
+--- a/logger/logic/state_sys.c
++++ b/logger/logic/state_sys.c
+@@ -2753,7 +2753,7 @@ static INT8U severity_rank(INT16U st)
+  *          - 若为0xF、0x5、0x13或0x7（PCS断连情况），返回SYSInit
+  *          - 否则返回ALARM
+  *       2. SYSWarnRun状态单独映射为WARN
+- *       3. 函数中未处理的输入状态将返回未定义值
++ *       3. 未列出的输入状态原样返回
+  */
+ static INT16U calc_sys_status_out(INT8U sys_num, INT16U now_state)
+ {
+@@ -2827,6 +2827,7 @@ static INT16U calc_sys_status_out(INT8U sys_num, INT16U now_state)
+         return SYSZEROPOWER;
+   
+     }
++    return now_state;
+ }
+ 
+ 
+diff --git a/logger/logic/state_sys_trina.c b/logger/logic/state_sys_trina.c
+index f1541d6..9142574 100644
+--- a/logger/logic/state_sys_trina.c
++++ b/logger/logic/state_sys_trina.c
+@@ -2079,7 +2079,7 @@ static INT8U severity_rank(INT16U st)
+  *          - 若为0xF、0x5、0x13或0x7（PCS断连情况），返回SYSInit
+  *          - 否则返回ALARM
+  *       2. SYSWarnRun状态单独映射为WARN
+- *       3. 函数中未处理的输入状态将返回未定义值
++ *       3. 未列出的输入状态原样返回
+  */
+ static INT16U calc_sys_status_out(INT8U sys_num, INT16U now_state)
+ {
+@@ -2153,6 +2153,7 @@ static INT16U calc_sys_status_out(INT8U sys_num, INT16U now_state)
+         return SYSZEROPOWER;
+   
+     }
++    return now_state;
+ }
+ 
+ 
+diff --git a/logger/pcs/pcs_taida_write.c b/logger/pcs/pcs_taida_write.c
+index c0e3015..cfb573b 100644
+--- a/logger/pcs/pcs_taida_write.c
++++ b/logger/pcs/pcs_taida_write.c
+@@ -676,7 +676,7 @@ void* Pcs_Taida_Write_Task(void *arg)
+     int pcs_num = (int)(intptr_t)arg;   
+ 
+     // 防越界
+-    if (pcs_num < 0 || pcs_num >= 10) {
++    if (pcs_num < 0 || pcs_num >= MAX_PCS_NUM) {
+         LOG_INFO("PCS write task got invalid pcs_num=%d", pcs_num);
+         return NULL;
+     }
+@@ -5939,7 +5939,7 @@ void  PCS_TAida_write_Task(const char *_num)
+     const int pcs_num = (int)(unsigned char)(*_num);
+ 
+     // 防越界
+-    if (pcs_num < 0 || pcs_num >= 10) {
++    if (pcs_num < 0 || pcs_num >= MAX_PCS_NUM) {
+         LOG_INFO("PCS_wirte_task got invalid pcs_num=%d", pcs_num);
+         return;
+     }
+@@ -5996,7 +5996,7 @@ sysPara *sys_cfg = SysConf_GetInfo();
+     int pcs_num = (int)(intptr_t)arg;   
+ 
+     // 防越界
+-    if (pcs_num < 0 || pcs_num >= 10) {
++    if (pcs_num < 0 || pcs_num >= MAX_PCS_NUM) {
+         LOG_INFO("PCS hb task got invalid pcs_num=%d", pcs_num);
+         return NULL;
+     }
+diff --git a/logger/pcs/pcs_trina_write.c b/logger/pcs/pcs_trina_write.c
+index 4280230..58c8cf0 100644
+--- a/logger/pcs/pcs_trina_write.c
++++ b/logger/pcs/pcs_trina_write.c
+@@ -631,7 +631,7 @@ void* Pcs_Trina_Write_Task(void *arg)
+     INT8U sysnum =0;
+     SYS_State_ENUM state;
+     // 防越界
+-    if (pcs_num < 0 || pcs_num >= 10) {
++    if (pcs_num < 0 || pcs_num >= MAX_PCS_NUM) {
+         LOG_INFO("PCS write task got invalid pcs_num=%d", pcs_num);
+         return NULL;
+     }
+@@ -6134,7 +6134,7 @@ void PCS_TRina_write_Task(const char *_num)
+ {
+     const int pcs_num = (int)(unsigned char)(*_num);
+ 
+-    if (pcs_num < 0 || pcs_num >= 10) {
++    if (pcs_num < 0 || pcs_num >= MAX_PCS_NUM) {
+         LOG_INFO("PCS_write_task got invalid pcs_num=%d", pcs_num);
+         return;
+     }
+@@ -6182,7 +6182,7 @@ sysPara *sys_cfg = SysConf_GetInfo();
+     int pcs_num = (int)(intptr_t)arg;   
+ 
+     // 防越界
+-    if (pcs_num < 0 || pcs_num >= 10) {
++    if (pcs_num < 0 || pcs_num >= MAX_PCS_NUM) {
+         LOG_INFO("PCS hb task got invalid pcs_num=%d", pcs_num);
+         return NULL;
+     }
+diff --git a/logger/serival_device/ups_device_task.c b/logger/serival_device/ups_device_task.c
+index 14b7b5b..2055dbc 100644
+--- a/logger/serival_device/ups_device_task.c
++++ b/logger/serival_device/ups_device_task.c
+@@ -92,9 +92,9 @@ void MHC_UPS_DataProcess(const INT8U* pbuf, const INT8U ups_index)
+     int ret = 0;
+ 
+     //收信内容整理
+-    ret = sscanf((char*)pbuf, "(%f %f %f %d %f %f %f %s",
++    ret = sscanf((char*)pbuf, "(%f %f %f %d %f %f %f %9s",
+                  &float_arry[0], &float_arry[1], &float_arry[2], &int_data, &float_arry[3], &float_arry[4], &float_arry[5], ups_state);
+-    if (ret != EOF) {
++    if (ret == 8) {
+         //通讯正常
+         Set_UPS_Comm(ups_index, IsNoFault);
+         //UPS参数
+diff --git a/logger/tcp_server/modbus_tcp_server.c b/logger/tcp_server/modbus_tcp_server.c
+index c4d153b..772ec7a 100644
+--- a/logger/tcp_server/modbus_tcp_server.c
++++ b/logger/tcp_server/modbus_tcp_server.c
+@@ -137,6 +137,7 @@ INT16U PCSnum_calculate(INT16U address)
+ 
+         return  3;   // 返回PCS编号3
+     }
++    return (INT16U)-1;
+ }
+ /**
+ * @brief 关闭EMS客户端连接
+@@ -413,7 +414,7 @@ static void* Server_Handle_Data(void *arg)
+                     pcsnum =PCSnum_calculate(Temp.D16);
+                     sys_num = (pcsnum>= 2) ? 1 : 0;
+                     //  LOG_INFO("pcsnum=%d,sys_num=%d",pcsnum,sys_num);
+-                    if ((pcsnum >= 0)&&(((Temp.D16<27046+sys_num*300))||(Temp.D16>27052+sys_num*300)))
++                    if ((pcsnum < MAX_PCS_NUM)&&(((Temp.D16<27046+sys_num*300))||(Temp.D16>27052+sys_num*300)))
+                     {
+                         if(((Temp.D16<=27203+sys_num*300)&&(Temp.D16>=27200+sys_num*300))||(Temp.D16>=27208+sys_num*300&&Temp.D16<=27211+sys_num*300)||(Temp.D16>=27216+sys_num*300&&Temp.D16<=27219+sys_num*300))
+                         {
+@@ -1226,4 +1227,4 @@ int16_t calcReactivePower(int16_t activePower,
+         (int32_t)lroundf(reactivePower);
+ 
+     return (int16_t)reactivePowerResult;
+-}
+\ No newline at end of file
++}
+diff --git a/logger/tests/test_modbus_tee.c b/logger/tests/test_modbus_tee.c
+index 40b51f7..f4786a4 100644
+--- a/logger/tests/test_modbus_tee.c
++++ b/logger/tests/test_modbus_tee.c
+@@ -38,7 +38,10 @@ TEEC_Result TEEC_InvokeCommand(TEEC_Session *session, uint32_t command,
+     const char *store = getenv("MODBUS_TEE_TEST_STORE");
+     char path[1024];
+     if (store) {
+-        assert(snprintf(path, sizeof(path), "%s/%u.pem", store, role) < (int)sizeof(path));
++        int path_length = snprintf(path, sizeof(path), "%s/%u.pem", store, role);
++        assert(path_length >= 0 && path_length < (int)sizeof(path));
++        if (path_length < 0 || path_length >= (int)sizeof(path))
++            return 0xffff0006;
+         if (!software[role]) {
+             FILE *file = fopen(path, "r");
+             if (file) { software[role] = PEM_read_PrivateKey(file, NULL, NULL, NULL); fclose(file); }
+diff --git a/logger/tests/test_static_risk_regressions.py b/logger/tests/test_static_risk_regressions.py
+new file mode 100644
+index 0000000..90da390
+--- /dev/null
++++ b/logger/tests/test_static_risk_regressions.py
+@@ -0,0 +1,310 @@
++"""Native regressions for memory boundaries and failure paths; no device access."""
++from pathlib import Path
++import os
++import subprocess
++import tempfile
++import unittest
++
++
++ROOT = Path(__file__).resolve().parents[2]
++
++
++class StaticRiskRegressions(unittest.TestCase):
++    def compile_and_run(self, source, files=(), includes=(), defines=(), libraries=()):
++        with tempfile.TemporaryDirectory(prefix="lc400-static-safety-") as folder:
++            directory = Path(folder)
++            harness = directory / "regression.c"
++            harness.write_text(source)
++            executable = directory / "regression"
++            command = ["cc", "-std=gnu99", "-O1", "-g", "-fsanitize=address,undefined",
++                       "-fno-omit-frame-pointer", "-fno-pie", "-no-pie",
++                       "-ffunction-sections", "-fdata-sections", "-Wl,--gc-sections"]
++            command += ["-I" + str(ROOT / path) for path in includes]
++            command += ["-D" + value for value in defines]
++            command += [str(harness)] + [str(ROOT / path) for path in files]
++            command += list(libraries) + ["-o", str(executable)]
++            result = subprocess.run(command, capture_output=True, text=True)
++            self.assertEqual(result.returncode, 0, result.stderr)
++            environment = dict(os.environ, ASAN_OPTIONS="detect_leaks=1",
++                               UBSAN_OPTIONS="halt_on_error=1:print_stacktrace=1")
++            result = subprocess.run([str(executable)], env=environment,
++                                    capture_output=True, text=True, timeout=30)
++            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
++
++    def test_register_access_preserves_layout_and_valid_values(self):
++        self.compile_and_run(r'''
++#include <assert.h>
++#include "address_map.h"
++volatile RegistersModel RegM;
++volatile RankModel RankM;
++int main(void) {
++    assert(sizeof(RegistersModel) == 2 * (65535 + 65535));
++    RegM.Hold[0] = 0xA55A;
++    RegM.Hold[34464] = 0x55AA;
++    for (int address = 0; address < INPUT_SIZE; address++) {
++        unsigned short value = (unsigned short)(address ^ 0x1234);
++        SET_INPUT(address, value);
++        assert(GET_INPUT(address) == value);
++        assert(RegM.Input[address] == value);
++    }
++    int invalid[] = {-1, INPUT_SIZE, 99999, 100000};
++    for (unsigned i = 0; i < sizeof(invalid) / sizeof(invalid[0]); i++) {
++        assert(GET_INPUT(invalid[i]) == 0);
++        SET_INPUT(invalid[i], 0xFFFF);
++    }
++    assert(RegM.Hold[0] == 0xA55A);
++    assert(RegM.Hold[34464] == 0x55AA);
++    return 0;
++}
++''', includes=("logger/base",))
++
++    def test_period_parser_accepts_existing_schedule_values(self):
++        self.compile_and_run(r'''
++#include <assert.h>
++#include "app_config.h"
++int main(void) {
++    period value = {0};
++    assert(fill_period("00:00:23:59:-100:200", &value) == 0);
++    assert(value.bh == 0 && value.bm == 0 && value.eh == 23 && value.em == 59);
++    assert(value.active_power == -100 && value.reactive_power == 200);
++    value.bh = 10;
++    assert(fill_period("invalid", &value) == -1);
++    assert(value.bh == 10);
++    return 0;
++}
++''', files=("logger/lib/app_config.c",), includes=self.logger_includes())
++
++    def test_register_time_parser_writes_only_sixteen_bit_fields(self):
++        source = (ROOT / "logger/logic/state_sub.c").read_text()
++        blocks = source.split("int ret = sscanf(time_str,")[1:]
++        self.assertEqual(len(blocks), 2)
++        for index, block in enumerate(blocks):
++            parsing = "int ret = sscanf(time_str," + block[:block.index(";") + 1]
++            harness = r'''
++#include <assert.h>
++#include <stdio.h>
++#include "main.h"
++int main(void) {
++    const char *time_str = "2026-12-03 23:59:58";
++    INT16U year = 0, month = 0, day = 0, hour = 0, minute = 0, second = 0;
++''' + parsing + r'''
++    assert(ret == 6);
++    assert(year == 2026 && month == 12 && day == 3);
++    assert(hour == 23 && minute == 59 && second == 58);
++    return 0;
++}
++'''
++            with self.subTest(parser=index):
++                self.compile_and_run(harness, includes=self.logger_includes())
++
++    def test_state_mapping_keeps_known_states_and_defines_fallback(self):
++        for filename in ("state_sys.c", "state_sys_trina.c", "blackstart_sys.c"):
++            source = (ROOT / "logger/logic" / filename).read_text()
++            start = source.index("static INT16U calc_sys_status_out(")
++            opening = source.index("{", start)
++            depth, end = 1, opening + 1
++            while depth:
++                depth += (source[end] == "{") - (source[end] == "}")
++                end += 1
++            function = source[start:end]
++            harness = r'''
++#include <assert.h>
++#include "main.h"
++volatile RegistersModel RegM;
++static sysPara configuration;
++sysPara *SysConf_GetInfo(void) { return &configuration; }
++''' + function + r'''
++int main(void) {
++    assert(calc_sys_status_out(0, SYSWarn) == WARN);
++    assert(calc_sys_status_out(0, SYSFault) == FAULT);
++    assert(calc_sys_status_out(0, SYSRun) == SYSRun);
++    SET_INPUT(STATUS_WORD1, 0xF);
++    assert(calc_sys_status_out(0, SYSInit) == SYSInit);
++    SET_INPUT(STATUS_WORD1, 0);
++    assert(calc_sys_status_out(0, SYSInit) == ALARM);
++    assert(calc_sys_status_out(0, 65534) == 65534);
++    return 0;
++}
++'''
++            with self.subTest(source=filename):
++                self.compile_and_run(harness, includes=self.logger_includes())
++
++    @staticmethod
++    def logger_includes():
++        return tuple("logger/" + name for name in
++                     ("base", "lib", "bms", "pcs", "dido", "logic", "cJSON",
++                      "cem9000", "dsp", "sort", "whitelist", "tcp_server",
++                      "web_server", "p2p_server", "serival_device", "mysqlib/include"))
++
++    def test_pcs_address_mapping_preserves_all_valid_ranges(self):
++        source = (ROOT / "logger/tcp_server/modbus_tcp_server.c").read_text()
++        start = source.index("INT16U PCSnum_calculate(")
++        opening = source.index("{", start)
++        depth, end = 1, opening + 1
++        while depth:
++            depth += (source[end] == "{") - (source[end] == "}")
++            end += 1
++        self.compile_and_run('#include <assert.h>\n#include "main.h"\n' + source[start:end] + r'''
++int main(void) {
++    for (unsigned address = 0; address <= 65535; address++) {
++        unsigned expected = 65535;
++        if ((address >= 12000 && address <= 12033) ||
++            (address >= 27000 && address <= 27220)) expected = 0;
++        else if (address >= 12300 && address <= 12333) expected = 1;
++        else if ((address >= 12600 && address <= 12633) ||
++                 (address >= 27300 && address <= 27520)) expected = 2;
++        else if (address >= 12900 && address <= 12933) expected = 3;
++        assert(PCSnum_calculate(address) == expected);
++    }
++    return 0;
++}
++''', includes=self.logger_includes())
++
++    def test_json_roundtrip_and_invalid_inputs(self):
++        self.compile_and_run(r'''
++#include <assert.h>
++#include <stdlib.h>
++#include <string.h>
++#include "cJSON.h"
++int main(void) {
++    const char *valid[] = {"\"\"", "[1,true,null]", "{\"x\":\"a\\nb\",\"y\":[]}"};
++    for (unsigned i = 0; i < sizeof(valid) / sizeof(valid[0]); i++) {
++        cJSON *first = cJSON_Parse(valid[i]);
++        assert(first);
++        char *encoded = cJSON_PrintUnformatted(first);
++        assert(encoded);
++        cJSON *second = cJSON_Parse(encoded);
++        assert(second && cJSON_Compare(first, second, 1));
++        free(encoded);
++        cJSON_Delete(second);
++        cJSON_Delete(first);
++    }
++    assert(cJSON_Parse(NULL) == NULL);
++    assert(cJSON_Parse("") == NULL);
++    assert(cJSON_Parse("[1,") == NULL);
++    assert(cJSON_Parse("{\"x\":") == NULL);
++    assert(cJSON_Parse("\"unterminated") == NULL);
++    return 0;
++}
++''', files=("logger/cJSON/cJSON.c",), includes=("logger/cJSON",), libraries=("-lm",))
++
++    def test_rpmsg_closes_descriptors_on_every_write_failure(self):
++        self.compile_and_run(r'''
++#include <assert.h>
++#include <errno.h>
++#include <stddef.h>
++#include <sys/types.h>
++int bind_rpmsg_chrdev(const char *name);
++int unbind_rpmsg_chrdev(const char *name);
++static int opened, closed, writes, fail_write;
++int __wrap_open(const char *name, int flags, ...) {
++    (void)name; (void)flags;
++    opened++;
++    return opened + 100;
++}
++int __wrap_open64(const char *name, int flags, ...) {
++    return __wrap_open(name, flags);
++}
++ssize_t __wrap_write(int fd, const void *buffer, size_t size) {
++    (void)fd; (void)buffer;
++    if (++writes == fail_write) { errno = EIO; return -1; }
++    return (ssize_t)size;
++}
++int __wrap_close(int fd) { (void)fd; closed++; errno = EBADF; return 0; }
++int main(void) {
++    for (int fail = 0; fail <= 2; fail++) {
++        opened = closed = writes = 0; fail_write = fail;
++        int result = bind_rpmsg_chrdev("dummy");
++        assert(result == (fail ? -EINVAL : 0));
++        assert(opened == closed);
++        if (fail) assert(errno == EIO);
++    }
++    opened = closed = writes = 0; fail_write = 1;
++    assert(unbind_rpmsg_chrdev("dummy") == -EINVAL);
++    assert(opened == 1 && closed == 1 && errno == EIO);
++    return 0;
++}
++''', files=("goose/goose_test/rpch_common.c",), includes=("goose/goose_test",),
++                             libraries=("-Wl,--wrap=open", "-Wl,--wrap=open64",
++                                        "-Wl,--wrap=write", "-Wl,--wrap=close"))
++
++    def iec_includes(self):
++        base = "goose/libiec61850/"
++        return tuple(base + name for name in
++                     ("src", "src/iec61850/inc", "src/iec61850/inc_private",
++                      "src/common/inc", "src/goose", "src/mms/inc",
++                      "src/mms/inc_private", "src/mms/iso_mms",
++                      "src/mms/iso_mms/asn1c", "src/logging", "hal/inc", "config"))
++
++    def test_mms_sizing_with_null_buffer_is_not_a_null_dereference(self):
++        library = os.environ.get("GOOSE_TEST_LIBIEC")
++        if not library:
++            self.skipTest("GOOSE_TEST_LIBIEC must name a native libiec61850.so")
++        source = ROOT / "goose/libiec61850/src/mms/iso_mms/server/mms_association_service.c"
++        self.compile_and_run('#include <assert.h>\n#include "' + str(source) + '"\n' + r'''
++int main(void) {
++    assert(encodeInitResponseDetail(NULL, NULL, 0, false) == 24);
++    assert(encodeInitResponseDetail(NULL, NULL, 0, true) == -1);
++    return 0;
++}
++''', includes=self.iec_includes(),
++                             libraries=(library, "-Wl,-rpath," + str(Path(library).parent)))
++        source = ROOT / "goose/libiec61850/src/mms/iso_presentation/iso_presentation.c"
++        self.compile_and_run('#include <assert.h>\n#include "' + str(source) + '"\n' + r'''
++int main(void) {
++    const int lengths[] = {0, 1, 127, 128, 255, 256, 4096};
++    for (unsigned i = 0; i < sizeof(lengths) / sizeof(lengths[0]); i++) {
++        struct sBufferChain payload = {0};
++        payload.length = lengths[i];
++        uint8_t buffer[64] = {0};
++        int size = encodeUserData(NULL, 0, &payload, false, 1);
++        int written = encodeUserData(buffer, 0, &payload, true, 1);
++        assert(size == written + payload.length);
++        assert(buffer[0] == 0x61);
++    }
++    return 0;
++}
++''', files=("goose/libiec61850/src/mms/asn1/ber_encoder.c",),
++                             includes=self.iec_includes(),
++                             libraries=(library, "-Wl,-rpath," + str(Path(library).parent)))
++
++    def test_sqlite_storage_cleans_up_allocation_failures(self):
++        sdk = os.environ.get("SQLITE_TEST_INCLUDE")
++        if not sdk:
++            self.skipTest("SQLITE_TEST_INCLUDE must contain sqlite3.h")
++        self.compile_and_run(r'''
++#include <assert.h>
++#include <stdlib.h>
++#include "logging_api.h"
++static unsigned allocation, fail_at;
++void *__real_malloc(size_t size);
++void *__real_calloc(size_t count, size_t size);
++void *__wrap_malloc(size_t size) {
++    if (++allocation == fail_at) return NULL;
++    return __real_malloc(size);
++}
++void *__wrap_calloc(size_t count, size_t size) {
++    if (++allocation == fail_at) return NULL;
++    return __real_calloc(count, size);
++}
++int main(void) {
++    for (unsigned fail = 1; fail <= 3; fail++) {
++        allocation = 0; fail_at = fail;
++        assert(SqliteLogStorage_createInstance(":memory:") == NULL);
++    }
++    allocation = fail_at = 0;
++    LogStorage storage = SqliteLogStorage_createInstance(":memory:");
++    assert(storage);
++    assert(storage->addEntry(storage, 123456789) != 0);
++    storage->destroy(storage);
++    assert(SqliteLogStorage_createInstance(NULL) == NULL);
++    return 0;
++}
++''', files=("goose/libiec61850/src/logging/drivers/sqlite/log_storage_sqlite.c",),
++                             includes=self.iec_includes() + (sdk,),
++                             libraries=("-Wl,--wrap=malloc", "-Wl,--wrap=calloc",
++                                        "-l:libsqlite3.so.0"))
++
++
++if __name__ == "__main__":
++    unittest.main()

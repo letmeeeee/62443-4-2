@@ -81,6 +81,9 @@ encodeInitResponseDetail(MmsServerConnection self, uint8_t* buffer, int bufPos, 
     if (encode == false)
         return initResponseDetailSize + 2;
 
+    if (buffer == NULL)
+        return -1;
+
     bufPos = BerEncoder_encodeTL(0xa4, initResponseDetailSize, buffer, bufPos);
 
     bufPos = BerEncoder_encodeUInt32WithTL(0x80, 1, buffer, bufPos); /* negotiated protocol version */

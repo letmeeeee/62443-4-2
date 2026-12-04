@@ -1,0 +1,381 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="checkLevelNormal" severity="information" msg="Limiting ValueFlow analysis in function &apos;system_value&apos; since it is too complex. Please specify --check-level=exhaustive to perform full analysis." verbose="Limiting ValueFlow analysis in function &apos;system_value&apos; since it is too complex. Please specify --check-level=exhaustive to perform full analysis." file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="772" column="1"/>
+        </error>
+        <error id="checkLevelNormal" severity="information" msg="Limiting ValueFlow analysis in function &apos;system_value1&apos; since it is too complex. Please specify --check-level=exhaustive to perform full analysis." verbose="Limiting ValueFlow analysis in function &apos;system_value1&apos; since it is too complex. Please specify --check-level=exhaustive to perform full analysis." file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1499" column="1"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="0" column="0"/>
+        </error>
+        <error id="bitwiseOnBoolean" severity="style" msg="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" verbose="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" cwe="398" hash="4759186921703618283" inconclusive="true" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1918" column="30"/>
+        </error>
+        <error id="bitwiseOnBoolean" severity="style" msg="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" verbose="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" cwe="398" hash="5793892416071324787" inconclusive="true" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1919" column="30"/>
+        </error>
+        <error id="bitwiseOnBoolean" severity="style" msg="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" verbose="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" cwe="398" hash="9917474995499086549" inconclusive="true" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1927" column="30"/>
+        </error>
+        <error id="bitwiseOnBoolean" severity="style" msg="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" verbose="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" cwe="398" hash="10181488354865927125" inconclusive="true" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1928" column="30"/>
+        </error>
+        <error id="bitwiseOnBoolean" severity="style" msg="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" verbose="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" cwe="398" hash="4583517088749815019" inconclusive="true" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1936" column="30"/>
+        </error>
+        <error id="bitwiseOnBoolean" severity="style" msg="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" verbose="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" cwe="398" hash="9377782726641640081" inconclusive="true" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1937" column="30"/>
+        </error>
+        <error id="bitwiseOnBoolean" severity="style" msg="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" verbose="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" cwe="398" hash="15204538865775660741" inconclusive="true" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1948" column="54"/>
+        </error>
+        <error id="bitwiseOnBoolean" severity="style" msg="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" verbose="Boolean expression &apos;0x01==1&apos; is used in bitwise operation. Did you mean &apos;&amp;&amp;&apos;?" cwe="398" hash="11706353114595666419" inconclusive="true" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1949" column="54"/>
+        </error>
+        <error id="clarifyCondition" severity="style" msg="Boolean result is used in bitwise operation. Clarify expression with parentheses." verbose="Suspicious expression. Boolean result is used in bitwise operation. The operator &apos;!&apos; and the comparison operators have higher precedence than bitwise operators. It is recommended that the expression is clarified with parentheses." cwe="398" hash="1522659737938732235" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1918" column="30"/>
+        </error>
+        <error id="clarifyCondition" severity="style" msg="Boolean result is used in bitwise operation. Clarify expression with parentheses." verbose="Suspicious expression. Boolean result is used in bitwise operation. The operator &apos;!&apos; and the comparison operators have higher precedence than bitwise operators. It is recommended that the expression is clarified with parentheses." cwe="398" hash="2557365232306438739" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1919" column="30"/>
+        </error>
+        <error id="clarifyCondition" severity="style" msg="Boolean result is used in bitwise operation. Clarify expression with parentheses." verbose="Suspicious expression. Boolean result is used in bitwise operation. The operator &apos;!&apos; and the comparison operators have higher precedence than bitwise operators. It is recommended that the expression is clarified with parentheses." cwe="398" hash="6680947811734200501" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1927" column="30"/>
+        </error>
+        <error id="clarifyCondition" severity="style" msg="Boolean result is used in bitwise operation. Clarify expression with parentheses." verbose="Suspicious expression. Boolean result is used in bitwise operation. The operator &apos;!&apos; and the comparison operators have higher precedence than bitwise operators. It is recommended that the expression is clarified with parentheses." cwe="398" hash="6944961171101041077" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1928" column="30"/>
+        </error>
+        <error id="clarifyCondition" severity="style" msg="Boolean result is used in bitwise operation. Clarify expression with parentheses." verbose="Suspicious expression. Boolean result is used in bitwise operation. The operator &apos;!&apos; and the comparison operators have higher precedence than bitwise operators. It is recommended that the expression is clarified with parentheses." cwe="398" hash="1346989904984928971" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1936" column="30"/>
+        </error>
+        <error id="clarifyCondition" severity="style" msg="Boolean result is used in bitwise operation. Clarify expression with parentheses." verbose="Suspicious expression. Boolean result is used in bitwise operation. The operator &apos;!&apos; and the comparison operators have higher precedence than bitwise operators. It is recommended that the expression is clarified with parentheses." cwe="398" hash="6141255542876754033" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1937" column="30"/>
+        </error>
+        <error id="clarifyCondition" severity="style" msg="Boolean result is used in bitwise operation. Clarify expression with parentheses." verbose="Suspicious expression. Boolean result is used in bitwise operation. The operator &apos;!&apos; and the comparison operators have higher precedence than bitwise operators. It is recommended that the expression is clarified with parentheses." cwe="398" hash="11968011682010774693" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1948" column="54"/>
+        </error>
+        <error id="clarifyCondition" severity="style" msg="Boolean result is used in bitwise operation. Clarify expression with parentheses." verbose="Suspicious expression. Boolean result is used in bitwise operation. The operator &apos;!&apos; and the comparison operators have higher precedence than bitwise operators. It is recommended that the expression is clarified with parentheses." cwe="398" hash="8469825930830780371" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1949" column="54"/>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." cwe="398" hash="8977609108718283643" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="817" column="33"/>
+            <symbol>faulting_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." cwe="398" hash="5147696120742206863" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="830" column="32"/>
+            <symbol>Warning_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;running_bms_num&apos; to itself." verbose="Redundant assignment of &apos;running_bms_num&apos; to itself." cwe="398" hash="9655567799864849720" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="843" column="33"/>
+            <symbol>running_bms_num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." cwe="398" hash="7181497824450181693" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="899" column="33"/>
+            <symbol>faulting_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." cwe="398" hash="6073208895371650949" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="912" column="32"/>
+            <symbol>Warning_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;running_bms_num&apos; to itself." verbose="Redundant assignment of &apos;running_bms_num&apos; to itself." cwe="398" hash="17934586360369751832" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="925" column="33"/>
+            <symbol>running_bms_num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." cwe="398" hash="666381186111076793" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="984" column="37"/>
+            <symbol>faulting_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." cwe="398" hash="4831080636833731265" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="999" column="36"/>
+            <symbol>Warning_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;running_bms_num&apos; to itself." verbose="Redundant assignment of &apos;running_bms_num&apos; to itself." cwe="398" hash="125422995713494128" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1012" column="37"/>
+            <symbol>running_bms_num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." cwe="398" hash="10618545757057010985" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1228" column="37"/>
+            <symbol>faulting_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." cwe="398" hash="8589112895323523095" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1241" column="36"/>
+            <symbol>Warning_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;running_bms_num&apos; to itself." verbose="Redundant assignment of &apos;running_bms_num&apos; to itself." cwe="398" hash="7370346762471075336" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1255" column="37"/>
+            <symbol>running_bms_num</symbol>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;bms_data == 0&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="4428520234186673301" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1479" column="18"/>
+            <location file="logger/logic/state_sub.c" line="1478" column="21" info="&apos;bms_data&apos; is assigned value &apos;0&apos; here."/>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." cwe="398" hash="16454424109165905123" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1559" column="33"/>
+            <symbol>faulting_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." cwe="398" hash="5685923738410206547" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1572" column="32"/>
+            <symbol>Warning_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;running_bms_num&apos; to itself." verbose="Redundant assignment of &apos;running_bms_num&apos; to itself." cwe="398" hash="7141793374760132834" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1585" column="33"/>
+            <symbol>running_bms_num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." cwe="398" hash="817892727940005231" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1655" column="33"/>
+            <symbol>faulting_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." cwe="398" hash="12119656906557005351" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1668" column="32"/>
+            <symbol>Warning_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;running_bms_num&apos; to itself." verbose="Redundant assignment of &apos;running_bms_num&apos; to itself." cwe="398" hash="5882345318654891092" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1681" column="33"/>
+            <symbol>running_bms_num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." cwe="398" hash="5972819726682922693" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1746" column="37"/>
+            <symbol>faulting_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." cwe="398" hash="16229113715375284349" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1761" column="36"/>
+            <symbol>Warning_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;running_bms_num&apos; to itself." verbose="Redundant assignment of &apos;running_bms_num&apos; to itself." cwe="398" hash="692721255853161130" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1774" column="37"/>
+            <symbol>running_bms_num</symbol>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;0x01 == 1&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="6687167288699205263" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1918" column="36"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;0x01 == 1&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="1360965604776211049" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1919" column="36"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;0x01 == 1&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="3117889756683923531" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1927" column="36"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;0x01 == 1&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="2568582484389779833" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1928" column="36"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;0x01 == 1&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="7688049078808501007" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1936" column="36"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;0x01 == 1&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="4049533931450877959" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1937" column="36"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;0x01 == 1&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="2775122414157525865" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1948" column="60"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="The comparison &apos;0x01 == 1&apos; is always true." verbose="Finding the same expression on both sides of an operator is suspicious and might indicate a cut and paste or logic error. Please examine this code carefully to determine if it is correct." cwe="398" hash="16984376818673243671" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1949" column="60"/>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;faulting_BMS_Num&apos; to itself." cwe="398" hash="14602016940293424715" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1990" column="37"/>
+            <symbol>faulting_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." verbose="Redundant assignment of &apos;Warning_BMS_Num&apos; to itself." cwe="398" hash="8837724865565580601" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="2003" column="36"/>
+            <symbol>Warning_BMS_Num</symbol>
+        </error>
+        <error id="selfAssignment" severity="style" msg="Redundant assignment of &apos;running_bms_num&apos; to itself." verbose="Redundant assignment of &apos;running_bms_num&apos; to itself." cwe="398" hash="7307888554919223172" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="2019" column="37"/>
+            <symbol>running_bms_num</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;fire_base&apos; can be reduced." verbose="The scope of the variable &apos;fire_base&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="17650064456951474149" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="439" column="12"/>
+            <symbol>fire_base</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;master1_state&apos; can be reduced." verbose="The scope of the variable &apos;master1_state&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="17469435467835210178" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1504" column="14"/>
+            <symbol>master1_state</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;master2_state&apos; can be reduced." verbose="The scope of the variable &apos;master2_state&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="16399598193103253605" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1505" column="14"/>
+            <symbol>master2_state</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;slave1_state&apos; can be reduced." verbose="The scope of the variable &apos;slave1_state&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="13646929964915850089" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1506" column="14"/>
+            <symbol>slave1_state</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;slave2_state&apos; can be reduced." verbose="The scope of the variable &apos;slave2_state&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="1650747760342810290" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1507" column="14"/>
+            <symbol>slave2_state</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;all_fault&apos; can be reduced." verbose="The scope of the variable &apos;all_fault&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7979334743770864819" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1509" column="13"/>
+            <symbol>all_fault</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;any_fault&apos; can be reduced." verbose="The scope of the variable &apos;any_fault&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="3031092227512953646" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1510" column="13"/>
+            <symbol>any_fault</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;any_running&apos; can be reduced." verbose="The scope of the variable &apos;any_running&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="17512510726472141789" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1511" column="13"/>
+            <symbol>any_running</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;all_standby&apos; can be reduced." verbose="The scope of the variable &apos;all_standby&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="17395472197056436064" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1512" column="13"/>
+            <symbol>all_standby</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;i+sub_index*200&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;i+sub_index*200&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="16422319332178717509" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="633" column="13" info="Unsigned positive"/>
+            <symbol>i+sub_index*200</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;i+sub_index*3000+j*200&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;i+sub_index*3000+j*200&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="6691787630700097485" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="640" column="17" info="Unsigned positive"/>
+            <symbol>i+sub_index*3000+j*200</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;sub_index+1&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;sub_index+1&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="8065062045498795369" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="648" column="17" info="Unsigned positive"/>
+            <symbol>sub_index+1</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;64905+fire_base&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;64905+fire_base&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="2549276218398216479" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="700" column="13" info="Unsigned positive"/>
+            <symbol>64905+fire_base</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;64905+fire_base&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;64905+fire_base&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="9951594371982217589" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="701" column="13" info="Unsigned positive"/>
+            <symbol>64905+fire_base</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;64906+fire_base&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;64906+fire_base&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="1879430237909096592" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="704" column="13" info="Unsigned positive"/>
+            <symbol>64906+fire_base</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;64906+fire_base&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;64906+fire_base&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="2233749326585134798" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="705" column="13" info="Unsigned positive"/>
+            <symbol>64906+fire_base</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="18211068279179285823" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="261" column="10" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="8693977758713642203" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="372" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="793240717282044609" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="434" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="6184450434067117187" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="773" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="12736564962943488543" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1502" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="8125083068123154316" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="261" column="18"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bms_comm_finsih&apos; is assigned a value that is never used." verbose="Variable &apos;bms_comm_finsih&apos; is assigned a value that is never used." cwe="563" hash="4400887723449029847" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="369" column="27"/>
+            <symbol>bms_comm_finsih</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;all_salf&apos; is assigned a value that is never used." verbose="Variable &apos;all_salf&apos; is assigned a value that is never used." cwe="563" hash="4250533030194541508" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="370" column="19"/>
+            <symbol>all_salf</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="17958761031439831100" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="372" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;s1&apos; is assigned a value that is never used." verbose="Variable &apos;s1&apos; is assigned a value that is never used." cwe="563" hash="12719064392745095800" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1316" column="18"/>
+            <symbol>s1</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;s2&apos; is assigned a value that is never used." verbose="Variable &apos;s2&apos; is assigned a value that is never used." cwe="563" hash="6355876376019638211" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1317" column="18"/>
+            <symbol>s2</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;s3&apos; is assigned a value that is never used." verbose="Variable &apos;s3&apos; is assigned a value that is never used." cwe="563" hash="6472997314187022102" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1318" column="18"/>
+            <symbol>s3</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;s4&apos; is assigned a value that is never used." verbose="Variable &apos;s4&apos; is assigned a value that is never used." cwe="563" hash="14858931016131640945" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1319" column="18"/>
+            <symbol>s4</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;resD&apos; is assigned a value that is never used." verbose="Variable &apos;resD&apos; is assigned a value that is never used." cwe="563" hash="5010116142099066915" file0="logger/logic/state_sub.c">
+            <location file="logger/logic/state_sub.c" line="1419" column="16"/>
+            <symbol>resD</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/logic/state_sys.h:160:16" call-funcname="Get_State_Sys" call-argnr="1" file="logger/logic/state_sub.c" line="460" col="42" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:97:7" call-funcname="Get_MEASU_Comm" call-argnr="1" file="logger/logic/state_sub.c" line="563" col="45" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:39:7" call-funcname="Get_EMS_Comm" call-argnr="1" file="logger/logic/state_sub.c" line="564" col="43" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:125:7" call-funcname="Get_UPS_Comm" call-argnr="1" file="logger/logic/state_sub.c" line="565" col="43" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:160:16" call-funcname="Get_State_Sys" call-argnr="1" file="logger/logic/state_sub.c" line="1037" col="36" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sub.c:119:7" call-funcname="Set_Out_Sub" call-argnr="2" file="logger/logic/state_sub.c" line="1451" col="20" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:160:16" call-funcname="Get_State_Sys" call-argnr="1" file="logger/logic/state_sub.c" line="1801" col="36" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/logic/state_sub.c:398:14" my-argnr="2" my-argname="raw_prev" file="logger/logic/state_sub.c" line="404" col="21" value="0"/>
+    <unsafe-usage my-id="logger/logic/state_sub.c:59:13" my-argnr="1" my-argname="eid" file="logger/logic/state_sub.c" line="1422" col="9" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/logic/state_sub.c:398:14" my-argnr="2" my-argname="raw_prev" file="logger/logic/state_sub.c" line="404" col="21" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>14418169134813002352</hash>
+</analyzerinfo>

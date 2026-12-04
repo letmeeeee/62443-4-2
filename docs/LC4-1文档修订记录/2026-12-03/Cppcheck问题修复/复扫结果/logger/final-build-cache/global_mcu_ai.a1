@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <includes>
+    <filename>logger/logic/MCU_AI.h</filename>
+    <filename>logger/logic/MCU_AI_types.h</filename>
+    <filename>logger/logic/global_mcu_ai.h</filename>
+    <filename>logger/logic/rtwtypes.h</filename>
+  </includes>
+  <hash>15317114775148971020</hash>
+</analyzerinfo>

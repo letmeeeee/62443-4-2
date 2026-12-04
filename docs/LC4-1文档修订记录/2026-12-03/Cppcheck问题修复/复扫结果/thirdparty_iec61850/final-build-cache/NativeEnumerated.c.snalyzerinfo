@@ -1,0 +1,5 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+NativeEnumerated_decode_uper call:[ASN_DEBUG,Memory_calloc,per_get_few_bits,sizeof,uper_get_nsnnwn,while] noreturn:[while]
+NativeEnumerated__compar_value2enum
+NativeEnumerated_encode_uper call:[ASN_DEBUG,bsearch,per_put_few_bits,sizeof,uper_put_nsnnwn,while] noreturn:[while]

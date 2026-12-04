@@ -1,0 +1,40 @@
+本次修复以仓库基准提交 fbd318b6b56c48f8ddcd350c5309531ed11268b0 的工作区源码为起点。代码、扫描在2026-12-03完成，2026-12-04继续完成PDF同步与交付检查。未部署、重启或连接目标设备。
+
+结果
+- 相同328个独立C源码单元及Modbus文件密钥补充配置，Cppcheck 2.22.0复扫：原始error/warning从326条（error20、warning306）降到2条（error2、warning0）。
+- 两条剩余诊断分别为pthread_cond_init默认NULL属性的posix模型误报，以及BER仅计算长度分支的跨单元路径误报。前者保留最小复现，后者以真实编码实现边界测试验证。未修改有效接口来迁就误报，未添加用户抑制规则。
+- 待处置error/warning候选0条。style2196条、portability8条仍保留；不宣称全部代码质量问题已解决。
+
+主要改动
+- 寄存器访问上限匹配实际INPUT_SIZE，保留共享内存结构；故障屏蔽循环、BMS告警缓存及PCS线程编号校验匹配实际容量。
+- 初始化心跳及编码结果；补齐状态/地址映射返回值；校验串口线程入口和创建结果。
+- 修正IP、时段、时间和数据库格式参数类型，限制INI/UPS字符串扫描宽度，完整解析后再更新UPS状态。
+- 修复cJSON解析入口及索引回绕检查、RPMsg失败路径描述符释放、Modbus连接计数器生命周期、协议栈分配失败/指针检查与SQLite统一清理。
+- 同步13个第三方文件在goose/goose_test与原有未跟踪goose/libiec61850副本中的修改，没有删除或整体覆盖原有未跟踪目录。
+
+验证
+- logger控制程序和身份工具：AArch64，MODBUS_WITH_TEE=0、=1，编译链接通过。
+- lc_data：AArch64的17个编译单元编译链接通过。
+- libiec61850：主机静态库与动态库构建通过；GOOSE订阅程序编译链接通过。
+- logger/tests/test_static_risk_regressions.py：9项通过，ASan/UBSan/LeakSanitizer启用，无跳过；覆盖合法寄存器全范围及非法边界、共享结构尺寸、时段/16位时间解析、状态映射、全部16位PCS地址映射、JSON、RPMsg失败、BER长度计算及SQLite分配失败清理。
+- GOOSE安全和桥接授权：42项通过。
+- Modbus文件身份与双向TLS：CSR/CA链、既有密钥、不同RSA长度、对端地址拒绝、无自签回退、错误密钥拒绝、状态快照和Flask读取、断连/崩溃恢复和I/O隔离通过。
+- git diff --check（core.whitespace=cr-at-eol）通过。现有编译警告仍在日志中，不宣称编译器零警告。
+
+文件说明
+- 修改文件清单.json：修复前后SHA-256；新增测试无before哈希；包含第三方副本。
+- 源代码修改.patch / 第三方副本同步.patch / 修复前源码备份.zip：可审查改动及备份。
+- 复扫结果：原始XML、命令、配置、源文件和头文件哈希、去重别名、标准化诊断、统计、报告检查及误报验证。
+- 验证日志：本次构建与回归结果。扫描输入当前哈希与清单一致。
+- scan-after-fixes.py、aggregate-after-fixes.py：扫描与统计脚本；需按环境准备Cppcheck 2.22.0及std/posix模型，脚本中的临时工具路径可调整；不应更改扫描宏、输入范围和去重口径。
+- write-fixed-report.py、finalize_report_layout.py：先生成DOCX，再应用表格分页和措辞校正；PDF由LibreOffice Writer导出。脚本会写报告，请仅在计划更新报告时运行。
+
+测试复现（需要本机C编译器、AArch64交叉SDK、项目依赖、Python pytest及Flask环境）：
+GOOSE_TEST_LIBIEC=/tmp/g2-staticfix-iec-build/src/libiec61850.so SQLITE_TEST_INCLUDE=/tmp/g2-staticfix-sqlite-sdk/usr/include PYTHONDONTWRITEBYTECODE=1 python3 logger/tests/test_static_risk_regressions.py -v
+GOOSE_TEST_LIBIEC=/tmp/g2-staticfix-iec-build/src/libiec61850.so PYTHONPATH=. PYTHONDONTWRITEBYTECODE=1 /tmp/goose-log-venv/bin/python -m pytest -q goose/goose_test/tests/test_goose_security.py goose/goose_test/tests/test_bridge_authorization.py
+/tmp/goose-log-venv/bin/python logger/tests/test_modbus_file_identity.py
+SQLite头文件仅在/tmp解包，未修改系统包。Modbus测试在临时目录生成证书并使用本机回环端口，不使用真实设备密钥。部分沙箱限制ptrace/loopback时需在允许Sanitizer与本地套接字的隔离环境运行。
+
+提交材料
+已更新输入材料目录中的G2项目代码静态分析报告.docx及对应6页PDF。产品ElecOS-LC400，应用版本V01R01C01。内部修复记录和备份均在本目录，不写入认证提交材料。
+保留实际执行覆盖限制；主机测试与交叉构建不替代串口外设、硬件时序、并发和长时间运行的目标设备验收。

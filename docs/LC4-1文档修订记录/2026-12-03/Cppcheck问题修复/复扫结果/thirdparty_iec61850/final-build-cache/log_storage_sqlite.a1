@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="0" column="0"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;rc&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;rc&apos; is reassigned a value before the old one has been used." cwe="563" hash="1370834101058487960" file0="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="255" column="12" info="rc is overwritten"/>
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="253" column="12" info="rc is assigned"/>
+            <symbol>rc</symbol>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;rc&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;rc&apos; is reassigned a value before the old one has been used." cwe="563" hash="5946935606388700440" file0="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="264" column="12" info="rc is overwritten"/>
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="262" column="12" info="rc is assigned"/>
+            <symbol>rc</symbol>
+        </error>
+        <error id="shadowArgument" severity="style" msg="Local variable &apos;entryID&apos; shadows outer argument" verbose="Local variable &apos;entryID&apos; shadows outer argument" cwe="398" hash="3406336939074467032" file0="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="565" column="18" info="Shadow local variable"/>
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="548" column="83" info="Shadowed argument"/>
+            <symbol>entryID</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;rc&apos; is assigned a value that is never used." verbose="Variable &apos;rc&apos; is assigned a value that is never used." cwe="563" hash="1066633363031004551" file0="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c">
+            <location file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="292" column="8"/>
+            <symbol>rc</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:283:1" call-funcname="getEntriesCount" call-argnr="1" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="308" col="25" my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:306:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:407:1" call-funcname="getEntryData" call-argnr="3" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="485" col="9" my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:41:1" my-argnr="5"/>
+<function-call call-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:407:1" call-funcname="getEntryData" call-argnr="3" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="575" col="9" my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:45:1" my-argnr="5"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:88:1" my-argnr="1" my-argname="string" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="90" col="34" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:234:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="239" col="24" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:283:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="287" col="24" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:35:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="321" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:38:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="363" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:407:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="409" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:41:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="454" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:49:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="509" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:45:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="551" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:53:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="594" col="58" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:88:1" my-argnr="1" my-argname="string" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="90" col="34" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:35:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="321" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:38:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="363" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:407:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="409" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:41:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="454" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:49:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="509" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:45:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="551" col="59" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c:53:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/drivers/sqlite/log_storage_sqlite.c" line="594" col="58" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>6294720869171095844</hash>
+</analyzerinfo>

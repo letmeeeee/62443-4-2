@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+TimeOfDay_constraint global:[asn_DEF_OCTET_STRING] call:[check_constraints] noreturn:[check_constraints]
+TimeOfDay_1_inherit_TYPE_descriptor global:[asn_DEF_OCTET_STRING]
+TimeOfDay_free call:[TimeOfDay_1_inherit_TYPE_descriptor,free_struct] noreturn:[free_struct]
+TimeOfDay_print call:[TimeOfDay_1_inherit_TYPE_descriptor,print_struct] noreturn:[print_struct]
+TimeOfDay_decode_ber call:[TimeOfDay_1_inherit_TYPE_descriptor,ber_decoder] noreturn:[ber_decoder]
+TimeOfDay_encode_der call:[TimeOfDay_1_inherit_TYPE_descriptor,der_encoder] noreturn:[der_encoder]
+TimeOfDay_decode_xer call:[TimeOfDay_1_inherit_TYPE_descriptor,xer_decoder] noreturn:[xer_decoder]
+TimeOfDay_encode_xer call:[TimeOfDay_1_inherit_TYPE_descriptor,xer_encoder] noreturn:[xer_encoder]

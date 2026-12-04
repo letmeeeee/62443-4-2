@@ -1,0 +1,11 @@
+bms_q_do_init global:[g_q] call:[pthread_mutex_init]
+bms_write_queue_init global:[g_once] call:[pthread_once] noreturn:[pthread_once]
+ch_ok call:[return]
+ensure_init global:[g_once] call:[pthread_once] noreturn:[pthread_once]
+drop_oldest_unlocked
+push_back_unlocked call:[drop_oldest_unlocked] noreturn:[drop_oldest_unlocked]
+find_by_addr_unlocked call:[return]
+bms_write_enqueue global:[g_q] call:[ch_ok,ensure_init,pthread_mutex_lock,pthread_mutex_unlock,push_back_unlocked]
+bms_write_enqueue_dedup_by_addr global:[g_q] call:[ch_ok,ensure_init,find_by_addr_unlocked,pthread_mutex_lock,pthread_mutex_unlock,push_back_unlocked]
+bms_write_try_dequeue global:[g_q] call:[ch_ok,ensure_init,pthread_mutex_lock,pthread_mutex_unlock]
+bms_write_queue_len global:[g_q] call:[ch_ok,ensure_init,pthread_mutex_lock,pthread_mutex_unlock]

@@ -1,0 +1,14 @@
+test_json_roundtrip_and_invalid_inputs (__main__.StaticRiskRegressions) ... ok
+test_mms_sizing_with_null_buffer_is_not_a_null_dereference (__main__.StaticRiskRegressions) ... ok
+test_pcs_address_mapping_preserves_all_valid_ranges (__main__.StaticRiskRegressions) ... ok
+test_period_parser_accepts_existing_schedule_values (__main__.StaticRiskRegressions) ... ok
+test_register_access_preserves_layout_and_valid_values (__main__.StaticRiskRegressions) ... ok
+test_register_time_parser_writes_only_sixteen_bit_fields (__main__.StaticRiskRegressions) ... ok
+test_rpmsg_closes_descriptors_on_every_write_failure (__main__.StaticRiskRegressions) ... ok
+test_sqlite_storage_cleans_up_allocation_failures (__main__.StaticRiskRegressions) ... ok
+test_state_mapping_keeps_known_states_and_defines_fallback (__main__.StaticRiskRegressions) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.473s
+
+OK

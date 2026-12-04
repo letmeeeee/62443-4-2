@@ -1,0 +1,4 @@
+do_system call:[WEXITSTATUS,WIFEXITED,WIFSIGNALED,WSTOPSIG,WTERMSIG,printf,system] noreturn:[printf]
+log_Init call:[dzlog_init,sprintf,zlog_fini]
+Output_Init_Log call:[SysConf_GetInfo,dzlog,sizeof,while] noreturn:[dzlog,while]
+main global:[pthread_index] call:[AppConf_Init,Output_Init_Log,Rset_All_Timer,SysConf_GetInfo,Timer_Init,access,dzlog,exit,log_Init,mkdir,printf,pthread_attr_init,pthread_attr_setdetachstate,pthread_create,sizeof,sleep,usleep,while] noreturn:[dzlog,exit,mkdir,printf,sleep]

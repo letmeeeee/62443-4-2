@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/pcs/pcs_write_queue.c:47:13" my-argnr="1" my-argname="q" file="logger/pcs/pcs_write_queue.c" line="49" col="9" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_write_queue.c:55:13" my-argnr="1" my-argname="q" file="logger/pcs/pcs_write_queue.c" line="57" col="9" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_write_queue.c:55:13" my-argnr="2" my-argname="r" file="logger/pcs/pcs_write_queue.c" line="61" col="24" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_write_queue.c:67:15" my-argnr="1" my-argname="q" file="logger/pcs/pcs_write_queue.c" line="69" col="9" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/pcs/pcs_write_queue.c:47:13" my-argnr="1" my-argname="q" file="logger/pcs/pcs_write_queue.c" line="49" col="9" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_write_queue.c:55:13" my-argnr="1" my-argname="q" file="logger/pcs/pcs_write_queue.c" line="57" col="9" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_write_queue.c:55:13" my-argnr="2" my-argname="r" file="logger/pcs/pcs_write_queue.c" line="61" col="24" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_write_queue.c:67:15" my-argnr="1" my-argname="q" file="logger/pcs/pcs_write_queue.c" line="69" col="9" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+  </includes>
+  <hash>6240880475349141983</hash>
+</analyzerinfo>

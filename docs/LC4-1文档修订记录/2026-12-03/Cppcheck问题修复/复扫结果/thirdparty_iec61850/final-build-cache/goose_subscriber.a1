@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;goCbRef&apos; can be declared as pointer to const" verbose="Parameter &apos;goCbRef&apos; can be declared as pointer to const" cwe="398" hash="10590177412536563107" file0="goose/goose_test/src/goose/goose_subscriber.c">
+            <location file="goose/goose_test/src/goose/goose_subscriber.c" line="39" column="30" info="Parameter &apos;goCbRef&apos; can be declared as pointer to const"/>
+            <symbol>goCbRef</symbol>
+        </error>
+        <error id="constParameter" severity="style" msg="Parameter &apos;dstMac&apos; can be declared as const array" verbose="Parameter &apos;dstMac&apos; can be declared as const array" cwe="398" hash="17237374725328142632" file0="goose/goose_test/src/goose/goose_subscriber.c">
+            <location file="goose/goose_test/src/goose/goose_subscriber.c" line="86" column="57" info="Parameter &apos;dstMac&apos; can be declared as const array"/>
+            <symbol>dstMac</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:928:1" call-funcname="MmsValue_newUtcTime" call-argnr="1" file="goose/goose_test/src/goose/goose_subscriber.c" line="48" col="46" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="3" file="goose/goose_test/src/goose/goose_subscriber.c" line="45" col="9" my-id="goose/goose_test/src/goose/goose_subscriber.h:84:1" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:140:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="70" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:150:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="82" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:119:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="88" col="10" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:119:1" my-argnr="2" my-argname="dstMac" file="goose/goose_test/src/goose/goose_subscriber.c" line="88" col="24" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:130:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="95" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:171:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="115" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:179:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="122" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:92:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="128" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:100:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="134" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:108:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="140" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:188:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="146" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:188:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/goose/goose_subscriber.c" line="146" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:197:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="152" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:197:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/goose/goose_subscriber.c" line="152" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:209:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="158" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:222:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="164" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:234:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="170" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:245:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="176" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:258:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="182" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:268:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="188" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:278:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="194" col="36" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:292:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="200" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:295:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="206" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:298:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="212" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:301:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="218" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:310:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="224" col="5" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:140:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="70" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:150:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="82" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:119:1" my-argnr="2" my-argname="dstMac" file="goose/goose_test/src/goose/goose_subscriber.c" line="88" col="24" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:179:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="122" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:92:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="128" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:100:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="134" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:108:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="140" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:188:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="146" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:197:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="152" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:209:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="158" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:222:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="164" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:234:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="170" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:245:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="176" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:258:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="182" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:268:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="188" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:292:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="200" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:295:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="206" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:298:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="212" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/goose/goose_subscriber.h:301:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/goose/goose_subscriber.c" line="218" col="12" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/goose_test/src/goose/goose_receiver_internal.h</filename>
+    <filename>goose/goose_test/src/goose/goose_subscriber.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_ethernet.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_thread.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_decode.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_integer.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_value_internal.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>10805071140007215932</hash>
+</analyzerinfo>

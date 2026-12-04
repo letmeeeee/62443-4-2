@@ -1,0 +1,5 @@
+time_section_test
+GetMSecsSinceEpoch global:[MSecs]
+GetMSecsSinceloop call:[ftime]
+Task_Timed_Work global:[IsCheckTime,MSecs,SystemTotalData,TIMEOUT_TIMER,g_log_mutex,pIsCheckTime] call:[GetMSecsSinceloop,SysConf_GetInfo,Timer_GetTick,dzlog,localtime,pthread_mutex_lock,pthread_mutex_unlock,sizeof,time,usleep,while] noreturn:[Timer_GetTick,pthread_mutex_unlock,usleep]
+get_current_time call:[localtime,strftime,time]

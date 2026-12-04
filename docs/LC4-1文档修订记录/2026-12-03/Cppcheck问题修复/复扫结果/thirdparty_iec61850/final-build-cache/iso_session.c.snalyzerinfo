@@ -1,0 +1,18 @@
+parseAcceptParameters call:[printf] noreturn:[printf]
+parseSessionHeaderParameters call:[ByteBuffer_wrap,parseAcceptParameters,printf] noreturn:[printf]
+IsoSession_createDataSpdu global:[dataSpdu]
+encodeConnectAcceptItem
+encodeConnectionIdentifier
+encodeSessionRequirement
+encodeCallingSessionSelector
+encodeCalledSessionSelector
+encodeSessionUserData
+IsoSession_createConnectSpdu call:[encodeCalledSessionSelector,encodeCallingSessionSelector,encodeConnectAcceptItem,encodeSessionRequirement,encodeSessionUserData]
+IsoSession_createAbortSpdu
+IsoSession_createFinishSpdu
+IsoSession_createDisconnectSpdu
+IsoSession_createAcceptSpdu call:[encodeCalledSessionSelector,encodeConnectAcceptItem,encodeSessionRequirement,encodeSessionUserData]
+IsoSession_createRefuseSpdu call:[encodeConnectionIdentifier] noreturn:[encodeConnectionIdentifier]
+IsoSession_init call:[memset,sizeof]
+IsoSession_getUserData
+IsoSession_parseMessage call:[ByteBuffer_wrap,parseSessionHeaderParameters,printf] noreturn:[printf]

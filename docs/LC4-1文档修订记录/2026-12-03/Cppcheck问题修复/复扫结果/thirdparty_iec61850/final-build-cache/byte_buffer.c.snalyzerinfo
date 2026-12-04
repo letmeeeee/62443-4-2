@@ -1,0 +1,9 @@
+ByteBuffer_create call:[Memory_calloc,Memory_free,sizeof] noreturn:[Memory_calloc]
+ByteBuffer_destroy call:[Memory_free] noreturn:[Memory_free]
+ByteBuffer_wrap
+ByteBuffer_append call:[memcpy]
+ByteBuffer_appendByte
+ByteBuffer_getBuffer
+ByteBuffer_getMaxSize
+ByteBuffer_getSize
+ByteBuffer_setSize

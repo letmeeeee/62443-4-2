@@ -382,10 +382,11 @@ replace_directory() {
 }
 
 # ========= 动态计算 total（仅统计实际存在的升级项） =========
-declare -a FILENAMES=("tems" "lc_data")
+declare -a FILENAMES=("tems" "lc_data" "goose_middle")
 declare -A SERVICES=(
   ["tems"]="tems.service"
   ["lc_data"]="lc_data.service"
+  ["goose_middle"]="goose_middle.service"
   ["app"]="python_app.service"
 )
 LC_INI_NAME="lc_data_set.ini"

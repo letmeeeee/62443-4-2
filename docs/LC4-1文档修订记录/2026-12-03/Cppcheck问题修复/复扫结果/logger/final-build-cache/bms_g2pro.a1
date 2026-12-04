@@ -1,0 +1,394 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;read_recv_res&gt;0&apos; is always true" verbose="Condition &apos;read_recv_res&gt;0&apos; is always true" cwe="571" hash="6486132132609708139" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="586" column="36" info="Condition &apos;read_recv_res&gt;0&apos; is always true"/>
+            <location file="logger/bms/bms_g2pro.c" line="572" column="36" info="Assuming that condition &apos;read_recv_res==0&apos; is not redundant"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;read_recv_res==0&apos; is always true" verbose="Condition &apos;read_recv_res==0&apos; is always true" cwe="571" hash="9250516463556570471" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="819" column="40" info="Condition &apos;read_recv_res==0&apos; is always true"/>
+            <location file="logger/bms/bms_g2pro.c" line="815" column="40" info="Assuming that condition &apos;read_recv_res&gt;0&apos; is not redundant"/>
+            <location file="logger/bms/bms_g2pro.c" line="807" column="35" info="Assuming that condition &apos;read_recv_res&lt;0&apos; is not redundant"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="15413576325303155643" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="383" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="18078621467493762881" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="602" column="21"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="5054510238140836103" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="607" column="13"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="15559657018029737855" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="612" column="19"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="1037836646632509107" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="847" column="25"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="218359092768794665" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="852" column="17"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="13114583773959111139" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="868" column="17"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="15111847957711785068" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="1112" column="25"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="6857950129525992014" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="1117" column="17"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="2198603669868431802" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="1137" column="19"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;is_ok&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;is_ok&apos; is reassigned a value before the old one has been used." cwe="563" hash="7533910898892539116" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="321" column="19" info="is_ok is overwritten"/>
+            <location file="logger/bms/bms_g2pro.c" line="313" column="15" info="is_ok is assigned"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;RegVal&apos; can be reduced." verbose="The scope of the variable &apos;RegVal&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="6159486088488095181" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="232" column="19"/>
+            <symbol>RegVal</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;rackaddress&apos; can be reduced." verbose="The scope of the variable &apos;rackaddress&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="3769655159208832117" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="240" column="9"/>
+            <symbol>rackaddress</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;celladdress&apos; can be reduced." verbose="The scope of the variable &apos;celladdress&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7828682326101609004" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="241" column="9"/>
+            <symbol>celladdress</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;read_recv_res&apos; can be reduced." verbose="The scope of the variable &apos;read_recv_res&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="340675320722046406" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="436" column="13"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;socket_Bank&apos; can be reduced." verbose="The scope of the variable &apos;socket_Bank&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="10819825009897398713" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="1160" column="9"/>
+            <symbol>socket_Bank</symbol>
+        </error>
+        <error id="redundantPointerOp" severity="style" msg="Redundant pointer operation on &apos;_num&apos; - it&apos;s already a pointer." verbose="Redundant pointer operation on &apos;_num&apos; - it&apos;s already a pointer." cwe="398" hash="730930995196634454" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="354" column="27"/>
+            <symbol>_num</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;read_recv_res&apos; shadows outer variable" verbose="Local variable &apos;read_recv_res&apos; shadows outer variable" cwe="398" hash="121920183009480463" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="436" column="13" info="Shadow local variable"/>
+            <location file="logger/bms/bms_g2pro.c" line="401" column="9" info="Shadowed variable"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;read_recv_res&apos; shadows outer variable" verbose="Local variable &apos;read_recv_res&apos; shadows outer variable" cwe="398" hash="3178635544559229711" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="659" column="13" info="Shadow local variable"/>
+            <location file="logger/bms/bms_g2pro.c" line="630" column="9" info="Shadowed variable"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;read_recv_res&apos; shadows outer variable" verbose="Local variable &apos;read_recv_res&apos; shadows outer variable" cwe="398" hash="5186126788897635487" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="924" column="13" info="Shadow local variable"/>
+            <location file="logger/bms/bms_g2pro.c" line="889" column="9" info="Shadowed variable"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;Bank_G2pro_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;Bank_G2pro_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" hash="11245266693622963070" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="22" column="51" info="Parameter &apos;ptr&apos; can be declared as pointer to const"/>
+            <location file="logger/bms/bms_g2pro.c" line="564" column="87" info="You might need to cast the function pointer here"/>
+            <symbol>ptr</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="16261603870207522145" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="37" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;G2pro_rack_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;G2pro_rack_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" hash="7198564780549971393" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="227" column="51" info="Parameter &apos;ptr&apos; can be declared as pointer to const"/>
+            <location file="logger/bms/bms_g2pro.c" line="1073" column="96" info="You might need to cast the function pointer here"/>
+            <symbol>ptr</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="1399567411242012368" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="244" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="8732481949204262402" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="355" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="5006933454405155993" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="28" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;val&apos; is assigned a value that is never used." verbose="Variable &apos;val&apos; is assigned a value that is never used." cwe="563" hash="7733647757069227121" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="29" column="16"/>
+            <symbol>val</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sum&apos; is assigned a value that is never used." verbose="Variable &apos;sum&apos; is assigned a value that is never used." cwe="563" hash="14212652211616622939" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="30" column="16"/>
+            <symbol>sum</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="11235315144213744355" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="31" column="22"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dataddr&apos; is assigned a value that is never used." verbose="Variable &apos;dataddr&apos; is assigned a value that is never used." cwe="563" hash="6223221758768719800" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="32" column="20"/>
+            <symbol>dataddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;str&apos; is assigned a value that is never used." verbose="Variable &apos;str&apos; is assigned a value that is never used." cwe="563" hash="15978388134365258565" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="33" column="18"/>
+            <symbol>str</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;address&apos; is assigned a value that is never used." verbose="Variable &apos;address&apos; is assigned a value that is never used." cwe="563" hash="763737329762420584" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="34" column="17"/>
+            <symbol>address</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="11892596076319061217" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="35" column="16"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="18372033298949284162" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="37" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;Rack_id&apos; is assigned a value that is never used." verbose="Variable &apos;Rack_id&apos; is assigned a value that is never used." cwe="563" hash="16960737691567671425" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="39" column="13"/>
+            <symbol>Rack_id</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="5035817717946003089" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="47" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="7064073764130993339" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="120" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="15149947997222003616" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="233" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;val&apos; is assigned a value that is never used." verbose="Variable &apos;val&apos; is assigned a value that is never used." cwe="563" hash="1140720671431219064" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="234" column="16"/>
+            <symbol>val</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sum&apos; is assigned a value that is never used." verbose="Variable &apos;sum&apos; is assigned a value that is never used." cwe="563" hash="7001151372122420578" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="235" column="16"/>
+            <symbol>sum</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="3483652074397657834" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="236" column="22"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dataddr&apos; is assigned a value that is never used." verbose="Variable &apos;dataddr&apos; is assigned a value that is never used." cwe="563" hash="1826693934269201471" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="237" column="20"/>
+            <symbol>dataddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;str&apos; is assigned a value that is never used." verbose="Variable &apos;str&apos; is assigned a value that is never used." cwe="563" hash="10244371782826899532" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="238" column="18"/>
+            <symbol>str</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;rackaddress&apos; is assigned a value that is never used." verbose="Variable &apos;rackaddress&apos; is assigned a value that is never used." cwe="563" hash="5687864602685669746" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="240" column="21"/>
+            <symbol>rackaddress</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;celladdress&apos; is assigned a value that is never used." verbose="Variable &apos;celladdress&apos; is assigned a value that is never used." cwe="563" hash="12293390537620258131" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="241" column="20"/>
+            <symbol>celladdress</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="2524924614810612676" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="242" column="16"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;address&apos; is assigned a value that is never used." verbose="Variable &apos;address&apos; is assigned a value that is never used." cwe="563" hash="10894400299824178823" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="243" column="17"/>
+            <symbol>address</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="15353218478689522993" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="244" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="10711621371589538522" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="254" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="251831131463001416" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="311" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="11109543013727323096" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="339" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="125021217742598241" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="355" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;recv_bytes&apos; is assigned a value that is never used." verbose="Variable &apos;recv_bytes&apos; is assigned a value that is never used." cwe="563" hash="9419070030050199511" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="356" column="20"/>
+            <symbol>recv_bytes</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;server_addr&apos; is assigned a value that is never used." verbose="Variable &apos;server_addr&apos; is assigned a value that is never used." cwe="563" hash="9404962680911839834" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="358" column="36"/>
+            <symbol>server_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bms_socket&apos; is assigned a value that is never used." verbose="Variable &apos;bms_socket&apos; is assigned a value that is never used." cwe="563" hash="15896823540006554169" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="359" column="20"/>
+            <symbol>bms_socket</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;connect_cnt&apos; is assigned a value that is never used." verbose="Variable &apos;connect_cnt&apos; is assigned a value that is never used." cwe="563" hash="7647216602125645795" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="361" column="22"/>
+            <symbol>connect_cnt</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: thread_hb_bank" verbose="Unused variable: thread_hb_bank" cwe="563" hash="12955811119340765014" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="371" column="60"/>
+            <symbol>thread_hb_bank</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Bank&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Bank&apos; is assigned a value that is never used." cwe="563" hash="5181736798698343209" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="617" column="17"/>
+            <symbol>socket_Bank</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_jump&apos; is assigned a value that is never used." verbose="Variable &apos;is_jump&apos; is assigned a value that is never used." cwe="563" hash="7203461874775564458" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="400" column="11"/>
+            <symbol>is_jump</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;read_recv_res&apos; is assigned a value that is never used." verbose="Variable &apos;read_recv_res&apos; is assigned a value that is never used." cwe="563" hash="13048561351033786301" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="401" column="9"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="14082974845799855523" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="402" column="9"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: j" verbose="Unused variable: j" cwe="563" hash="10532965550199503524" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="402" column="12"/>
+            <symbol>j</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;Task_Is_Over&apos; is assigned a value that is never used." verbose="Variable &apos;Task_Is_Over&apos; is assigned a value that is never used." cwe="563" hash="2893769393766783284" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="405" column="11"/>
+            <symbol>Task_Is_Over</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: RegVal" verbose="Unused variable: RegVal" cwe="563" hash="9324461460211968027" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="408" column="14"/>
+            <symbol>RegVal</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Rack1_6&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Rack1_6&apos; is assigned a value that is never used." cwe="563" hash="12452263062652398032" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="875" column="20"/>
+            <symbol>socket_Rack1_6</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;read_recv_res&apos; is assigned a value that is never used." verbose="Variable &apos;read_recv_res&apos; is assigned a value that is never used." cwe="563" hash="8166583452210386763" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="630" column="9"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="9353517038758091621" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="631" column="9"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: j" verbose="Unused variable: j" cwe="563" hash="15931806054094518564" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="631" column="12"/>
+            <symbol>j</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Rack7_12&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Rack7_12&apos; is assigned a value that is never used." cwe="563" hash="1438849039129790704" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="891" column="25"/>
+            <symbol>socket_Rack7_12</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Rack7_12&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Rack7_12&apos; is assigned a value that is never used." cwe="563" hash="10748487999630235280" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="1142" column="17"/>
+            <symbol>socket_Rack7_12</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;read_recv_res&apos; is assigned a value that is never used." verbose="Variable &apos;read_recv_res&apos; is assigned a value that is never used." cwe="563" hash="875071076323233858" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="889" column="9"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="14749385018099318770" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="890" column="9"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: j" verbose="Unused variable: j" cwe="563" hash="10343538522882169753" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="890" column="11"/>
+            <symbol>j</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Bank&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Bank&apos; is assigned a value that is never used." cwe="563" hash="14596870590528636812" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="1160" column="21"/>
+            <symbol>socket_Bank</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_Bank&apos; is assigned a value that is never used." verbose="Variable &apos;socket_Bank&apos; is assigned a value that is never used." cwe="563" hash="13641368513485280628" file0="logger/bms/bms_g2pro.c">
+            <location file="logger/bms/bms_g2pro.c" line="1200" column="29"/>
+            <symbol>socket_Bank</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="43" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="116" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="190" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="215" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="250" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="307" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="336" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="343" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="424" col="29" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="432" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="3" file="logger/bms/bms_g2pro.c" line="432" col="25" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="434" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/bms/bms_write_queue.h:50:6" call-funcname="bms_write_try_dequeue" call-argnr="2" file="logger/bms/bms_g2pro.c" line="458" col="50" call-argexpr="&amp;req" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="588" col="29" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="611" col="31" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="655" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="3" file="logger/bms/bms_g2pro.c" line="655" col="25" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="657" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="817" col="33" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="867" col="29" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="918" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="3" file="logger/bms/bms_g2pro.c" line="918" col="25" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="922" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="1091" col="33" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="1136" col="29" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="1190" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="3" file="logger/bms/bms_g2pro.c" line="1190" col="25" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:32:6" call-funcname="Set_BMS_Comm" call-argnr="2" file="logger/bms/bms_g2pro.c" line="1192" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/bms/bms_g2pro.c:22:13" my-argnr="1" my-argname="ptr" file="logger/bms/bms_g2pro.c" line="38" col="18" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_g2pro.c:227:13" my-argnr="1" my-argname="ptr" file="logger/bms/bms_g2pro.c" line="245" col="18" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_g2pro.c:12:7" my-argnr="1" my-argname="arg" file="logger/bms/bms_g2pro.c" line="624" col="21" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/bms/bms_g2pro.c:22:13" my-argnr="1" my-argname="ptr" file="logger/bms/bms_g2pro.c" line="38" col="18" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_g2pro.c:227:13" my-argnr="1" my-argname="ptr" file="logger/bms/bms_g2pro.c" line="245" col="18" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_g2pro.c:10:7" my-argnr="1" my-argname="arg" file="logger/bms/bms_g2pro.c" line="395" col="28" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_g2pro.c:12:7" my-argnr="1" my-argname="arg" file="logger/bms/bms_g2pro.c" line="624" col="21" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_g2pro.c:14:7" my-argnr="1" my-argname="arg" file="logger/bms/bms_g2pro.c" line="881" col="28" value="0"/>
+    <unsafe-usage my-id="logger/bms/bms_g2pro.c:16:7" my-argnr="1" my-argname="arg" file="logger/bms/bms_g2pro.c" line="1150" col="28" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>18029414789079656883</hash>
+</analyzerinfo>

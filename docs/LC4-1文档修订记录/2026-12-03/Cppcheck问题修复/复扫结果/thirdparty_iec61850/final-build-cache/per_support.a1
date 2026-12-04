@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/asn_internal.h:66:20" call-funcname="ASN_DEBUG" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="21" col="11" call-argexpr="nbits" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="18" col="11" info="Assuming that condition &apos;nbits&lt;0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:51:9" call-funcname="per_get_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="51" col="28" call-argexpr="&amp;tpd" call-argvaluetype="7" call-argvalue="24" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:51:9" call-funcname="per_get_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="52" col="28" call-argexpr="&amp;tpd" call-argvaluetype="7" call-argvalue="24" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:51:9" call-funcname="per_get_few_bits" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="114" col="40" call-argexpr="ebits" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="114" col="11" info="Assuming that condition &apos;ebits&gt;=0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:91:5" call-funcname="per_put_few_bits" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="168" col="26" call-argexpr="n" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="167" col="8" info="Assuming that condition &apos;n&lt;0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:51:9" call-funcname="per_get_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="70" col="11" my-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:59:5" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:51:9" call-funcname="per_get_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="114" col="24" my-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:66:9" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:51:9" call-funcname="per_get_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="140" col="10" my-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:74:9" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:91:5" call-funcname="per_put_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="168" col="10" my-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:109:5" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:91:5" call-funcname="per_put_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="280" col="7" my-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:95:5" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:91:5" call-funcname="per_put_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="306" col="10" my-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:103:9" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:66:9" my-argnr="3" my-argname="repeat" file="goose/goose_test/src/mms/iso_mms/asn1c/per_support.c" line="112" col="3" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_application.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_internal.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_system.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_length.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_tag.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_TYPE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constraints.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/der_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_encoder.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>16369880676080836283</hash>
+</analyzerinfo>

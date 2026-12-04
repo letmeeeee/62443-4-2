@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+Integer16_constraint call:[ctfailcb] noreturn:[ctfailcb]
+Integer16_1_inherit_TYPE_descriptor global:[asn_DEF_NativeInteger]
+Integer16_free call:[Integer16_1_inherit_TYPE_descriptor,free_struct] noreturn:[free_struct]
+Integer16_print call:[Integer16_1_inherit_TYPE_descriptor,print_struct] noreturn:[print_struct]
+Integer16_decode_ber call:[Integer16_1_inherit_TYPE_descriptor,ber_decoder] noreturn:[ber_decoder]
+Integer16_encode_der call:[Integer16_1_inherit_TYPE_descriptor,der_encoder] noreturn:[der_encoder]
+Integer16_decode_xer call:[Integer16_1_inherit_TYPE_descriptor,xer_decoder] noreturn:[xer_decoder]
+Integer16_encode_xer call:[Integer16_1_inherit_TYPE_descriptor,xer_encoder] noreturn:[xer_encoder]

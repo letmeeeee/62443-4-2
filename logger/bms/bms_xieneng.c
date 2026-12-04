@@ -323,7 +323,7 @@ void* Bank_XIE_Read_Task(const char *arg) {
 
     int bms_num = *((int *)arg);  // 获取值
 
-    INT8U hb;
+    INT8U hb = 0;
     LOG_INFO("Bank task started for BMS-%d", bms_num);
     INT8U loop = 0;
     INT8U Bank_id = 1;
@@ -1113,7 +1113,7 @@ void* Bank_XIE_HB_Task(const char *arg)
                   break;
                 }
 
-            usleep(1000 * 1000); // 1s 轮询
+            sleep(1); // 1s 轮询
         }
 
     }

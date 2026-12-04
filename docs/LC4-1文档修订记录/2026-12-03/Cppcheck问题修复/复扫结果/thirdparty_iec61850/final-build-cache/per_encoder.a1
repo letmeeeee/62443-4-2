@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c:6:12" call-funcname="_uper_encode_flush_outp" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c" line="35" col="29" call-argexpr="&amp;po" call-argvaluetype="7" call-argvalue="80" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_encoder.h:21:16" call-funcname="uper_encode" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c" line="77" col="20" call-argexpr="&amp;key" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c:6:12" my-argnr="1" my-argname="po" file="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c" line="84" col="5" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c:6:12" my-argnr="1" my-argname="po" file="goose/goose_test/src/mms/iso_mms/asn1c/per_encoder.c" line="84" col="5" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_application.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_internal.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_system.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_length.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_tag.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_TYPE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constraints.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/der_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_encoder.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>13442669155113672890</hash>
+</analyzerinfo>

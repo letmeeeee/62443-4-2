@@ -1,0 +1,9 @@
+comparePointerKeys
+Map_create call:[LinkedList_create,Memory_calloc,sizeof]
+Map_size call:[LinkedList_size] noreturn:[LinkedList_size]
+Map_addEntry call:[LinkedList_add,Memory_malloc,sizeof]
+Map_removeEntry call:[LinkedList_getNext,Memory_free,compareKeys] noreturn:[Memory_free]
+Map_getEntry call:[LinkedList_getNext,compareKeys]
+Map_delete call:[LinkedList_destroy,LinkedList_getNext,Memory_free] noreturn:[Memory_free]
+Map_deleteStatic call:[LinkedList_destroy,LinkedList_getNext,Memory_free] noreturn:[Memory_free]
+Map_deleteDeep call:[LinkedList_destroy,LinkedList_getNext,Memory_free,valueDeleteFunction] noreturn:[Memory_free,valueDeleteFunction]

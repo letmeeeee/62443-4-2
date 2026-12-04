@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/sort/srt_qid_findpivot_r_rt.c">
+            <location file="logger/sort/srt_qid_findpivot_r_rt.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/dsp/dspsrt_rt.h:250:25" my-argnr="1" my-argname="qid_array" file="logger/sort/srt_qid_findpivot_r_rt.c" line="21" col="5" value="0"/>
+    <unsafe-usage my-id="logger/dsp/dspsrt_rt.h:250:25" my-argnr="2" my-argname="qid_index" file="logger/sort/srt_qid_findpivot_r_rt.c" line="21" col="5" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/dsp/dsp_iso_math_rt.h</filename>
+    <filename>logger/dsp/dsp_rt.h</filename>
+    <filename>logger/dsp/dspsrt_rt.h</filename>
+    <filename>logger/dsp/libmw_src_util.h</filename>
+    <filename>logger/logic/rtwtypes.h</filename>
+  </includes>
+  <hash>12753094723963389010</hash>
+</analyzerinfo>

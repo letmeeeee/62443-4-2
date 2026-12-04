@@ -1371,7 +1371,7 @@ else if(sys_cfg->pcsNum==4)
 
     const char *time_str = get_current_time();
 int ret = sscanf(time_str,
-                 "%u-%u-%u %u:%u:%u",
+                 "%hu-%hu-%hu %hu:%hu:%hu",
                  &year,
                  &month,
                  &day,
@@ -2237,7 +2237,7 @@ INT32U AC_Daily_Cap_Reactive_Energy =
 ///
     const char *time_str = get_current_time();
 int ret = sscanf(time_str,
-                 "%u-%u-%u %u:%u:%u",
+                 "%hu-%hu-%hu %hu:%hu:%hu",
                  &year,
                  &month,
                  &day,

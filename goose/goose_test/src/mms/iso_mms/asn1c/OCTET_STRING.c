@@ -475,7 +475,7 @@ asn_enc_rval_t
 OCTET_STRING_encode_der(asn_TYPE_descriptor_t *td, void *sptr,
 	int tag_mode, ber_tlv_tag_t tag,
 	asn_app_consume_bytes_f *cb, void *app_key) {
-	asn_enc_rval_t er;
+	asn_enc_rval_t er = {0};
 	asn_OCTET_STRING_specifics_t *specs = td->specifics
 				? (asn_OCTET_STRING_specifics_t *)td->specifics
 				: &asn_DEF_OCTET_STRING_specs;
@@ -537,7 +537,7 @@ OCTET_STRING_encode_xer(asn_TYPE_descriptor_t *td, void *sptr,
 		asn_app_consume_bytes_f *cb, void *app_key) {
 	static const char *h2c = "0123456789ABCDEF";
 	const OCTET_STRING_t *st = (const OCTET_STRING_t *)sptr;
-	asn_enc_rval_t er;
+	asn_enc_rval_t er = {0};
 	char scratch[16 * 3 + 4];
 	char *p = scratch;
 	uint8_t *buf;
@@ -692,7 +692,7 @@ OCTET_STRING_encode_xer_utf8(asn_TYPE_descriptor_t *td, void *sptr,
 	int ilevel, enum xer_encoder_flags_e flags,
 		asn_app_consume_bytes_f *cb, void *app_key) {
 	const OCTET_STRING_t *st = (const OCTET_STRING_t *)sptr;
-	asn_enc_rval_t er;
+	asn_enc_rval_t er = {0};
 	uint8_t *buf, *end;
 	uint8_t *ss;	/* Sequence start */
 	ssize_t encoded_len = 0;
@@ -1258,7 +1258,7 @@ OCTET_STRING_encode_uper(asn_TYPE_descriptor_t *td,
 					: &asn_DEF_OCTET_STRING_constraint);
 	const BIT_STRING_t *st = (const BIT_STRING_t *)sptr;
 	int unit_bits = (specs->subvariant != 1) * 7 + 1;
-	asn_enc_rval_t er;
+	asn_enc_rval_t er = {0};
 	int ct_extensible = ct->flags & APC_EXTENSIBLE;
 	int inext = 0;		/* Lies not within extension root */
 	int sizeinunits;

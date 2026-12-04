@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="3056841212976426495" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="50" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="17069857595723758224" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="106" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="11262364514782506429" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="169" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="7124635181972617656" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="199" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="16621087011133860783" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="249" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="16613986001386867638" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="307" column="5"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;pbuf&apos; can be declared as pointer to const" verbose="Parameter &apos;pbuf&apos; can be declared as pointer to const" cwe="398" hash="2195589477494566912" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="119" column="114" info="Parameter &apos;pbuf&apos; can be declared as pointer to const"/>
+            <symbol>pbuf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;pbuf&apos; can be declared as pointer to const" verbose="Parameter &apos;pbuf&apos; can be declared as pointer to const" cwe="398" hash="6301364227965411874" file0="lc_data/build_lc_data/lib/modbus_protocol.c">
+            <location file="lc_data/build_lc_data/lib/modbus_protocol.c" line="262" column="115" info="Parameter &apos;pbuf&apos; can be declared as pointer to const"/>
+            <symbol>pbuf</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="lc_data/build_lc_data/include/lib/assist_func.h:29:16" call-funcname="crc16" call-argnr="1" file="lc_data/build_lc_data/lib/modbus_protocol.c" line="191" col="26" call-argexpr="SendBuffer" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/lib/assist_func.h:29:16" call-funcname="crc16" call-argnr="1" file="lc_data/build_lc_data/lib/modbus_protocol.c" line="192" col="27" call-argexpr="SendBuffer" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/lib/assist_func.h:29:16" call-funcname="crc16" call-argnr="1" file="lc_data/build_lc_data/lib/modbus_protocol.c" line="241" col="26" call-argexpr="SendBuffer" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/lib/assist_func.h:29:16" call-funcname="crc16" call-argnr="1" file="lc_data/build_lc_data/lib/modbus_protocol.c" line="242" col="27" call-argexpr="SendBuffer" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/lib/assist_func.h:29:16" call-funcname="crc16" call-argnr="1" file="lc_data/build_lc_data/lib/modbus_protocol.c" line="299" col="34" call-argexpr="SendBuffer" call-argvaluetype="7" call-argvalue="256" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/lib/assist_func.h:29:16" call-funcname="crc16" call-argnr="1" file="lc_data/build_lc_data/lib/modbus_protocol.c" line="300" col="36" call-argexpr="SendBuffer" call-argvaluetype="7" call-argvalue="256" call-argvalue-ufr="0"/>  </FileInfo>
+  <includes>
+    <filename>lc_data/build_lc_data/include/address_map.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/app_config.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/assist_func.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/binary_log_types.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/dio_zlg.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/ini.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/log.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/modbus_protocol.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_alloc.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_command.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_list.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/client_plugin.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/plugin_auth_common.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_base.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_memory.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_com.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_time.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_version.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/tcp_socket.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/timer.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/typelib.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/zlog.h</filename>
+    <filename>lc_data/build_lc_data/include/main.h</filename>
+    <filename>lc_data/build_lc_data/include/system.h</filename>
+  </includes>
+  <hash>1974643943684664186</hash>
+</analyzerinfo>

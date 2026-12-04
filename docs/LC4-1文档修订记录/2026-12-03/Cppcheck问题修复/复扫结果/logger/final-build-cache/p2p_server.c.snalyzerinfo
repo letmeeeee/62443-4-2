@@ -1,0 +1,4 @@
+Hex_To_String call:[snprintf,strlen]
+server_handle_data global:[RankM,RegM,g_log_mutex] call:[Hex_To_String,SysConf_GetInfo,close,dzlog,free,malloc,memset,pthread_mutex_lock,pthread_mutex_unlock,recv,setsockopt,signal,sizeof,strerror,while,write] noreturn:[Hex_To_String,close,pthread_mutex_unlock,signal,while]
+Accept_Client_Connect global:[g_log_mutex] call:[accept,close,dzlog,free,inet_ntoa,malloc,memset,ntohs,pthread_attr_init,pthread_attr_setdetachstate,pthread_create,pthread_mutex_lock,pthread_mutex_unlock,sizeof,strerror,usleep,while] noreturn:[pthread_mutex_unlock,usleep]
+Task_P2P_Server global:[g_log_mutex] call:[Accept_Client_Connect,Create_Server_Socket,Get_EMS_Comm,SysConf_GetInfo,dzlog,htons,ntohs,pthread_mutex_lock,pthread_mutex_unlock,sizeof,sleep,usleep,while] noreturn:[pthread_mutex_unlock,usleep,while]

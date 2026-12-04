@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;data&apos; can be declared as pointer to const" verbose="Parameter &apos;data&apos; can be declared as pointer to const" cwe="398" hash="17997437512555480151" file0="goose/goose_test/src/common/linked_list.c">
+            <location file="goose/goose_test/src/common/linked_list.c" line="137" column="44" info="Parameter &apos;data&apos; can be declared as pointer to const"/>
+            <symbol>data</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;data&apos; can be declared as pointer to const" verbose="Parameter &apos;data&apos; can be declared as pointer to const" cwe="398" hash="14252415681110237660" file0="goose/goose_test/src/common/linked_list.c">
+            <location file="goose/goose_test/src/common/linked_list.c" line="153" column="42" info="Parameter &apos;data&apos; can be declared as pointer to const"/>
+            <symbol>data</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;str&apos; can be declared as pointer to const" verbose="Variable &apos;str&apos; can be declared as pointer to const" cwe="398" hash="14025642578045607225" file0="goose/goose_test/src/common/linked_list.c">
+            <location file="goose/goose_test/src/common/linked_list.c" line="230" column="15" info="Variable &apos;str&apos; can be declared as pointer to const"/>
+            <symbol>str</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/common/inc/linked_list.h:89:1" call-funcname="LinkedList_destroyDeep" call-argnr="1" file="goose/goose_test/src/common/linked_list.c" line="82" col="5" my-id="goose/libiec61850/src/common/inc/linked_list.h:72:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/common/inc/linked_list.h:159:1" call-funcname="LinkedList_getLastElement" call-argnr="1" file="goose/goose_test/src/common/linked_list.c" line="130" col="30" my-id="goose/libiec61850/src/common/inc/linked_list.h:112:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/common/inc/linked_list.h:151:1" call-funcname="LinkedList_getNext" call-argnr="1" file="goose/goose_test/src/common/linked_list.c" line="183" col="28" my-id="goose/libiec61850/src/common/inc/linked_list.h:167:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/common/inc/linked_list.h:151:1" call-funcname="LinkedList_getNext" call-argnr="1" file="goose/goose_test/src/common/linked_list.c" line="200" col="26" my-id="goose/libiec61850/src/common/inc/linked_list.h:143:1" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/linked_list.h:159:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/linked_list.c" line="30" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/linked_list.h:123:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/linked_list.c" line="139" col="33" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/linked_list.h:151:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/linked_list.c" line="194" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/linked_list.h:180:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/linked_list.c" line="220" col="12" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/linked_list.h:159:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/linked_list.c" line="30" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/linked_list.h:123:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/linked_list.c" line="139" col="33" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/linked_list.h:151:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/linked_list.c" line="194" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/linked_list.h:180:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/linked_list.c" line="220" col="12" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>14356319357656968192</hash>
+</analyzerinfo>

@@ -66,10 +66,10 @@ static void server_handle_data(void)
     connect_num++;
     connect_time++;
     LOG_INFO("EMS Client[%d] new connect success! (fd:%d) ", connect_num, new_fd_thread);
-    unsigned short *pTimeCnt = malloc(sizeof(unsigned short));
-    *pTimeCnt = 0;
-    unsigned int *pConnectID = malloc(sizeof(unsigned int));
-    *pConnectID = connect_time;
+    unsigned short time_count = 0;
+    unsigned int connection_id = connect_time;
+    unsigned short *pTimeCnt = &time_count;
+    unsigned int *pConnectID = &connection_id;
     while (1)
     {
         if ((*pConnectID) < connect_ID_min)
@@ -192,8 +192,6 @@ static void server_handle_data(void)
         }
     }
     connect_ID_min = UINT_MAX;
-    free(pTimeCnt);
-    free(pConnectID);
 }
 /**
  * @brief 创建本地服务端的客户通信线程

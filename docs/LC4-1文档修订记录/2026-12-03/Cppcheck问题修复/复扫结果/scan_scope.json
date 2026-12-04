@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "tool": "Cppcheck 2.22.0",
+  "git_head": "fbd318b6b56c48f8ddcd350c5309531ed11268b0",
+  "counts": {
+    "logger": 109,
+    "lc_data": 17,
+    "goose_app": 9,
+    "tee_host": 2,
+    "tee_ta": 1,
+    "tools": 3,
+    "thirdparty_iec61850": 185,
+    "tests": 2
+  },
+  "vendor_aliases": 185,
+  "excluded": [
+    "build/CMakeFiles/generated outputs",
+    "origin historical copies",
+    "deploy/build-output and provisioning/build-output copies",
+    "OP-TEE dev_kit implementation and SDK source (headers used only)",
+    "third-party upstream examples/tools/tests and non-Linux HAL variants",
+    "virtual environments and binary-only dependencies",
+    "Python/JavaScript/shell/SQL; outside Cppcheck C/C++ language coverage"
+  ]
+}

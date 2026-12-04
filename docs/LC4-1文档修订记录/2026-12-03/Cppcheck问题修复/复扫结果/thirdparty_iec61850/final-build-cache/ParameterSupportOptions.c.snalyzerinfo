@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+ParameterSupportOptions_constraint global:[asn_DEF_BIT_STRING] call:[check_constraints] noreturn:[check_constraints]
+ParameterSupportOptions_1_inherit_TYPE_descriptor global:[asn_DEF_BIT_STRING]
+ParameterSupportOptions_free call:[ParameterSupportOptions_1_inherit_TYPE_descriptor,free_struct] noreturn:[free_struct]
+ParameterSupportOptions_print call:[ParameterSupportOptions_1_inherit_TYPE_descriptor,print_struct] noreturn:[print_struct]
+ParameterSupportOptions_decode_ber call:[ParameterSupportOptions_1_inherit_TYPE_descriptor,ber_decoder] noreturn:[ber_decoder]
+ParameterSupportOptions_encode_der call:[ParameterSupportOptions_1_inherit_TYPE_descriptor,der_encoder] noreturn:[der_encoder]
+ParameterSupportOptions_decode_xer call:[ParameterSupportOptions_1_inherit_TYPE_descriptor,xer_decoder] noreturn:[xer_decoder]
+ParameterSupportOptions_encode_xer call:[ParameterSupportOptions_1_inherit_TYPE_descriptor,xer_encoder] noreturn:[xer_encoder]

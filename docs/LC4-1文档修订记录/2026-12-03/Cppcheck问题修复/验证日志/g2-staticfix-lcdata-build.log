@@ -1,0 +1,1468 @@
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/address_map.c:2:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/address_map.c:7:31: warning: initialization discards ‘volatile’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+    7 | pRegistersModel const pRegM = &RegM;
+      |                               ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/address_map.c:8:27: warning: initialization discards ‘volatile’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+    8 | pRankModel const pRankM = &RankM;
+      |                           ^
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:12:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘bms_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:977:43: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+  977 |     sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:981:40: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+  981 |     sprintf(sqlstrtemp, ",Input%d FLOAT\0", add);
+      |                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:985:50: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+  985 |     sprintf(sqlstrtemp, ",Input%d SMALLINT SIGNED\0", add);
+      |                                                  ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:988:52: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+  988 |     sprintf(sqlstrtemp, ",Input%d SMALLINT UNSIGNED\0", add);
+      |                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:955:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+  955 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:952:6: warning: unused variable ‘num’ [-Wunused-variable]
+  952 |  int num;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘bms_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1037:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1037 |     sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1044:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1044 |     sprintf(sqlstrtemp, ",%f\0", (double)fRegVal.D32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1051:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1051 |     sprintf(sqlstrtemp, ",%f\0", (double)fRegVal.DS32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1058:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1058 |     sprintf(sqlstrtemp, ",%f\0", fRegVal.F32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1062:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1062 |     sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_bms_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1101:63: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1101 |  sprintf(sqlstr, "create table if not exists bms%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1113:57: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1113 |    sprintf(sqlstr, "drop table if exists bms%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                         ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1130:94: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1130 |   sprintf(sqlstr, "insert into bms%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d',%d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                              ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1095:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 1095 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1094:6: warning: unused variable ‘cols’ [-Wunused-variable]
+ 1094 |  int cols;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1093:6: warning: unused variable ‘rows’ [-Wunused-variable]
+ 1093 |  int rows;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1092:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 1092 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1092:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 1092 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1091:7: warning: unused variable ‘sqlstrtemp’ [-Wunused-variable]
+ 1091 |  char sqlstrtemp[100] = {0};
+      |       ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1090:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 1090 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1089:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 1089 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1088:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 1088 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘rack_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1190:43: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1190 |     sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1193:52: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1193 |     sprintf(sqlstrtemp, ",Input%d SMALLINT UNSIGNED\0", add);
+      |                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1169:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 1169 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1166:7: warning: unused variable ‘num’ [-Wunused-variable]
+ 1166 |  int  num;
+      |       ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘rack_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1232:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1232 |     sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1240:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1240 |     sprintf(sqlstrtemp, ",%f\0", (double)fRegVal.D32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1248:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1248 |     sprintf(sqlstrtemp, ",%f\0", fRegVal.F32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1252:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1252 |     sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1211:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 1211 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_rack_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1278:64: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1278 |  sprintf(sqlstr, "create table if not exists rack%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                                ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1290:58: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1290 |    sprintf(sqlstr, "drop table if exists rack%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                          ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1308:99: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1308 |    sprintf(sqlstr, "insert into rack%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d',%d,%d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                                   ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1272:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 1272 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1270:7: warning: unused variable ‘sqlstrtemp’ [-Wunused-variable]
+ 1270 |  char sqlstrtemp[100] = {0};
+      |       ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1269:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 1269 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1268:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 1268 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1267:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 1267 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘cell_temp_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1356:42: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1356 |    sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                          ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1347:12: warning: unused variable ‘type’ [-Wunused-variable]
+ 1347 |  int zone, type;
+      |            ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1345:7: warning: unused variable ‘z’ [-Wunused-variable]
+ 1345 |  int  z;
+      |       ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘cell_temp_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1381:28: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1381 |    sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                            ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1370:12: warning: unused variable ‘type’ [-Wunused-variable]
+ 1370 |  int zone, type;
+      |            ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1368:6: warning: unused variable ‘z’ [-Wunused-variable]
+ 1368 |  int z;
+      |      ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_cell_temp_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1405:69: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1405 |  sprintf(sqlstr, "create table if not exists cell_temp%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                                     ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1417:63: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1417 |    sprintf(sqlstr, "drop table if exists cell_temp%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1435:104: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1435 |    sprintf(sqlstr, "insert into cell_temp%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d',%d,%d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1399:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 1399 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1397:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 1397 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1397:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 1397 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1396:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 1396 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1395:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 1395 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1394:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 1394 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘cell_pole_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1484:42: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1484 |    sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                          ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1475:12: warning: unused variable ‘type’ [-Wunused-variable]
+ 1475 |  int zone, type;
+      |            ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1473:6: warning: unused variable ‘z’ [-Wunused-variable]
+ 1473 |  int z;
+      |      ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘cell_pole_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1509:28: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1509 |    sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                            ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1497:12: warning: unused variable ‘type’ [-Wunused-variable]
+ 1497 |  int zone, type;
+      |            ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_cell_pole_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1533:69: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1533 |  sprintf(sqlstr, "create table if not exists cell_pole%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                                     ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1545:63: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1545 |    sprintf(sqlstr, "drop table if exists cell_pole%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1563:104: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1563 |    sprintf(sqlstr, "insert into cell_pole%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d',%d,%d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1527:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 1527 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1525:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 1525 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1525:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 1525 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1524:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 1524 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1523:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 1523 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1522:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 1522 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘pcsModel_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1625:43: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1625 |     sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1629:47: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1629 |     sprintf(sqlstrtemp, ",Input%d INT UNSIGNED\0", add);
+      |                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1633:38: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1633 |     sprintf(sqlstrtemp, ",Input%d INT\0", add);
+      |                                      ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1637:40: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1637 |     sprintf(sqlstrtemp, ",Input%d FLOAT\0", add);
+      |                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1640:52: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1640 |     sprintf(sqlstrtemp, ",Input%d SMALLINT UNSIGNED\0", add);
+      |                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1664:42: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1664 |     sprintf(sqlstrtemp, ",Hold%d SMALLINT\0", add);
+      |                                          ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1668:46: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1668 |     sprintf(sqlstrtemp, ",Hold%d INT UNSIGNED\0", add);
+      |                                              ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1672:37: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1672 |     sprintf(sqlstrtemp, ",Hold%d INT\0", add);
+      |                                     ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1676:39: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1676 |     sprintf(sqlstrtemp, ",Hold%d FLOAT\0", add);
+      |                                       ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1679:51: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1679 |     sprintf(sqlstrtemp, ",Hold%d SMALLINT UNSIGNED\0", add);
+      |                                                   ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1604:16: warning: unused variable ‘pcsModelNumIni’ [-Wunused-variable]
+ 1604 |  unsigned char pcsModelNumIni = sys_cfg->pcsModelNum;
+      |                ^~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1600:6: warning: unused variable ‘z’ [-Wunused-variable]
+ 1600 |  int z;
+      |      ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘cell_vol_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1705:51: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1705 |    sprintf(sqlstrtemp, ",Input%d SMALLINT UNSIGNED\0", add);
+      |                                                   ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1696:12: warning: unused variable ‘type’ [-Wunused-variable]
+ 1696 |  int zone, type;
+      |            ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1694:6: warning: unused variable ‘z’ [-Wunused-variable]
+ 1694 |  int z;
+      |      ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘cell_vol_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1730:28: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1730 |    sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                            ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1719:12: warning: unused variable ‘type’ [-Wunused-variable]
+ 1719 |  int zone, type;
+      |            ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_cell_vol_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1754:68: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1754 |  sprintf(sqlstr, "create table if not exists cell_vol%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1766:62: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1766 |    sprintf(sqlstr, "drop table if exists cell_vol%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                              ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1784:103: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1784 |    sprintf(sqlstr, "insert into cell_vol%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d',%d,%d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                                       ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1748:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 1748 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1746:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 1746 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1746:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 1746 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1745:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 1745 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1744:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 1744 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1743:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 1743 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘pcsModel_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1845:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1845 |     sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1853:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1853 |     sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1862:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1862 |     sprintf(sqlstrtemp, ",%d\0", fRegVal.DS32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1870:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1870 |     sprintf(sqlstrtemp, ",%f\0", fRegVal.F32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1874:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1874 |     sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1886:28: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1886 |    sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                            ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_pcsModel_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1912:68: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1912 |  sprintf(sqlstr, "create table if not exists pcsmodel%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1924:62: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1924 |    sprintf(sqlstr, "drop table if exists pcsmodel%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                              ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1941:99: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 1941 |   sprintf(sqlstr, "insert into pcsmodel%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d',%d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                                   ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1906:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 1906 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1905:6: warning: unused variable ‘cols’ [-Wunused-variable]
+ 1905 |  int cols;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1904:6: warning: unused variable ‘rows’ [-Wunused-variable]
+ 1904 |  int rows;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1903:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 1903 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1903:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 1903 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1902:7: warning: unused variable ‘sqlstrtemp’ [-Wunused-variable]
+ 1902 |  char sqlstrtemp[100] = {0};
+      |       ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1901:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 1901 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1900:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 1900 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1899:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 1899 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘pcsGroup_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2000:43: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2000 |     sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2004:47: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2004 |     sprintf(sqlstrtemp, ",Input%d INT UNSIGNED\0", add);
+      |                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2008:38: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2008 |     sprintf(sqlstrtemp, ",Input%d INT\0", add);
+      |                                      ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2012:40: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2012 |     sprintf(sqlstrtemp, ",Input%d FLOAT\0", add);
+      |                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2015:52: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2015 |     sprintf(sqlstrtemp, ",Input%d SMALLINT UNSIGNED\0", add);
+      |                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2026:50: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2026 |    sprintf(sqlstrtemp, ",Hold%d SMALLINT UNSIGNED\0", add);
+      |                                                  ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1979:16: warning: unused variable ‘pcsGroupNumIni’ [-Wunused-variable]
+ 1979 |  unsigned char pcsGroupNumIni = sys_cfg->sysNum;
+      |                ^~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘pcsGroup_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2062:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2062 |     sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2070:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2070 |     sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2078:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2078 |     sprintf(sqlstrtemp, ",%d\0", fRegVal.DS32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2086:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2086 |     sprintf(sqlstrtemp, ",%f\0", fRegVal.F32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2090:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2090 |     sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2102:28: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2102 |    sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                            ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_pcsGroup_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2128:68: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2128 |  sprintf(sqlstr, "create table if not exists pcsgroup%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2140:62: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2140 |    sprintf(sqlstr, "drop table if exists pcsgroup%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                              ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2156:99: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2156 |   sprintf(sqlstr, "insert into pcsgroup%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d',%d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                                   ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2122:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 2122 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2121:6: warning: unused variable ‘cols’ [-Wunused-variable]
+ 2121 |  int cols;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2120:6: warning: unused variable ‘rows’ [-Wunused-variable]
+ 2120 |  int rows;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2119:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 2119 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2119:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 2119 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2118:7: warning: unused variable ‘sqlstrtemp’ [-Wunused-variable]
+ 2118 |  char sqlstrtemp[100] = {0};
+      |       ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2117:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 2117 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2116:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 2116 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2115:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 2115 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘meter_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2216:43: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2216 |     sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2220:47: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2220 |     sprintf(sqlstrtemp, ",Input%d INT UNSIGNED\0", add);
+      |                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2224:38: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2224 |     sprintf(sqlstrtemp, ",Input%d INT\0", add);
+      |                                      ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2228:40: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2228 |     sprintf(sqlstrtemp, ",Input%d FLOAT\0", add);
+      |                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2231:52: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2231 |     sprintf(sqlstrtemp, ",Input%d SMALLINT UNSIGNED\0", add);
+      |                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2195:16: warning: unused variable ‘meterNumIni’ [-Wunused-variable]
+ 2195 |  unsigned char meterNumIni = 1;
+      |                ^~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2194:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 2194 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2191:6: warning: unused variable ‘z’ [-Wunused-variable]
+ 2191 |  int z;
+      |      ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘meter_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2269:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2269 |     sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2277:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2277 |     sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2285:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2285 |     sprintf(sqlstrtemp, ",%d\0", fRegVal.DS32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2293:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2293 |     sprintf(sqlstrtemp, ",%f\0", fRegVal.F32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2297:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2297 |     sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_meter_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2325:65: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2325 |  sprintf(sqlstr, "create table if not exists meter%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                                 ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2337:59: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2337 |    sprintf(sqlstr, "drop table if exists meter%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2353:96: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2353 |   sprintf(sqlstr, "insert into meter%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d',%d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                                ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2322:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 2322 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2319:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 2319 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2318:6: warning: unused variable ‘cols’ [-Wunused-variable]
+ 2318 |  int cols;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2317:6: warning: unused variable ‘rows’ [-Wunused-variable]
+ 2317 |  int rows;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2316:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 2316 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2316:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 2316 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2315:7: warning: unused variable ‘sqlstrtemp’ [-Wunused-variable]
+ 2315 |  char sqlstrtemp[100] = {0};
+      |       ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2314:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 2314 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2313:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 2313 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2312:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 2312 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘sydy_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2413:43: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2413 |     sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2417:47: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2417 |     sprintf(sqlstrtemp, ",Input%d INT UNSIGNED\0", add);
+      |                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2421:38: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2421 |     sprintf(sqlstrtemp, ",Input%d INT\0", add);
+      |                                      ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2425:40: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2425 |     sprintf(sqlstrtemp, ",Input%d FLOAT\0", add);
+      |                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2428:52: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2428 |     sprintf(sqlstrtemp, ",Input%d SMALLINT UNSIGNED\0", add);
+      |                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2439:50: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2439 |    sprintf(sqlstrtemp, ",Hold%d SMALLINT UNSIGNED\0", add);
+      |                                                  ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2392:16: warning: unused variable ‘sydyNumIni’ [-Wunused-variable]
+ 2392 |  unsigned char sydyNumIni = sys_cfg->sydyNum;
+      |                ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2388:6: warning: unused variable ‘z’ [-Wunused-variable]
+ 2388 |  int z;
+      |      ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘sydy_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2476:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2476 |     sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2480:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2480 |     sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2485:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2485 |     sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2489:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2489 |     sprintf(sqlstrtemp, ",%d\0", fRegVal.DS32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2494:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2494 |     sprintf(sqlstrtemp, ",%d\0", fRegVal.DS32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2498:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2498 |     sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2503:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2503 |     sprintf(sqlstrtemp, ",%f\0", fRegVal.F32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2507:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2507 |     sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2520:28: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2520 |    sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                            ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2455:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 2455 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_sydy_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2546:64: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2546 |  sprintf(sqlstr, "create table if not exists sydy%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                                ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2558:58: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2558 |    sprintf(sqlstr, "drop table if exists sydy%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                          ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2575:95: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2575 |   sprintf(sqlstr, "insert into sydy%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d',%d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2540:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 2540 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2539:6: warning: unused variable ‘cols’ [-Wunused-variable]
+ 2539 |  int cols;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2538:6: warning: unused variable ‘rows’ [-Wunused-variable]
+ 2538 |  int rows;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2537:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 2537 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2537:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 2537 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2536:7: warning: unused variable ‘sqlstrtemp’ [-Wunused-variable]
+ 2536 |  char sqlstrtemp[100] = {0};
+      |       ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2535:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 2535 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2534:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 2534 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2533:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 2533 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘mv_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2632:43: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2632 |     sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2636:47: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2636 |     sprintf(sqlstrtemp, ",Input%d INT UNSIGNED\0", add);
+      |                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2640:38: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2640 |     sprintf(sqlstrtemp, ",Input%d INT\0", add);
+      |                                      ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2644:40: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2644 |     sprintf(sqlstrtemp, ",Input%d FLOAT\0", add);
+      |                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2647:52: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2647 |     sprintf(sqlstrtemp, ",Input%d SMALLINT UNSIGNED\0", add);
+      |                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2612:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 2612 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘mv_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2688:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2688 |     sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2696:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2696 |     sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2707:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2707 |     sprintf(sqlstrtemp, ",%d\0", fRegVal.DS32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2712:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2712 |     sprintf(sqlstrtemp, ",%f\0", fRegVal.F32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2716:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2716 |     sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2667:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 2667 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2662:6: warning: unused variable ‘z’ [-Wunused-variable]
+ 2662 |  int z;
+      |      ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_mv_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2746:62: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2746 |  sprintf(sqlstr, "create table if not exists mv%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                              ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2758:56: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2758 |    sprintf(sqlstr, "drop table if exists mv%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2770:92: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2770 |  sprintf(sqlstr, "insert into mv%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d',%d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                            ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2743:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 2743 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2740:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 2740 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2738:6: warning: unused variable ‘cols’ [-Wunused-variable]
+ 2738 |  int cols;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2737:6: warning: unused variable ‘rows’ [-Wunused-variable]
+ 2737 |  int rows;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2736:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 2736 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2736:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 2736 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2735:7: warning: unused variable ‘sqlstrtemp’ [-Wunused-variable]
+ 2735 |  char sqlstrtemp[100] = {0};
+      |       ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2734:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 2734 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2733:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 2733 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2732:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 2732 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘system_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2828:43: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2828 |     sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2832:47: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2832 |     sprintf(sqlstrtemp, ",Input%d INT UNSIGNED\0", add);
+      |                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2836:38: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2836 |     sprintf(sqlstrtemp, ",Input%d INT\0", add);
+      |                                      ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2840:40: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2840 |     sprintf(sqlstrtemp, ",Input%d FLOAT\0", add);
+      |                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2843:52: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2843 |     sprintf(sqlstrtemp, ",Input%d SMALLINT UNSIGNED\0", add);
+      |                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2854:50: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2854 |    sprintf(sqlstrtemp, ",Hold%d SMALLINT UNSIGNED\0", add);
+      |                                                  ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2808:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 2808 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘system_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2892:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2892 |     sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2900:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2900 |     sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2908:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2908 |     sprintf(sqlstrtemp, ",%d\0", fRegVal.DS32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2916:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2916 |     sprintf(sqlstrtemp, ",%f\0", fRegVal.F32);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2920:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2920 |     sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2932:28: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2932 |    sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                            ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2871:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 2871 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2866:6: warning: unused variable ‘z’ [-Wunused-variable]
+ 2866 |  int z;
+      |      ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_system_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2958:66: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2958 |  sprintf(sqlstr, "create table if not exists system%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                                  ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2970:60: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2970 |    sprintf(sqlstr, "drop table if exists system%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                            ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2982:93: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 2982 |  sprintf(sqlstr, "insert into system%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d'\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2955:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 2955 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2952:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 2952 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2951:6: warning: unused variable ‘cols’ [-Wunused-variable]
+ 2951 |  int cols;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2950:6: warning: unused variable ‘rows’ [-Wunused-variable]
+ 2950 |  int rows;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2949:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 2949 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2949:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 2949 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2948:7: warning: unused variable ‘sqlstrtemp’ [-Wunused-variable]
+ 2948 |  char sqlstrtemp[100] = {0};
+      |       ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2947:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 2947 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2946:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 2946 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2945:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 2945 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘fault_CreateSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3036:43: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3036 |     sprintf(sqlstrtemp, ",Input%d SMALLINT\0", add);
+      |                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3040:47: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3040 |     sprintf(sqlstrtemp, ",Input%d INT UNSIGNED\0", add);
+      |                                               ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3044:38: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3044 |     sprintf(sqlstrtemp, ",Input%d INT\0", add);
+      |                                      ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3048:40: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3048 |     sprintf(sqlstrtemp, ",Input%d FLOAT\0", add);
+      |                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3051:52: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3051 |     sprintf(sqlstrtemp, ",Input%d SMALLINT UNSIGNED\0", add);
+      |                                                    ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3023:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 3023 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘fault_InsertSqlstr’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3082:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3082 |     sprintf(sqlstrtemp, ",%d\0", RegVal.DS16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3087:29: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3087 |     sprintf(sqlstrtemp, ",%d\0", RegVal.D16);
+      |                             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3070:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 3070 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3069:11: warning: unused variable ‘fRegVal’ [-Wunused-variable]
+ 3069 |  u32_conv fRegVal;
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3065:6: warning: unused variable ‘z’ [-Wunused-variable]
+ 3065 |  int z;
+      |      ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘fault_InsertSqlstrAll’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3149:26: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3149 |  sprintf(sqlstrtemp, ",%d\0", faultVal[0]);
+      |                          ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3179:26: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3179 |  sprintf(sqlstrtemp, ",%d\0", faultVal[1]);
+      |                          ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3232:26: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3232 |  sprintf(sqlstrtemp, ",%d\0", faultVal[3]);
+      |                          ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3308:26: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3308 |  sprintf(sqlstrtemp, ",%d\0", faultVal[4]);
+      |                          ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3110:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 3110 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3105:12: warning: unused variable ‘type’ [-Wunused-variable]
+ 3105 |  int zone, type;
+      |            ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3105:6: warning: variable ‘zone’ set but not used [-Wunused-but-set-variable]
+ 3105 |  int zone, type;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Insert_fault_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3358:65: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3358 |  sprintf(sqlstr, "create table if not exists fault%04d%02d%02d (\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                                 ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3370:59: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3370 |    sprintf(sqlstr, "drop table if exists fault%04d%02d%02d\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday);
+      |                                                           ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3382:92: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3382 |  sprintf(sqlstr, "insert into fault%04d%02d%02d values(null,'%04d-%02d-%02dT%02d:%02d:%02d'\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday,
+      |                                                                                            ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3355:11: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+ 3355 |  sysPara *sys_cfg = SysConf_GetInfo();
+      |           ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3352:11: warning: unused variable ‘Index’ [-Wunused-variable]
+ 3352 |  uint16_t Index;
+      |           ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3351:6: warning: unused variable ‘cols’ [-Wunused-variable]
+ 3351 |  int cols;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3350:6: warning: unused variable ‘rows’ [-Wunused-variable]
+ 3350 |  int rows;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3349:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 3349 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3348:7: warning: unused variable ‘sqlstrtemp’ [-Wunused-variable]
+ 3348 |  char sqlstrtemp[100] = {0};
+      |       ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3347:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 3347 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3346:12: warning: unused variable ‘my_row’ [-Wunused-variable]
+ 3346 |  MYSQL_ROW my_row;
+      |            ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3345:13: warning: unused variable ‘my_res’ [-Wunused-variable]
+ 3345 |  MYSQL_RES *my_res;
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Del_Expire_Table’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3439:161: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3439 |   sprintf(sqlstr, "SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA = 'log_db' AND CREATE_TIME < DATE_SUB('%04d-%02d-%02d', INTERVAL %u DAY);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
+      |                                                                                                                                                                 ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3467:46: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3467 |      sprintf(sqlstr, "drop table if exists %s\0", (char *)my_row[0]);
+      |                                              ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3475:13: warning: format not a string literal and no format arguments [-Wformat-security]
+ 3475 |      printf(sqlstr);
+      |             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3431:14: warning: variable ‘is_done’ set but not used [-Wunused-but-set-variable]
+ 3431 |  static char is_done = 0;
+      |              ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3430:12: warning: unused variable ‘del_time’ [-Wunused-variable]
+ 3430 |  long long del_time;
+      |            ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3428:6: warning: unused variable ‘cols’ [-Wunused-variable]
+ 3428 |  int cols;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3426:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 3426 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3426:6: warning: variable ‘res’ set but not used [-Wunused-but-set-variable]
+ 3426 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3423:15: warning: unused variable ‘my_field’ [-Wunused-variable]
+ 3423 |  MYSQL_FIELD *my_field;
+      |               ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Creat_Database’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3510:56: warning: embedded ‘\0’ in format [-Wformat-contains-nul]
+ 3510 |  sprintf(sqlstr, "CREATE DATABASE IF NOT EXISTS log_db;\0");
+      |                                                        ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3517:10: warning: ‘return’ with a value, in function returning void [-Wreturn-type]
+ 3517 |   return 1;
+      |          ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3502:13: note: declared here
+ 3502 | static void Creat_Database(MYSQL *pmysql)
+      |             ^~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3506:6: warning: unused variable ‘res1’ [-Wunused-variable]
+ 3506 |  int res1 = 0;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3505:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 3505 |  int res, i;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3505:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 3505 |  int res, i;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3504:7: warning: unused variable ‘sqlstrtemp’ [-Wunused-variable]
+ 3504 |  char sqlstrtemp[100] = {0};
+      |       ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c: In function ‘Deal_database’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3590:9: warning: implicit declaration of function ‘GetMSecsSinceEpoch’ [-Wimplicit-function-declaration]
+ 3590 |   key = GetMSecsSinceEpoch();
+      |         ^~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3542:10: warning: unused variable ‘bms_num’ [-Wunused-variable]
+ 3542 |  uint8_t bms_num = 0;
+      |          ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3541:17: warning: unused variable ‘key1’ [-Wunused-variable]
+ 3541 |  static int64_t key1 = 0;
+      |                 ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3539:15: warning: unused variable ‘key2’ [-Wunused-variable]
+ 3539 |  int64_t key, key2;
+      |               ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3538:7: warning: variable ‘isBreak’ set but not used [-Wunused-but-set-variable]
+ 3538 |  char isBreak = 0;
+      |       ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3536:19: warning: unused variable ‘Ram_id’ [-Wunused-variable]
+ 3536 |  int res, i, len, Ram_id;
+      |                   ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3536:14: warning: unused variable ‘len’ [-Wunused-variable]
+ 3536 |  int res, i, len, Ram_id;
+      |              ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3536:11: warning: unused variable ‘i’ [-Wunused-variable]
+ 3536 |  int res, i, len, Ram_id;
+      |           ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3536:6: warning: unused variable ‘res’ [-Wunused-variable]
+ 3536 |  int res, i, len, Ram_id;
+      |      ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3534:6: warning: unused variable ‘size’ [-Wunused-variable]
+ 3534 |  int size = 0;
+      |      ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3533:8: warning: unused variable ‘errmsg’ [-Wunused-variable]
+ 3533 |  char *errmsg = NULL;
+      |        ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3532:6: warning: unused variable ‘result’ [-Wunused-variable]
+ 3532 |  int result;
+      |      ^~~~~~
+At top level:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:3541:17: warning: ‘key1’ defined but not used [-Wunused-variable]
+ 3541 |  static int64_t key1 = 0;
+      |                 ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2531:12: warning: ‘Insert_sydy_Table’ defined but not used [-Wunused-function]
+ 2531 | static int Insert_sydy_Table(MYSQL *pmysql)
+      |            ^~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:2113:12: warning: ‘Insert_pcsGroup_Table’ defined but not used [-Wunused-function]
+ 2113 | static int Insert_pcsGroup_Table(MYSQL *pmysql)
+      |            ^~~~~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1741:12: warning: ‘Insert_cell_vol_Table’ defined but not used [-Wunused-function]
+ 1741 | static int Insert_cell_vol_Table(MYSQL *pmysql)
+      |            ^~~~~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1520:12: warning: ‘Insert_cell_pole_Table’ defined but not used [-Wunused-function]
+ 1520 | static int Insert_cell_pole_Table(MYSQL *pmysql)
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1392:12: warning: ‘Insert_cell_temp_Table’ defined but not used [-Wunused-function]
+ 1392 | static int Insert_cell_temp_Table(MYSQL *pmysql)
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:1265:12: warning: ‘Insert_rack_Table’ defined but not used [-Wunused-function]
+ 1265 | static int Insert_rack_Table(MYSQL *pmysql)
+      |            ^~~~~~~~~~~~~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work.c:14:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:38:13: warning: ‘MS_DST_BUFF’ defined but not used [-Wunused-variable]
+   38 | static char MS_DST_BUFF[TRINA_LOG_MSG_LIST][TRINA_LOG_MSG_LEN] = {{0}};       //目标字符串缓存区
+      |             ^~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:37:13: warning: ‘MS_SRC_BUFF’ defined but not used [-Wunused-variable]
+   37 | static char MS_SRC_BUFF[TRINA_LOG_MSG_LEN] = {0};                             //源标字符串缓存区
+      |             ^~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:31:24: warning: ‘MS_TRINA_LOG_MUTEX’ defined but not used [-Wunused-variable]
+   31 | static pthread_mutex_t MS_TRINA_LOG_MUTEX = PTHREAD_MUTEX_INITIALIZER;
+      |                        ^~~~~~~~~~~~~~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work_ex.c:14:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work_ex.c: In function ‘flash_local_Time_stamp’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work_ex.c:77:20: warning: unused variable ‘tblock’ [-Wunused-variable]
+   77 |  static struct tm *tblock;
+      |                    ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work_ex.c:76:16: warning: unused variable ‘timer’ [-Wunused-variable]
+   76 |  static time_t timer;
+      |                ^~~~~
+At top level:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work_ex.c:76:16: warning: ‘timer’ defined but not used [-Wunused-variable]
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work_ex.c:77:20: warning: ‘tblock’ defined but not used [-Wunused-variable]
+   77 |  static struct tm *tblock;
+      |                    ^~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/db_work_ex.c:16:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:38:13: warning: ‘MS_DST_BUFF’ defined but not used [-Wunused-variable]
+   38 | static char MS_DST_BUFF[TRINA_LOG_MSG_LIST][TRINA_LOG_MSG_LEN] = {{0}};       //目标字符串缓存区
+      |             ^~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:37:13: warning: ‘MS_SRC_BUFF’ defined but not used [-Wunused-variable]
+   37 | static char MS_SRC_BUFF[TRINA_LOG_MSG_LEN] = {0};                             //源标字符串缓存区
+      |             ^~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:31:24: warning: ‘MS_TRINA_LOG_MUTEX’ defined but not used [-Wunused-variable]
+   31 | static pthread_mutex_t MS_TRINA_LOG_MUTEX = PTHREAD_MUTEX_INITIALIZER;
+      |                        ^~~~~~~~~~~~~~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/main.c:15:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/main.c: In function ‘main’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/main.c:201:15: warning: unused variable ‘thread_ems_server’ [-Wunused-variable]
+  201 |     pthread_t thread_ems_server = 0;
+      |               ^~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/main.c:159:14: warning: unused variable ‘Datatemp1’ [-Wunused-variable]
+  159 |     u32_conv Datatemp1;
+      |              ^~~~~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:15:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c: In function ‘server_handle_data’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:48:23: warning: unused variable ‘MLen’ [-Wunused-variable]
+   48 |     INT16U MStar = 0, MLen = 0;
+      |                       ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:47:61: warning: unused variable ‘second’ [-Wunused-variable]
+   47 |     INT16U year = 0, month = 0, day = 0, hour = 0, min = 0, second = 0;
+      |                                                             ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:47:52: warning: unused variable ‘min’ [-Wunused-variable]
+   47 |     INT16U year = 0, month = 0, day = 0, hour = 0, min = 0, second = 0;
+      |                                                    ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:47:42: warning: unused variable ‘hour’ [-Wunused-variable]
+   47 |     INT16U year = 0, month = 0, day = 0, hour = 0, min = 0, second = 0;
+      |                                          ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:47:33: warning: unused variable ‘day’ [-Wunused-variable]
+   47 |     INT16U year = 0, month = 0, day = 0, hour = 0, min = 0, second = 0;
+      |                                 ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:47:22: warning: unused variable ‘month’ [-Wunused-variable]
+   47 |     INT16U year = 0, month = 0, day = 0, hour = 0, min = 0, second = 0;
+      |                      ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:47:12: warning: unused variable ‘year’ [-Wunused-variable]
+   47 |     INT16U year = 0, month = 0, day = 0, hour = 0, min = 0, second = 0;
+      |            ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:46:12: warning: unused variable ‘AddrStar’ [-Wunused-variable]
+   46 |     INT16U AddrStar = 0;
+      |            ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:44:12: warning: unused variable ‘j’ [-Wunused-variable]
+   44 |     INT16U j = 0;
+      |            ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:43:10: warning: unused variable ‘str_char’ [-Wunused-variable]
+   43 |     char str_char[2] = "";
+      |          ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:42:10: warning: unused variable ‘is_print’ [-Wunused-variable]
+   42 |     bool is_print = false;
+      |          ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:41:10: warning: unused variable ‘is_sub’ [-Wunused-variable]
+   41 |     bool is_sub = false;
+      |          ^~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:40:14: warning: unused variable ‘set_sub_half’ [-Wunused-variable]
+   40 |     u16_conv set_sub_half;
+      |              ^~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:39:10: warning: unused variable ‘time_str’ [-Wunused-variable]
+   39 |     char time_str[36] = {0};
+      |          ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:38:10: warning: unused variable ‘shortBuf’ [-Wunused-variable]
+   38 |     char shortBuf[16] = {0};
+      |          ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/modbus_ems_server.c:37:10: warning: unused variable ‘LogStr’ [-Wunused-variable]
+   37 |     char LogStr[100] = {0};
+      |          ^~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/other_work.c:14:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/other_work.c:16:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:38:13: warning: ‘MS_DST_BUFF’ defined but not used [-Wunused-variable]
+   38 | static char MS_DST_BUFF[TRINA_LOG_MSG_LIST][TRINA_LOG_MSG_LEN] = {{0}};       //目标字符串缓存区
+      |             ^~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:37:13: warning: ‘MS_SRC_BUFF’ defined but not used [-Wunused-variable]
+   37 | static char MS_SRC_BUFF[TRINA_LOG_MSG_LEN] = {0};                             //源标字符串缓存区
+      |             ^~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:31:24: warning: ‘MS_TRINA_LOG_MUTEX’ defined but not used [-Wunused-variable]
+   31 | static pthread_mutex_t MS_TRINA_LOG_MUTEX = PTHREAD_MUTEX_INITIALIZER;
+      |                        ^~~~~~~~~~~~~~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/share_ram.c:12:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/share_ram.c:17:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/share_ram.c: In function ‘share_Bms_ram_init’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/share_ram.c:65:13: warning: assignment to ‘RegistersModel *’ {aka ‘union RegistersModel *’} from incompatible pointer type ‘RankModel *’ {aka ‘union RankModel *’} [-Wincompatible-pointer-types]
+   65 |     Ram_Bms = (RankModel *)addrbms;
+      |             ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/share_ram.c: In function ‘Task_share_ram’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/share_ram.c:109:15: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+  109 |      sysPara *sys_cfg = SysConf_GetInfo();
+      |               ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/share_ram.c: In function ‘get_rack_shared_ram’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/share_ram.c:142:13: warning: returning ‘RegistersModel *’ {aka ‘union RegistersModel *’} from a function with incompatible return type ‘RankModel *’ {aka ‘union RankModel *’} [-Wincompatible-pointer-types]
+  142 |      return Ram_Bms;
+      |             ^~~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/share_ram.c:14:
+At top level:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:38:13: warning: ‘MS_DST_BUFF’ defined but not used [-Wunused-variable]
+   38 | static char MS_DST_BUFF[TRINA_LOG_MSG_LIST][TRINA_LOG_MSG_LEN] = {{0}};       //目标字符串缓存区
+      |             ^~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:37:13: warning: ‘MS_SRC_BUFF’ defined but not used [-Wunused-variable]
+   37 | static char MS_SRC_BUFF[TRINA_LOG_MSG_LEN] = {0};                             //源标字符串缓存区
+      |             ^~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/lib/trina_log.h:31:24: warning: ‘MS_TRINA_LOG_MUTEX’ defined but not used [-Wunused-variable]
+   31 | static pthread_mutex_t MS_TRINA_LOG_MUTEX = PTHREAD_MUTEX_INITIALIZER;
+      |                        ^~~~~~~~~~~~~~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_check.c:15:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_check.c: In function ‘Init_Fault_Flag’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_check.c:47:9: warning: unused variable ‘i’ [-Wunused-variable]
+   47 |     int i = 0;
+      |         ^
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_check.c: In function ‘Task_Timed_Check’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_check.c:116:14: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+  116 |     sysPara* sys_cfg = SysConf_GetInfo();
+      |              ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_check.c:115:9: warning: unused variable ‘i’ [-Wunused-variable]
+  115 |     int i = 0;
+      |         ^
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:15:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c: In function ‘GetMSecsSinceloop’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:101:5: warning: ‘ftime’ is deprecated [-Wdeprecated-declarations]
+  101 |     if (0 == ftime(&timestamp))
+      |     ^~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:46,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:15:
+/usr/aarch64-linux-gnu/include/sys/timeb.h:39:12: note: declared here
+   39 | extern int ftime (struct timeb *__timebuf)
+      |            ^~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c: In function ‘Task_Timed_Work’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:118:14: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+  118 |     sysPara* sys_cfg = SysConf_GetInfo();
+      |              ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:117:14: warning: unused variable ‘Datatemp1’ [-Wunused-variable]
+  117 |     u32_conv Datatemp1;
+      |              ^~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:116:46: warning: unused variable ‘current_period_pre’ [-Wunused-variable]
+  116 |     static unsigned char current_period = 0, current_period_pre = 0;
+      |                                              ^~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:116:26: warning: unused variable ‘current_period’ [-Wunused-variable]
+  116 |     static unsigned char current_period = 0, current_period_pre = 0;
+      |                          ^~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:112:29: warning: unused variable ‘shortBuf’ [-Wunused-variable]
+  112 |     char longBuf[64] = {0}, shortBuf[16] = {0};
+      |                             ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:112:10: warning: unused variable ‘longBuf’ [-Wunused-variable]
+  112 |     char longBuf[64] = {0}, shortBuf[16] = {0};
+      |          ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:111:16: warning: unused variable ‘ret’ [-Wunused-variable]
+  111 |     int i = 0, ret = 0;
+      |                ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:111:9: warning: unused variable ‘i’ [-Wunused-variable]
+  111 |     int i = 0, ret = 0;
+      |         ^
+At top level:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:116:26: warning: ‘current_period’ defined but not used [-Wunused-variable]
+  116 |     static unsigned char current_period = 0, current_period_pre = 0;
+      |                          ^~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:116:46: warning: ‘current_period_pre’ defined but not used [-Wunused-variable]
+  116 |     static unsigned char current_period = 0, current_period_pre = 0;
+      |                                              ^~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lc_data/timed_work.c:26:22: warning: ‘time_section_test’ defined but not used [-Wunused-function]
+   26 | static unsigned char time_section_test(unsigned short h, unsigned short m, period* p)
+      |                      ^~~~~~~~~~~~~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lib/app_config.c:19:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lib/assist_func.c:15:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lib/ini.c: In function ‘ini_update’:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lib/ini.c:313:57: warning: ‘ = ’ directive output may be truncated writing 3 bytes into a region of size between 1 and 512 [-Wformat-truncation=]
+  313 |             snprintf(lineBuffer, sizeof(lineBuffer), "%s = %s", bufferField, bufferOp);
+      |                                                         ^~~
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lib/ini.c:313:13: note: ‘snprintf’ output between 4 and 1026 bytes into a destination of size 512
+  313 |             snprintf(lineBuffer, sizeof(lineBuffer), "%s = %s", bufferField, bufferOp);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lib/modbus_protocol.c:15:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lib/tcp_socket.c:15:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/main.h:61,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/lib/timer.c:15:
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:45:30: warning: backslash and newline separated by space
+   45 | #define GET_HOLD(address)    \
+      |                               
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:50:33: warning: backslash and newline separated by space
+   50 | #define SET_HOLD(address, val)  \
+      |                                  
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:63:28: warning: backslash and newline separated by space
+   63 | #define GET_INPUT(address) \
+      |                             
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:68:34: warning: backslash and newline separated by space
+   68 | #define SET_INPUT(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:98:42: warning: backslash and newline separated by space
+   98 | #define GET_R_INPUT(bank_index, address) \
+      |                                           
+/home/wx/WorkStation/ItemCode/62443-4-2/lc_data/build_lc_data/include/address_map.h:102:47: warning: backslash and newline separated by space
+  102 | #define SET_R_INPUT(bank_index, address, val) \
+      |                                                

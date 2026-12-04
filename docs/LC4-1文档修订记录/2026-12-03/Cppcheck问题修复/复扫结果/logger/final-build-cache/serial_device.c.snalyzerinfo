@@ -1,0 +1,2 @@
+Serial_Devie_Set_Mode call:[Do_System,usleep] noreturn:[usleep]
+Serial_Device_Task global:[THREAD_FUNC_POOL,g_log_mutex,mutex_serival] call:[Serial_CloseComPort,Serial_OpenComPort,SysConf_GetInfo,dzlog,pthread_attr_init,pthread_attr_setdetachstate,pthread_create,pthread_mutex_init,pthread_mutex_lock,pthread_mutex_unlock,sizeof,sleep,strcmp,usleep,while] noreturn:[pthread_mutex_unlock,sleep,while]

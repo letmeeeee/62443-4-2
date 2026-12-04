@@ -53,7 +53,7 @@ int fill_period(const char* str, period* p_period)
     int active_power;
     int reactive_power;
     int ret = 0;
-    ret = sscanf(str, "%hd:%hd:%hd:%hd:%d:%d", &bh, &bm, &eh, &em, &active_power, &reactive_power);
+    ret = sscanf(str, "%hu:%hu:%hu:%hu:%d:%d", &bh, &bm, &eh, &em, &active_power, &reactive_power);
     if (ret != 6) {
         return -1;
     }

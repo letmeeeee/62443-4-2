@@ -1,0 +1,10 @@
+SerialPort_create call:[Memory_malloc,sizeof,strncpy]
+SerialPort_destroy call:[Memory_free] noreturn:[Memory_free]
+SerialPort_open call:[cfsetispeed,cfsetospeed,close,open,tcgetattr,tcsetattr]
+SerialPort_close call:[close]
+SerialPort_getBaudRate
+SerialPort_discardInBuffer call:[tcflush] noreturn:[tcflush]
+SerialPort_setTimeout
+SerialPort_getLastError
+SerialPort_readByte call:[poll,read,return]
+SerialPort_write call:[Hal_getTimeInMs,tcdrain,write]

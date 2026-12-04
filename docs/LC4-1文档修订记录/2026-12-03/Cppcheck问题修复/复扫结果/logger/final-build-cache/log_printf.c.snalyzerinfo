@@ -1,0 +1,5 @@
+BMS_Warn_Printf global:[bms_lv1_alarm,bms_lv2_alarm,bms_lv3_alarm,bms_lv4_alarm,g_log_mutex] call:[dzlog,pthread_mutex_lock,pthread_mutex_unlock,sizeof,while] noreturn:[pthread_mutex_unlock]
+PCS_KEHUA_Warn_Printf global:[g_log_mutex,pcs_kehua_alarm] call:[dzlog,pthread_mutex_lock,pthread_mutex_unlock,sizeof,while] noreturn:[pthread_mutex_unlock,while]
+PCS_KEHUA_Fault_Printf global:[g_log_mutex,pcs_kehua_fault] call:[dzlog,pthread_mutex_lock,pthread_mutex_unlock,sizeof,while] noreturn:[pthread_mutex_unlock,while]
+PCS_TRINA_Warn_Printf global:[g_log_mutex,pcs_trina_alarm] call:[dzlog,pthread_mutex_lock,pthread_mutex_unlock,sizeof,while] noreturn:[pthread_mutex_unlock,while]
+PCS_TRINA_Fault_Printf global:[g_log_mutex,pcs_trina_fault] call:[dzlog,pthread_mutex_lock,pthread_mutex_unlock,sizeof,while] noreturn:[pthread_mutex_unlock,while]

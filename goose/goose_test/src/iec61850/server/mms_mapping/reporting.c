@@ -1754,7 +1754,7 @@ updateOwner(ReportControl* rc, MmsServerConnection connection)
             {
                 if (rc->resvTms != -1)
                 {
-                    uint8_t emptyAddr[1];
+                    uint8_t emptyAddr[1] = {0};
                     MmsValue_setOctetString(owner, emptyAddr, 0);
                 }
                 else

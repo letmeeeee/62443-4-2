@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <FileInfo check="Bounds checking">
+    <array-index>
+    <unsafe-usage my-id="logger/dsp/dspsrt_rt.h:158:20" my-argnr="1" my-argname="a" file="logger/sort/sort_ins_val_u16_rt.c" line="18" col="19" value="0"/>
+    </array-index>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/dsp/dspsrt_rt.h:158:20" my-argnr="1" my-argname="a" file="logger/sort/sort_ins_val_u16_rt.c" line="18" col="19" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/dsp/dspsrt_rt.h:158:20" my-argnr="1" my-argname="a" file="logger/sort/sort_ins_val_u16_rt.c" line="18" col="19" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/dsp/dsp_iso_math_rt.h</filename>
+    <filename>logger/dsp/dsp_rt.h</filename>
+    <filename>logger/dsp/dspsrt_rt.h</filename>
+    <filename>logger/dsp/libmw_src_util.h</filename>
+    <filename>logger/logic/rtwtypes.h</filename>
+  </includes>
+  <hash>5477027144160099533</hash>
+</analyzerinfo>

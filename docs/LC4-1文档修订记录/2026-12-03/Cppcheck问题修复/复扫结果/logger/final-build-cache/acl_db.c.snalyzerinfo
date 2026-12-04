@@ -1,0 +1,6 @@
+acl_db_global_init global:[g_inited] call:[mysql_server_init]
+acl_db_global_cleanup global:[g_connected,g_inited,g_mysql,g_stmt] call:[mysql_close,mysql_server_end,mysql_stmt_close]
+acl_db_connect global:[g_connected,g_inited,g_mysql,g_stmt] call:[acl_db_global_init,mysql_init,mysql_options,mysql_real_connect,mysql_stmt_close,mysql_stmt_init,mysql_stmt_prepare,strcmp,strlen] noreturn:[mysql_options]
+acl_db_disconnect global:[g_connected,g_mysql,g_stmt] call:[mysql_close,mysql_stmt_close]
+sockaddr_to_ipv6_16 call:[memcpy,memset] noreturn:[memcpy]
+acl_check_sockaddr global:[g_connected,g_mtx,g_stmt] call:[memset,mysql_stmt_bind_param,mysql_stmt_bind_result,mysql_stmt_execute,mysql_stmt_fetch,mysql_stmt_free_result,mysql_stmt_reset,pthread_mutex_lock,pthread_mutex_unlock,sizeof,sockaddr_to_ipv6_16,while] noreturn:[mysql_stmt_reset]

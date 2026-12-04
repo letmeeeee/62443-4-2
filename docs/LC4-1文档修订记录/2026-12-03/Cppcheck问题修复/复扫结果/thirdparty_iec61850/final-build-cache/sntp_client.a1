@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/sntp/sntp_client.c">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="0" column="0"/>
+        </error>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="4686788559172543470" file0="goose/goose_test/src/sntp/sntp_client.c">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="268" column="34"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;timeoutInSeconds&apos; can be reduced." verbose="The scope of the variable &apos;timeoutInSeconds&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="10845333711838086119" file0="goose/goose_test/src/sntp/sntp_client.c">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="184" column="9"/>
+            <symbol>timeoutInSeconds</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sntpPoirt&apos; can be reduced." verbose="The scope of the variable &apos;sntpPoirt&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="10639544918865146596" file0="goose/goose_test/src/sntp/sntp_client.c">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="461" column="13"/>
+            <symbol>sntpPoirt</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;buffer&apos; can be declared as pointer to const" verbose="Parameter &apos;buffer&apos; can be declared as pointer to const" cwe="398" hash="216455400077152814" file0="goose/goose_test/src/sntp/sntp_client.c">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="138" column="23" info="Parameter &apos;buffer&apos; can be declared as pointer to const"/>
+            <symbol>buffer</symbol>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="struct member &apos;NtpTime::coarse&apos; is never used." verbose="struct member &apos;NtpTime::coarse&apos; is never used." cwe="563" hash="16804593017600750816" file0="goose/goose_test/src/sntp/sntp_client.c">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="42" column="14"/>
+            <symbol>NtpTime::coarse</symbol>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="struct member &apos;NtpTime::fine&apos; is never used." verbose="struct member &apos;NtpTime::fine&apos; is never used." cwe="563" hash="8795275377855177007" file0="goose/goose_test/src/sntp/sntp_client.c">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="43" column="14"/>
+            <symbol>NtpTime::fine</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;stratum&apos; is assigned a value that is never used." verbose="Variable &apos;stratum&apos; is assigned a value that is never used." cwe="563" hash="9052049742278411785" file0="goose/goose_test/src/sntp/sntp_client.c">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="160" column="20"/>
+            <symbol>stratum</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;precision&apos; is assigned a value that is never used." verbose="Variable &apos;precision&apos; is assigned a value that is never used." cwe="563" hash="3083049333967543555" file0="goose/goose_test/src/sntp/sntp_client.c">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="162" column="22"/>
+            <symbol>precision</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;bufPos&apos; is assigned a value that is never used." verbose="Variable &apos;bufPos&apos; is assigned a value that is never used." cwe="563" hash="14384589521168833710" file0="goose/goose_test/src/sntp/sntp_client.c">
+            <location file="goose/goose_test/src/sntp/sntp_client.c" line="224" column="12"/>
+            <symbol>bufPos</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/src/sntp/sntp_client.c:138:1" call-funcname="decodeUint32" call-argnr="3" file="goose/goose_test/src/sntp/sntp_client.c" line="202" col="26" call-argexpr="&amp;coarse" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:138:1" call-funcname="decodeUint32" call-argnr="3" file="goose/goose_test/src/sntp/sntp_client.c" line="203" col="26" call-argexpr="&amp;fine" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:138:1" call-funcname="decodeUint32" call-argnr="3" file="goose/goose_test/src/sntp/sntp_client.c" line="209" col="26" call-argexpr="&amp;coarse" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:138:1" call-funcname="decodeUint32" call-argnr="3" file="goose/goose_test/src/sntp/sntp_client.c" line="210" col="26" call-argexpr="&amp;fine" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:138:1" call-funcname="decodeUint32" call-argnr="3" file="goose/goose_test/src/sntp/sntp_client.c" line="216" col="26" call-argexpr="&amp;coarse" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:138:1" call-funcname="decodeUint32" call-argnr="3" file="goose/goose_test/src/sntp/sntp_client.c" line="217" col="26" call-argexpr="&amp;fine" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:138:1" call-funcname="decodeUint32" call-argnr="3" file="goose/goose_test/src/sntp/sntp_client.c" line="223" col="26" call-argexpr="&amp;coarse" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:138:1" call-funcname="decodeUint32" call-argnr="3" file="goose/goose_test/src/sntp/sntp_client.c" line="224" col="26" call-argexpr="&amp;fine" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:127:1" call-funcname="encodeUint32" call-argnr="1" file="goose/goose_test/src/sntp/sntp_client.c" line="274" col="26" call-argexpr="buffer" call-argvaluetype="7" call-argvalue="100" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:127:1" call-funcname="encodeUint32" call-argnr="1" file="goose/goose_test/src/sntp/sntp_client.c" line="277" col="26" call-argexpr="buffer" call-argvaluetype="7" call-argvalue="100" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:95:1" call-funcname="nsTimeToNtpTime" call-argnr="2" file="goose/goose_test/src/sntp/sntp_client.c" line="296" col="20" call-argexpr="&amp;time_coarse" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:95:1" call-funcname="nsTimeToNtpTime" call-argnr="3" file="goose/goose_test/src/sntp/sntp_client.c" line="296" col="20" call-argexpr="&amp;time_fine" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:127:1" call-funcname="encodeUint32" call-argnr="1" file="goose/goose_test/src/sntp/sntp_client.c" line="299" col="26" call-argexpr="buffer" call-argvaluetype="7" call-argvalue="100" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:127:1" call-funcname="encodeUint32" call-argnr="1" file="goose/goose_test/src/sntp/sntp_client.c" line="300" col="26" call-argexpr="buffer" call-argvaluetype="7" call-argvalue="100" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:173:1" call-funcname="UdpSocket_sendTo" call-argnr="4" file="goose/goose_test/src/sntp/sntp_client.c" line="302" col="21" call-argexpr="buffer" call-argvaluetype="7" call-argvalue="100" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:187:1" call-funcname="UdpSocket_receiveFrom" call-argnr="2" file="goose/goose_test/src/sntp/sntp_client.c" line="418" col="42" call-argexpr="ipAddress" call-argvaluetype="7" call-argvalue="200" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:187:1" call-funcname="UdpSocket_receiveFrom" call-argnr="4" file="goose/goose_test/src/sntp/sntp_client.c" line="418" col="42" call-argexpr="buffer" call-argvaluetype="7" call-argvalue="200" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sntp/sntp_client.c:153:1" call-funcname="parseResponseMessage" call-argnr="2" file="goose/goose_test/src/sntp/sntp_client.c" line="425" col="29" call-argexpr="buffer" call-argvaluetype="7" call-argvalue="200" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:173:1" call-funcname="UdpSocket_sendTo" call-argnr="2" file="goose/goose_test/src/sntp/sntp_client.c" line="302" col="5" my-id="goose/goose_test/src/sntp/sntp_client.c:253:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:35:1" call-funcname="StringUtils_copyString" call-argnr="1" file="goose/goose_test/src/sntp/sntp_client.c" line="346" col="28" my-id="goose/libiec61850/src/common/inc/sntp_client.h:49:1" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Bounds checking">
+    <array-index>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:153:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/sntp/sntp_client.c" line="159" col="22" value="0"/>
+    </array-index>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:95:1" my-argnr="2" my-argname="coarse" file="goose/goose_test/src/sntp/sntp_client.c" line="99" col="6" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:95:1" my-argnr="3" my-argname="fine" file="goose/goose_test/src/sntp/sntp_client.c" line="105" col="6" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:127:1" my-argnr="1" my-argname="buffer" file="goose/goose_test/src/sntp/sntp_client.c" line="129" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:138:1" my-argnr="1" my-argname="buffer" file="goose/goose_test/src/sntp/sntp_client.c" line="142" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:138:1" my-argnr="3" my-argname="value" file="goose/goose_test/src/sntp/sntp_client.c" line="147" col="6" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:153:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="155" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:153:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/sntp/sntp_client.c" line="159" col="22" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:253:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="302" col="22" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/sntp_client.h:46:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="339" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/sntp_client.h:58:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="354" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:375:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="379" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:413:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="418" col="43" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/sntp_client.h:64:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="483" col="9" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:138:1" my-argnr="1" my-argname="buffer" file="goose/goose_test/src/sntp/sntp_client.c" line="142" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:153:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/sntp/sntp_client.c" line="159" col="22" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/sntp_client.h:46:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="339" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/sntp_client.h:58:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="354" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sntp/sntp_client.c:375:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="379" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/sntp_client.h:64:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sntp/sntp_client.c" line="483" col="9" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_thread.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/sntp_client.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>16756983677496075663</hash>
+</analyzerinfo>

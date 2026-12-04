@@ -421,13 +421,13 @@ int CEM9000_HOLD(INT16S value);
 /************************************************************************************************** */
  #define GET_INPUT(address) \
  ({ \
-     (address >= 0 && address < 100000) ? \
+     ((address) >= 0 && (address) < INPUT_SIZE) ? \
      RegM.Input[address] : 0; \
  })
  
  #define SET_INPUT(address, val) \
  ({ \
-     if (address >= 0 && address < 100000) \
+     if ((address) >= 0 && (address) < INPUT_SIZE) \
       RegM.Input[address] = (val); \
  })
 

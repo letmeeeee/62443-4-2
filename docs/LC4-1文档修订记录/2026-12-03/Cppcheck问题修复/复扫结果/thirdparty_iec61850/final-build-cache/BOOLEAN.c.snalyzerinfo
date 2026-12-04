@@ -1,0 +1,11 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+BOOLEAN_decode_ber call:[ASN_DEBUG,Memory_calloc,ber_check_tags,sizeof]
+BOOLEAN_encode_der call:[cb,der_write_tags,while] noreturn:[while]
+BOOLEAN__xer_body_decode call:[xer_check_tag,xer_is_whitespace]
+BOOLEAN_decode_xer call:[sizeof,xer_decode_primitive] noreturn:[xer_decode_primitive]
+BOOLEAN_encode_xer call:[ASN_DEBUG,cb,while] noreturn:[while]
+BOOLEAN_print call:[cb,return]
+BOOLEAN_free call:[Memory_free] noreturn:[Memory_free]
+BOOLEAN_decode_uper call:[ASN_DEBUG,Memory_malloc,per_get_few_bits,sizeof,while] noreturn:[while]
+BOOLEAN_encode_uper call:[ASN_DEBUG,per_put_few_bits,while] noreturn:[while]

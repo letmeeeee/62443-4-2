@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+Identifier_constraint global:[asn_DEF_VisibleString] call:[check_constraints] noreturn:[check_constraints]
+Identifier_1_inherit_TYPE_descriptor global:[asn_DEF_VisibleString]
+Identifier_free call:[Identifier_1_inherit_TYPE_descriptor,free_struct] noreturn:[free_struct]
+Identifier_print call:[Identifier_1_inherit_TYPE_descriptor,print_struct] noreturn:[print_struct]
+Identifier_decode_ber call:[Identifier_1_inherit_TYPE_descriptor,ber_decoder] noreturn:[ber_decoder]
+Identifier_encode_der call:[Identifier_1_inherit_TYPE_descriptor,der_encoder] noreturn:[der_encoder]
+Identifier_decode_xer call:[Identifier_1_inherit_TYPE_descriptor,xer_decoder] noreturn:[xer_decoder]
+Identifier_encode_xer call:[Identifier_1_inherit_TYPE_descriptor,xer_encoder] noreturn:[xer_encoder]

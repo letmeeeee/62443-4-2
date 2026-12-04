@@ -1,0 +1,153 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="0" column="0"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ld&apos; can be declared as pointer to const" verbose="Variable &apos;ld&apos; can be declared as pointer to const" cwe="398" hash="13831819870386857049" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="122" column="24" info="Variable &apos;ld&apos; can be declared as pointer to const"/>
+            <symbol>ld</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;da&apos; can be declared as pointer to const" verbose="Variable &apos;da&apos; can be declared as pointer to const" cwe="398" hash="15434230824718936097" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="280" column="28" info="Variable &apos;da&apos; can be declared as pointer to const"/>
+            <symbol>da</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;parentLN&apos; can be declared as pointer to const" verbose="Parameter &apos;parentLN&apos; can be declared as pointer to const" cwe="398" hash="15289656472785415894" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="359" column="57" info="Parameter &apos;parentLN&apos; can be declared as pointer to const"/>
+            <symbol>parentLN</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;dataAttribute&apos; can be declared as pointer to const" verbose="Variable &apos;dataAttribute&apos; can be declared as pointer to const" cwe="398" hash="13760324403990739601" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="425" column="28" info="Variable &apos;dataAttribute&apos; can be declared as pointer to const"/>
+            <symbol>dataAttribute</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;iedModel&apos; can be declared as pointer to const" verbose="Variable &apos;iedModel&apos; can be declared as pointer to const" cwe="398" hash="939244819324172475" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="602" column="19" info="Variable &apos;iedModel&apos; can be declared as pointer to const"/>
+            <symbol>iedModel</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;child&apos; can be declared as pointer to const" verbose="Variable &apos;child&apos; can be declared as pointer to const" cwe="398" hash="12615343911343829279" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="722" column="16" info="Variable &apos;child&apos; can be declared as pointer to const"/>
+            <symbol>child</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;da&apos; can be declared as pointer to const" verbose="Variable &apos;da&apos; can be declared as pointer to const" cwe="398" hash="16333640055475011990" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="908" column="40" info="Variable &apos;da&apos; can be declared as pointer to const"/>
+            <symbol>da</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;da&apos; can be declared as pointer to const" verbose="Variable &apos;da&apos; can be declared as pointer to const" cwe="398" hash="12372817479592138688" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="921" column="40" info="Variable &apos;da&apos; can be declared as pointer to const"/>
+            <symbol>da</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="2856318581617732799" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="950" column="30" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="367754408404188481" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="956" column="30" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="267174478290629788" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="962" column="32" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ln&apos; can be declared as pointer to const" verbose="Variable &apos;ln&apos; can be declared as pointer to const" cwe="398" hash="3895136941941594667" file0="goose/goose_test/src/iec61850/server/model/model.c">
+            <location file="goose/goose_test/src/iec61850/server/model/model.c" line="1001" column="18" info="Variable &apos;ln&apos; can be declared as pointer to const"/>
+            <symbol>ln</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:89:1" call-funcname="StringUtils_appendString" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="130" col="41" call-argexpr="domainName" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:86:1" call-funcname="StringUtils_concatString" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="177" col="37" call-argexpr="domainName" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="338" col="30" call-argexpr="objRef" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:562:1" call-funcname="IedModel_getDevice" call-argnr="2" file="goose/goose_test/src/iec61850/server/model/model.c" line="345" col="43" call-argexpr="objRef" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="388" col="30" call-argexpr="objRef" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="396" col="30" call-argexpr="ldInst" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="3" file="goose/goose_test/src/iec61850/server/model/model.c" line="396" col="30" call-argexpr="objRef" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:505:1" call-funcname="IedModel_getDeviceByInst" call-argnr="2" file="goose/goose_test/src/iec61850/server/model/model.c" line="398" col="49" call-argexpr="ldInst" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:71:1" call-funcname="StringUtils_createStringInBuffer" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="478" col="37" call-argexpr="dsName" call-argvaluetype="7" call-argvalue="66" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:83:1" call-funcname="StringUtils_replace" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="556" col="28" call-argexpr="nameRef" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_common.h:315:1" call-funcname="FunctionalConstraint_fromString" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="558" col="66" call-argexpr="fcString" call-argvaluetype="7" call-argvalue="3" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:366:1" call-funcname="ModelNode_getChildWithFc" call-argnr="2" file="goose/goose_test/src/iec61850/server/model/model.c" line="560" col="40" call-argexpr="nameRef" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:339:1" call-funcname="ModelNode_getChild" call-argnr="2" file="goose/goose_test/src/iec61850/server/model/model.c" line="777" col="58" call-argexpr="nameCopy" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/iec61850/server/model/model.c:226:1" call-funcname="ModelNode_getDataAttributeByMmsValue" call-argnr="2" file="goose/goose_test/src/iec61850/server/model/model.c" line="258" col="29" my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:584:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:562:1" call-funcname="IedModel_getDevice" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="345" col="25" my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:460:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/iec61850/server/model/model.c:567:1" call-funcname="createObjectReference" call-argnr="2" file="goose/goose_test/src/iec61850/server/model/model.c" line="574" col="18" my-id="goose/goose_test/src/iec61850/server/model/model.c:567:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:391:1" call-funcname="ModelNode_getObjectReferenceEx" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="682" col="12" my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:378:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:391:1" call-funcname="ModelNode_getObjectReferenceEx" call-argnr="2" file="goose/goose_test/src/iec61850/server/model/model.c" line="682" col="12" my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:378:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/src/iec61850/server/model/model.c:567:1" call-funcname="createObjectReference" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="698" col="22" my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:391:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:350:1" call-funcname="ModelNode_getChildWithIdx" call-argnr="1" file="goose/goose_test/src/iec61850/server/model/model.c" line="758" col="29" my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:339:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:339:1" call-funcname="ModelNode_getChild" call-argnr="2" file="goose/goose_test/src/iec61850/server/model/model.c" line="990" col="26" my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:528:1" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/model/model.c:30:1" my-argnr="1" my-argname="node" file="goose/goose_test/src/iec61850/server/model/model.c" line="32" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:443:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="51" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:551:1" my-argnr="1" my-argname="iedModel" file="goose/goose_test/src/iec61850/server/model/model.c" line="57" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:595:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="83" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:573:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="102" col="24" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:573:1" my-argnr="2" my-argname="dataSetReference" file="goose/goose_test/src/iec61850/server/model/model.c" line="104" col="36" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:562:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="162" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:505:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="192" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:516:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="208" col="36" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/model/model.c:226:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="228" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:584:1" my-argnr="1" my-argname="model" file="goose/goose_test/src/iec61850/server/model/model.c" line="254" col="25" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/model/model.c:270:1" my-argnr="1" my-argname="node" file="goose/goose_test/src/iec61850/server/model/model.c" line="274" col="13" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:494:1" my-argnr="1" my-argname="model" file="goose/goose_test/src/iec61850/server/model/model.c" line="302" col="41" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:460:1" my-argnr="2" my-argname="objectReference" file="goose/goose_test/src/iec61850/server/model/model.c" line="334" col="19" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:463:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="363" col="28" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:480:1" my-argnr="1" my-argname="model" file="goose/goose_test/src/iec61850/server/model/model.c" line="384" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:480:1" my-argnr="2" my-argname="objectReference" file="goose/goose_test/src/iec61850/server/model/model.c" line="384" col="42" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:624:1" my-argnr="1" my-argname="dataObject" file="goose/goose_test/src/iec61850/server/model/model.c" line="419" col="28" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:604:1" my-argnr="1" my-argname="node" file="goose/goose_test/src/iec61850/server/model/model.c" line="445" col="43" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:621:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="461" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:598:1" my-argnr="1" my-argname="logicalDevice" file="goose/goose_test/src/iec61850/server/model/model.c" line="506" col="46" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:601:1" my-argnr="2" my-argname="mmsVariableName" file="goose/goose_test/src/iec61850/server/model/model.c" line="520" col="36" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/model/model.c:567:1" my-argnr="1" my-argname="node" file="goose/goose_test/src/iec61850/server/model/model.c" line="572" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:328:1" my-argnr="1" my-argname="modelNode" file="goose/goose_test/src/iec61850/server/model/model.c" line="722" col="24" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:339:1" my-argnr="2" my-argname="name" file="goose/goose_test/src/iec61850/server/model/model.c" line="737" col="36" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:350:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="856" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:366:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="892" col="27" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:366:1" my-argnr="2" my-argname="name" file="goose/goose_test/src/iec61850/server/model/model.c" line="883" col="36" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:401:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="952" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:411:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="958" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:421:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="964" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:431:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="972" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:538:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="996" col="34" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/model/model.c:30:1" my-argnr="1" my-argname="node" file="goose/goose_test/src/iec61850/server/model/model.c" line="32" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:551:1" my-argnr="1" my-argname="iedModel" file="goose/goose_test/src/iec61850/server/model/model.c" line="57" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:595:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="83" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:573:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="102" col="24" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:573:1" my-argnr="2" my-argname="dataSetReference" file="goose/goose_test/src/iec61850/server/model/model.c" line="104" col="36" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:562:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="162" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:505:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="192" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:516:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="208" col="36" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/model/model.c:226:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="228" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:584:1" my-argnr="1" my-argname="model" file="goose/goose_test/src/iec61850/server/model/model.c" line="254" col="25" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/model/model.c:270:1" my-argnr="1" my-argname="node" file="goose/goose_test/src/iec61850/server/model/model.c" line="274" col="13" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:494:1" my-argnr="1" my-argname="model" file="goose/goose_test/src/iec61850/server/model/model.c" line="302" col="41" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:460:1" my-argnr="2" my-argname="objectReference" file="goose/goose_test/src/iec61850/server/model/model.c" line="334" col="19" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:463:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="363" col="28" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:480:1" my-argnr="1" my-argname="model" file="goose/goose_test/src/iec61850/server/model/model.c" line="384" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:480:1" my-argnr="2" my-argname="objectReference" file="goose/goose_test/src/iec61850/server/model/model.c" line="384" col="42" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:624:1" my-argnr="1" my-argname="dataObject" file="goose/goose_test/src/iec61850/server/model/model.c" line="419" col="28" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:604:1" my-argnr="1" my-argname="node" file="goose/goose_test/src/iec61850/server/model/model.c" line="445" col="43" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:621:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="461" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:598:1" my-argnr="1" my-argname="logicalDevice" file="goose/goose_test/src/iec61850/server/model/model.c" line="506" col="46" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:601:1" my-argnr="2" my-argname="mmsVariableName" file="goose/goose_test/src/iec61850/server/model/model.c" line="520" col="36" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/model/model.c:567:1" my-argnr="1" my-argname="node" file="goose/goose_test/src/iec61850/server/model/model.c" line="572" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:328:1" my-argnr="1" my-argname="modelNode" file="goose/goose_test/src/iec61850/server/model/model.c" line="722" col="24" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:339:1" my-argnr="2" my-argname="name" file="goose/goose_test/src/iec61850/server/model/model.c" line="737" col="36" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:350:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="856" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:366:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="892" col="27" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:366:1" my-argnr="2" my-argname="name" file="goose/goose_test/src/iec61850/server/model/model.c" line="883" col="36" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:401:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="952" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:411:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="958" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:421:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="964" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:431:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="972" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_model.h:538:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/model/model.c" line="996" col="34" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_common.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_model.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>1902442294123905570</hash>
+</analyzerinfo>

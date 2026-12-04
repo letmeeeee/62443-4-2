@@ -1,0 +1,5 @@
+Get_EMS_Comm global:[ems_comm_fault]
+Set_EMS_Comm global:[ems_comm_fault] call:[Rset_Timer] noreturn:[Rset_Timer]
+Init_Fault_Flag
+Check_Dev_Timeout global:[TIMEOUT_TIMER] call:[Timer_GetTick,dzlog,get_handler,set_handler,sizeof,while] noreturn:[dzlog,set_handler,while]
+Task_Timed_Check global:[TIMEOUT_TIMER] call:[Check_Dev_Timeout,Init_Fault_Flag,SysConf_GetInfo,Timer_GetTick,dzlog,sizeof,usleep,while] noreturn:[Timer_GetTick,dzlog,usleep]

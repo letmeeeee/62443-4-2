@@ -1,0 +1,166 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="3723438649724119461" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="282" column="17"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="843782378738387693" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="288" column="18"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;index&apos; can be reduced." verbose="The scope of the variable &apos;index&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="1524854402815394284" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="23" column="9"/>
+            <symbol>index</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;temp.D16&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;temp.D16&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="11363207023241926458" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="93" column="23" info="Unsigned positive"/>
+            <symbol>temp.D16</symbol>
+        </error>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;Cem_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;Cem_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" hash="658152294829756526" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="10" column="44" info="Parameter &apos;ptr&apos; can be declared as pointer to const"/>
+            <location file="logger/cem9000/cem9000.c" line="251" column="81" info="You might need to cast the function pointer here"/>
+            <symbol>ptr</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="17330854179855776508" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="26" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="8861443476584266246" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="16" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;val&apos; is assigned a value that is never used." verbose="Variable &apos;val&apos; is assigned a value that is never used." cwe="563" hash="14548613549610335278" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="17" column="16"/>
+            <symbol>val</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sum&apos; is assigned a value that is never used." verbose="Variable &apos;sum&apos; is assigned a value that is never used." cwe="563" hash="9765621537150228676" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="18" column="16"/>
+            <symbol>sum</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="1214089256833893692" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="19" column="22"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dataddr&apos; is assigned a value that is never used." verbose="Variable &apos;dataddr&apos; is assigned a value that is never used." cwe="563" hash="15442946981723130151" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="20" column="20"/>
+            <symbol>dataddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;str&apos; is assigned a value that is never used." verbose="Variable &apos;str&apos; is assigned a value that is never used." cwe="563" hash="7532616682967683162" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="21" column="18"/>
+            <symbol>str</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;index&apos; is assigned a value that is never used." verbose="Variable &apos;index&apos; is assigned a value that is never used." cwe="563" hash="12480590049719739737" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="23" column="15"/>
+            <symbol>index</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="15826449319643908406" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="24" column="16"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="14911504339857627503" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="26" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="13273426794457722374" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="37" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="9557920951761529364" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="79" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="8986359422631766938" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="122" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_fd&apos; is assigned a value that is never used." verbose="Variable &apos;socket_fd&apos; is assigned a value that is never used." cwe="563" hash="17719785869635658329" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="299" column="15"/>
+            <symbol>socket_fd</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_send&apos; is assigned a value that is never used." verbose="Variable &apos;is_send&apos; is assigned a value that is never used." cwe="563" hash="10562101527514139018" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="160" column="9"/>
+            <symbol>is_send</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;recv_bytes&apos; is assigned a value that is never used." verbose="Variable &apos;recv_bytes&apos; is assigned a value that is never used." cwe="563" hash="4552646526951277281" file0="logger/cem9000/cem9000.c">
+            <location file="logger/cem9000/cem9000.c" line="196" column="17"/>
+            <symbol>recv_bytes</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="1" file="logger/cem9000/cem9000.c" line="33" col="23" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="2" file="logger/cem9000/cem9000.c" line="33" col="23" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="1" file="logger/cem9000/cem9000.c" line="75" col="23" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="2" file="logger/cem9000/cem9000.c" line="75" col="23" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="1" file="logger/cem9000/cem9000.c" line="119" col="23" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="2" file="logger/cem9000/cem9000.c" line="119" col="23" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="1" file="logger/cem9000/cem9000.c" line="186" col="35" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="2" file="logger/cem9000/cem9000.c" line="186" col="35" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_protocol.h:38:6" call-funcname="Modbus_TCP_Read" call-argnr="4" file="logger/cem9000/cem9000.c" line="232" col="34" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="1" file="logger/cem9000/cem9000.c" line="280" col="35" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="2" file="logger/cem9000/cem9000.c" line="280" col="35" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="1" file="logger/cem9000/cem9000.c" line="287" col="32" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:104:6" call-funcname="Set_MEASU_Comm" call-argnr="2" file="logger/cem9000/cem9000.c" line="287" col="32" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/cem9000/cem9000.c:10:13" my-argnr="1" my-argname="ptr" file="logger/cem9000/cem9000.c" line="27" col="18" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/cem9000/cem9000.c:10:13" my-argnr="1" my-argname="ptr" file="logger/cem9000/cem9000.c" line="27" col="18" value="0"/>
+    <unsafe-usage my-id="logger/cem9000/cem9000.h:3:6" my-argnr="1" my-argname="arg" file="logger/cem9000/cem9000.c" line="155" col="32" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>9194827305508956022</hash>
+</analyzerinfo>

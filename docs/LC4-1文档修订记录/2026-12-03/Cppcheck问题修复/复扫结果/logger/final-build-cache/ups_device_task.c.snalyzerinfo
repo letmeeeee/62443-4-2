@@ -1,0 +1,2 @@
+MHC_UPS_Device_Task global:[g_log_mutex] call:[MHC_UPS_DataProcess,Serial_ReadComPort,Serial_WriteComPort,dzlog,memset,pthread_mutex_lock,pthread_mutex_unlock,sizeof,usleep,while] noreturn:[MHC_UPS_DataProcess,pthread_mutex_unlock,usleep,while]
+MHC_UPS_DataProcess global:[SystemTotalData] call:[Set_UPS_Comm,sscanf]

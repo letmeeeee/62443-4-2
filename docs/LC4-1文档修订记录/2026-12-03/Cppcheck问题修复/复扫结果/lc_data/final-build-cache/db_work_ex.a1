@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;ptypeTime&apos; can be declared as pointer to const" verbose="Parameter &apos;ptypeTime&apos; can be declared as pointer to const" cwe="398" hash="2610868091013983383" file0="lc_data/build_lc_data/lc_data/db_work_ex.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="46" column="32" info="Parameter &apos;ptypeTime&apos; can be declared as pointer to const"/>
+            <symbol>ptypeTime</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;tblock&apos; can be declared as pointer to const" verbose="Variable &apos;tblock&apos; can be declared as pointer to const" cwe="398" hash="13891888183447794162" file0="lc_data/build_lc_data/lc_data/db_work_ex.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="77" column="20" info="Variable &apos;tblock&apos; can be declared as pointer to const"/>
+            <symbol>tblock</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: timer" verbose="Unused variable: timer" cwe="563" hash="5311012136718989700" file0="lc_data/build_lc_data/lc_data/db_work_ex.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="76" column="16"/>
+            <symbol>timer</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: tblock" verbose="Unused variable: tblock" cwe="563" hash="8745819250352676634" file0="lc_data/build_lc_data/lc_data/db_work_ex.c">
+            <location file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="77" column="20"/>
+            <symbol>tblock</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="lc_data/build_lc_data/lc_data/db_work_ex.c:46:9" call-funcname="lTimeToStamp" call-argnr="1" file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="90" col="20" call-argexpr="&amp;tt_Stamp" call-argvaluetype="7" call-argvalue="12" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/db_work_ex.c:46:9" my-argnr="1" my-argname="ptypeTime" file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="51" col="37" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/db_work_ex.c:46:9" my-argnr="1" my-argname="ptypeTime" file="lc_data/build_lc_data/lc_data/db_work_ex.c" line="51" col="37" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>lc_data/build_lc_data/include/address_map.h</filename>
+    <filename>lc_data/build_lc_data/include/db_work.h</filename>
+    <filename>lc_data/build_lc_data/include/db_work_ex.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/app_config.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/assist_func.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/binary_log_types.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/dio_zlg.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/ini.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/log.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/modbus_protocol.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_alloc.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_command.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_list.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/client_plugin.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/plugin_auth_common.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_base.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_memory.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_com.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_time.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_version.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/tcp_socket.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/timer.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/trina_log.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/typelib.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/zlog.h</filename>
+    <filename>lc_data/build_lc_data/include/main.h</filename>
+    <filename>lc_data/build_lc_data/include/other_work.h</filename>
+    <filename>lc_data/build_lc_data/include/system.h</filename>
+    <filename>lc_data/build_lc_data/include/timed_check.h</filename>
+  </includes>
+  <hash>3369691498979296895</hash>
+</analyzerinfo>

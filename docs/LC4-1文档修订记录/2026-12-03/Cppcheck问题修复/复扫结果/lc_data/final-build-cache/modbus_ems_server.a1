@@ -1,0 +1,128 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="8119578233757501339" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="232" column="13"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="10863334960359649505" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="268" column="9"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;pConnectID&apos; can be declared as pointer to const" verbose="Variable &apos;pConnectID&apos; can be declared as pointer to const" cwe="398" hash="9097041118193048032" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="72" column="19" info="Variable &apos;pConnectID&apos; can be declared as pointer to const"/>
+            <symbol>pConnectID</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;pserver_fd&apos; can be declared as pointer to const" verbose="Parameter &apos;pserver_fd&apos; can be declared as pointer to const" cwe="398" hash="5055484889709996098" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="201" column="40" info="Parameter &apos;pserver_fd&apos; can be declared as pointer to const"/>
+            <symbol>pserver_fd</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="6722248166360690494" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="241" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;numbytes&apos; is assigned a value that is never used." verbose="Variable &apos;numbytes&apos; is assigned a value that is never used." cwe="563" hash="14896544533814111151" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="33" column="18"/>
+            <symbol>numbytes</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;MStar&apos; is assigned a value that is never used." verbose="Variable &apos;MStar&apos; is assigned a value that is never used." cwe="563" hash="10539400448295075391" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="48" column="18"/>
+            <symbol>MStar</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dev_add&apos; is assigned a value that is never used." verbose="Variable &apos;dev_add&apos; is assigned a value that is never used." cwe="563" hash="17607146045753477423" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="49" column="19"/>
+            <symbol>dev_add</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: set_sub_half" verbose="Unused variable: set_sub_half" cwe="563" hash="6758264385301687894" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="40" column="14"/>
+            <symbol>set_sub_half</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_sub&apos; is assigned a value that is never used." verbose="Variable &apos;is_sub&apos; is assigned a value that is never used." cwe="563" hash="10677186006447294957" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="41" column="10"/>
+            <symbol>is_sub</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_print&apos; is assigned a value that is never used." verbose="Variable &apos;is_print&apos; is assigned a value that is never used." cwe="563" hash="4839495801349501230" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="42" column="10"/>
+            <symbol>is_print</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;j&apos; is assigned a value that is never used." verbose="Variable &apos;j&apos; is assigned a value that is never used." cwe="563" hash="18134004199555875092" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="44" column="12"/>
+            <symbol>j</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;AddrStar&apos; is assigned a value that is never used." verbose="Variable &apos;AddrStar&apos; is assigned a value that is never used." cwe="563" hash="14167872390264137341" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="46" column="12"/>
+            <symbol>AddrStar</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;year&apos; is assigned a value that is never used." verbose="Variable &apos;year&apos; is assigned a value that is never used." cwe="563" hash="14373435803437804789" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="12"/>
+            <symbol>year</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;month&apos; is assigned a value that is never used." verbose="Variable &apos;month&apos; is assigned a value that is never used." cwe="563" hash="1668003128942215518" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="22"/>
+            <symbol>month</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;day&apos; is assigned a value that is never used." verbose="Variable &apos;day&apos; is assigned a value that is never used." cwe="563" hash="16077135440446971202" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="33"/>
+            <symbol>day</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;hour&apos; is assigned a value that is never used." verbose="Variable &apos;hour&apos; is assigned a value that is never used." cwe="563" hash="17302372689209373356" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="42"/>
+            <symbol>hour</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;min&apos; is assigned a value that is never used." verbose="Variable &apos;min&apos; is assigned a value that is never used." cwe="563" hash="8677847589832079308" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="52"/>
+            <symbol>min</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;second&apos; is assigned a value that is never used." verbose="Variable &apos;second&apos; is assigned a value that is never used." cwe="563" hash="13055576854917128788" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="47" column="61"/>
+            <symbol>second</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;MLen&apos; is assigned a value that is never used." verbose="Variable &apos;MLen&apos; is assigned a value that is never used." cwe="563" hash="16103028596212156620" file0="lc_data/build_lc_data/lc_data/modbus_ems_server.c">
+            <location file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="48" column="23"/>
+            <symbol>MLen</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="lc_data/build_lc_data/include/timed_check.h:46:6" call-funcname="Set_EMS_Comm" call-argnr="1" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="54" col="17" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/timed_check.h:46:6" call-funcname="Set_EMS_Comm" call-argnr="2" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="54" col="17" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="104" col="13" call-argexpr="new_fd_thread" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="99" col="31" info="Assuming that condition &apos;new_fd_thread&gt;0&apos; is not redundant"/>
+</function-call><function-call call-id="lc_data/build_lc_data/include/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="119" col="17" call-argexpr="new_fd_thread" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="114" col="35" info="Assuming that condition &apos;new_fd_thread&gt;0&apos; is not redundant"/>
+</function-call><function-call call-id="lc_data/build_lc_data/include/timed_check.h:46:6" call-funcname="Set_EMS_Comm" call-argnr="1" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="128" col="25" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/timed_check.h:46:6" call-funcname="Set_EMS_Comm" call-argnr="2" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="128" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="190" col="13" call-argexpr="new_fd_thread" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="185" col="31" info="Assuming that condition &apos;new_fd_thread&gt;0&apos; is not redundant"/>
+</function-call><function-call call-id="lc_data/build_lc_data/include/timed_check.h:38:7" call-funcname="Get_EMS_Comm" call-argnr="1" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="251" col="29" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/timed_check.h:46:6" call-funcname="Set_EMS_Comm" call-argnr="1" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="260" col="21" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/timed_check.h:46:6" call-funcname="Set_EMS_Comm" call-argnr="2" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="260" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/lc_data/modbus_ems_server.c:201:13" call-funcname="Accept_Client_Connect" call-argnr="1" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="267" col="30" call-argexpr="&amp;sockfd_service" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/modbus_ems_server.c:201:13" my-argnr="1" my-argname="pserver_fd" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="207" col="35" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/modbus_ems_server.c:201:13" my-argnr="1" my-argname="pserver_fd" file="lc_data/build_lc_data/lc_data/modbus_ems_server.c" line="207" col="35" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>lc_data/build_lc_data/include/address_map.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/app_config.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/assist_func.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/binary_log_types.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/dio_zlg.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/ini.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/log.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/modbus_protocol.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_alloc.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_command.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_list.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/client_plugin.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/plugin_auth_common.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_base.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_memory.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_com.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_time.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_version.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/tcp_socket.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/timer.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/typelib.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/zlog.h</filename>
+    <filename>lc_data/build_lc_data/include/main.h</filename>
+    <filename>lc_data/build_lc_data/include/modbus_ems_server.h</filename>
+    <filename>lc_data/build_lc_data/include/system.h</filename>
+    <filename>lc_data/build_lc_data/include/timed_check.h</filename>
+  </includes>
+  <hash>2856056425248353442</hash>
+</analyzerinfo>

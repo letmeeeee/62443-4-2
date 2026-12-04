@@ -299,7 +299,7 @@ SEQUENCE_decode_ber(asn_codec_ctx_t *opt_codec_ctx, asn_TYPE_descriptor_t *td,
 			 * sorted array of tags.
 			 */
 			asn_TYPE_tag2member_t *t2m;
-			asn_TYPE_tag2member_t key;
+			asn_TYPE_tag2member_t key = {0};
 			key.el_tag = tlv_tag;
 			key.el_no = edx;
 			t2m = (asn_TYPE_tag2member_t *)bsearch(&key,

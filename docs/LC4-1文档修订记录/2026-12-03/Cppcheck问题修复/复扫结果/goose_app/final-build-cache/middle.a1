@@ -1,0 +1,96 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;sys_per_num==2&apos; is always true" verbose="Condition &apos;sys_per_num==2&apos; is always true" cwe="571" hash="13575581894063345641" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="94" column="21" info="Condition &apos;sys_per_num==2&apos; is always true"/>
+            <location file="goose/goose_test/middle.c" line="93" column="40" info="Assignment &apos;sys_per_num=8/4&apos;, assigned value is 2"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;initModbusClient()!=0&apos; is always false" verbose="Condition &apos;initModbusClient()!=0&apos; is always false" cwe="570" hash="10365904012609582638" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="1032" column="28" info="Condition &apos;initModbusClient()!=0&apos; is always false"/>
+            <location file="goose/goose_test/middle.c" line="1032" column="25" info="Calling function &apos;initModbusClient&apos; returns 0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="15786836534673475118" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="210" column="13"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="12488993857889205372" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="500" column="17"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="7369727418715703968" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="517" column="9"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;i&apos; shadows outer variable" verbose="Local variable &apos;i&apos; shadows outer variable" cwe="398" hash="1192867641770927288" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="876" column="25" info="Shadow local variable"/>
+            <location file="goose/goose_test/middle.c" line="861" column="18" info="Shadowed variable"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;i&apos; shadows outer variable" verbose="Local variable &apos;i&apos; shadows outer variable" cwe="398" hash="13883742741133819760" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="907" column="25" info="Shadow local variable"/>
+            <location file="goose/goose_test/middle.c" line="891" column="18" info="Shadowed variable"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;dst&apos; can be declared as const array" verbose="Variable &apos;dst&apos; can be declared as const array" cwe="398" hash="16158153408778829537" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="679" column="13" info="Variable &apos;dst&apos; can be declared as const array"/>
+            <symbol>dst</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;dataSetValues&apos; can be declared as pointer to const" verbose="Variable &apos;dataSetValues&apos; can be declared as pointer to const" cwe="398" hash="13001415322537703973" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="763" column="15" info="Variable &apos;dataSetValues&apos; can be declared as pointer to const"/>
+            <symbol>dataSetValues</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;tmp&apos; can be declared as pointer to const" verbose="Variable &apos;tmp&apos; can be declared as pointer to const" cwe="398" hash="7490407892492307390" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="790" column="19" info="Variable &apos;tmp&apos; can be declared as pointer to const"/>
+            <symbol>tmp</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_group&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_group&apos; is assigned a value that is never used." cwe="563" hash="7558196320442178915" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="829" column="24"/>
+            <symbol>pcs_group</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;base_addr&apos; is assigned a value that is never used." verbose="Variable &apos;base_addr&apos; is assigned a value that is never used." cwe="563" hash="1401603700794174064" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="830" column="24"/>
+            <symbol>base_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;actual_addr&apos; is assigned a value that is never used." verbose="Variable &apos;actual_addr&apos; is assigned a value that is never used." cwe="563" hash="7204374286649504897" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="831" column="26"/>
+            <symbol>actual_addr</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/security/goose_log.h:14:6" call-funcname="goose_log_packet" call-argnr="5" file="goose/goose_test/middle.c" line="280" col="9" call-argexpr="buf" call-argvaluetype="7" call-argvalue="259" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_log.h:5:6" call-funcname="goose_log_write" call-argnr="11" file="goose/goose_test/middle.c" line="287" col="9" call-argexpr="error" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/middle.c" line="286" col="25" info="Assignment &apos;error=n&lt;0?errno:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="goose/goose_test/security/goose_log.h:5:6" call-funcname="goose_log_write" call-argnr="9" file="goose/goose_test/middle.c" line="298" col="9" call-argexpr="n&lt;0?errno:0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_log.h:5:6" call-funcname="goose_log_write" call-argnr="9" file="goose/goose_test/middle.c" line="311" col="9" call-argexpr="n&lt;0?errno:0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_log.h:14:6" call-funcname="goose_log_packet" call-argnr="5" file="goose/goose_test/middle.c" line="318" col="9" call-argexpr="resp" call-argvaluetype="7" call-argvalue="12" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/middle.c:559:12" call-funcname="queue_pop" call-argnr="1" file="goose/goose_test/middle.c" line="583" col="22" call-argexpr="&amp;e" call-argvaluetype="7" call-argvalue="260" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_publisher.h:61:1" call-funcname="GoosePublisher_create" call-argnr="1" file="goose/goose_test/middle.c" line="682" col="39" call-argexpr="&amp;params" call-argvaluetype="7" call-argvalue="12" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:731:1" call-funcname="MmsValue_newIntegerFromInt32" call-argnr="1" file="goose/goose_test/middle.c" line="713" col="60" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:104:1" call-funcname="MmsValue_getElement" call-argnr="2" file="goose/goose_test/middle.c" line="790" col="44" call-argexpr="point_start" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/middle.c" line="785" col="18" info="Assignment &apos;i=0&apos;, assigned value is 0"/>
+  <path file="goose/goose_test/middle.c" line="787" col="58" info="Assignment &apos;point_start=(1-1)*8+i&apos;, assigned value is 0"/>
+</function-call><function-call call-id="goose/goose_test/middle.c:758:13" call-funcname="parseUpperDataset" call-argnr="2" file="goose/goose_test/middle.c" line="845" col="33" call-argexpr="&amp;outpower" call-argvaluetype="7" call-argvalue="32" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/middle.c:524:13" call-funcname="queue_push" call-argnr="2" file="goose/goose_test/middle.c" line="869" col="27" call-argexpr="batch_values" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/middle.c:524:13" call-funcname="queue_push" call-argnr="2" file="goose/goose_test/middle.c" line="900" col="27" call-argexpr="batch_values" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/middle.c:524:13" call-funcname="queue_push" call-argnr="2" file="goose/goose_test/middle.c" line="916" col="19" call-argexpr="batch_values" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:84:1" call-funcname="GooseSubscriber_create" call-argnr="2" file="goose/goose_test/middle.c" line="933" col="50" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:119:1" call-funcname="GooseSubscriber_setDstMac" call-argnr="2" file="goose/goose_test/middle.c" line="935" col="30" call-argexpr="dst" call-argvaluetype="7" call-argvalue="6" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:171:1" call-funcname="GooseSubscriber_setListener" call-argnr="3" file="goose/goose_test/middle.c" line="937" col="32" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:84:1" call-funcname="GooseSubscriber_create" call-argnr="2" file="goose/goose_test/middle.c" line="961" col="45" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:119:1" call-funcname="GooseSubscriber_setDstMac" call-argnr="2" file="goose/goose_test/middle.c" line="968" col="30" call-argexpr="dst" call-argvaluetype="7" call-argvalue="6" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:171:1" call-funcname="GooseSubscriber_setListener" call-argnr="3" file="goose/goose_test/middle.c" line="970" col="32" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_transport.h:7:17" call-funcname="goose_transport_start" call-argnr="5" file="goose/goose_test/middle.c" line="976" col="47" call-argexpr="dst" call-argvaluetype="7" call-argvalue="6" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:203:1" call-funcname="MmsValue_setFloat" call-argnr="1" file="goose/goose_test/middle.c" line="449" col="9" my-id="goose/goose_test/middle.c:442:13" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:140:1" call-funcname="GooseSubscriber_isValid" call-argnr="1" file="goose/goose_test/middle.c" line="815" col="10" my-id="goose/goose_test/middle.c:811:13" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/middle.c:442:13" my-argnr="2" my-argname="mapping" file="goose/goose_test/middle.c" line="444" col="22" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/middle.c:442:13" my-argnr="2" my-argname="mapping" file="goose/goose_test/middle.c" line="444" col="22" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>goose/goose_test/rpch_common.h</filename>
+    <filename>goose/goose_test/security/goose_log.h</filename>
+    <filename>goose/goose_test/security/goose_security.h</filename>
+    <filename>goose/goose_test/security/goose_transport.h</filename>
+    <filename>goose/goose_test/shm_def.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_ethernet.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_publisher.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_receiver.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_subscriber.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_common.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/r_session/r_session.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>18413205117160308267</hash>
+</analyzerinfo>

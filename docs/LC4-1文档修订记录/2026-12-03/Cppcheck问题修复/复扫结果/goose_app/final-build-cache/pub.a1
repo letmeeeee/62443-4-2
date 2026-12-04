@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="4520066175281530593" file0="goose/goose_test/pub.c">
+            <location file="goose/goose_test/pub.c" line="124" column="9"/>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;dst&apos; can be declared as const array" verbose="Variable &apos;dst&apos; can be declared as const array" cwe="398" hash="4579280196071116825" file0="goose/goose_test/pub.c">
+            <location file="goose/goose_test/pub.c" line="36" column="13" info="Variable &apos;dst&apos; can be declared as const array"/>
+            <symbol>dst</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/goose/goose_publisher.h:61:1" call-funcname="GoosePublisher_create" call-argnr="1" file="goose/goose_test/pub.c" line="40" col="47" call-argexpr="&amp;params" call-argvaluetype="7" call-argvalue="12" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:731:1" call-funcname="MmsValue_newIntegerFromInt32" call-argnr="1" file="goose/goose_test/pub.c" line="65" col="54" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:284:1" call-funcname="MmsValue_setBoolean" call-argnr="2" file="goose/goose_test/pub.c" line="109" col="28" call-argexpr="start" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/pub.c" line="118" col="16" info="Assuming that condition &apos;start&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:284:1" call-funcname="MmsValue_setBoolean" call-argnr="2" file="goose/goose_test/pub.c" line="110" col="28" call-argexpr="stop" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/pub.c" line="119" col="16" info="Assuming that condition &apos;stop&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:238:1" call-funcname="MmsValue_setInt32" call-argnr="2" file="goose/goose_test/pub.c" line="111" col="26" call-argexpr="mode" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/pub.c" line="104" col="21" info="Assignment &apos;mode=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:238:1" call-funcname="MmsValue_setInt32" call-argnr="2" file="goose/goose_test/pub.c" line="112" col="26" call-argexpr="p" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/pub.c" line="105" col="21" info="Assignment &apos;p=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:238:1" call-funcname="MmsValue_setInt32" call-argnr="2" file="goose/goose_test/pub.c" line="113" col="26" call-argexpr="q" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/pub.c" line="92" col="21" info="Assignment &apos;q=0&apos;, assigned value is 0"/>
+  <path file="goose/goose_test/pub.c" line="94" col="29" info="Assuming condition is false"/>
+</function-call>  </FileInfo>
+  <includes>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_publisher.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_common.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/r_session/r_session.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>10212821024522468701</hash>
+</analyzerinfo>

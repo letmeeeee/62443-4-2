@@ -1,0 +1,6 @@
+LC_EMS_Convert_Address
+Set_Group_Power_Multi global:[Group1_power_multi_Flag,Group2_power_multi_Flag,RegM]
+LC_EMS_Calc_Power_Percent global:[BusType,RegM] call:[Set_Group_Power_Multi] noreturn:[Set_Group_Power_Multi]
+Update_Bit_Status_By_One_Word global:[RegM]
+Update_Input_Bit_Status global:[RegM] call:[Update_Bit_Status_By_One_Word]
+Update_Slave_sysstate2 global:[RegM]

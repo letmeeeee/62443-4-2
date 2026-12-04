@@ -1,0 +1,107 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pi&apos; can be reduced." verbose="The scope of the variable &apos;pi&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="10504115024511166035" file0="goose/goose_test/src/mms/iso_session/iso_session.c">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="38" column="13"/>
+            <symbol>pi</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;param_len&apos; can be reduced." verbose="The scope of the variable &apos;param_len&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="10546978588994743811" file0="goose/goose_test/src/mms/iso_session/iso_session.c">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="39" column="13"/>
+            <symbol>param_len</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pgi&apos; can be reduced." verbose="The scope of the variable &apos;pgi&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="9455607482184006114" file0="goose/goose_test/src/mms/iso_session/iso_session.c">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="128" column="13"/>
+            <symbol>pgi</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;parameterLength&apos; can be reduced." verbose="The scope of the variable &apos;parameterLength&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="13987995395337571237" file0="goose/goose_test/src/mms/iso_session/iso_session.c">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="129" column="13"/>
+            <symbol>parameterLength</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="16945471963263627192" file0="goose/goose_test/src/mms/iso_session/iso_session.c">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="290" column="38" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;buffer&apos; can be declared as pointer to const" verbose="Variable &apos;buffer&apos; can be declared as pointer to const" cwe="398" hash="10151547257081476605" file0="goose/goose_test/src/mms/iso_session/iso_session.c">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="497" column="14" info="Variable &apos;buffer&apos; can be declared as pointer to const"/>
+            <symbol>buffer</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;offset&apos; is assigned a value that is never used." verbose="Variable &apos;offset&apos; is assigned a value that is never used." cwe="563" hash="1593022709285385491" file0="goose/goose_test/src/mms/iso_session/iso_session.c">
+            <location file="goose/goose_test/src/mms/iso_session/iso_session.c" line="470" column="12"/>
+            <symbol>offset</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/src/mms/iso_session/iso_session.c:260:1" call-funcname="encodeConnectAcceptItem" call-argnr="3" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="350" col="37" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/mms/iso_session/iso_session.c:36:1" call-funcname="parseAcceptParameters" call-argnr="1" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="151" col="32" my-id="goose/goose_test/src/mms/iso_session/iso_session.c:125:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_session/iso_session.c:125:1" call-funcname="parseSessionHeaderParameters" call-argnr="1" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="514" col="13" my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:61:1" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:64:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="253" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:64:1" my-argnr="3" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="255" col="26" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:260:1" my-argnr="1" my-argname="buf" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="262" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:275:1" my-argnr="1" my-argname="buf" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="277" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:290:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="294" col="31" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:290:1" my-argnr="2" my-argname="buf" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="292" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:301:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="304" col="21" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:301:1" my-argnr="2" my-argname="buf" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="303" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:314:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="317" col="21" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:314:1" my-argnr="2" my-argname="buf" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="316" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:327:1" my-argnr="1" my-argname="buf" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="329" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:58:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="347" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:58:1" my-argnr="2" my-argname="isoParameters" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="347" col="35" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:58:1" my-argnr="3" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="340" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:58:1" my-argnr="4" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="358" col="49" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:73:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="375" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:73:1" my-argnr="3" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="378" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:76:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="396" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:76:1" my-argnr="3" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="400" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:79:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="415" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:79:1" my-argnr="3" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="419" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:67:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="441" col="51" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:67:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="432" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:67:1" my-argnr="3" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="435" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:70:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="465" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:52:1" my-argnr="1" my-argname="session" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="476" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:61:1" my-argnr="2" my-argname="message" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="497" col="23" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:64:1" my-argnr="3" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="255" col="26" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:290:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="294" col="31" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:301:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="304" col="21" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_session/iso_session.c:314:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="317" col="21" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:58:1" my-argnr="2" my-argname="isoParameters" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="347" col="35" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:58:1" my-argnr="3" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="340" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:58:1" my-argnr="4" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="358" col="49" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:73:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="375" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:73:1" my-argnr="3" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="378" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:76:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="396" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:76:1" my-argnr="3" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="400" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:79:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="415" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:79:1" my-argnr="3" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="419" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:67:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="441" col="51" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:67:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="432" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:67:1" my-argnr="3" my-argname="payload" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="435" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:70:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="465" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_session.h:61:1" my-argnr="2" my-argname="message" file="goose/goose_test/src/mms/iso_session/iso_session.c" line="497" col="23" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_ciphers.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_config.h</filename>
+    <filename>goose/libiec61850/src/common/inc/buffer_chain.h</filename>
+    <filename>goose/libiec61850/src/common/inc/byte_buffer.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/iso_connection_parameters.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/iso_session.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>13609612091986305024</hash>
+</analyzerinfo>

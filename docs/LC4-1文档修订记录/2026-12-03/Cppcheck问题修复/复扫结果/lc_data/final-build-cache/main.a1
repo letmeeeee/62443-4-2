@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="18119856901681247076" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="218" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="3880215875622232328" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="225" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="8691594602705926062" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="230" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="8794872957144341922" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="235" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="6705680345853625638" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="239" column="5"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ret&apos; can be reduced." verbose="The scope of the variable &apos;ret&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="15779677971397392482" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="49" column="9"/>
+            <symbol>ret</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;cmd&apos; can be declared as pointer to const" verbose="Parameter &apos;cmd&apos; can be declared as pointer to const" cwe="398" hash="1270458239916499548" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="46" column="22" info="Parameter &apos;cmd&apos; can be declared as pointer to const"/>
+            <symbol>cmd</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="14204867384614668833" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="185" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;ret&apos; is assigned a value that is never used." verbose="Variable &apos;ret&apos; is assigned a value that is never used." cwe="563" hash="7994219493344119975" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="49" column="13"/>
+            <symbol>ret</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;thread_ems_server&apos; is assigned a value that is never used." verbose="Variable &apos;thread_ems_server&apos; is assigned a value that is never used." cwe="563" hash="6509334310755601426" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="201" column="33"/>
+            <symbol>thread_ems_server</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Datatemp1" verbose="Unused variable: Datatemp1" cwe="563" hash="14646460211071216872" file0="lc_data/build_lc_data/lc_data/main.c">
+            <location file="lc_data/build_lc_data/lc_data/main.c" line="159" column="14"/>
+            <symbol>Datatemp1</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="lc_data/build_lc_data/include/lib/zlog.h:60:5" call-funcname="dzlog_init" call-argnr="1" file="lc_data/build_lc_data/lc_data/main.c" line="109" col="20" call-argexpr="fileName" call-argvaluetype="7" call-argvalue="50" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="8" file="lc_data/build_lc_data/lc_data/main.c" line="143" col="9" call-argexpr="i" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <includes>
+    <filename>lc_data/build_lc_data/include/address_map.h</filename>
+    <filename>lc_data/build_lc_data/include/db_work.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/app_config.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/assist_func.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/binary_log_types.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/dio_zlg.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/ini.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/log.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/modbus_protocol.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_alloc.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_command.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_list.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/client_plugin.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/plugin_auth_common.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_base.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_memory.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_com.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_time.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_version.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/tcp_socket.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/timer.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/typelib.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/zlog.h</filename>
+    <filename>lc_data/build_lc_data/include/main.h</filename>
+    <filename>lc_data/build_lc_data/include/modbus_ems_server.h</filename>
+    <filename>lc_data/build_lc_data/include/other_work.h</filename>
+    <filename>lc_data/build_lc_data/include/share_ram.h</filename>
+    <filename>lc_data/build_lc_data/include/subsystem.h</filename>
+    <filename>lc_data/build_lc_data/include/system.h</filename>
+    <filename>lc_data/build_lc_data/include/timed_check.h</filename>
+    <filename>lc_data/build_lc_data/include/timed_work.h</filename>
+  </includes>
+  <hash>4069910418444346913</hash>
+</analyzerinfo>

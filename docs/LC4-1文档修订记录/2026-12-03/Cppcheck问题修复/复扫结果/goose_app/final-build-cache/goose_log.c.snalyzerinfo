@@ -1,0 +1,7 @@
+write_record call:[access,close,fputs,getenv,mkdir,open,sizeof,snprintf,strlen,write] noreturn:[close]
+log_worker global:[log_count,log_dropped,log_head,log_lock,log_queue,log_ready,log_stopping] call:[pthread_cond_wait,pthread_mutex_lock,pthread_mutex_unlock,sizeof,snprintf,write_record] noreturn:[pthread_cond_wait,write_record]
+goose_log_start_async global:[log_async,log_lock,log_stopping,log_thread] call:[pthread_create,pthread_mutex_lock,pthread_mutex_unlock]
+goose_log_stop_async global:[log_async,log_lock,log_ready,log_stopping,log_thread] call:[pthread_cond_signal,pthread_join,pthread_mutex_lock,pthread_mutex_unlock] noreturn:[pthread_mutex_unlock]
+goose_log_sample
+goose_log_packet call:[getenv,goose_log_write,snprintf,strcmp] noreturn:[goose_log_write,snprintf]
+goose_log_write global:[log_async,log_count,log_dropped,log_lock,log_queue,log_ready,log_stopping,log_tail] call:[gettimeofday,localtime_r,memcpy,pthread_cond_signal,pthread_mutex_lock,pthread_mutex_unlock,sizeof,snprintf,strftime,strlen,strrchr,va_end,va_start,vsnprintf,write_record] noreturn:[pthread_cond_signal,pthread_mutex_unlock]

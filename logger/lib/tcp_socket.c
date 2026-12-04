@@ -34,7 +34,6 @@ int Create_Client_Socket(struct sockaddr_in server_addr, struct timeval time_out
     if ((socket_fd = socket(AF_INET, SOCK_STREAM, 0)) == -1)
     { // AF_INET IPv4协议,SOCK_STREAM TCP协议
         tcp_socket_printf("Create client socket Error : %s\n", strerror(errno));
-        close(socket_fd);
         socket_fd = -1;
         return socket_fd;
     }
@@ -85,7 +84,6 @@ int Create_Server_Socket(in_port_t sin_port, int connections)
     if ((socket_fd = socket(AF_INET, SOCK_STREAM, 0)) == -1)
     { // AF_INET IPv4协议,SOCK_STREAM TCP协议
         tcp_socket_printf("[%s:%d]  Create server socket Error : %s\n", __FUNCTION__, __LINE__, strerror(errno));
-        close(socket_fd);
         socket_fd = -1;
         return socket_fd;
     }

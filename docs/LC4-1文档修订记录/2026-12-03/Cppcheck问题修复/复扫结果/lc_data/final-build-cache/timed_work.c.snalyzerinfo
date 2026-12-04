@@ -1,0 +1,4 @@
+time_section_test
+GetMSecsSinceEpoch global:[MSecs]
+GetMSecsSinceloop call:[ftime]
+Task_Timed_Work global:[MSecs,TIMEOUT_TIMER,ttvalue] call:[GetMSecsSinceloop,SysConf_GetInfo,Timer_GetTick,dzlog,localtime,sizeof,time,usleep,while] noreturn:[dzlog,usleep]

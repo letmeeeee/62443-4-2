@@ -1041,14 +1041,14 @@ static void bms_InsertSqlstr(int num)
 			case TpyeXieUnInt_L:
 				fRegVal.D16[0] = GET_INPUT(add + offset);
 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
-				sprintf(sqlstrtemp, ",%f\0", fRegVal.D32);
+				sprintf(sqlstrtemp, ",%f\0", (double)fRegVal.D32);
 				break;
 			case TpyeXieInt_H:
 				break;
 			case TpyeXieInt_L:
 				fRegVal.D16[0] = GET_INPUT(add + offset);
 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
-				sprintf(sqlstrtemp, ",%f\0", fRegVal.DS32);
+				sprintf(sqlstrtemp, ",%f\0", (double)fRegVal.DS32);
 				break;				
 			case TpyeXieFloat_H:
 				break;
@@ -1237,7 +1237,7 @@ static void rack_InsertSqlstr(uint8_t bms_num, uint8_t Rack_id)
 			case TpyeXieUnInt_L:
 				fRegVal.D16[0] = GET_INPUT(add + offset);
 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
-				sprintf(sqlstrtemp, ",%f\0", fRegVal.D32);
+				sprintf(sqlstrtemp, ",%f\0", (double)fRegVal.D32);
 				break;
 			case TpyeXieFloat_H:
 
@@ -1850,7 +1850,7 @@ static void pcsModel_InsertSqlstr(int num)
 			case TpyeLcUnInt_L:
 				fRegVal.D16[0] = GET_INPUT(add + offset);
 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
+				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
 				break;
 
 			case TpyeLcInt_H:
@@ -2067,7 +2067,7 @@ static void pcsGroup_InsertSqlstr(int num)
 			case TpyeLcUnInt_L:
 				fRegVal.D16[0] = GET_INPUT(add + offset);
 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
+				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
 				break;
 			case TpyeLcInt_H:
 
@@ -2274,7 +2274,7 @@ static void meter_InsertSqlstr(int num)
 			case TpyeLcUnInt_L:
 				fRegVal.D16[0] = GET_INPUT(add + offset);
 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
+				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
 				break;
 			case TpyeLcInt_H:
 
@@ -2477,12 +2477,12 @@ static void sydy_InsertSqlstr(int num)
 				break;
 			case TpyeLcUnInt_H:
 				fRegVal.D32 = 0;
-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
+				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
 				break;
 			case TpyeLcUnInt_L:
 				fRegVal.D16[0] = GET_INPUT(add + offset);
 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
+				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
 				break;
 			case TpyeLcInt_H:
 				fRegVal.DS32 = 0;
@@ -2495,7 +2495,7 @@ static void sydy_InsertSqlstr(int num)
 				break;
 			case TpyeLcFloat_H:
 				fRegVal.D32 = 0;
-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
+				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
 				break;
 			case TpyeLcFloat_L:
 				fRegVal.D16[0] = GET_INPUT(add + offset);
@@ -2693,7 +2693,7 @@ static void mv_InsertSqlstr(void)
 			case TpyeLcUnInt_L:
 				fRegVal.D16[0] = GET_INPUT(add + offset);
 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
+				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
 				break;
 			case TpyeLcFloat_H:
 
@@ -2897,7 +2897,7 @@ static void system_InsertSqlstr(void)
 			case TpyeLcUnInt_L:
 				fRegVal.D16[0] = GET_INPUT(add + offset);
 				fRegVal.D16[1] = GET_INPUT(add - 1 + offset);
-				sprintf(sqlstrtemp, ",%d\0", fRegVal.D32);
+				sprintf(sqlstrtemp, ",%u\0", fRegVal.D32);
 				break;
 			case TpyeLcInt_H:
 
@@ -3436,9 +3436,9 @@ static void Del_Expire_Table(MYSQL *pmysql)
 
 		bzero_all(sqlstrtemp);
 		bzero_all(sqlstr);
-		sprintf(sqlstr, "SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA = 'log_db' AND CREATE_TIME < DATE_SUB('%04d-%02d-%02d', INTERVAL %d DAY);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
+		sprintf(sqlstr, "SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA = 'log_db' AND CREATE_TIME < DATE_SUB('%04d-%02d-%02d', INTERVAL %u DAY);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
 
-		// sprintf(sqlstr, "select * from Name_Table where DATE_SUB('%04d-%02d-%02d', INTERVAL %d DAY) > date(Time);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
+		// sprintf(sqlstr, "select * from Name_Table where DATE_SUB('%04d-%02d-%02d', INTERVAL %u DAY) > date(Time);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
 		printf("sqlstr = %s\n", sqlstr);
 		res = mysql_query(pmysql, sqlstr);
 		my_res = mysql_store_result(pmysql);
@@ -3480,7 +3480,7 @@ static void Del_Expire_Table(MYSQL *pmysql)
 			mysql_free_result(my_res);
 			// usleep(300 * 1000);
 			// bzero_all(sqlstr);
-			// sprintf(sqlstr, "delete from Name_Table where DATE_SUB('%04d-%02d-%02d', INTERVAL %d DAY) > date(Time);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
+			// sprintf(sqlstr, "delete from Name_Table where DATE_SUB('%04d-%02d-%02d', INTERVAL %u DAY) > date(Time);\0", tm_m.tm_year, tm_m.tm_mon, tm_m.tm_mday, sys_cfg->dbHoldDays);
 			// res = mysql_query(pmysql, sqlstr);
 		}
 		else

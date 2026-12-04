@@ -1,0 +1,6 @@
+din_poll global:[din_event,lock,pthread_fork_flag] call:[func,get_din_state,gettimeofday,memset,pthread_mutex_lock,pthread_mutex_unlock,sizeof,usleep] noreturn:[func,gettimeofday,usleep]
+set_dout_state call:[close,ioctl,open]
+get_dout_state call:[close,ioctl,open]
+get_din_state call:[close,ioctl,open]
+set_din_event global:[din_event,din_thread,lock,pthread_fork_flag] call:[get_din_state,pthread_create,pthread_mutex_init,pthread_mutex_lock,pthread_mutex_unlock] noreturn:[pthread_create,pthread_mutex_unlock]
+get_din_event global:[din_event]

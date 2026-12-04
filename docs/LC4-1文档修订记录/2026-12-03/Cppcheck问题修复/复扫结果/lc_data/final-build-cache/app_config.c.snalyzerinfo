@@ -1,0 +1,7 @@
+fill_period call:[sscanf]
+System_parsing call:[atoi,strcmp] noreturn:[atoi]
+BMS_Network_parsing call:[atoi,memcpy,memset,sizeof,sprintf,strcmp,strlen]
+handler call:[BMS_Network_parsing,System_parsing,dzlog,sizeof,strcmp,while] noreturn:[BMS_Network_parsing,System_parsing,dzlog]
+AppConf_Init global:[sysConf] call:[AppConf_UnInit,dzlog,ini_parse,memset,sizeof,sprintf,while] noreturn:[dzlog]
+AppConf_UnInit global:[sysConf] call:[memset,sizeof] noreturn:[memset]
+SysConf_GetInfo global:[sysConf]

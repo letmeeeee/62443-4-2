@@ -1,0 +1,5 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+BIT_STRING_constraint call:[ctfailcb] noreturn:[ctfailcb]
+BIT_STRING_encode_xer global:[_bit_pattern] call:[ASN_DEBUG,cb,memcpy,sizeof,while] noreturn:[while]
+BIT_STRING_print call:[cb,return,while] noreturn:[while]

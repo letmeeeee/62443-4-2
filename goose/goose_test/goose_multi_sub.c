@@ -29,8 +29,8 @@ static void print_dataset_all(const MmsValue* arr)
     if (MmsValue_getType((MmsValue*)arr) != MMS_ARRAY) {
   
         char buf[128];
-        int n = MmsValue_printToBuffer((MmsValue*)arr, buf, sizeof(buf));
-        if (n < 0) strcpy(buf, "<print failed>");
+        const char *n = MmsValue_printToBuffer((MmsValue*)arr, buf, sizeof(buf));
+        if (n == NULL) strcpy(buf, "<print failed>");
         printf("  data = %s (type=%d)\n", buf, (int)MmsValue_getType((MmsValue*)arr));
         return;
     }
@@ -69,8 +69,8 @@ case MMS_BIT_STRING:
 default: {
 
     char buf[256];
-    int n = MmsValue_printToBuffer(e, buf, sizeof(buf));
-    if (n < 0) strcpy(buf, "<print failed>");
+    const char *n = MmsValue_printToBuffer(e, buf, sizeof(buf));
+    if (n == NULL) strcpy(buf, "<print failed>");
     printf("  data[%d]=%s (type=%d)\n", i, buf, (int)MmsValue_getType(e));
     break;
 }

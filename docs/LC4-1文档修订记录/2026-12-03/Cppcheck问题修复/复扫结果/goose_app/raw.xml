@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.22.0"/>
+    <errors>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/goose_multi_pub.c">
+            <location file="goose/goose_test/goose_multi_pub.c" line="0" column="0"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/goose_multi_sub.c">
+            <location file="goose/goose_test/goose_multi_sub.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="12881544443558909343" file0="goose/goose_test/goose_multi_pub.c">
+            <location file="goose/goose_test/goose_multi_pub.c" line="173" column="9"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;params&apos; shadows outer variable" verbose="Local variable &apos;params&apos; shadows outer variable" cwe="398" hash="7416928162430783983" file0="goose/goose_test/goose_multi_pub.c">
+            <location file="goose/goose_test/goose_multi_pub.c" line="105" column="24" info="Shadow local variable"/>
+            <location file="goose/goose_test/goose_multi_pub.c" line="67" column="16" info="Shadowed variable"/>
+            <symbol>params</symbol>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;dst&apos; can be declared as const array" verbose="Variable &apos;dst&apos; can be declared as const array" cwe="398" hash="8564803420095519451" file0="goose/goose_test/goose_multi_pub.c">
+            <location file="goose/goose_test/goose_multi_pub.c" line="72" column="13" info="Variable &apos;dst&apos; can be declared as const array"/>
+            <symbol>dst</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e&apos; can be declared as pointer to const" verbose="Variable &apos;e&apos; can be declared as pointer to const" cwe="398" hash="3357694816367477136" file0="goose/goose_test/goose_multi_sub.c">
+            <location file="goose/goose_test/goose_multi_sub.c" line="40" column="19" info="Variable &apos;e&apos; can be declared as pointer to const"/>
+            <symbol>e</symbol>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="4520066175281530593" file0="goose/goose_test/pub.c">
+            <location file="goose/goose_test/pub.c" line="124" column="9"/>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;dst&apos; can be declared as const array" verbose="Variable &apos;dst&apos; can be declared as const array" cwe="398" hash="4579280196071116825" file0="goose/goose_test/pub.c">
+            <location file="goose/goose_test/pub.c" line="36" column="13" info="Variable &apos;dst&apos; can be declared as const array"/>
+            <symbol>dst</symbol>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;path_len&apos; can be reduced." verbose="The scope of the variable &apos;path_len&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="6591099626936039094" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="187" column="9"/>
+            <symbol>path_len</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_rpmsg_path&apos; can be declared as pointer to const" verbose="Variable &apos;sys_rpmsg_path&apos; can be declared as pointer to const" cwe="398" hash="3923333032670204159" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="38" column="11" info="Variable &apos;sys_rpmsg_path&apos; can be declared as pointer to const"/>
+            <symbol>sys_rpmsg_path</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const" verbose="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const" cwe="398" hash="10133553802403761420" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="92" column="11" info="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const"/>
+            <symbol>rpmsg_chdrv</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const" verbose="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const" cwe="398" hash="14425243165872940749" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="153" column="11" info="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const"/>
+            <symbol>rpmsg_chdrv</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;rpmsg_ctrl_prefix&apos; can be declared as pointer to const" verbose="Variable &apos;rpmsg_ctrl_prefix&apos; can be declared as pointer to const" cwe="398" hash="9663961392104638671" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="188" column="11" info="Variable &apos;rpmsg_ctrl_prefix&apos; can be declared as pointer to const"/>
+            <symbol>rpmsg_ctrl_prefix</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ent&apos; can be declared as pointer to const" verbose="Variable &apos;ent&apos; can be declared as pointer to const" cwe="398" hash="10092601694319968092" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="190" column="20" info="Variable &apos;ent&apos; can be declared as pointer to const"/>
+            <symbol>ent</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const" verbose="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const" cwe="398" hash="11517813889246869629" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="228" column="27" info="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const"/>
+            <symbol>rpmsg_dev</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const" verbose="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const" cwe="398" hash="6460876537054460180" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="239" column="43" info="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const"/>
+            <symbol>rpmsg_dev</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;path_len&apos; is assigned a value that is never used." verbose="Variable &apos;path_len&apos; is assigned a value that is never used." cwe="563" hash="13145158370248334051" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="187" column="18"/>
+            <symbol>path_len</symbol>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;sys_per_num==2&apos; is always true" verbose="Condition &apos;sys_per_num==2&apos; is always true" cwe="571" hash="13575581894063345641" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="94" column="21" info="Condition &apos;sys_per_num==2&apos; is always true"/>
+            <location file="goose/goose_test/middle.c" line="93" column="40" info="Assignment &apos;sys_per_num=8/4&apos;, assigned value is 2"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;initModbusClient()!=0&apos; is always false" verbose="Condition &apos;initModbusClient()!=0&apos; is always false" cwe="570" hash="10365904012609582638" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="1032" column="28" info="Condition &apos;initModbusClient()!=0&apos; is always false"/>
+            <location file="goose/goose_test/middle.c" line="1032" column="25" info="Calling function &apos;initModbusClient&apos; returns 0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="15786836534673475118" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="210" column="13"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="12488993857889205372" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="500" column="17"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="7369727418715703968" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="517" column="9"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/security/goose_log.c">
+            <location file="goose/goose_test/security/goose_log.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;path&apos; can be reduced." verbose="The scope of the variable &apos;path&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7516783657601141270" file0="goose/goose_test/security/goose_log.c">
+            <location file="goose/goose_test/security/goose_log.c" line="30" column="10"/>
+            <symbol>path</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;entry&apos; can be reduced." verbose="The scope of the variable &apos;entry&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="17431179638121101616" file0="goose/goose_test/security/goose_log.c">
+            <location file="goose/goose_test/security/goose_log.c" line="61" column="14"/>
+            <symbol>entry</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;i&apos; shadows outer variable" verbose="Local variable &apos;i&apos; shadows outer variable" cwe="398" hash="1192867641770927288" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="876" column="25" info="Shadow local variable"/>
+            <location file="goose/goose_test/middle.c" line="861" column="18" info="Shadowed variable"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;i&apos; shadows outer variable" verbose="Local variable &apos;i&apos; shadows outer variable" cwe="398" hash="13883742741133819760" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="907" column="25" info="Shadow local variable"/>
+            <location file="goose/goose_test/middle.c" line="891" column="18" info="Shadowed variable"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;dst&apos; can be declared as const array" verbose="Variable &apos;dst&apos; can be declared as const array" cwe="398" hash="16158153408778829537" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="679" column="13" info="Variable &apos;dst&apos; can be declared as const array"/>
+            <symbol>dst</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;dataSetValues&apos; can be declared as pointer to const" verbose="Variable &apos;dataSetValues&apos; can be declared as pointer to const" cwe="398" hash="13001415322537703973" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="763" column="15" info="Variable &apos;dataSetValues&apos; can be declared as pointer to const"/>
+            <symbol>dataSetValues</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;tmp&apos; can be declared as pointer to const" verbose="Variable &apos;tmp&apos; can be declared as pointer to const" cwe="398" hash="7490407892492307390" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="790" column="19" info="Variable &apos;tmp&apos; can be declared as pointer to const"/>
+            <symbol>tmp</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_group&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_group&apos; is assigned a value that is never used." cwe="563" hash="7558196320442178915" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="829" column="24"/>
+            <symbol>pcs_group</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;base_addr&apos; is assigned a value that is never used." verbose="Variable &apos;base_addr&apos; is assigned a value that is never used." cwe="563" hash="1401603700794174064" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="830" column="24"/>
+            <symbol>base_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;actual_addr&apos; is assigned a value that is never used." verbose="Variable &apos;actual_addr&apos; is assigned a value that is never used." cwe="563" hash="7204374286649504897" file0="goose/goose_test/middle.c">
+            <location file="goose/goose_test/middle.c" line="831" column="26"/>
+            <symbol>actual_addr</symbol>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/security/goose_security.c">
+            <location file="goose/goose_test/security/goose_security.c" line="0" column="0"/>
+        </error>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/security/goose_transport.c">
+            <location file="goose/goose_test/security/goose_transport.c" line="0" column="0"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;dataSetValues&apos; can be declared as pointer to const" verbose="Variable &apos;dataSetValues&apos; can be declared as pointer to const" cwe="398" hash="262410053666408446" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="89" column="15" info="Variable &apos;dataSetValues&apos; can be declared as pointer to const"/>
+            <symbol>dataSetValues</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e0&apos; can be declared as pointer to const" verbose="Variable &apos;e0&apos; can be declared as pointer to const" cwe="398" hash="17244903880473255801" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="105" column="15" info="Variable &apos;e0&apos; can be declared as pointer to const"/>
+            <symbol>e0</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e1&apos; can be declared as pointer to const" verbose="Variable &apos;e1&apos; can be declared as pointer to const" cwe="398" hash="1362203925505125536" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="106" column="15" info="Variable &apos;e1&apos; can be declared as pointer to const"/>
+            <symbol>e1</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e2&apos; can be declared as pointer to const" verbose="Variable &apos;e2&apos; can be declared as pointer to const" cwe="398" hash="8172787681188995447" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="107" column="15" info="Variable &apos;e2&apos; can be declared as pointer to const"/>
+            <symbol>e2</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e3&apos; can be declared as pointer to const" verbose="Variable &apos;e3&apos; can be declared as pointer to const" cwe="398" hash="6406866990412100452" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="108" column="15" info="Variable &apos;e3&apos; can be declared as pointer to const"/>
+            <symbol>e3</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e4&apos; can be declared as pointer to const" verbose="Variable &apos;e4&apos; can be declared as pointer to const" cwe="398" hash="6734483625346508917" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="109" column="15" info="Variable &apos;e4&apos; can be declared as pointer to const"/>
+            <symbol>e4</symbol>
+        </error>
+        <error id="checkersReport" severity="information" msg="Active checkers: 114/189 (use --checkers-report=&lt;filename&gt; to see details)" verbose="Active checkers: 114/189 (use --checkers-report=&lt;filename&gt; to see details)"/>
+    </errors>
+</results>

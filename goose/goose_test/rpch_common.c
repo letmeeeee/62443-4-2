@@ -108,6 +108,9 @@ int bind_rpmsg_chrdev(const char *rpmsg_dev_name)
     ret = write(fd, rpmsg_chdrv, strlen(rpmsg_chdrv) + 1);
 
     if (ret < 0) {
+        int saved_errno = errno;
+        close(fd);
+        errno = saved_errno;
         fprintf(stderr, "Failed to write %s to %s, %s\n",
                 rpmsg_chdrv, fpath, strerror(errno));
         return -EINVAL;
@@ -128,6 +131,9 @@ int bind_rpmsg_chrdev(const char *rpmsg_dev_name)
     ret = write(fd, rpmsg_dev_name, strlen(rpmsg_dev_name) + 1);
 
     if (ret < 0) {
+        int saved_errno = errno;
+        close(fd);
+        errno = saved_errno;
         fprintf(stderr, "Failed to write %s to %s, %s\n",
                 rpmsg_dev_name, fpath, strerror(errno));
         fprintf(stderr,
@@ -161,6 +167,9 @@ int unbind_rpmsg_chrdev(const char *rpmsg_dev_name)
     ret = write(fd, rpmsg_dev_name, strlen(rpmsg_dev_name) + 1);
 
     if (ret < 0) {
+        int saved_errno = errno;
+        close(fd);
+        errno = saved_errno;
         fprintf(stderr, "Failed to write %s to %s, %s\n",
                 rpmsg_dev_name, fpath, strerror(errno));
         return -EINVAL;

@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;result&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;result&apos; is reassigned a value before the old one has been used." cwe="563" hash="3160659602137155798" file0="lc_data/build_lc_data/lib/tcp_socket.c">
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="172" column="16" info="result is overwritten"/>
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="163" column="20" info="result is assigned"/>
+            <symbol>result</symbol>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;result&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;result&apos; is reassigned a value before the old one has been used." cwe="563" hash="10754342027064856730" file0="lc_data/build_lc_data/lib/tcp_socket.c">
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="172" column="16" info="result is overwritten"/>
+            <location file="lc_data/build_lc_data/lib/tcp_socket.c" line="169" column="20" info="result is assigned"/>
+            <symbol>result</symbol>
+        </error>
+  <includes>
+    <filename>lc_data/build_lc_data/include/address_map.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/app_config.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/assist_func.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/binary_log_types.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/dio_zlg.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/ini.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/log.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/modbus_protocol.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_alloc.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_command.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_list.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/client_plugin.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/plugin_auth_common.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_base.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_memory.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_com.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_time.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_version.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/tcp_socket.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/timer.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/typelib.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/zlog.h</filename>
+    <filename>lc_data/build_lc_data/include/main.h</filename>
+    <filename>lc_data/build_lc_data/include/system.h</filename>
+  </includes>
+  <hash>12835625644492089042</hash>
+</analyzerinfo>

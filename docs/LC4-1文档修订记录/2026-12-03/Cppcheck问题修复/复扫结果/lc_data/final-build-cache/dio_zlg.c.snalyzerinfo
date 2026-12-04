@@ -1,0 +1,2 @@
+get_di_state call:[close,open,printf,read,sizeof,strcpy,strlen,strncmp,write] noreturn:[write]
+set_do_state call:[close,open,printf,read,sizeof,strcpy,strlen,strncmp,write] noreturn:[write]

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/sort/sort_qk_val_u32_rt.c">
+            <location file="logger/sort/sort_qk_val_u32_rt.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/sort/sort_qk_val_u32_rt.c:15:18" call-funcname="findPivot" call-argnr="4" file="logger/sort/sort_qk_val_u32_rt.c" line="86" col="18" call-argexpr="&amp;pivot" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="logger/sort/sort_qk_val_u32_rt.c:15:18" call-funcname="findPivot" call-argnr="4" file="logger/sort/sort_qk_val_u32_rt.c" line="86" col="18" call-argexpr="pivot" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/sort/sort_qk_val_u32_rt.c:15:18" call-funcname="findPivot" call-argnr="1" file="logger/sort/sort_qk_val_u32_rt.c" line="86" col="9" my-id="logger/dsp/dspsrt_rt.h:117:20" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/sort/sort_qk_val_u32_rt.c:15:18" my-argnr="1" my-argname="dataArray" file="logger/sort/sort_qk_val_u32_rt.c" line="21" col="8" value="0"/>
+    <unsafe-usage my-id="logger/sort/sort_qk_val_u32_rt.c:60:14" my-argnr="1" my-argname="dataArray" file="logger/sort/sort_qk_val_u32_rt.c" line="62" col="21" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/sort/sort_qk_val_u32_rt.c:15:18" my-argnr="1" my-argname="dataArray" file="logger/sort/sort_qk_val_u32_rt.c" line="21" col="8" value="0"/>
+    <unsafe-usage my-id="logger/sort/sort_qk_val_u32_rt.c:60:14" my-argnr="1" my-argname="dataArray" file="logger/sort/sort_qk_val_u32_rt.c" line="62" col="21" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/dsp/dsp_iso_math_rt.h</filename>
+    <filename>logger/dsp/dsp_rt.h</filename>
+    <filename>logger/dsp/dspsrt_rt.h</filename>
+    <filename>logger/dsp/libmw_src_util.h</filename>
+    <filename>logger/logic/rtwtypes.h</filename>
+  </includes>
+  <hash>2535300988440073769</hash>
+</analyzerinfo>

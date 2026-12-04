@@ -1,0 +1,129 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/sampled_values/sv_publisher.c">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;msgLength&apos; can be reduced." verbose="The scope of the variable &apos;msgLength&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="5897791857198571527" file0="goose/goose_test/src/sampled_values/sv_publisher.c">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="538" column="12"/>
+            <symbol>msgLength</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;valueArray&apos; can be declared as pointer to const" verbose="Variable &apos;valueArray&apos; can be declared as pointer to const" cwe="398" hash="13198421478943188678" file0="goose/goose_test/src/sampled_values/sv_publisher.c">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="210" column="14" info="Variable &apos;valueArray&apos; can be declared as pointer to const"/>
+            <symbol>valueArray</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;valueArray&apos; can be declared as pointer to const" verbose="Variable &apos;valueArray&apos; can be declared as pointer to const" cwe="398" hash="15645947187564077049" file0="goose/goose_test/src/sampled_values/sv_publisher.c">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="226" column="14" info="Variable &apos;valueArray&apos; can be declared as pointer to const"/>
+            <symbol>valueArray</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;valueArray&apos; can be declared as pointer to const" verbose="Variable &apos;valueArray&apos; can be declared as pointer to const" cwe="398" hash="15645947187564077049" file0="goose/goose_test/src/sampled_values/sv_publisher.c">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="246" column="14" info="Variable &apos;valueArray&apos; can be declared as pointer to const"/>
+            <symbol>valueArray</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;valueArray&apos; can be declared as pointer to const" verbose="Variable &apos;valueArray&apos; can be declared as pointer to const" cwe="398" hash="14714859496772805739" file0="goose/goose_test/src/sampled_values/sv_publisher.c">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="266" column="14" info="Variable &apos;valueArray&apos; can be declared as pointer to const"/>
+            <symbol>valueArray</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;refrTm&apos; can be declared as pointer to const" verbose="Parameter &apos;refrTm&apos; can be declared as pointer to const" cwe="398" hash="5269612844752700481" file0="goose/goose_test/src/sampled_values/sv_publisher.c">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="814" column="73" info="Parameter &apos;refrTm&apos; can be declared as pointer to const"/>
+            <symbol>refrTm</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;gmIdentity&apos; can be declared as pointer to const" verbose="Parameter &apos;gmIdentity&apos; can be declared as pointer to const" cwe="398" hash="3924256975932962354" file0="goose/goose_test/src/sampled_values/sv_publisher.c">
+            <location file="goose/goose_test/src/sampled_values/sv_publisher.c" line="844" column="64" info="Parameter &apos;gmIdentity&apos; can be declared as pointer to const"/>
+            <symbol>gmIdentity</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/hal/inc/hal_ethernet.h:104:1" call-funcname="Ethernet_getInterfaceMACAddress" call-argnr="2" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="118" col="40" call-argexpr="srcAddr" call-argvaluetype="7" call-argvalue="6" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/hal/inc/hal_ethernet.h:104:1" call-funcname="Ethernet_getInterfaceMACAddress" call-argnr="2" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="120" col="40" call-argexpr="srcAddr" call-argvaluetype="7" call-argvalue="6" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_encoder.h:82:1" call-funcname="BerEncoder_determineLengthSize" call-argnr="1" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="512" col="58" call-argexpr="totalASDULength" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/sampled_values/sv_publisher.c" line="495" col="27" info="Assignment &apos;totalASDULength=0&apos;, assigned value is 0"/>
+  <path file="goose/goose_test/src/sampled_values/sv_publisher.c" line="497" col="21" info="Assuming condition is false"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_encoder.h:41:1" call-funcname="BerEncoder_encodeTL" call-argnr="4" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="518" col="37" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_encoder.h:41:1" call-funcname="BerEncoder_encodeTL" call-argnr="2" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="524" col="33" call-argexpr="totalASDULength" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/sampled_values/sv_publisher.c" line="495" col="27" info="Assignment &apos;totalASDULength=0&apos;, assigned value is 0"/>
+  <path file="goose/goose_test/src/sampled_values/sv_publisher.c" line="497" col="21" info="Assuming condition is false"/>
+</function-call><function-call call-id="goose/goose_test/src/sampled_values/sv_publisher.c:208:1" call-funcname="encodeUInt16FixedSize" call-argnr="3" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="765" col="30" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sampled_values/sv_publisher.c:208:1" call-funcname="encodeUInt16FixedSize" call-argnr="3" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="780" col="30" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/sampled_values/sv_publisher.c:106:1" call-funcname="preparePacketBuffer" call-argnr="2" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="326" col="13" my-id="goose/goose_test/src/sampled_values/sv_publisher.h:96:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/sampled_values/sv_publisher.c:106:1" call-funcname="preparePacketBuffer" call-argnr="3" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="326" col="13" my-id="goose/goose_test/src/sampled_values/sv_publisher.h:96:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/src/sampled_values/sv_publisher.h:96:1" call-funcname="SVPublisher_createEx" call-argnr="1" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="339" col="12" my-id="goose/goose_test/src/sampled_values/sv_publisher.h:83:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/sampled_values/sv_publisher.h:96:1" call-funcname="SVPublisher_createEx" call-argnr="2" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="339" col="12" my-id="goose/goose_test/src/sampled_values/sv_publisher.h:83:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/src/sampled_values/sv_publisher.c:374:1" call-funcname="SVPublisher_ASDU_getEncodedSize" call-argnr="1" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="424" col="23" my-id="goose/goose_test/src/sampled_values/sv_publisher.c:422:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/ber_encoder.h:41:1" call-funcname="BerEncoder_encodeTL" call-argnr="3" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="427" col="14" my-id="goose/goose_test/src/sampled_values/sv_publisher.c:422:1" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.c:208:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="213" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.c:224:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="229" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.c:244:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="249" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.c:264:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="269" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.c:374:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="379" col="26" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:129:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="494" col="33" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:137:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="555" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:161:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="607" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:171:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="613" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:181:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="623" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:191:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="629" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:201:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="639" col="33" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:211:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="645" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:221:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="655" col="33" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:231:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="661" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:241:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="679" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:251:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="690" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:261:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="706" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:271:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="717" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:281:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="727" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:293:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="738" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:303:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="746" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:320:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="756" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:312:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="762" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:342:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="771" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:332:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="777" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:352:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="786" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:361:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="792" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:370:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="804" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:382:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="816" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:397:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="825" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:411:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="832" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:428:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="839" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:437:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="846" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:437:1" my-argnr="2" my-argname="gmIdentity" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="847" col="30" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.c:374:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="379" col="26" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:129:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="494" col="33" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:137:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="555" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:171:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="613" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:191:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="629" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:211:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="645" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:231:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="661" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:241:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="679" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:251:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="690" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:261:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="706" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:271:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="717" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:281:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="727" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:293:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="738" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:303:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="746" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:320:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="756" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/sampled_values/sv_publisher.h:437:1" my-argnr="2" my-argname="gmIdentity" file="goose/goose_test/src/sampled_values/sv_publisher.c" line="847" col="30" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/goose_test/src/sampled_values/sv_publisher.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_ethernet.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_common.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_encoder.h</filename>
+    <filename>goose/libiec61850/src/r_session/r_session.h</filename>
+    <filename>goose/libiec61850/src/r_session/r_session_internal.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>13201291709742137975</hash>
+</analyzerinfo>

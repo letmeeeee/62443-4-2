@@ -1,0 +1,5 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+ber_fetch_length call:[sizeof]
+ber_skip_length call:[ASN_DEBUG,_ASN_STACK_OVERFLOW_CHECK,ber_fetch_length,ber_fetch_tag,ber_skip_length]
+der_tlv_length_serialize call:[sizeof]

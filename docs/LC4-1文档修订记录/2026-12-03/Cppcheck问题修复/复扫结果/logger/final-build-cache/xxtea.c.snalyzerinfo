@@ -1,0 +1,8 @@
+rd32le call:[return]
+wr32le
+xxtea_encrypt_16 call:[rd32le,wr32le] noreturn:[rd32le,wr32le]
+xxtea_decrypt_16 call:[rd32le,wr32le] noreturn:[rd32le,wr32le]
+xxtea_decrypt_bytes call:[free,malloc,rd32le,sizeof,wr32le] noreturn:[free,rd32le,wr32le]
+pkcs7_unpad4
+pkcs7_pad4 call:[memcpy]
+xxtea_encrypt_bytes call:[free,malloc,rd32le,sizeof,wr32le] noreturn:[free,rd32le,wr32le]

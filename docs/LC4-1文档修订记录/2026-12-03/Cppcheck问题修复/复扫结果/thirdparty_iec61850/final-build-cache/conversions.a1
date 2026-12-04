@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/common/conversions.c">
+            <location file="goose/goose_test/src/common/conversions.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/common/inc/conversions.h:32:1" call-funcname="Conversions_intToStringBuffer" call-argnr="3" file="goose/goose_test/src/common/conversions.c" line="166" col="5" my-id="goose/libiec61850/src/common/inc/conversions.h:35:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:98:1" call-funcname="StringUtils_digitsToInt" call-argnr="1" file="goose/goose_test/src/common/conversions.c" line="186" col="22" my-id="goose/goose_test/src/common/conversions.c:184:1" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/conversions.h:38:1" my-argnr="1" my-argname="gtString" file="goose/goose_test/src/common/conversions.c" line="204" col="36" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/conversions.h:38:1" my-argnr="1" my-argname="gtString" file="goose/goose_test/src/common/conversions.c" line="204" col="36" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/conversions.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>9082050976228130154</hash>
+</analyzerinfo>

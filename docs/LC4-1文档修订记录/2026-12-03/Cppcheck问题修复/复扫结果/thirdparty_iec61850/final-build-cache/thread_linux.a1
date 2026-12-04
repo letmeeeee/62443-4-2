@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="15294966720512749235" file0="goose/goose_test/hal/thread/linux/thread_linux.c">
+            <location file="goose/goose_test/hal/thread/linux/thread_linux.c" line="107" column="5"/>
+        </error>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_thread.h:67:1" my-argnr="1" my-argname="thread" file="goose/goose_test/hal/thread/linux/thread_linux.c" line="84" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_thread.h:75:1" my-argnr="1" my-argname="thread" file="goose/goose_test/hal/thread/linux/thread_linux.c" line="97" col="9" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_thread.h:67:1" my-argnr="1" my-argname="thread" file="goose/goose_test/hal/thread/linux/thread_linux.c" line="84" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_thread.h:75:1" my-argnr="1" my-argname="thread" file="goose/goose_test/hal/thread/linux/thread_linux.c" line="97" col="9" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_thread.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>9001347560088795861</hash>
+</analyzerinfo>

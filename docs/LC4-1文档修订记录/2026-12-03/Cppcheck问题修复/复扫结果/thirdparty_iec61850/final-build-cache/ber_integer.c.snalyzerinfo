@@ -1,0 +1,16 @@
+setIntegerValue call:[BerEncoder_compressInteger,BerEncoder_revertByteOrder,memcpy]
+BerInteger_createInt32 call:[Asn1PrimitiveValue_create] noreturn:[Asn1PrimitiveValue_create]
+BerInteger_createFromBuffer call:[Asn1PrimitiveValue_create,memcpy]
+BerInteger_setFromBerInteger call:[memcpy]
+BerInteger_setInt32 call:[setIntegerValue,sizeof] noreturn:[setIntegerValue]
+BerInteger_createFromInt32 call:[BerInteger_createInt32,BerInteger_setInt32] noreturn:[BerInteger_setInt32]
+BerInteger_setUint16 call:[setIntegerValue,sizeof] noreturn:[setIntegerValue]
+BerInteger_setUint8 call:[setIntegerValue,sizeof] noreturn:[setIntegerValue]
+BerInteger_setUint32 call:[setIntegerValue] noreturn:[setIntegerValue]
+BerInteger_createFromUint32 call:[BerInteger_createInt32,BerInteger_setUint32] noreturn:[BerInteger_setUint32]
+BerInteger_createInt64 call:[Asn1PrimitiveValue_create] noreturn:[Asn1PrimitiveValue_create]
+BerInteger_setInt64 call:[setIntegerValue,sizeof] noreturn:[setIntegerValue]
+BerInteger_createFromInt64 call:[BerInteger_createInt64,BerInteger_setInt64] noreturn:[BerInteger_setInt64]
+BerInteger_toInt32
+BerInteger_toUint32
+BerInteger_toInt64

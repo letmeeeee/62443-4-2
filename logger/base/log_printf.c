@@ -504,7 +504,9 @@ char pcs_trina_fault[16*MAX_GROUP_NUM][64]=
 // void BMS_Warn_Printf(INT16U lv_lbit,INT16U lv_hbit,INT8U bms_num,INT8U level,char generated_buf[][64],char removal_buf[][64])
 void BMS_Warn_Printf(INT16U lv_lbit,INT16U lv_hbit,INT8U bms_num,INT8U level)
 {
-    static INT32U lv_fualt[MAX_BMS_NUM][3]={0};
+    static INT32U lv_fualt[MAX_BMS_NUM][4]={0};
+    if (bms_num >= MAX_BMS_NUM || level >= 4)
+        return;
     INT32U lv_bit = 0;
     INT32U resault = 0;
     lv_bit=(lv_hbit<<16)|(lv_lbit<<0);

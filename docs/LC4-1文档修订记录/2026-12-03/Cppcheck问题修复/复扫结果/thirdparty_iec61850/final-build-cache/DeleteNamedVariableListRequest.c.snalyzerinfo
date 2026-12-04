@@ -1,0 +1,3 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+asn_DFL_2_set_0 call:[Memory_calloc,asn_INTEGER2long,asn_long2INTEGER,return,sizeof] noreturn:[asn_long2INTEGER,return]

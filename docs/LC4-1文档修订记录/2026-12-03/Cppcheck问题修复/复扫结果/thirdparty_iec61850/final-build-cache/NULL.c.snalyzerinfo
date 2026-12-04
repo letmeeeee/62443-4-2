@@ -1,0 +1,9 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+NULL_encode_der call:[der_write_tags,while] noreturn:[while]
+NULL_encode_xer call:[while] noreturn:[while]
+NULL__xer_body_decode call:[xer_is_whitespace]
+NULL_decode_xer call:[sizeof,xer_decode_primitive] noreturn:[xer_decode_primitive]
+NULL_print call:[cb,return]
+NULL_decode_uper call:[ASN_DEBUG,Memory_malloc,sizeof,while] noreturn:[while]
+NULL_encode_uper call:[while] noreturn:[while]

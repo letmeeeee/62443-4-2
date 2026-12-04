@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/mms/iso_server/iso_server.c">
+            <location file="goose/goose_test/src/mms/iso_server/iso_server.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/mms/inc_private/iso_server_private.h:31:1" call-funcname="IsoConnection_create" call-argnr="3" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="546" col="59" call-argexpr="isSingleThread" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_server/iso_server.c" line="551" col="17" info="Assuming that condition &apos;isSingleThread&apos; is not redundant"/>
+</function-call><function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:125:1" call-funcname="lockClientConnections" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="226" col="5" my-id="goose/goose_test/src/mms/iso_server/iso_server.c:223:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:125:1" call-funcname="lockClientConnections" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="300" col="5" my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:164:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:181:1" call-funcname="removeClientConnection" call-argnr="2" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="304" col="9" my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:164:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:125:1" call-funcname="lockClientConnections" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="324" col="5" my-id="goose/goose_test/src/mms/iso_server/iso_server.c:320:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:125:1" call-funcname="lockClientConnections" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="367" col="5" my-id="goose/goose_test/src/mms/iso_server/iso_server.c:363:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:125:1" call-funcname="lockClientConnections" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="427" col="5" my-id="goose/goose_test/src/mms/iso_server/iso_server.c:399:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:363:1" call-funcname="callTickHandlerForClientConnections" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="509" col="9" my-id="goose/goose_test/src/mms/iso_server/iso_server.c:502:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:108:1" call-funcname="getState" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="672" col="12" my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:117:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:457:1" call-funcname="setupIsoServer" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="737" col="10" my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:142:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:108:1" call-funcname="getState" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="756" col="8" my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:154:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:108:1" call-funcname="getState" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="774" col="9" my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:148:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/iso_server_private.h:71:1" call-funcname="private_IsoServer_getConnectionCounter" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="781" col="12" my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:151:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:96:1" call-funcname="setState" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="787" col="5" my-id="goose/goose_test/src/mms/iso_server/iso_server.c:785:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:785:1" call-funcname="stopListening" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="798" col="5" my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:157:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:96:1" call-funcname="setState" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="815" col="5" my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:139:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_server/iso_server.c:108:1" call-funcname="getState" call-argnr="1" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="844" col="9" my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:160:1" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_server/iso_server.c:96:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="99" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_server/iso_server.c:108:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="113" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_server/iso_server.c:125:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="127" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_server/iso_server.c:131:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="133" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_server/iso_server.c:138:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="142" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_server/iso_server.c:457:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="461" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:111:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="648" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:108:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="655" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:114:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="661" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:124:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="678" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:127:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="685" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:130:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="691" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:133:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="697" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:136:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="704" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:120:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="854" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server_private.h:68:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="906" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server_private.h:71:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="925" col="20" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:127:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="685" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:130:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="691" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:133:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="697" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/iso_server.h:136:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_server/iso_server.c" line="704" col="9" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_thread.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_ciphers.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_config.h</filename>
+    <filename>goose/libiec61850/src/common/inc/byte_buffer.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/iso_connection_parameters.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_server.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_type_spec.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/iso_server.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/iso_server_private.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_device_model.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_named_variable_list.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_server_connection.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>16762789020851797762</hash>
+</analyzerinfo>

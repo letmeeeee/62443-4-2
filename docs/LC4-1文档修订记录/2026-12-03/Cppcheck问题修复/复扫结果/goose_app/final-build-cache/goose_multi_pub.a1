@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/goose_multi_pub.c">
+            <location file="goose/goose_test/goose_multi_pub.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="12881544443558909343" file0="goose/goose_test/goose_multi_pub.c">
+            <location file="goose/goose_test/goose_multi_pub.c" line="173" column="9"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;params&apos; shadows outer variable" verbose="Local variable &apos;params&apos; shadows outer variable" cwe="398" hash="7416928162430783983" file0="goose/goose_test/goose_multi_pub.c">
+            <location file="goose/goose_test/goose_multi_pub.c" line="105" column="24" info="Shadow local variable"/>
+            <location file="goose/goose_test/goose_multi_pub.c" line="67" column="16" info="Shadowed variable"/>
+            <symbol>params</symbol>
+        </error>
+        <error id="constVariable" severity="style" msg="Variable &apos;dst&apos; can be declared as const array" verbose="Variable &apos;dst&apos; can be declared as const array" cwe="398" hash="8564803420095519451" file0="goose/goose_test/goose_multi_pub.c">
+            <location file="goose/goose_test/goose_multi_pub.c" line="72" column="13" info="Variable &apos;dst&apos; can be declared as const array"/>
+            <symbol>dst</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/goose/goose_publisher.h:61:1" call-funcname="GoosePublisher_create" call-argnr="1" file="goose/goose_test/goose_multi_pub.c" line="75" col="47" call-argexpr="&amp;params" call-argvaluetype="7" call-argvalue="12" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:700:1" call-funcname="MmsValue_newBoolean" call-argnr="1" file="goose/goose_test/goose_multi_pub.c" line="85" col="43" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:731:1" call-funcname="MmsValue_newIntegerFromInt32" call-argnr="1" file="goose/goose_test/goose_multi_pub.c" line="93" col="41" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_publisher.h:61:1" call-funcname="GoosePublisher_create" call-argnr="1" file="goose/goose_test/goose_multi_pub.c" line="113" col="44" call-argexpr="&amp;params" call-argvaluetype="7" call-argvalue="12" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:284:1" call-funcname="MmsValue_setBoolean" call-argnr="2" file="goose/goose_test/goose_multi_pub.c" line="149" col="36" call-argexpr="b" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/goose_multi_pub.c" line="152" col="42" info="Assuming that condition &apos;b&apos; is not redundant"/>
+</function-call>  </FileInfo>
+  <includes>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_publisher.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_common.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/r_session/r_session.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>727790250324055795</hash>
+</analyzerinfo>

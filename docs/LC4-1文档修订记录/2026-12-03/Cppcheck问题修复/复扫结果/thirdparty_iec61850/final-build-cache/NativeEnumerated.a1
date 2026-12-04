@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="0" column="0"/>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ct&apos; can be declared as pointer to const" verbose="Variable &apos;ct&apos; can be declared as pointer to const" cwe="398" hash="16460543671142262215" file0="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="83" column="24" info="Variable &apos;ct&apos; can be declared as pointer to const"/>
+            <symbol>ct</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ct&apos; can be declared as pointer to const" verbose="Variable &apos;ct&apos; can be declared as pointer to const" cwe="398" hash="5050834208018767902" file0="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="148" column="24" info="Variable &apos;ct&apos; can be declared as pointer to const"/>
+            <symbol>ct</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;kf&apos; can be declared as pointer to const" verbose="Variable &apos;kf&apos; can be declared as pointer to const" cwe="398" hash="3826723716787385552" file0="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="151" column="26" info="Variable &apos;kf&apos; can be declared as pointer to const"/>
+            <symbol>kf</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:51:9" call-funcname="per_get_few_bits" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="107" col="27" call-argexpr="ct-&gt;range_bits" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="106" col="26" info="Assuming that condition &apos;ct-&gt;range_bits&gt;=0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:91:5" call-funcname="per_put_few_bits" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="183" col="22" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:91:5" call-funcname="per_put_few_bits" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="191" col="22" call-argexpr="ct-&gt;range_bits" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="190" col="26" info="Assuming that condition &apos;ct-&gt;range_bits&gt;=0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:51:9" call-funcname="per_get_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="101" col="15" my-id="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c:77:1" my-argnr="5"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:91:5" call-funcname="per_put_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="183" col="6" my-id="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c:143:1" my-argnr="4"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c:77:1" my-argnr="2" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="80" col="62" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c:77:1" my-argnr="4" my-argname="sptr" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="82" col="26" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c:143:1" my-argnr="1" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="145" col="62" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c:77:1" my-argnr="2" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="80" col="62" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c:77:1" my-argnr="4" my-argname="sptr" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="82" col="26" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c:143:1" my-argnr="1" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/NativeEnumerated.c" line="145" col="62" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/INTEGER.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/NativeEnumerated.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/NativeInteger.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_application.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs_prim.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_internal.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_system.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_length.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_tag.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_TYPE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constraints.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/der_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_encoder.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>10749301344263779765</hash>
+</analyzerinfo>

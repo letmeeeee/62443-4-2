@@ -1,0 +1,6 @@
+encodeInitResponseDetail global:[parameterCBB] call:[BerEncoder_encodeBitString,BerEncoder_encodeTL,BerEncoder_encodeUInt32WithTL]
+createInitiateResponse call:[BerEncoder_UInt32determineEncodedSize,BerEncoder_encodeTL,BerEncoder_encodeUInt32WithTL,encodeInitResponseDetail]
+parseInitRequestDetail call:[BerDecoder_decodeLength,BerDecoder_decodeUint32,printf] noreturn:[printf]
+parseInitiateRequestPdu call:[BerDecoder_decodeLength,BerDecoder_decodeUint32,parseInitRequestDetail,printf] noreturn:[printf]
+mmsServer_handleInitiateRequest call:[createInitiateResponse,mmsMsg_createInitiateErrorPdu,parseInitiateRequestPdu] noreturn:[createInitiateResponse,mmsMsg_createInitiateErrorPdu]
+mmsServer_writeConcludeResponsePdu call:[ByteBuffer_appendByte] noreturn:[ByteBuffer_appendByte]

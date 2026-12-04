@@ -1,0 +1,4 @@
+RS_WS_N01_Sensor_Task global:[SystemTotalData,WS_N01_List,read_data,rx_buffer,tx_buffer] call:[Modbus_RTU_POLL,Set_TEMP_Comm,sizeof,usleep] noreturn:[usleep]
+RS_WS_N01_DataProcess global:[SystemTotalData,g_log_mutex] call:[Set_TEMP_Comm,dzlog,pthread_mutex_lock,pthread_mutex_unlock,sizeof,while] noreturn:[pthread_mutex_unlock]
+SGA_Sensor_Task global:[SGA_INIT_STATE,SystemTotalData,g_log_mutex] call:[Modbus_RTU_Read03_HoldRegist,Modbus_RTU_Write06_SingleRegist,SGA_DataProcess,Serial_ReadComPort,dzlog,memset,pthread_mutex_lock,pthread_mutex_unlock,sizeof,usleep,while] noreturn:[Modbus_RTU_Write06_SingleRegist,SGA_DataProcess,pthread_mutex_unlock,usleep,while]
+SGA_DataProcess global:[SystemTotalData,g_log_mutex] call:[Set_GAS_Comm,dzlog,pthread_mutex_lock,pthread_mutex_unlock,sizeof,while] noreturn:[pthread_mutex_unlock]

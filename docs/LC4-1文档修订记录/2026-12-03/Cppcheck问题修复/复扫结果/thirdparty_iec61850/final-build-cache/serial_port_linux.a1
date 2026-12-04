@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;buf&apos; can be reduced." verbose="The scope of the variable &apos;buf&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7977810351425281005" file0="goose/goose_test/hal/serial/linux/serial_port_linux.c">
+            <location file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="226" column="13"/>
+            <symbol>buf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;buffer&apos; can be declared as pointer to const" verbose="Parameter &apos;buffer&apos; can be declared as pointer to const" cwe="398" hash="435590072001130980" file0="goose/goose_test/hal/serial/linux/serial_port_linux.c">
+            <location file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="250" column="44" info="Parameter &apos;buffer&apos; can be declared as pointer to const"/>
+            <symbol>buffer</symbol>
+        </error>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:75:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="68" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:81:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="193" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:89:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="202" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:103:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="208" col="13" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:97:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="214" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:129:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="220" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:111:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="229" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:123:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="254" col="5" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:81:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="193" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:89:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="202" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:103:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="208" col="13" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_serial.h:129:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/serial/linux/serial_port_linux.c" line="220" col="12" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_serial.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>7908941054773149766</hash>
+</analyzerinfo>

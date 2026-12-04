@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/base/log_printf.c">
+            <location file="logger/base/log_printf.c" line="0" column="0"/>
+        </error>
+  <includes>
+    <filename>logger/base/log_printf.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+  </includes>
+  <hash>1985931608259011319</hash>
+</analyzerinfo>

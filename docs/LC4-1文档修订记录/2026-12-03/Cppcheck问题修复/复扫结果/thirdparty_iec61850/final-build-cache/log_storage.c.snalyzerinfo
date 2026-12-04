@@ -1,0 +1,8 @@
+LogStorage_setMaxLogEntries
+LogStorage_getMaxLogEntries
+LogStorage_addEntry call:[addEntry] noreturn:[addEntry]
+LogStorage_addEntryData call:[addEntryData] noreturn:[addEntryData]
+LogStorage_getEntries call:[getEntries] noreturn:[getEntries]
+LogStorage_getEntriesAfter call:[getEntriesAfter] noreturn:[getEntriesAfter]
+LogStorage_destroy call:[destroy] noreturn:[destroy]
+LogStorage_getOldestAndNewestEntries call:[getOldestAndNewestEntries] noreturn:[getOldestAndNewestEntries]

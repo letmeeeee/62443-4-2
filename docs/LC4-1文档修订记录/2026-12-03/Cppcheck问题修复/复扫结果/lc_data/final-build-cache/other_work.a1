@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lc_data/other_work.c">
+            <location file="lc_data/build_lc_data/lc_data/other_work.c" line="0" column="0"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;s&apos; can be declared as pointer to const" verbose="Parameter &apos;s&apos; can be declared as pointer to const" cwe="398" hash="11690778618681455716" file0="lc_data/build_lc_data/lc_data/other_work.c">
+            <location file="lc_data/build_lc_data/lc_data/other_work.c" line="40" column="27" info="Parameter &apos;s&apos; can be declared as pointer to const"/>
+            <symbol>s</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;c&apos; can be declared as pointer to const" verbose="Parameter &apos;c&apos; can be declared as pointer to const" cwe="398" hash="9732503311888620956" file0="lc_data/build_lc_data/lc_data/other_work.c">
+            <location file="lc_data/build_lc_data/lc_data/other_work.c" line="40" column="36" info="Parameter &apos;c&apos; can be declared as pointer to const"/>
+            <symbol>c</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ent&apos; can be declared as pointer to const" verbose="Variable &apos;ent&apos; can be declared as pointer to const" cwe="398" hash="14212154929411523767" file0="lc_data/build_lc_data/lc_data/other_work.c">
+            <location file="lc_data/build_lc_data/lc_data/other_work.c" line="195" column="20" info="Variable &apos;ent&apos; can be declared as pointer to const"/>
+            <symbol>ent</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="lc_data/build_lc_data/lc_data/other_work.c:149:12" call-funcname="parse_date_from_filename" call-argnr="2" file="lc_data/build_lc_data/lc_data/other_work.c" line="204" col="37" call-argexpr="date" call-argvaluetype="7" call-argvalue="9" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/lc_data/other_work.c:119:13" call-funcname="format_yyyymmdd" call-argnr="2" file="lc_data/build_lc_data/lc_data/other_work.c" line="296" col="24" call-argexpr="day" call-argvaluetype="7" call-argvalue="9" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/lc_data/other_work.c:260:14" call-funcname="open_daily_csv" call-argnr="1" file="lc_data/build_lc_data/lc_data/other_work.c" line="307" col="32" call-argexpr="current_day" call-argvaluetype="7" call-argvalue="9" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/lc_data/other_work.c:260:14" call-funcname="open_daily_csv" call-argnr="2" file="lc_data/build_lc_data/lc_data/other_work.c" line="307" col="32" call-argexpr="csv_path" call-argvaluetype="7" call-argvalue="512" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/lc_data/other_work.c:127:13" call-funcname="format_datetime_s" call-argnr="2" file="lc_data/build_lc_data/lc_data/other_work.c" line="318" col="26" call-argexpr="ts" call-argvaluetype="7" call-argvalue="20" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/lc_data/other_work.c:136:12" call-funcname="starts_with" call-argnr="1" file="lc_data/build_lc_data/lc_data/other_work.c" line="154" col="10" my-id="lc_data/build_lc_data/lc_data/other_work.c:149:12" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:40:6" my-argnr="1" my-argname="s" file="lc_data/build_lc_data/lc_data/other_work.c" line="44" col="23" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:73:6" my-argnr="1" my-argname="str" file="lc_data/build_lc_data/lc_data/other_work.c" line="76" col="14" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:119:13" my-argnr="2" my-argname="out" file="lc_data/build_lc_data/lc_data/other_work.c" line="123" col="14" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:127:13" my-argnr="2" my-argname="out" file="lc_data/build_lc_data/lc_data/other_work.c" line="131" col="14" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:136:12" my-argnr="1" my-argname="s" file="lc_data/build_lc_data/lc_data/other_work.c" line="138" col="20" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:136:12" my-argnr="2" my-argname="prefix" file="lc_data/build_lc_data/lc_data/other_work.c" line="138" col="23" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:141:12" my-argnr="1" my-argname="s" file="lc_data/build_lc_data/lc_data/other_work.c" line="143" col="24" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:141:12" my-argnr="2" my-argname="suffix" file="lc_data/build_lc_data/lc_data/other_work.c" line="143" col="40" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:260:14" my-argnr="1" my-argname="yyyymmdd" file="lc_data/build_lc_data/lc_data/other_work.c" line="262" col="65" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:260:14" my-argnr="2" my-argname="out_path" file="lc_data/build_lc_data/lc_data/other_work.c" line="262" col="14" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:40:6" my-argnr="1" my-argname="s" file="lc_data/build_lc_data/lc_data/other_work.c" line="44" col="23" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:73:6" my-argnr="1" my-argname="str" file="lc_data/build_lc_data/lc_data/other_work.c" line="76" col="14" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:136:12" my-argnr="1" my-argname="s" file="lc_data/build_lc_data/lc_data/other_work.c" line="138" col="20" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:136:12" my-argnr="2" my-argname="prefix" file="lc_data/build_lc_data/lc_data/other_work.c" line="138" col="23" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:141:12" my-argnr="1" my-argname="s" file="lc_data/build_lc_data/lc_data/other_work.c" line="143" col="24" value="0"/>
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/other_work.c:141:12" my-argnr="2" my-argname="suffix" file="lc_data/build_lc_data/lc_data/other_work.c" line="143" col="40" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>lc_data/build_lc_data/include/address_map.h</filename>
+    <filename>lc_data/build_lc_data/include/db_work.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/app_config.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/assist_func.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/binary_log_types.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/dio_zlg.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/ini.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/log.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/modbus_protocol.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_alloc.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_command.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_list.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/client_plugin.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/plugin_auth_common.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_base.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_memory.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_com.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_time.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_version.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/tcp_socket.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/timer.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/trina_log.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/typelib.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/zlog.h</filename>
+    <filename>lc_data/build_lc_data/include/main.h</filename>
+    <filename>lc_data/build_lc_data/include/other_work.h</filename>
+    <filename>lc_data/build_lc_data/include/system.h</filename>
+    <filename>lc_data/build_lc_data/include/timed_check.h</filename>
+  </includes>
+  <hash>17900690044415231893</hash>
+</analyzerinfo>

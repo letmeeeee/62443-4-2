@@ -1,0 +1,9 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+xer_decode call:[memset,sizeof,xer_decoder] noreturn:[xer_decoder]
+xer__token_cb
+xer_next_token call:[assert,pxml_parse] noreturn:[assert]
+xer_check_tag call:[ASN_DEBUG,return] noreturn:[ASN_DEBUG]
+xer_decode_general call:[ASN_DEBUG,assert,body_receiver,opt_unexpected_tag_decoder,while,xer_check_tag,xer_next_token] noreturn:[ASN_DEBUG,while]
+xer_is_whitespace
+xer_skip_unknown call:[assert,return]

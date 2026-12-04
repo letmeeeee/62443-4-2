@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/common/inc/simple_allocator.h:40:1" call-funcname="MemoryAllocator_allocate" call-argnr="1" file="goose/goose_test/src/common/mem_alloc_linked_list.c" line="37" col="34" my-id="goose/libiec61850/src/common/inc/mem_alloc_linked_list.h:41:1" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/mem_alloc_linked_list.h:44:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/mem_alloc_linked_list.c" line="53" col="38" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/mem_alloc_linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/simple_allocator.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>17352177630667022179</hash>
+</analyzerinfo>

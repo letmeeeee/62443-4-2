@@ -1,0 +1,7 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+INTEGER_encode_der call:[ASN_DEBUG,der_encode_primitive] noreturn:[der_encode_primitive]
+INTEGER_decode_uper call:[ASN_DEBUG,Memory_calloc,Memory_free,Memory_malloc,Memory_realloc,asn_INTEGER2long,asn_long2INTEGER,per_get_few_bits,per_get_many_bits,sizeof,uper_get_length,while] noreturn:[ASN_DEBUG,while]
+INTEGER_encode_uper call:[ASN_DEBUG,asn_INTEGER2long,per_put_few_bits,per_put_many_bits,uper_put_length,while] noreturn:[while]
+asn_INTEGER2long call:[sizeof]
+asn_long2INTEGER call:[Memory_free,Memory_malloc,sizeof] noreturn:[Memory_free]

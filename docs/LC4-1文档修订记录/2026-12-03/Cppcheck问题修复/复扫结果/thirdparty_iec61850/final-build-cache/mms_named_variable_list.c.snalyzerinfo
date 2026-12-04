@@ -1,0 +1,12 @@
+MmsNamedVariableListEntry_create call:[Memory_malloc,StringUtils_copyString,sizeof] noreturn:[StringUtils_copyString]
+MmsNamedVariableListEntry_destroy call:[Memory_free] noreturn:[Memory_free]
+MmsNamedVariableListEntry_getDomain
+MmsNamedVariableListEntry_getVariableName
+MmsNamedVariableList_create call:[LinkedList_create,Memory_malloc,StringUtils_copyString,sizeof]
+MmsNamedVariableList_getDomain
+MmsNamedVariableList_getName
+MmsNamedVariableList_isDeletable
+MmsNamedVariableList_addVariable call:[LinkedList_add] noreturn:[LinkedList_add]
+MmsNamedVariableList_getVariableList
+deleteVariableListEntry call:[MmsNamedVariableListEntry_destroy] noreturn:[MmsNamedVariableListEntry_destroy]
+MmsNamedVariableList_destroy call:[LinkedList_destroyDeep,Memory_free] noreturn:[Memory_free]

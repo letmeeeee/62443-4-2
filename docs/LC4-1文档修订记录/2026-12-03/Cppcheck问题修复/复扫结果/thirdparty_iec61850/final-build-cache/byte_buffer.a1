@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;data&apos; can be declared as pointer to const" verbose="Parameter &apos;data&apos; can be declared as pointer to const" cwe="398" hash="9378781441935569320" file0="goose/goose_test/src/common/byte_buffer.c">
+            <location file="goose/goose_test/src/common/byte_buffer.c" line="70" column="46" info="Parameter &apos;data&apos; can be declared as pointer to const"/>
+            <symbol>data</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="2371103549392001099" file0="goose/goose_test/src/common/byte_buffer.c">
+            <location file="goose/goose_test/src/common/byte_buffer.c" line="98" column="34" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="6375994406219739118" file0="goose/goose_test/src/common/byte_buffer.c">
+            <location file="goose/goose_test/src/common/byte_buffer.c" line="104" column="35" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="5020858311130540702" file0="goose/goose_test/src/common/byte_buffer.c">
+            <location file="goose/goose_test/src/common/byte_buffer.c" line="110" column="32" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:43:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="57" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:46:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="64" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:49:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="72" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:52:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="87" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:55:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="100" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:61:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="106" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:58:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="112" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:64:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="118" col="17" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:49:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="72" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:52:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="87" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:55:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="100" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:61:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="106" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:58:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="112" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/byte_buffer.h:64:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/common/byte_buffer.c" line="118" col="17" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/byte_buffer.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>7673719826919759676</hash>
+</analyzerinfo>

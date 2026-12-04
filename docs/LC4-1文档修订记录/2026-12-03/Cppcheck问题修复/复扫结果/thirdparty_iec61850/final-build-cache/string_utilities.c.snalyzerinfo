@@ -1,0 +1,26 @@
+StringUtils_copySubString call:[Memory_malloc,memcpy]
+StringUtils_copyString call:[Memory_malloc,memcpy,strlen] noreturn:[memcpy]
+StringUtils_copyStringToBuffer call:[memcpy,strlen]
+StringUtils_copyStringToBufferAndReplace
+StringUtils_createStringFromBuffer call:[Memory_malloc,memcpy]
+StringUtils_createStringFromBufferInBuffer call:[memcpy]
+StringUtils_createStringFromBufferInBufferMax call:[memcpy]
+StringUtils_createStringInBuffer call:[StringUtils_appendString,va_arg,va_end,va_start] noreturn:[StringUtils_appendString,va_end]
+StringUtils_createString call:[Memory_malloc,strcpy,strlen,va_arg,va_end,va_start] noreturn:[strlen,va_end]
+StringUtils_concatString call:[Memory_malloc] noreturn:[Memory_malloc]
+StringUtils_copyStringMax call:[Memory_malloc] noreturn:[Memory_malloc]
+StringUtils_appendString
+StringUtils_replace call:[strlen]
+StringUtils_isDigit
+StringUtils_digitToInt call:[StringUtils_isDigit,return] noreturn:[return]
+StringUtils_digitsToInt call:[StringUtils_digitToInt]
+toInt
+StringUtils_createBufferFromHexString call:[strlen,toInt]
+StringUtils_startsWith
+StringUtils_endsWith call:[strcmp,strlen]
+getCharWeight call:[strchr]
+StringUtils_compareChars call:[getCharWeight,return] noreturn:[return]
+StringUtils_compareStrings call:[StringUtils_compareChars] noreturn:[StringUtils_compareChars]
+StringUtils_sortList call:[LinkedList_getData,StringUtils_compareStrings]
+convertHexStrToUint16 call:[strlen]
+StringUtils_convertIPv6AdddressStringToByteArray call:[convertHexStrToUint16,memcpy,strchr,strlen] noreturn:[strchr]

@@ -1,0 +1,11 @@
+freeNamedVariables call:[MmsVariableSpecification_destroy] noreturn:[MmsVariableSpecification_destroy]
+MmsDomain_create call:[LinkedList_create,Memory_calloc,StringUtils_copyString,sizeof]
+MmsDomain_destroy call:[LinkedList_destroyDeep,Memory_free,freeNamedVariables] noreturn:[LinkedList_destroyDeep,Memory_free]
+MmsDomain_getName
+MmsDomain_addJournal call:[LinkedList_add,LinkedList_create,MmsJournal_create] noreturn:[LinkedList_add,LinkedList_create]
+MmsDomain_getJournal call:[LinkedList_getData,LinkedList_getNext,strcmp] noreturn:[LinkedList_getNext]
+MmsDomain_addNamedVariableList call:[LinkedList_add]
+MmsDomain_getNamedVariableList call:[mmsServer_getNamedVariableListWithName]
+MmsDomain_deleteNamedVariableList call:[mmsServer_deleteVariableList] noreturn:[mmsServer_deleteVariableList]
+MmsDomain_getNamedVariableLists
+MmsDomain_getNamedVariable call:[MmsVariableSpecification_getNamedVariableRecursive,strchr,strcmp,strlen,strncmp] noreturn:[MmsVariableSpecification_getNamedVariableRecursive]

@@ -1,0 +1,5 @@
+Hal_getTimeInMs call:[gettimeofday,return]
+Hal_getTimeInNs call:[clock_gettime]
+Hal_setTimeInNs call:[clock_settime]
+Hal_getMonotonicTimeInMs call:[clock_gettime]
+Hal_getMonotonicTimeInNs call:[clock_gettime]

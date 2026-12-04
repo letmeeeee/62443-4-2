@@ -1,0 +1,172 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;pcsnum&gt;=0&apos; is always true" verbose="Condition &apos;pcsnum&gt;=0&apos; is always true" cwe="571" hash="8765560569411237506" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="328" column="37" info="Condition &apos;pcsnum&gt;=0&apos; is always true"/>
+            <location file="logger/web_server/web_server.c" line="325" column="49" info="Assignment &apos;pcsnum=PCSnum_calculate(Temp.D16)&apos;, assigned value is greater than -1"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="18222134287472219590" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="839" column="25"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="4433740836950972029" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="892" column="29"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;numbytes&apos; can be reduced." verbose="The scope of the variable &apos;numbytes&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="1470719510928803137" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="123" column="9"/>
+            <symbol>numbytes</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;MStar&apos; can be reduced." verbose="The scope of the variable &apos;MStar&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="8693388274466754641" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="141" column="12"/>
+            <symbol>MStar</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;dev_add&apos; can be reduced." verbose="The scope of the variable &apos;dev_add&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="11433840955286692105" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="143" column="11"/>
+            <symbol>dev_add</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcsnum&apos; can be reduced." verbose="The scope of the variable &apos;pcsnum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="3342343066830192968" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="148" column="9"/>
+            <symbol>pcsnum</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sys_num&apos; can be reduced." verbose="The scope of the variable &apos;sys_num&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="3200866878264275516" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="150" column="9"/>
+            <symbol>sys_num</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;Temp.D16&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;Temp.D16&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="17822420776339010456" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="286" column="37" info="Unsigned positive"/>
+            <symbol>Temp.D16</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;Temp.D16&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;Temp.D16&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="16298260058296415486" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="292" column="37" info="Unsigned positive"/>
+            <symbol>Temp.D16</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;pcsnum&apos; shadows outer variable" verbose="Local variable &apos;pcsnum&apos; shadows outer variable" cwe="398" hash="17636406723087867599" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="579" column="29" info="Shadow local variable"/>
+            <location file="logger/web_server/web_server.c" line="148" column="9" info="Shadowed variable"/>
+            <symbol>pcsnum</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;sys_num&apos; shadows outer variable" verbose="Local variable &apos;sys_num&apos; shadows outer variable" cwe="398" hash="6692574772745127819" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="542" column="35" info="Shadow local variable"/>
+            <location file="logger/web_server/web_server.c" line="150" column="9" info="Shadowed variable"/>
+            <symbol>sys_num</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="9860336958045338752" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="153" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;pserver_fd&apos; can be declared as pointer to const" verbose="Parameter &apos;pserver_fd&apos; can be declared as pointer to const" cwe="398" hash="5055484889709996098" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="796" column="60" info="Parameter &apos;pserver_fd&apos; can be declared as pointer to const"/>
+            <symbol>pserver_fd</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="3766461884065732116" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="864" column="34" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;used&apos; is assigned a value that is never used." verbose="Variable &apos;used&apos; is assigned a value that is never used." cwe="563" hash="1006061217128834209" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="91" column="18"/>
+            <symbol>used</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;numbytes&apos; is assigned a value that is never used." verbose="Variable &apos;numbytes&apos; is assigned a value that is never used." cwe="563" hash="14026246231013896260" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="123" column="18"/>
+            <symbol>numbytes</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;MStar&apos; is assigned a value that is never used." verbose="Variable &apos;MStar&apos; is assigned a value that is never used." cwe="563" hash="12331337206454778532" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="141" column="18"/>
+            <symbol>MStar</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dev_add&apos; is assigned a value that is never used." verbose="Variable &apos;dev_add&apos; is assigned a value that is never used." cwe="563" hash="5903638087700629434" file0="logger/web_server/web_server.c">
+            <location file="logger/web_server/web_server.c" line="143" column="19"/>
+            <symbol>dev_add</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/web_server/web_server.c" line="217" col="13" call-argexpr="new_fd_thread" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/web_server/web_server.c" line="212" col="31" info="Assuming that condition &apos;new_fd_thread&gt;0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/web_server/web_server.c" line="232" col="17" call-argexpr="new_fd_thread" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/web_server/web_server.c" line="227" col="35" info="Assuming that condition &apos;new_fd_thread&gt;0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="1" file="logger/web_server/web_server.c" line="337" col="60" call-argexpr="pcsnum" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/web_server/web_server.c" line="328" col="37" info="Assuming that condition &apos;pcsnum&gt;=0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="2" file="logger/web_server/web_server.c" line="337" col="60" call-argexpr="&amp;pcsreq" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="8" file="logger/web_server/web_server.c" line="338" col="29" call-argexpr="pcsnum" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/web_server/web_server.c" line="328" col="37" info="Assuming that condition &apos;pcsnum&gt;=0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/web_server/web_server.c:74:13" call-funcname="Hex_To_String" call-argnr="1" file="logger/web_server/web_server.c" line="352" col="42" call-argexpr="logstr" call-argvaluetype="7" call-argvalue="100" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="10" file="logger/web_server/web_server.c" line="354" col="25" call-argexpr="logstr" call-argvaluetype="7" call-argvalue="100" call-argvalue-ufr="0"/><function-call call-id="logger/base/main.h:360:6" call-funcname="Do_System" call-argnr="1" file="logger/web_server/web_server.c" line="373" col="34" call-argexpr="time_str" call-argvaluetype="7" call-argvalue="36" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="8" file="logger/web_server/web_server.c" line="375" col="25" call-argexpr="time_str" call-argvaluetype="7" call-argvalue="36" call-argvalue-ufr="0"/><function-call call-id="logger/base/main.h:360:6" call-funcname="Do_System" call-argnr="1" file="logger/web_server/web_server.c" line="489" col="38" call-argexpr="time_str" call-argvaluetype="7" call-argvalue="36" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="8" file="logger/web_server/web_server.c" line="492" col="29" call-argexpr="time_str" call-argvaluetype="7" call-argvalue="36" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:155:7" call-funcname="Set_In_Sys" call-argnr="1" file="logger/web_server/web_server.c" line="555" col="43" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:155:7" call-funcname="Set_In_Sys" call-argnr="1" file="logger/web_server/web_server.c" line="561" col="43" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:155:7" call-funcname="Set_In_Sys" call-argnr="1" file="logger/web_server/web_server.c" line="566" col="43" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:155:7" call-funcname="Set_In_Sys" call-argnr="1" file="logger/web_server/web_server.c" line="571" col="43" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="1" file="logger/web_server/web_server.c" line="715" col="60" call-argexpr="pcsnum" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/web_server/web_server.c" line="582" col="59" info="Assignment &apos;pcsnum=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/pcs/pcs_write_queue.h:47:6" call-funcname="Pcs_Write_Enqueue_Dedup_By_Addr" call-argnr="2" file="logger/web_server/web_server.c" line="715" col="60" call-argexpr="&amp;pcsreq" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/web_server/web_server.c" line="770" col="33" call-argexpr="new_fd_thread" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/web_server/web_server.c" line="765" col="51" info="Assuming that condition &apos;new_fd_thread&gt;0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/base/timed_check.h:39:7" call-funcname="Get_EMS_Comm" call-argnr="1" file="logger/web_server/web_server.c" line="875" col="49" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/web_server/web_server.c:796:33" call-funcname="Accept_Client_Connect" call-argnr="1" file="logger/web_server/web_server.c" line="891" col="50" call-argexpr="&amp;sockfd_service" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/web_server/web_server.c:74:13" my-argnr="1" my-argname="out" file="logger/web_server/web_server.c" line="76" col="26" value="0"/>
+    <unsafe-usage my-id="logger/web_server/web_server.c:796:33" my-argnr="1" my-argname="pserver_fd" file="logger/web_server/web_server.c" line="802" col="50" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/web_server/web_server.c:74:13" my-argnr="1" my-argname="out" file="logger/web_server/web_server.c" line="76" col="26" value="0"/>
+    <unsafe-usage my-id="logger/web_server/web_server.c:796:33" my-argnr="1" my-argname="pserver_fd" file="logger/web_server/web_server.c" line="802" col="50" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>7847308305727204935</hash>
+</analyzerinfo>

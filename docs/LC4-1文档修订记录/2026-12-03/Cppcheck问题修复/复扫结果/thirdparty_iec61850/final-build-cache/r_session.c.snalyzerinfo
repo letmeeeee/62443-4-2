@@ -1,0 +1,30 @@
+printBuffer call:[printf] noreturn:[printf]
+RSessionKeyMaterial_create call:[Memory_calloc,Memory_free,Memory_malloc,memcpy,sizeof] noreturn:[memcpy]
+RSessionKeyMaterial_destroy call:[Memory_free] noreturn:[Memory_free]
+RSession_create call:[LinkedList_create,Memory_calloc,Semaphore_create,UdpSocket_create,sizeof]
+RSession_setSecurity
+RSession_setLocalAddress call:[Memory_free,StringUtils_copyString] noreturn:[StringUtils_copyString]
+RSession_addMulticastGroup call:[UdpSocket_addGroupMembership]
+RSession_setMulticastTtl call:[UdpSocket_setMulticastTtl]
+RSession_setRemoteAddress call:[Memory_free,StringUtils_copyString]
+RSession_start call:[UdpSocket_bind] noreturn:[UdpSocket_bind]
+RSession_stop call:[Semaphore_post,Semaphore_wait,Socket_destroy]
+encodeUInt16FixedSize
+encodeInt16FixedSize
+encodeUInt32FixedSize
+decodeUInt32FixedSize
+decodeUInt16FixedSize
+decodeInt16FixedSize
+lookupKey call:[RSession_setActiveKey]
+parseSessionMessage call:[Memory_malloc,RSessionCrypto_createHMAC,RSessionCrypto_gcmAuthAndDecrypt,decodeInt16FixedSize,decodeUInt16FixedSize,decodeUInt32FixedSize,handler,lookupKey,memcmp,memcpy] noreturn:[Memory_malloc,handler,memcpy]
+encodePacket call:[RSessionCrypto_createHMAC,RSessionCrypto_createRandomData,RSessionCrypto_gcmEncryptAndTag,encodeInt16FixedSize,encodeUInt16FixedSize,encodeUInt32FixedSize,memcpy,printBuffer] noreturn:[encodeUInt32FixedSize]
+RSession_sendMessage call:[Memory_malloc,UdpSocket_create,UdpSocket_sendTo,encodePacket,printBuffer] noreturn:[UdpSocket_create]
+RSession_setBufferSize
+RSession_receiveMessage call:[Memory_malloc,Semaphore_post,Semaphore_wait,UdpSocket_receiveFrom,parseSessionMessage] noreturn:[parseSessionMessage]
+RSession_addKey call:[LinkedList_add,RSessionKeyMaterial_create,Semaphore_post,Semaphore_wait]
+getKeyById call:[LinkedList_getData,LinkedList_getNext] noreturn:[LinkedList_getNext]
+RSession_removeKey call:[LinkedList_remove,RSessionKeyMaterial_destroy,Semaphore_post,Semaphore_wait,getKeyById] noreturn:[RSessionKeyMaterial_destroy]
+RSession_removeAllKeys call:[LinkedList_create,LinkedList_destroyDeep,Semaphore_post,Semaphore_wait] noreturn:[Semaphore_post]
+RSession_setActiveKey call:[Semaphore_post,Semaphore_wait,getKeyById]
+RSession_destroy call:[LinkedList_destroyDeep,Memory_free,Semaphore_destroy,Socket_destroy] noreturn:[LinkedList_destroyDeep,Memory_free,Semaphore_destroy,Socket_destroy]
+RSession_getSocket call:[return]

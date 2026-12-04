@@ -1,0 +1,90 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/mms/iso_acse/acse.c">
+            <location file="goose/goose_test/src/mms/iso_acse/acse.c" line="0" column="0"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;authMechanism&apos; can be declared as pointer to const" verbose="Parameter &apos;authMechanism&apos; can be declared as pointer to const" cwe="398" hash="5692910545627988454" file0="goose/goose_test/src/mms/iso_acse/acse.c">
+            <location file="goose/goose_test/src/mms/iso_acse/acse.c" line="42" column="33" info="Parameter &apos;authMechanism&apos; can be declared as pointer to const"/>
+            <symbol>authMechanism</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="3638432966722832886" file0="goose/goose_test/src/mms/iso_acse/acse.c">
+            <location file="goose/goose_test/src/mms/iso_acse/acse.c" line="537" column="63" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:60:1" call-funcname="authenticateClient" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="111" col="34" call-argexpr="mechanism" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="91" col="23" info="Assuming that condition &apos;mechanism==ACSE_AUTH_NONE&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="131" col="41" call-argexpr="&amp;len" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="131" col="41" call-argexpr="len" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="198" col="41" call-argexpr="&amp;len" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="198" col="41" call-argexpr="len" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="226" col="45" call-argexpr="&amp;len" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:36:1" call-funcname="BerDecoder_decodeUint32" call-argnr="3" file="goose/goose_test/src/mms/iso_acse/acse.c" line="230" col="45" call-argexpr="bufPos" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="227" col="24" info="Assuming that condition &apos;bufPos&lt;0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="250" col="49" call-argexpr="&amp;len" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:118:1" call-funcname="parseUserInformation" call-argnr="3" file="goose/goose_test/src/mms/iso_acse/acse.c" line="254" col="46" call-argexpr="bufPos" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="251" col="28" info="Assuming that condition &apos;bufPos&lt;0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:118:1" call-funcname="parseUserInformation" call-argnr="5" file="goose/goose_test/src/mms/iso_acse/acse.c" line="254" col="46" call-argexpr="&amp;userInfoValid" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="298" col="41" call-argexpr="&amp;len" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="373" col="45" call-argexpr="&amp;len" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="397" col="49" call-argexpr="&amp;len" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:118:1" call-funcname="parseUserInformation" call-argnr="3" file="goose/goose_test/src/mms/iso_acse/acse.c" line="406" col="46" call-argexpr="bufPos" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="399" col="28" info="Assuming that condition &apos;bufPos&lt;0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:118:1" call-funcname="parseUserInformation" call-argnr="5" file="goose/goose_test/src/mms/iso_acse/acse.c" line="406" col="46" call-argexpr="&amp;userInfoValid" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:83:1" call-funcname="checkAuthentication" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="429" col="28" call-argexpr="authMechanism" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="289" col="30" info="Assignment &apos;authMechanism=NULL&apos;, assigned value is 0"/>
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="293" col="19" info="Assuming condition is false"/>
+</function-call><function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:83:1" call-funcname="checkAuthentication" call-argnr="3" file="goose/goose_test/src/mms/iso_acse/acse.c" line="429" col="28" call-argexpr="authMechLen" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="290" col="23" info="Assignment &apos;authMechLen=0&apos;, assigned value is 0"/>
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="293" col="19" info="Assuming condition is false"/>
+</function-call><function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:83:1" call-funcname="checkAuthentication" call-argnr="4" file="goose/goose_test/src/mms/iso_acse/acse.c" line="429" col="28" call-argexpr="authValue" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="287" col="26" info="Assignment &apos;authValue=NULL&apos;, assigned value is 0"/>
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="293" col="19" info="Assuming condition is false"/>
+</function-call><function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:83:1" call-funcname="checkAuthentication" call-argnr="5" file="goose/goose_test/src/mms/iso_acse/acse.c" line="429" col="28" call-argexpr="authValueLen" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="288" col="24" info="Assignment &apos;authValueLen=0&apos;, assigned value is 0"/>
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="293" col="19" info="Assuming condition is false"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="491" col="37" call-argexpr="&amp;len" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_decode.h:30:1" call-funcname="BerDecoder_decodeLength" call-argnr="2" file="goose/goose_test/src/mms/iso_acse/acse.c" line="491" col="37" call-argexpr="len" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/acse.h:81:1" call-funcname="AcseConnection_createAssociateResponseMessage" call-argnr="4" file="goose/goose_test/src/mms/iso_acse/acse.c" line="533" col="50" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_encoder.h:41:1" call-funcname="BerEncoder_encodeTL" call-argnr="4" file="goose/goose_test/src/mms/iso_acse/acse.c" line="589" col="33" call-argexpr="bufPos" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="587" col="18" info="Assignment &apos;bufPos=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_encoder.h:41:1" call-funcname="BerEncoder_encodeTL" call-argnr="4" file="goose/goose_test/src/mms/iso_acse/acse.c" line="735" col="33" call-argexpr="bufPos" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_acse/acse.c" line="733" col="18" info="Assignment &apos;bufPos=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:42:1" call-funcname="checkAuthMechanismName" call-argnr="1" file="goose/goose_test/src/mms/iso_acse/acse.c" line="89" col="49" my-id="goose/goose_test/src/mms/iso_acse/acse.c:83:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:60:1" call-funcname="authenticateClient" call-argnr="3" file="goose/goose_test/src/mms/iso_acse/acse.c" line="111" col="16" my-id="goose/goose_test/src/mms/iso_acse/acse.c:83:1" my-argnr="4"/>
+<function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:118:1" call-funcname="parseUserInformation" call-argnr="1" file="goose/goose_test/src/mms/iso_acse/acse.c" line="254" col="26" my-id="goose/goose_test/src/mms/iso_acse/acse.c:184:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_acse/acse.c:282:1" call-funcname="parseAarqPdu" call-argnr="1" file="goose/goose_test/src/mms/iso_acse/acse.c" line="504" col="22" my-id="goose/libiec61850/src/mms/inc_private/acse.h:75:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/acse.h:81:1" call-funcname="AcseConnection_createAssociateResponseMessage" call-argnr="1" file="goose/goose_test/src/mms/iso_acse/acse.c" line="533" col="5" my-id="goose/libiec61850/src/mms/inc_private/acse.h:78:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/acse.h:81:1" call-funcname="AcseConnection_createAssociateResponseMessage" call-argnr="3" file="goose/goose_test/src/mms/iso_acse/acse.c" line="533" col="5" my-id="goose/libiec61850/src/mms/inc_private/acse.h:78:1" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_acse/acse.c:60:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_acse/acse.c" line="79" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_acse/acse.c:83:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_acse/acse.c" line="85" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/acse.h:72:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_acse/acse.c" line="451" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/acse.h:89:1" my-argnr="2" my-argname="isoParameters" file="goose/goose_test/src/mms/iso_acse/acse.c" line="651" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/acse.h:96:1" my-argnr="2" my-argname="writeBuffer" file="goose/goose_test/src/mms/iso_acse/acse.c" line="838" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/acse.h:99:1" my-argnr="2" my-argname="writeBuffer" file="goose/goose_test/src/mms/iso_acse/acse.c" line="860" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/acse.h:102:1" my-argnr="2" my-argname="writeBuffer" file="goose/goose_test/src/mms/iso_acse/acse.c" line="878" col="23" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_acse/acse.c:60:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_acse/acse.c" line="79" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/acse.h:89:1" my-argnr="2" my-argname="isoParameters" file="goose/goose_test/src/mms/iso_acse/acse.c" line="651" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/acse.h:96:1" my-argnr="2" my-argname="writeBuffer" file="goose/goose_test/src/mms/iso_acse/acse.c" line="838" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/acse.h:99:1" my-argnr="2" my-argname="writeBuffer" file="goose/goose_test/src/mms/iso_acse/acse.c" line="860" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/acse.h:102:1" my-argnr="2" my-argname="writeBuffer" file="goose/goose_test/src/mms/iso_acse/acse.c" line="878" col="23" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_ciphers.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_socket.h</filename>
+    <filename>goose/libiec61850/src/common/inc/buffer_chain.h</filename>
+    <filename>goose/libiec61850/src/common/inc/byte_buffer.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/iso_connection_parameters.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/acse.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_decode.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_encoder.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>6787079947032818147</hash>
+</analyzerinfo>

@@ -1,0 +1,9 @@
+add_ms
+hb_thread call:[Modbus_TCP_Write_Heart,add_ms,clock_gettime,clock_nanosleep,pthread_cond_wait,pthread_mutex_lock,pthread_mutex_unlock,while] noreturn:[add_ms,clock_nanosleep,pthread_cond_wait]
+hb_create call:[calloc,pthread_cond_init,pthread_mutex_init,sizeof]
+hb_destroy call:[free,pthread_cond_destroy,pthread_mutex_destroy] noreturn:[free]
+hb_start call:[pthread_create,pthread_mutex_lock,pthread_mutex_unlock]
+hb_stop call:[pthread_cond_broadcast,pthread_join,pthread_mutex_lock,pthread_mutex_unlock] noreturn:[pthread_join]
+hb_pause call:[pthread_mutex_lock,pthread_mutex_unlock] noreturn:[pthread_mutex_unlock]
+hb_resume call:[pthread_cond_broadcast,pthread_mutex_lock,pthread_mutex_unlock] noreturn:[pthread_mutex_unlock]
+hb_update_channel call:[pthread_mutex_lock,pthread_mutex_unlock] noreturn:[pthread_mutex_unlock]

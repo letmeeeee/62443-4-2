@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <includes>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+  </includes>
+  <hash>17450127698169846085</hash>
+</analyzerinfo>

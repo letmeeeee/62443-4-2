@@ -1,0 +1,6 @@
+Asn1PrimitiveValue_create call:[Memory_calloc,Memory_free,Memory_malloc,sizeof]
+Asn1PrimitiveValue_clone call:[Memory_free,Memory_malloc,memcpy,sizeof] noreturn:[memcpy]
+Asn1PrimitivaValue_compare call:[memcmp]
+Asn1PrimitiveValue_getSize
+Asn1PrimitiveValue_getMaxSize
+Asn1PrimitiveValue_destroy call:[Memory_free] noreturn:[Memory_free]

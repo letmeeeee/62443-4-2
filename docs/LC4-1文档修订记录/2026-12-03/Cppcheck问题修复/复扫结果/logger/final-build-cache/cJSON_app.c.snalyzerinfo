@@ -1,0 +1,5 @@
+save_rom_data call:[cJSON_AddItemToObject,cJSON_AddStringToObject,cJSON_CreateDoubleArray,cJSON_CreateIntArray,cJSON_CreateObject,cJSON_Delete,cJSON_Print,fclose,fopen,fputs] noreturn:[cJSON_Delete,fclose]
+Read_Rom_Data call:[cJSON_Delete,cJSON_GetArrayItem,cJSON_GetArraySize,cJSON_GetObjectItem,cJSON_Parse,exit,fclose,fopen,fread,printf,sizeof] noreturn:[exit,fclose]
+Sys_Rom_Data_Init global:[backup_g_sys_rom_data,default_g_sys_rom_data,g_sys_rom_data] call:[Read_Rom_Data,access,printf,save_rom_data] noreturn:[printf,save_rom_data]
+Sys_Rom_Data_Check global:[backup_g_sys_rom_data,g_sys_rom_data] call:[printf,save_rom_data,sizeof,sleep] noreturn:[printf,sleep]
+Sys_Rom_Data_Task call:[Sys_Rom_Data_Check,Sys_Rom_Data_Init,sleep] noreturn:[sleep]

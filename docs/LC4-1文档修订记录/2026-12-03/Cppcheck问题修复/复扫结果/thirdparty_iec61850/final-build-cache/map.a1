@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;key1&apos; can be declared as pointer to const. However it seems that &apos;comparePointerKeys&apos; is a callback function, if &apos;key1&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;key1&apos; can be declared as pointer to const. However it seems that &apos;comparePointerKeys&apos; is a callback function, if &apos;key1&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" hash="4986256665972838631" file0="goose/goose_test/src/common/map.c">
+            <location file="goose/goose_test/src/common/map.c" line="34" column="26" info="Parameter &apos;key1&apos; can be declared as pointer to const"/>
+            <location file="goose/goose_test/src/common/map.c" line="47" column="24" info="You might need to cast the function pointer here"/>
+            <symbol>key1</symbol>
+        </error>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;key2&apos; can be declared as pointer to const. However it seems that &apos;comparePointerKeys&apos; is a callback function, if &apos;key2&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;key2&apos; can be declared as pointer to const. However it seems that &apos;comparePointerKeys&apos; is a callback function, if &apos;key2&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" hash="13270389102573671719" file0="goose/goose_test/src/common/map.c">
+            <location file="goose/goose_test/src/common/map.c" line="34" column="38" info="Parameter &apos;key2&apos; can be declared as pointer to const"/>
+            <location file="goose/goose_test/src/common/map.c" line="47" column="24" info="You might need to cast the function pointer here"/>
+            <symbol>key2</symbol>
+        </error>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/map.h:43:1" my-argnr="1" my-argname="map" file="goose/goose_test/src/common/map.c" line="54" col="28" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/map.h:46:1" my-argnr="1" my-argname="map" file="goose/goose_test/src/common/map.c" line="63" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/map.h:49:1" my-argnr="1" my-argname="map" file="goose/goose_test/src/common/map.c" line="71" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/map.h:52:1" my-argnr="1" my-argname="map" file="goose/goose_test/src/common/map.c" line="102" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/map.h:55:1" my-argnr="1" my-argname="map" file="goose/goose_test/src/common/map.c" line="119" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/map.h:58:1" my-argnr="1" my-argname="map" file="goose/goose_test/src/common/map.c" line="138" col="26" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/map.h:49:1" my-argnr="1" my-argname="map" file="goose/goose_test/src/common/map.c" line="71" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/map.h:52:1" my-argnr="1" my-argname="map" file="goose/goose_test/src/common/map.c" line="102" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/map.h:55:1" my-argnr="1" my-argname="map" file="goose/goose_test/src/common/map.c" line="119" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/map.h:58:1" my-argnr="1" my-argname="map" file="goose/goose_test/src/common/map.c" line="138" col="26" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/map.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>11039900546090106904</hash>
+</analyzerinfo>

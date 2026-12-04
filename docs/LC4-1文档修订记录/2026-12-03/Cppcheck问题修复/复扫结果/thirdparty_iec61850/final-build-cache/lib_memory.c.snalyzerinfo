@@ -1,0 +1,6 @@
+noMemoryAvailableHandler global:[exceptionHandler,exceptionHandlerParameter] call:[exceptionHandler] noreturn:[exceptionHandler]
+Memory_installExceptionHandler global:[exceptionHandler,exceptionHandlerParameter]
+Memory_malloc call:[malloc,noMemoryAvailableHandler] noreturn:[noMemoryAvailableHandler]
+Memory_calloc call:[calloc,noMemoryAvailableHandler] noreturn:[noMemoryAvailableHandler]
+Memory_realloc call:[noMemoryAvailableHandler,realloc] noreturn:[noMemoryAvailableHandler]
+Memory_free call:[free] noreturn:[free]

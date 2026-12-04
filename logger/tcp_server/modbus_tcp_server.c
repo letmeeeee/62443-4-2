@@ -137,6 +137,7 @@ INT16U PCSnum_calculate(INT16U address)
 
         return  3;   // 返回PCS编号3
     }
+    return (INT16U)-1;
 }
 /**
 * @brief 关闭EMS客户端连接
@@ -413,7 +414,7 @@ static void* Server_Handle_Data(void *arg)
                     pcsnum =PCSnum_calculate(Temp.D16);
                     sys_num = (pcsnum>= 2) ? 1 : 0;
                     //  LOG_INFO("pcsnum=%d,sys_num=%d",pcsnum,sys_num);
-                    if ((pcsnum >= 0)&&(((Temp.D16<27046+sys_num*300))||(Temp.D16>27052+sys_num*300)))
+                    if ((pcsnum < MAX_PCS_NUM)&&(((Temp.D16<27046+sys_num*300))||(Temp.D16>27052+sys_num*300)))
                     {
                         if(((Temp.D16<=27203+sys_num*300)&&(Temp.D16>=27200+sys_num*300))||(Temp.D16>=27208+sys_num*300&&Temp.D16<=27211+sys_num*300)||(Temp.D16>=27216+sys_num*300&&Temp.D16<=27219+sys_num*300))
                         {

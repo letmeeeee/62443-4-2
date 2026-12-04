@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;strDateH&lt;strDateBeginH&apos; is always true" verbose="Condition &apos;strDateH&lt;strDateBeginH&apos; is always true" cwe="571" hash="6724999291563574144" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="47" column="56" info="Condition &apos;strDateH&lt;strDateBeginH&apos; is always true"/>
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="47" column="27" info="Assuming that condition &apos;strDateH==strDateEndH&apos; is not redundant"/>
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="43" column="37" info="Assuming condition is false"/>
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="41" column="20" info="Assuming that condition &apos;strDateEndH&lt;strDateBeginH&apos; is not redundant"/>
+        </error>
+        <error id="ftimeCalled" severity="style" msg="Obsolescent function &apos;ftime&apos; called. It is recommended to use &apos;time&apos;, &apos;gettimeofday&apos; or &apos;clock_gettime&apos; instead." verbose="Obsolescent function &apos;ftime&apos; called. It is recommended to use &apos;time&apos;, &apos;gettimeofday&apos; or &apos;clock_gettime&apos; instead." cwe="477" hash="14281964307448131586" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="101" column="14"/>
+        </error>
+        <error id="localtimeCalled" severity="portability" msg="Non reentrant function &apos;localtime&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;localtime_r&apos;." verbose="Non reentrant function &apos;localtime&apos; called. For threadsafe applications it is recommended to use the reentrant replacement function &apos;localtime_r&apos;." cwe="477" hash="16587421048145965728" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="131" column="22"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="2215740757917512785" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="143" column="9"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;p&apos; can be declared as pointer to const" verbose="Parameter &apos;p&apos; can be declared as pointer to const" cwe="398" hash="18403653741690761653" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="26" column="84" info="Parameter &apos;p&apos; can be declared as pointer to const"/>
+            <symbol>p</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;tblock&apos; can be declared as pointer to const" verbose="Variable &apos;tblock&apos; can be declared as pointer to const" cwe="398" hash="3143996503455536313" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="115" column="16" info="Variable &apos;tblock&apos; can be declared as pointer to const"/>
+            <symbol>tblock</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="2530561459451224474" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="118" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="3030728550597429206" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="111" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;ret&apos; is assigned a value that is never used." verbose="Variable &apos;ret&apos; is assigned a value that is never used." cwe="563" hash="5958045166708883886" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="111" column="20"/>
+            <symbol>ret</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;longBuf&apos; is assigned a value that is never used." verbose="Variable &apos;longBuf&apos; is assigned a value that is never used." cwe="563" hash="730375925685023124" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="112" column="22"/>
+            <symbol>longBuf</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;shortBuf&apos; is assigned a value that is never used." verbose="Variable &apos;shortBuf&apos; is assigned a value that is never used." cwe="563" hash="7266332137769788842" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="112" column="42"/>
+            <symbol>shortBuf</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;timer&apos; is assigned a value that is never used." verbose="Variable &apos;timer&apos; is assigned a value that is never used." cwe="563" hash="8820452248316001766" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="113" column="18"/>
+            <symbol>timer</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="9345443465425018107" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="118" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;current_period&apos; is assigned a value that is never used." verbose="Variable &apos;current_period&apos; is assigned a value that is never used." cwe="563" hash="914287388387280628" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="116" column="26"/>
+            <symbol>current_period</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;current_period_pre&apos; is assigned a value that is never used." verbose="Variable &apos;current_period_pre&apos; is assigned a value that is never used." cwe="563" hash="4934867076181815040" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="116" column="46"/>
+            <symbol>current_period_pre</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Datatemp1" verbose="Unused variable: Datatemp1" cwe="563" hash="13458284715728559985" file0="lc_data/build_lc_data/lc_data/timed_work.c">
+            <location file="lc_data/build_lc_data/lc_data/timed_work.c" line="117" column="14"/>
+            <symbol>Datatemp1</symbol>
+        </error>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/timed_work.c:26:22" my-argnr="3" my-argname="p" file="lc_data/build_lc_data/lc_data/timed_work.c" line="33" col="36" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="lc_data/build_lc_data/lc_data/timed_work.c:26:22" my-argnr="3" my-argname="p" file="lc_data/build_lc_data/lc_data/timed_work.c" line="33" col="36" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>lc_data/build_lc_data/include/address_map.h</filename>
+    <filename>lc_data/build_lc_data/include/db_work_ex.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/app_config.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/assist_func.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/binary_log_types.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/dio_zlg.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/ini.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/log.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/modbus_protocol.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_alloc.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_command.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/my_list.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/client_plugin.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/plugin_auth_common.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_base.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql/psi/psi_memory.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_com.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_time.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/mysql_version.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/tcp_socket.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/timer.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/typelib.h</filename>
+    <filename>lc_data/build_lc_data/include/lib/zlog.h</filename>
+    <filename>lc_data/build_lc_data/include/main.h</filename>
+    <filename>lc_data/build_lc_data/include/system.h</filename>
+    <filename>lc_data/build_lc_data/include/timed_work.h</filename>
+  </includes>
+  <hash>12358193604295129465</hash>
+</analyzerinfo>

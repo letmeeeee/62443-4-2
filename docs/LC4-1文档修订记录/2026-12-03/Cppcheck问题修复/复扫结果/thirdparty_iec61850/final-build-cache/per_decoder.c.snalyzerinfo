@@ -1,0 +1,3 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+uper_decode call:[ASN_DEBUG,memset,sizeof,uper_decoder,while] noreturn:[while]

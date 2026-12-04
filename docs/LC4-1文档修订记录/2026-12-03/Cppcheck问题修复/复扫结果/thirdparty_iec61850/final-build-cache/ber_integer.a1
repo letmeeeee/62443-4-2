@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;buf&apos; can be declared as pointer to const" verbose="Parameter &apos;buf&apos; can be declared as pointer to const" cwe="398" hash="14329180660510753465" file0="goose/goose_test/src/mms/asn1/ber_integer.c">
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="55" column="38" info="Parameter &apos;buf&apos; can be declared as pointer to const"/>
+            <symbol>buf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;value&apos; can be declared as pointer to const" verbose="Parameter &apos;value&apos; can be declared as pointer to const" cwe="398" hash="17215616117176760040" file0="goose/goose_test/src/mms/asn1/ber_integer.c">
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="77" column="76" info="Parameter &apos;value&apos; can be declared as pointer to const"/>
+            <symbol>value</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;valueBuffer&apos; can be declared as pointer to const" verbose="Variable &apos;valueBuffer&apos; can be declared as pointer to const" cwe="398" hash="3192700134097223750" file0="goose/goose_test/src/mms/asn1/ber_integer.c">
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="117" column="14" info="Variable &apos;valueBuffer&apos; can be declared as pointer to const"/>
+            <symbol>valueBuffer</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;valueBuffer&apos; can be declared as pointer to const" verbose="Variable &apos;valueBuffer&apos; can be declared as pointer to const" cwe="398" hash="11239150852193883950" file0="goose/goose_test/src/mms/asn1/ber_integer.c">
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="151" column="14" info="Variable &apos;valueBuffer&apos; can be declared as pointer to const"/>
+            <symbol>valueBuffer</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;buf&apos; can be declared as pointer to const" verbose="Variable &apos;buf&apos; can be declared as pointer to const" cwe="398" hash="9495166911566431906" file0="goose/goose_test/src/mms/asn1/ber_integer.c">
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="216" column="14" info="Variable &apos;buf&apos; can be declared as pointer to const"/>
+            <symbol>buf</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;buf&apos; can be declared as pointer to const" verbose="Variable &apos;buf&apos; can be declared as pointer to const" cwe="398" hash="5132809030616112146" file0="goose/goose_test/src/mms/asn1/ber_integer.c">
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="231" column="14" info="Variable &apos;buf&apos; can be declared as pointer to const"/>
+            <symbol>buf</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;buf&apos; can be declared as pointer to const" verbose="Variable &apos;buf&apos; can be declared as pointer to const" cwe="398" hash="5858623182385329314" file0="goose/goose_test/src/mms/asn1/ber_integer.c">
+            <location file="goose/goose_test/src/mms/asn1/ber_integer.c" line="243" column="14" info="Variable &apos;buf&apos; can be declared as pointer to const"/>
+            <symbol>buf</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/src/mms/asn1/ber_integer.c:29:1" call-funcname="setIntegerValue" call-argnr="2" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="135" col="27" call-argexpr="byteBuffer" call-argvaluetype="7" call-argvalue="3" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/mms/asn1/ber_integer.c:29:1" call-funcname="setIntegerValue" call-argnr="2" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="169" col="27" call-argexpr="byteBuffer" call-argvaluetype="7" call-argvalue="5" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/ber_encoder.h:98:1" call-funcname="BerEncoder_revertByteOrder" call-argnr="1" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="32" col="5" my-id="goose/goose_test/src/mms/asn1/ber_integer.c:29:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/src/mms/asn1/ber_integer.c:29:1" call-funcname="setIntegerValue" call-argnr="1" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="97" col="12" my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:43:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/asn1/ber_integer.c:29:1" call-funcname="setIntegerValue" call-argnr="1" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="135" col="12" my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:52:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/asn1/ber_integer.c:29:1" call-funcname="setIntegerValue" call-argnr="1" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="144" col="12" my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:49:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/asn1/ber_integer.c:29:1" call-funcname="setIntegerValue" call-argnr="1" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="169" col="12" my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:55:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/asn1/ber_integer.c:29:1" call-funcname="setIntegerValue" call-argnr="1" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="197" col="12" my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:67:1" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/mms/asn1/ber_integer.c:29:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="37" col="17" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:40:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="79" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:40:1" my-argnr="2" my-argname="value" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="79" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:70:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="216" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:73:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="231" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:73:1" my-argnr="2" my-argname="nativeValue" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="234" col="6" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:76:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="243" col="20" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/mms/asn1/ber_integer.c:29:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="37" col="17" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:40:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="79" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:40:1" my-argnr="2" my-argname="value" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="79" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:70:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="216" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:73:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="231" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/ber_integer.h:76:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/ber_integer.c" line="243" col="20" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_integer.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>11014201264204356872</hash>
+</analyzerinfo>

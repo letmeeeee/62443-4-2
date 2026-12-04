@@ -1,0 +1,2 @@
+environment_path call:[setenv,sizeof,snprintf]
+main call:[calloc,environment_path,execv,fprintf,free,perror,readlink,setenv,sizeof,snprintf,strerror,strrchr]

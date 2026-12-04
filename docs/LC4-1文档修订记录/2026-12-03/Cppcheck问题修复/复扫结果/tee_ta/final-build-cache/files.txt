@@ -1,0 +1,1 @@
+crypto_ta.a1:::optee_ta_examples/ta/crypto_ta/crypto_ta.c

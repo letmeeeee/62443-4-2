@@ -843,7 +843,7 @@ static INT8U severity_rank(INT16U st)
  *          - 若为0xF、0x5、0x13或0x7（PCS断连情况），返回SYSInit
  *          - 否则返回ALARM
  *       2. SYSWarnRun状态单独映射为WARN
- *       3. 函数中未处理的输入状态将返回未定义值
+ *       3. 未列出的输入状态原样返回
  */
 static INT16U calc_sys_status_out(INT8U sys_num, INT16U now_state)
 {
@@ -917,6 +917,7 @@ static INT16U calc_sys_status_out(INT8U sys_num, INT16U now_state)
         return SYSZEROPOWER;
   
     }
+    return now_state;
 }
 
 

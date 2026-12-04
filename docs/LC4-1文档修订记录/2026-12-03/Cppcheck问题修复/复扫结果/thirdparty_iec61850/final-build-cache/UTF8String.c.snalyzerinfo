@@ -1,0 +1,7 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+UTF8String_constraint call:[UTF8String_length,return]
+UTF8String__process global:[UTF8String_ht,UTF8String_mv]
+UTF8String_length call:[UTF8String__process] noreturn:[UTF8String__process]
+UTF8String_to_wcs call:[UTF8String__process,return]
+UTF8String_print call:[cb,return]

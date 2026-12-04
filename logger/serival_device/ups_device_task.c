@@ -92,9 +92,9 @@ void MHC_UPS_DataProcess(const INT8U* pbuf, const INT8U ups_index)
     int ret = 0;
 
     //收信内容整理
-    ret = sscanf((char*)pbuf, "(%f %f %f %d %f %f %f %s",
+    ret = sscanf((char*)pbuf, "(%f %f %f %d %f %f %f %9s",
                  &float_arry[0], &float_arry[1], &float_arry[2], &int_data, &float_arry[3], &float_arry[4], &float_arry[5], ups_state);
-    if (ret != EOF) {
+    if (ret == 8) {
         //通讯正常
         Set_UPS_Comm(ups_index, IsNoFault);
         //UPS参数

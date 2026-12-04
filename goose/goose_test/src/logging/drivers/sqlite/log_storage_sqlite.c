@@ -91,6 +91,9 @@ copyStringInternal(const char* string)
 
     char* newString = (char*) malloc(newStringLength);
 
+    if (newString == NULL)
+        return NULL;
+
     memcpy(newString, string, newStringLength);
 
     return newString;
@@ -99,6 +102,8 @@ copyStringInternal(const char* string)
 LogStorage
 SqliteLogStorage_createInstance(const char* filename)
 {
+    LogStorage self = NULL;
+    SqliteLogStorage* instanceData = NULL;
     sqlite3* db = NULL;
     sqlite3_stmt* insertEntryStmt = NULL;
     sqlite3_stmt* insertEntryDataStmt = NULL;
@@ -112,6 +117,9 @@ SqliteLogStorage_createInstance(const char* filename)
     sqlite3_stmt* deleteEntry = NULL;
 
     char *zErrMsg = 0;
+
+    if (filename == NULL)
+        return NULL;
 
     int rc = sqlite3_open(filename, &db);
 
@@ -166,11 +174,14 @@ SqliteLogStorage_createInstance(const char* filename)
     if (rc != SQLITE_OK)
         goto exit_with_error;
 
-    LogStorage self = (LogStorage) calloc(1, sizeof(struct sLogStorage));
-
-    SqliteLogStorage* instanceData = (SqliteLogStorage*) calloc(1, sizeof(struct sSqliteLogStorage));
+    self = (LogStorage) calloc(1, sizeof(struct sLogStorage));
+    instanceData = (SqliteLogStorage*) calloc(1, sizeof(struct sSqliteLogStorage));
+    if (self == NULL || instanceData == NULL)
+        goto exit_with_error;
 
     instanceData->filename = copyStringInternal(filename);
+    if (instanceData->filename == NULL)
+        goto exit_with_error;
     instanceData->db = db;
     instanceData->insertEntryStmt = insertEntryStmt;
     instanceData->insertEntryDataStmt = insertEntryDataStmt;
@@ -196,6 +207,23 @@ SqliteLogStorage_createInstance(const char* filename)
     return self;
 
 exit_with_error:
+    sqlite3_finalize(insertEntryStmt);
+    sqlite3_finalize(insertEntryDataStmt);
+    sqlite3_finalize(getEntriesWithRange);
+    sqlite3_finalize(getEntriesAfter);
+    sqlite3_finalize(getEntryData);
+    sqlite3_finalize(getOldEntry);
+    sqlite3_finalize(getNewEntry);
+    sqlite3_finalize(getEntriesCount);
+    sqlite3_finalize(deleteEntryData);
+    sqlite3_finalize(deleteEntry);
+    if (db != NULL)
+        sqlite3_close(db);
+    sqlite3_free(zErrMsg);
+    if (instanceData != NULL)
+        free(instanceData->filename);
+    free(instanceData);
+    free(self);
     if (DEBUG_LOG_STORAGE_DRIVER)
         printf("LOG_STORAGE_DRIVER: sqlite - failed to create LogStorage instance!\n");
 

@@ -2848,8 +2848,11 @@ mmsWriteHandler(void* parameter, MmsDomain* domain,
                 }
 
 #if (CONFIG_IEC61850_SERVICE_TRACKING == 1)
+                if (sg != NULL && sg->sgcb != NULL)
+                {
                 copySGCBValuesToTrackingObject(self, sg->sgcb);
                 updateGenericTrackingObjectValues(self, sg->sgcb, IEC61850_SERVICE_TYPE_SELECT_EDIT_SG, retVal);
+                }
 #endif /* (CONFIG_IEC61850_SERVICE_TRACKING == 1) */
                 return retVal;
 
@@ -2895,8 +2898,11 @@ mmsWriteHandler(void* parameter, MmsDomain* domain,
                 }
 
 #if (CONFIG_IEC61850_SERVICE_TRACKING == 1)
+                if (sg != NULL && sg->sgcb != NULL)
+                {
                 copySGCBValuesToTrackingObject(self, sg->sgcb);
                 updateGenericTrackingObjectValues(self, sg->sgcb, IEC61850_SERVICE_TYPE_CONFIRM_EDIT_SG_VALUES, retVal);
+                }
 #endif /* (CONFIG_IEC61850_SERVICE_TRACKING == 1) */
                 return retVal;
             }

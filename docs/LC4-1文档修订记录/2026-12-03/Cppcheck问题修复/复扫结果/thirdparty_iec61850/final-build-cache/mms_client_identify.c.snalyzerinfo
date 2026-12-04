@@ -1,0 +1,2 @@
+mmsClient_createIdentifyRequest call:[BerEncoder_UInt32determineEncodedSize,BerEncoder_encodeTL,BerEncoder_encodeUInt32]
+mmsClient_parseIdentifyResponse call:[BerDecoder_decodeLength,ByteBuffer_getBuffer,ByteBuffer_getSize,StringUtils_createStringFromBufferInBufferMax,handler,sizeof]

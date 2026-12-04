@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c">
+            <location file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Return value &apos;ret==0&apos; is always true" verbose="Return value &apos;ret==0&apos; is always true" cwe="571" hash="6879534959226873520" file0="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c">
+            <location file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="608" column="17" info="Return value &apos;ret==0&apos; is always true"/>
+            <location file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="602" column="13" info="Assuming that condition &apos;ret!=0&apos; is not redundant"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;crt1&apos; can be declared as pointer to const" verbose="Parameter &apos;crt1&apos; can be declared as pointer to const" cwe="398" hash="2402225692085808321" file0="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c">
+            <location file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="127" column="39" info="Parameter &apos;crt1&apos; can be declared as pointer to const"/>
+            <symbol>crt1</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;crt2&apos; can be declared as pointer to const" verbose="Parameter &apos;crt2&apos; can be declared as pointer to const" cwe="398" hash="3391875302541300476" file0="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c">
+            <location file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="127" column="63" info="Parameter &apos;crt2&apos; can be declared as pointer to const"/>
+            <symbol>crt2</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:324:1" call-funcname="Socket_read" call-argnr="3" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="881" col="26" call-argexpr="(int)len" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="883" col="28" info="Assuming that condition &apos;len&gt;0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:336:1" call-funcname="Socket_write" call-argnr="3" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="894" col="27" call-argexpr="(int)len" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="896" col="28" info="Assuming that condition &apos;len&gt;0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:117:1" call-funcname="raiseSecurityEvent" call-argnr="2" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1100" col="31" call-argexpr="TLS_SEC_EVT_INFO" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:117:1" call-funcname="raiseSecurityEvent" call-argnr="4" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1100" col="31" call-argexpr="msg" call-argvaluetype="7" call-argvalue="256" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:117:1" call-funcname="raiseSecurityEvent" call-argnr="2" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1130" col="27" call-argexpr="TLS_SEC_EVT_INFO" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:117:1" call-funcname="raiseSecurityEvent" call-argnr="2" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1180" col="23" call-argexpr="TLS_SEC_EVT_INFO" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:117:1" call-funcname="raiseSecurityEvent" call-argnr="5" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="747" col="9" my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:739:1" my-argnr="4"/>
+<function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:324:1" call-funcname="Socket_read" call-argnr="2" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="881" col="15" my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:879:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:336:1" call-funcname="Socket_write" call-argnr="2" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="894" col="15" my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:892:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:1145:1" call-funcname="checkForCRLUpdate" call-argnr="1" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1198" col="5" my-id="goose/libiec61850/hal/inc/tls_socket.h:94:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:1145:1" call-funcname="checkForCRLUpdate" call-argnr="1" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1243" col="5" my-id="goose/libiec61850/hal/inc/tls_socket.h:106:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/hal/inc/tls_socket.h:79:1" call-funcname="TLSSocket_getPeerCertificate" call-argnr="2" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1324" col="12" my-id="goose/libiec61850/hal/inc/tls_config.h:122:1" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:117:1" my-argnr="1" my-argname="config" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="120" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:139:1" my-argnr="4" my-argname="flags" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="145" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:259:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="261" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:327:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="307" col="21" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:335:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="347" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:154:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="466" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:162:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="472" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:143:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="478" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:287:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="485" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:293:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="491" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:170:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="497" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:178:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="503" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:189:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="509" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:623:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="625" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:281:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="682" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:739:1" my-argnr="1" my-argname="config" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="741" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_socket.h:79:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1113" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:1145:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1147" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:1162:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1164" col="9" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:117:1" my-argnr="1" my-argname="config" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="120" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:139:1" my-argnr="4" my-argname="flags" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="145" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:259:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="261" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_config.h:327:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="307" col="21" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:739:1" my-argnr="1" my-argname="config" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="741" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/tls_socket.h:79:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1113" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:1145:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1147" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c:1162:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/tls/mbedtls3/tls_mbedtls.c" line="1164" col="9" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_thread.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_ciphers.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_socket.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>7165211620477644045</hash>
+</analyzerinfo>

@@ -1,0 +1,199 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="0" column="0"/>
+        </error>
+        <error id="bitwiseOnBoolean" severity="style" msg="Boolean expression &apos;crc_value==(rx_buf[receive_lenth-2]&lt;&lt;0)&apos; is used in bitwise operation. Did you mean &apos;||&apos;?" verbose="Boolean expression &apos;crc_value==(rx_buf[receive_lenth-2]&lt;&lt;0)&apos; is used in bitwise operation. Did you mean &apos;||&apos;?" cwe="398" hash="17172602343397512136" inconclusive="true" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="361" column="67"/>
+        </error>
+        <error id="clarifyCondition" severity="style" msg="Boolean result is used in bitwise operation. Clarify expression with parentheses." verbose="Suspicious expression. Boolean result is used in bitwise operation. The operator &apos;!&apos; and the comparison operators have higher precedence than bitwise operators. It is recommended that the expression is clarified with parentheses." cwe="398" hash="6265612748705415811" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="361" column="67"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="16411411266189898804" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="421" column="5"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;p1-&gt;poll_state&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;p1-&gt;poll_state&apos; is reassigned a value before the old one has been used." cwe="563" hash="2021667950344239258" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="400" column="39" info="p1-&gt;poll_state is overwritten"/>
+            <location file="logger/lib/modbus_rtu_poll.c" line="384" column="51" info="p1-&gt;poll_state is assigned"/>
+            <symbol>p1-&gt;poll_state</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;x&apos; can be reduced." verbose="The scope of the variable &apos;x&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="13090217904563287149" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="295" column="24"/>
+            <symbol>x</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;crc_value&apos; can be reduced." verbose="The scope of the variable &apos;crc_value&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="2759150457167568667" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="295" column="26"/>
+            <symbol>crc_value</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;resault&apos; can be reduced." verbose="The scope of the variable &apos;resault&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="17585846943553796627" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="296" column="11"/>
+            <symbol>resault</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;write_value&apos; can be declared as pointer to const" verbose="Parameter &apos;write_value&apos; can be declared as pointer to const" cwe="398" hash="8271970176170988519" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="77" column="88" info="Parameter &apos;write_value&apos; can be declared as pointer to const"/>
+            <symbol>write_value</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;write_value&apos; can be declared as pointer to const" verbose="Parameter &apos;write_value&apos; can be declared as pointer to const" cwe="398" hash="572177809678341173" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="91" column="104" info="Parameter &apos;write_value&apos; can be declared as pointer to const"/>
+            <symbol>write_value</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;write_value&apos; can be declared as pointer to const" verbose="Parameter &apos;write_value&apos; can be declared as pointer to const" cwe="398" hash="16059062122692324308" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="112" column="105" info="Parameter &apos;write_value&apos; can be declared as pointer to const"/>
+            <symbol>write_value</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rx_buf&apos; can be declared as pointer to const" verbose="Parameter &apos;rx_buf&apos; can be declared as pointer to const" cwe="398" hash="7141499114141106354" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="134" column="63" info="Parameter &apos;rx_buf&apos; can be declared as pointer to const"/>
+            <symbol>rx_buf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rx_buf&apos; can be declared as pointer to const" verbose="Parameter &apos;rx_buf&apos; can be declared as pointer to const" cwe="398" hash="9450999562341006346" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="180" column="62" info="Parameter &apos;rx_buf&apos; can be declared as pointer to const"/>
+            <symbol>rx_buf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rx_buf&apos; can be declared as pointer to const" verbose="Parameter &apos;rx_buf&apos; can be declared as pointer to const" cwe="398" hash="2489346806947008779" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="201" column="62" info="Parameter &apos;rx_buf&apos; can be declared as pointer to const"/>
+            <symbol>rx_buf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rx_buf&apos; can be declared as pointer to const" verbose="Parameter &apos;rx_buf&apos; can be declared as pointer to const" cwe="398" hash="10955903236075461788" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="221" column="65" info="Parameter &apos;rx_buf&apos; can be declared as pointer to const"/>
+            <symbol>rx_buf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;data_buf&apos; can be declared as pointer to const" verbose="Parameter &apos;data_buf&apos; can be declared as pointer to const" cwe="398" hash="3583061992347680884" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="221" column="80" info="Parameter &apos;data_buf&apos; can be declared as pointer to const"/>
+            <symbol>data_buf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rx_buf&apos; can be declared as pointer to const" verbose="Parameter &apos;rx_buf&apos; can be declared as pointer to const" cwe="398" hash="4995650791800653306" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="240" column="65" info="Parameter &apos;rx_buf&apos; can be declared as pointer to const"/>
+            <symbol>rx_buf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;write_value&apos; can be declared as pointer to const" verbose="Parameter &apos;write_value&apos; can be declared as pointer to const" cwe="398" hash="5352794109636176887" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="240" column="80" info="Parameter &apos;write_value&apos; can be declared as pointer to const"/>
+            <symbol>write_value</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rx_buf&apos; can be declared as pointer to const" verbose="Parameter &apos;rx_buf&apos; can be declared as pointer to const" cwe="398" hash="8304058461297947239" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="258" column="65" info="Parameter &apos;rx_buf&apos; can be declared as pointer to const"/>
+            <symbol>rx_buf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rx_buf&apos; can be declared as pointer to const" verbose="Parameter &apos;rx_buf&apos; can be declared as pointer to const" cwe="398" hash="14900732306515053862" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="275" column="65" info="Parameter &apos;rx_buf&apos; can be declared as pointer to const"/>
+            <symbol>rx_buf</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;delay_time&apos; is assigned a value that is never used." verbose="Variable &apos;delay_time&apos; is assigned a value that is never used." cwe="563" hash="14248810889627787055" file0="logger/lib/modbus_rtu_poll.c">
+            <location file="logger/lib/modbus_rtu_poll.c" line="300" column="12"/>
+            <symbol>delay_time</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/lib/modbus_rtu_poll.c:37:8" call-funcname="Modbus_RTU_Read_Slave" call-argnr="1" file="logger/lib/modbus_rtu_poll.c" line="310" col="33" my-id="logger/lib/modbus_rtu_poll.h:44:6" my-argnr="1"/>
+<function-call call-id="logger/lib/serial.h:41:5" call-funcname="__Serial_ReadComPort" call-argnr="2" file="logger/lib/modbus_rtu_poll.c" line="338" col="27" my-id="logger/lib/modbus_rtu_poll.h:44:6" my-argnr="3"/>
+  </FileInfo>
+  <FileInfo check="Bounds checking">
+    <array-index>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:37:8" my-argnr="1" my-argname="send_buf" file="logger/lib/modbus_rtu_poll.c" line="40" col="5" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:53:8" my-argnr="1" my-argname="send_buf" file="logger/lib/modbus_rtu_poll.c" line="56" col="5" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:77:8" my-argnr="1" my-argname="send_buf" file="logger/lib/modbus_rtu_poll.c" line="80" col="5" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:91:8" my-argnr="1" my-argname="send_buf" file="logger/lib/modbus_rtu_poll.c" line="94" col="5" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:112:8" my-argnr="1" my-argname="send_buf" file="logger/lib/modbus_rtu_poll.c" line="115" col="5" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:134:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="138" col="8" value="1"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:180:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="182" col="8" value="1"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:201:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="203" col="8" value="1"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:221:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="223" col="8" value="1"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:240:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="242" col="8" value="1"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:258:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="260" col="8" value="1"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:275:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="277" col="8" value="1"/>
+    </array-index>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:37:8" my-argnr="1" my-argname="send_buf" file="logger/lib/modbus_rtu_poll.c" line="40" col="5" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:53:8" my-argnr="1" my-argname="send_buf" file="logger/lib/modbus_rtu_poll.c" line="56" col="5" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:77:8" my-argnr="1" my-argname="send_buf" file="logger/lib/modbus_rtu_poll.c" line="80" col="5" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:77:8" my-argnr="4" my-argname="write_value" file="logger/lib/modbus_rtu_poll.c" line="84" col="31" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:91:8" my-argnr="1" my-argname="send_buf" file="logger/lib/modbus_rtu_poll.c" line="94" col="5" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:112:8" my-argnr="1" my-argname="send_buf" file="logger/lib/modbus_rtu_poll.c" line="115" col="5" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:134:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="138" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:180:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="182" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:201:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="203" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:221:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="223" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:240:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="242" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:258:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="260" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:275:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="277" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.h:44:6" my-argnr="2" my-argname="p1" file="logger/lib/modbus_rtu_poll.c" line="301" col="12" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:77:8" my-argnr="4" my-argname="write_value" file="logger/lib/modbus_rtu_poll.c" line="84" col="31" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:134:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="138" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:180:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="182" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:201:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="203" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:221:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="223" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:240:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="242" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:258:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="260" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.c:275:14" my-argnr="2" my-argname="rx_buf" file="logger/lib/modbus_rtu_poll.c" line="277" col="8" value="0"/>
+    <unsafe-usage my-id="logger/lib/modbus_rtu_poll.h:44:6" my-argnr="2" my-argname="p1" file="logger/lib/modbus_rtu_poll.c" line="301" col="12" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>6511928108882745998</hash>
+</analyzerinfo>

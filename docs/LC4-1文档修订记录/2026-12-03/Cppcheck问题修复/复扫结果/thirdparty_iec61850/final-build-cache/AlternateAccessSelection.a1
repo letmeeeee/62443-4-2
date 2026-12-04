@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="14207542988910480832" file0="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c" line="14" column="26"/>
+        </error>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="7158440535353706684" file0="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c" line="37" column="30"/>
+        </error>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="14330812711674373923" file0="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c" line="76" column="26"/>
+        </error>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="12260531875361077986" file0="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c" line="113" column="30"/>
+        </error>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="5257928242330612334" file0="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c" line="172" column="25"/>
+        </error>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="13016261086170235211" file0="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c" line="177" column="30"/>
+        </error>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="18203637226713204893" file0="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c" line="218" column="26"/>
+        </error>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="15171489539694578473" file0="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c" line="241" column="30"/>
+        </error>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="17108816900440486424" file0="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c" line="357" column="26"/>
+        </error>
+        <error id="badBitmaskCheck" severity="style" msg="Operator &apos;|&apos; with one operand equal to zero is redundant." verbose="Operator &apos;|&apos; with one operand equal to zero is redundant." cwe="571" hash="6366975703032777480" file0="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.c" line="376" column="30"/>
+        </error>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccess.h</filename>
+    <filename>goose/goose_test/src/mms/iso_mms/asn1c/AlternateAccessSelection.h</filename>
+    <filename>goose/goose_test/src/mms/iso_mms/asn1c/Identifier.h</filename>
+    <filename>goose/goose_test/src/mms/iso_mms/asn1c/Unsigned32.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/INTEGER.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/NULL.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/OCTET_STRING.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/VisibleString.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_SEQUENCE_OF.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_SET_OF.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_application.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs_prim.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_internal.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_system.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_length.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_tag.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_CHOICE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_SEQUENCE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_SEQUENCE_OF.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_SET_OF.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_TYPE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constraints.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/der_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_encoder.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>15304906914702043210</hash>
+</analyzerinfo>

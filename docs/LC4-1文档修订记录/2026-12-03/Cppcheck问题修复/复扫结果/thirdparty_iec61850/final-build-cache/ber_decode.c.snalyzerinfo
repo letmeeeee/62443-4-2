@@ -1,0 +1,10 @@
+getIndefiniteLength call:[BerDecoder_decodeLengthRecursive]
+BerDecoder_decodeLengthRecursive call:[getIndefiniteLength] noreturn:[getIndefiniteLength]
+BerDecoder_decodeLength call:[BerDecoder_decodeLengthRecursive] noreturn:[BerDecoder_decodeLengthRecursive]
+BerDecoder_decodeString call:[Memory_malloc,memcpy]
+BerDecoder_decodeUint32
+BerDecoder_decodeInt32
+BerDecoder_decodeFloat
+BerDecoder_decodeDouble
+BerDecoder_decodeBoolean
+BerDecoder_decodeOID

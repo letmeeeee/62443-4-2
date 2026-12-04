@@ -1,0 +1,13 @@
+Serial_GetIndexFromFd global:[serialParam]
+Serial_GetBaudrate global:[serialParam]
+baudrate2Bxx call:[return]
+set_baudrate call:[baudrate2Bxx]
+set_data_bit
+set_stopbit
+set_parity
+set_port_attr call:[bzero,cfmakeraw,return,set_baudrate,set_data_bit,set_parity,set_stopbit,sizeof,tcflush,tcsetattr] noreturn:[return]
+Serial_ReadComPort call:[FD_SET,FD_ZERO,Serial_GetBaudrate,Serial_GetIndexFromFd,read,return,select] noreturn:[return]
+__Serial_ReadComPort call:[FD_SET,FD_ZERO,read,return,select] noreturn:[return]
+Serial_WriteComPort call:[FD_SET,FD_ZERO,Serial_GetIndexFromFd,return,select,tcflush,write] noreturn:[return]
+Serial_OpenComPort global:[g_log_mutex,serialParam] call:[dzlog,open,pthread_mutex_lock,pthread_mutex_unlock,return,set_port_attr,sizeof,tcgetattr,while] noreturn:[pthread_mutex_unlock,return]
+Serial_CloseComPort global:[serialParam] call:[Serial_GetIndexFromFd,close,tcsetattr] noreturn:[close]

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <includes>
+    <filename>logger/dsp/FFTLibraryDefs.h</filename>
+    <filename>logger/dsp/HostLib_FFT.h</filename>
+    <filename>logger/dsp/HostLib_rtw.h</filename>
+  </includes>
+  <hash>12119513051388686063</hash>
+</analyzerinfo>

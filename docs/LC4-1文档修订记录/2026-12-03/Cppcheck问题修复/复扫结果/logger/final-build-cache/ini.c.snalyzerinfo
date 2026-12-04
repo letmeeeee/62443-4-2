@@ -1,0 +1,11 @@
+rstrip call:[isspace,strlen]
+lskip call:[isspace,return]
+find_chars_or_comment call:[isspace,return,strchr]
+strncpy0 call:[strncpy]
+ini_parse_stream call:[find_chars_or_comment,handler,lskip,reader,rstrip,sizeof,strchr,strncpy0]
+ini_parse_file call:[ini_parse_stream] noreturn:[ini_parse_stream]
+ini_parse call:[fclose,fopen,ini_parse_file]
+ini_reader_string
+ini_parse_string call:[ini_parse_stream,strlen] noreturn:[ini_parse_stream]
+trim call:[lskip,rstrip] noreturn:[lskip]
+ini_update call:[fclose,fgets,fopen,fprintf,lskip,memset,printf,sizeof,snprintf,sscanf,strcat,strcmp,strcpy,strncat,strstr,trim] noreturn:[snprintf,strcat,strcpy,strncat]

@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+per_get_few_bits call:[ASN_DEBUG,per_get_few_bits,return] noreturn:[per_get_few_bits,return]
+per_get_many_bits call:[per_get_few_bits]
+uper_get_length call:[per_get_few_bits,return] noreturn:[per_get_few_bits,return]
+uper_get_nsnnwn call:[per_get_few_bits]
+uper_put_nsnnwn call:[per_put_few_bits] noreturn:[per_put_few_bits]
+per_put_few_bits call:[ASN_DEBUG,outper,per_put_few_bits,sizeof] noreturn:[ASN_DEBUG]
+per_put_many_bits call:[per_put_few_bits]
+uper_put_length call:[per_put_few_bits]

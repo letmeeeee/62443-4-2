@@ -1,0 +1,188 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="12219430714727869857" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="422" column="21"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="2670322837807298357" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="427" column="19"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;offset_addr&apos; can be reduced." verbose="The scope of the variable &apos;offset_addr&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="15808508449153760362" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="20" column="12"/>
+            <symbol>offset_addr</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ref_valid&apos; can be reduced." verbose="The scope of the variable &apos;ref_valid&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="14594381870339167048" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="487" column="13"/>
+            <symbol>ref_valid</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ref_val&apos; can be reduced." verbose="The scope of the variable &apos;ref_val&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="4270094460580660339" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="489" column="14"/>
+            <symbol>ref_val</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ref_valid&apos; can be reduced." verbose="The scope of the variable &apos;ref_valid&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="8320163561440176751" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="540" column="13"/>
+            <symbol>ref_valid</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ref_val&apos; can be reduced." verbose="The scope of the variable &apos;ref_val&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="12962150377726546970" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="542" column="14"/>
+            <symbol>ref_val</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs3_val&apos; can be reduced." verbose="The scope of the variable &apos;pcs3_val&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="15713583020673240868" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="590" column="14"/>
+            <symbol>pcs3_val</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs4_val&apos; can be reduced." verbose="The scope of the variable &apos;pcs4_val&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="11033355983951292065" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="591" column="14"/>
+            <symbol>pcs4_val</symbol>
+        </error>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;Trina_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;Trina_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" hash="17235927698527997416" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="8" column="46" info="Parameter &apos;ptr&apos; can be declared as pointer to const"/>
+            <location file="logger/pcs/pcs_trina.c" line="395" column="98" info="You might need to cast the function pointer here"/>
+            <symbol>ptr</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="6510851778348491051" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="25" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="5790757948243312457" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="14" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sum&apos; is assigned a value that is never used." verbose="Variable &apos;sum&apos; is assigned a value that is never used." cwe="563" hash="16985850926530201355" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="16" column="16"/>
+            <symbol>sum</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="7977098194509878419" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="17" column="22"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dataddr&apos; is assigned a value that is never used." verbose="Variable &apos;dataddr&apos; is assigned a value that is never used." cwe="563" hash="8285832997807529192" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="18" column="20"/>
+            <symbol>dataddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="2737309737276958701" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="24" column="16"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="4045994232258910393" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="90" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="7154540721143234815" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="92" column="15"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="11608745336287113793" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="100" column="19"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="4975909117168042451" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="128" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;val&apos; is assigned a value that is never used." verbose="Variable &apos;val&apos; is assigned a value that is never used." cwe="563" hash="18349264814539820449" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="15" column="12"/>
+            <symbol>val</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_num&apos; is assigned a value that is never used." verbose="Variable &apos;sys_num&apos; is assigned a value that is never used." cwe="563" hash="15045100435788177432" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="22" column="11"/>
+            <symbol>sys_num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="14752105350337785848" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="25" column="14"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;power_percent&apos; is assigned a value that is never used." verbose="Variable &apos;power_percent&apos; is assigned a value that is never used." cwe="563" hash="9438215601059545252" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="148" column="25"/>
+            <symbol>power_percent</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_send&apos; is assigned a value that is never used." verbose="Variable &apos;is_send&apos; is assigned a value that is never used." cwe="563" hash="420388553019169280" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="184" column="9"/>
+            <symbol>is_send</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;recv_bytes&apos; is assigned a value that is never used." verbose="Variable &apos;recv_bytes&apos; is assigned a value that is never used." cwe="563" hash="14006249417836634981" file0="logger/pcs/pcs_trina.c">
+            <location file="logger/pcs/pcs_trina.c" line="222" column="17"/>
+            <symbol>recv_bytes</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_trina.c" line="31" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_trina.c" line="86" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_trina.c" line="123" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_trina.c" line="133" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/pcs/pcs_trina.c" line="152" col="5" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_protocol.h:169:6" call-funcname="Modbus_TCP_Write06_SingleRegist" call-argnr="4" file="logger/pcs/pcs_trina.c" line="155" col="36" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_protocol.h:169:6" call-funcname="Modbus_TCP_Write06_SingleRegist" call-argnr="4" file="logger/pcs/pcs_trina.c" line="157" col="36" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_trina.c" line="212" col="26" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:151:7" call-funcname="Get_Out_Sys" call-argnr="1" file="logger/pcs/pcs_trina.c" line="236" col="55" call-argexpr="sys_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/pcs/pcs_trina.c" line="233" col="45" info="Assignment &apos;sys_num=(pcs_num!=0)?1:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/lib/modbus_protocol.h:169:6" call-funcname="Modbus_TCP_Write06_SingleRegist" call-argnr="4" file="logger/pcs/pcs_trina.c" line="239" col="56" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_protocol.h:169:6" call-funcname="Modbus_TCP_Write06_SingleRegist" call-argnr="4" file="logger/pcs/pcs_trina.c" line="242" col="60" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_protocol.h:169:6" call-funcname="Modbus_TCP_Write06_SingleRegist" call-argnr="4" file="logger/pcs/pcs_trina.c" line="271" col="56" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_protocol.h:169:6" call-funcname="Modbus_TCP_Write06_SingleRegist" call-argnr="4" file="logger/pcs/pcs_trina.c" line="274" col="60" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_trina.c" line="420" col="33" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_trina.c" line="426" col="28" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/pcs/pcs_trina.c:482:16" call-funcname="Check_Pcs_software_version_Diff" call-argnr="2" file="logger/pcs/pcs_trina.c" line="671" col="40" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/pcs/pcs_trina.c:482:16" call-funcname="Check_Pcs_software_version_Diff" call-argnr="3" file="logger/pcs/pcs_trina.c" line="671" col="40" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/pcs/pcs_trina.c:535:16" call-funcname="Check_Pcs_Mode_Diff" call-argnr="2" file="logger/pcs/pcs_trina.c" line="699" col="28" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/pcs/pcs_trina.c:535:16" call-funcname="Check_Pcs_Mode_Diff" call-argnr="3" file="logger/pcs/pcs_trina.c" line="699" col="28" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/pcs/pcs_trina.c:8:13" my-argnr="1" my-argname="ptr" file="logger/pcs/pcs_trina.c" line="26" col="18" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/pcs/pcs_trina.c:8:13" my-argnr="1" my-argname="ptr" file="logger/pcs/pcs_trina.c" line="26" col="18" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_trina.h:3:6" my-argnr="1" my-argname="arg" file="logger/pcs/pcs_trina.c" line="180" col="28" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>921190268626112631</hash>
+</analyzerinfo>

@@ -1,0 +1,2 @@
+SN_DataProcess global:[RegM] call:[Set_PCS_Comm,SysConf_GetInfo,memcpy,printf,while] noreturn:[Set_PCS_Comm,printf,while]
+PCS_ShangNeng_Task global:[g_log_mutex] call:[Create_Modbus_Client_Socket,Get_PCS_Comm,Modbus_Close,Modbus_TCP_Read,Recv_Modbus_Back,Set_PCS_Comm,SysConf_GetInfo,dzlog,htons,inet_addr,memset,pthread_mutex_lock,pthread_mutex_unlock,sizeof,sleep,usleep,while] noreturn:[Set_PCS_Comm,pthread_mutex_unlock,usleep,while]

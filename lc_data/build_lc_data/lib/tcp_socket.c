@@ -22,7 +22,6 @@ int Create_Client_Socket(struct sockaddr_in server_addr, struct timeval time_out
     if ((socket_fd = socket(AF_INET, SOCK_STREAM, 0)) == -1)
     {
         DebugPrint("Create client socket Error : %s\n", strerror(errno));
-        close(socket_fd);
         socket_fd = -1;
         return socket_fd;
     }
@@ -62,7 +61,6 @@ int Create_Server_Socket(in_port_t sin_port, int connections)
     if ((socket_fd = socket(AF_INET, SOCK_STREAM, 0)) == -1)
     {
         DebugPrint("Create server socket Error : %s\n", strerror(errno));
-        close(socket_fd);
         socket_fd = -1;
         return socket_fd;
     }

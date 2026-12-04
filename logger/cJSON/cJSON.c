@@ -296,7 +296,11 @@ typedef struct
 /* check if the given size is left to read in a given parse buffer (starting with 1) */
 #define can_read(buffer, size) ((buffer != NULL) && (((buffer)->offset + size) <= (buffer)->length))
 /* check if the buffer can be accessed at the given index (starting with 0) */
-#define can_access_at_index(buffer, index) ((buffer != NULL) && (((buffer)->offset + index) < (buffer)->length))
+static cJSON_bool can_access_at_index(const parse_buffer *buffer, size_t index)
+{
+    return (buffer != NULL) && (buffer->offset < buffer->length)
+        && (index < (buffer->length - buffer->offset));
+}
 #define cannot_access_at_index(buffer, index) (!can_access_at_index(buffer, index))
 /* get a pointer to the buffer at the position */
 #define buffer_at_offset(buffer) ((buffer)->content + (buffer)->offset)
@@ -772,6 +776,11 @@ fail:
 /* Parse the input text into an unescaped cinput, and populate item. */
 static cJSON_bool parse_string(cJSON * const item, parse_buffer * const input_buffer)
 {
+    if (item == NULL || input_buffer == NULL || input_buffer->content == NULL || input_buffer->offset >= input_buffer->length)
+    {
+        return false;
+    }
+
     const unsigned char *input_pointer = buffer_at_offset(input_buffer) + 1;
     const unsigned char *input_end = buffer_at_offset(input_buffer) + 1;
     unsigned char *output_pointer = NULL;
@@ -1437,6 +1446,11 @@ static cJSON_bool print_value(const cJSON * const item, printbuffer * const outp
 /* Build an array from input text. */
 static cJSON_bool parse_array(cJSON * const item, parse_buffer * const input_buffer)
 {
+    if (item == NULL || input_buffer == NULL || input_buffer->content == NULL || input_buffer->offset >= input_buffer->length)
+    {
+        return false;
+    }
+
     cJSON *head = NULL; /* head of the linked list */
     cJSON *current_item = NULL;
 
@@ -1597,6 +1611,11 @@ static cJSON_bool print_array(const cJSON * const item, printbuffer * const outp
 /* Build an object from the text. */
 static cJSON_bool parse_object(cJSON * const item, parse_buffer * const input_buffer)
 {
+    if (item == NULL || input_buffer == NULL || input_buffer->content == NULL || input_buffer->offset >= input_buffer->length)
+    {
+        return false;
+    }
+
     cJSON *head = NULL; /* linked list head */
     cJSON *current_item = NULL;
 

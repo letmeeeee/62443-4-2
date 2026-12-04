@@ -1,0 +1,138 @@
+Scanning dependencies of target tems
+[  1%] Building C object CMakeFiles/tems.dir/logic/state_sub.c.o
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/logger/base/main.h:64,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/bms/bms_xieneng.h:153: warning: "CMD_DELAY_50" redefined
+  153 |  #define CMD_DELAY_50               (50 * 1000) //命令下发后延迟读取
+      | 
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/logger/base/main.h:56,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/lib/modbus_protocol.h:290: note: this is the location of the previous definition
+  290 | #define CMD_DELAY_50              (50* 1000)            //10ms延时
+      | 
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/logger/base/main.h:77,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/base/address_map.h:55:31: warning: backslash and newline separated by space
+   55 |  #define GET_HOLD(address)    \
+      |                                
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/base/address_map.h:60:34: warning: backslash and newline separated by space
+   60 |  #define SET_HOLD(address, val)  \
+      |                                   
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/base/address_map.h:90:1: warning: multi-line comment [-Wcomment]
+   90 | //  #define PE_INPUT_INDEX(address) \
+      | ^
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/logger/base/main.h:90,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/cem9000/cem9000.h:24: warning: "addresslimit" redefined
+   24 | #define addresslimit     2020
+      | 
+In file included from /home/wx/WorkStation/ItemCode/62443-4-2/logger/base/main.h:65,
+                 from /home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/pcs/pcs_pe.h:100: note: this is the location of the previous definition
+  100 | #define addresslimit     8000
+      | 
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘Wait_Out_Sub’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:148:17: warning: initialization discards ‘volatile’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  148 |     INT16U *p = &Event_Out[sys_num * MAX_SUB_NUM + sub_num];
+      |                 ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘Success_Out_Sub’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:154:17: warning: initialization discards ‘volatile’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  154 |     INT16U *p = &Event_Out[sys_num * MAX_SUB_NUM + sub_num];
+      |                 ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘Wait_In_Sub’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:178:17: warning: initialization discards ‘volatile’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  178 |     INT16U *p = &Event_In[sys_num * MAX_SUB_NUM + sub_num];
+      |                 ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘Success_In_Sub’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:194:17: warning: initialization discards ‘volatile’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  194 |     INT16U *p = &Event_In[sys_num * MAX_SUB_NUM + sub_num];
+      |                 ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘Event_Init_Check’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:230:14: warning: implicit declaration of function ‘Soft_Timer’ [-Wimplicit-function-declaration]
+  230 |         if (!Soft_Timer(Last_Time[sys_num * MAX_SUB_NUM + sub_num], 5 * 1000)) {
+      |              ^~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘Event_Fault_Check’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:261:10: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+  261 | sysPara* sys_cfg = SysConf_GetInfo();
+      |          ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘Event_Fault_Recovery_Check’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:372:14: warning: unused variable ‘sys_cfg’ [-Wunused-variable]
+  372 |     sysPara *sys_cfg = SysConf_GetInfo();
+      |              ^~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:370:10: warning: unused variable ‘all_salf’ [-Wunused-variable]
+  370 |     bool all_salf = true;
+      |          ^~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:369:11: warning: unused variable ‘bms_comm_finsih’ [-Wunused-variable]
+  369 |     INT8U bms_comm_finsih = 1;
+      |           ^~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘check_limit’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:445:20: warning: variable ‘s_alarm_stable_prev’ set but not used [-Wunused-but-set-variable]
+  445 |     static INT8U   s_alarm_stable_prev[MAX_SYS_NUM * MAX_SUB_NUM] = {0};
+      |                    ^~~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘system_value’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1319:13: warning: unused variable ‘s4’ [-Wunused-variable]
+ 1319 |     double  s4   = sqrt((double)p464 * (double)p464 + (double)q464 * (double)q464);
+      |             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1318:13: warning: unused variable ‘s3’ [-Wunused-variable]
+ 1318 |     double  s3   = sqrt((double)p364 * (double)p364 + (double)q364 * (double)q364);
+      |             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1317:13: warning: unused variable ‘s2’ [-Wunused-variable]
+ 1317 |     double  s2   = sqrt((double)p264 * (double)p264 + (double)q264 * (double)q264);
+      |             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1316:13: warning: unused variable ‘s1’ [-Wunused-variable]
+ 1316 |     double  s1   = sqrt((double)p164 * (double)p164 + (double)q164 * (double)q164);
+      |             ^~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘Event_CMD_Lim_Check’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1419:11: warning: unused variable ‘resD’ [-Wunused-variable]
+ 1419 |     INT8U resD = Debug_State_Sub(sys_num, sub_num, SUB_EVENT_CMD_LIM);
+      |           ^~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c: In function ‘system_value1’:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1918:30: warning: suggest parentheses around comparison in operand of ‘&’ [-Wparentheses]
+ 1918 |         (((slave1_state)>> 1)&0x01 == 1) &&
+      |                              ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1919:30: warning: suggest parentheses around comparison in operand of ‘&’ [-Wparentheses]
+ 1919 |         (((slave2_state)>> 1)&0x01 == 1);
+      |                              ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1927:30: warning: suggest parentheses around comparison in operand of ‘&’ [-Wparentheses]
+ 1927 |         (((slave1_state)>> 1)&0x01 == 1) ||
+      |                              ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1928:30: warning: suggest parentheses around comparison in operand of ‘&’ [-Wparentheses]
+ 1928 |         (((slave2_state)>> 1)&0x01 == 1);
+      |                              ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1936:30: warning: suggest parentheses around comparison in operand of ‘&’ [-Wparentheses]
+ 1936 |         (((slave1_state)>> 2)&0x01 == 1) ||
+      |                              ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1937:30: warning: suggest parentheses around comparison in operand of ‘&’ [-Wparentheses]
+ 1937 |         (((slave2_state)>> 2)&0x01 == 1);
+      |                              ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1948:54: warning: suggest parentheses around comparison in operand of ‘&’ [-Wparentheses]
+ 1948 |         ((slave1_state == 0) || (((slave1_state)>> 0)&0x01 == 1)) &&
+      |                                                      ^
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1949:54: warning: suggest parentheses around comparison in operand of ‘&’ [-Wparentheses]
+ 1949 |         ((slave2_state == 0) || (((slave2_state)>> 0)&0x01 == 1));
+      |                                                      ^
+At top level:
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1486:13: warning: ‘Event_Reset_Pass_Check’ defined but not used [-Wunused-function]
+ 1486 | static void Event_Reset_Pass_Check(INT16U *eid, INT8U sys_num, INT8U sub_num, SUB_State_ENUM real_state)
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1462:13: warning: ‘Event_Power_Check’ defined but not used [-Wunused-function]
+ 1462 | static void Event_Power_Check(INT16U *eid, INT8U sys_num, INT8U sub_num, SUB_State_ENUM real_state)
+      |             ^~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1441:13: warning: ‘Event_CMD_Power_Check’ defined but not used [-Wunused-function]
+ 1441 | static void Event_CMD_Power_Check(INT16U *eid, INT8U sys_num, INT8U sub_num, SUB_State_ENUM real_state)
+      |             ^~~~~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1429:13: warning: ‘Event_Lim_Check’ defined but not used [-Wunused-function]
+ 1429 | static void Event_Lim_Check(INT16U *eid, INT8U sys_num, INT8U sub_num, SUB_State_ENUM real_state)
+      |             ^~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:1416:13: warning: ‘Event_CMD_Lim_Check’ defined but not used [-Wunused-function]
+ 1416 | static void Event_CMD_Lim_Check(INT16U *eid, INT8U sys_num, INT8U sub_num, SUB_State_ENUM real_state)
+      |             ^~~~~~~~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:398:14: warning: ‘debounce_bool’ defined but not used [-Wunused-function]
+  398 | static INT8U debounce_bool(INT8U raw_now,
+      |              ^~~~~~~~~~~~~
+/home/wx/WorkStation/ItemCode/62443-4-2/logger/logic/state_sub.c:357:13: warning: ‘Event_Timeout_Check’ defined but not used [-Wunused-function]
+  357 | static void Event_Timeout_Check(INT16U *eid, INT8U sys_num, INT8U sub_num, SUB_State_ENUM real_state)
+      |             ^~~~~~~~~~~~~~~~~~~
+[  2%] Linking CXX executable tems
+[100%] Built target tems
+[100%] Built target modbus_tee_identity

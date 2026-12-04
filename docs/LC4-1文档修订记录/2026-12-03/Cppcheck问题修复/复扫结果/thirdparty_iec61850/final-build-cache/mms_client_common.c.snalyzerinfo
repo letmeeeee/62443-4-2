@@ -1,0 +1,7 @@
+mmsClient_write_out call:[ByteBuffer_append,printf] noreturn:[printf]
+mmsClient_getInvokeId call:[asn_INTEGER2long,return]
+mmsClient_createConfirmedRequestPdu call:[Memory_calloc,asn_long2INTEGER,sizeof]
+mmsClient_createAlternateAccess call:[Memory_calloc,asn_long2INTEGER,sizeof] noreturn:[asn_long2INTEGER]
+mmsClient_deleteAlternateAccess call:[Memory_free,mmsClient_deleteAlternateAccess] noreturn:[Memory_free,mmsClient_deleteAlternateAccess]
+mmsClient_createAlternateAccessComponent call:[Memory_calloc,StringUtils_copyString,StringUtils_copySubString,mmsClient_createAlternateAccessComponent,sizeof,strchr,strlen] noreturn:[mmsClient_createAlternateAccessComponent]
+mmsClient_createAlternateAccessIndexComponent call:[Memory_calloc,asn_long2INTEGER,mmsClient_createAlternateAccessComponent,sizeof] noreturn:[asn_long2INTEGER,mmsClient_createAlternateAccessComponent]

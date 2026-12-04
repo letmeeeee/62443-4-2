@@ -1,0 +1,6 @@
+f_abs
+f_sgn call:[return]
+f_clamp
+P_PF_to_S_pf_cmd call:[f_abs,f_clamp,sqrtf,within_apparent_limit]
+P_PF_read_to_S_pf_out call:[f_abs,sqrtf]
+within_apparent_limit call:[return]

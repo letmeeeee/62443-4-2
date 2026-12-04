@@ -1,0 +1,2 @@
+mmsClient_createStatusRequest call:[BerEncoder_UInt32determineEncodedSize,BerEncoder_encodeBoolean,BerEncoder_encodeTL,BerEncoder_encodeUInt32]
+mmsClient_parseStatusResponse call:[BerDecoder_decodeLength,BerDecoder_decodeUint32,ByteBuffer_getBuffer,ByteBuffer_getSize,printf] noreturn:[BerDecoder_decodeUint32,printf]

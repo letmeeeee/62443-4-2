@@ -1,0 +1,6 @@
+Timer_GetTick global:[sys_10ms_cnt] call:[SysConf_GetInfo,gettimeofday]
+Reset_Timer global:[TIMEOUT_TIMER] call:[Timer_GetTick] noreturn:[Timer_GetTick]
+Reset_All_Timer global:[TIMEOUT_TIMER] call:[Timer_GetTick] noreturn:[Timer_GetTick]
+Timer_Callback global:[sys_10ms_cnt]
+Timer_Init call:[SysConf_GetInfo,setitimer,signal] noreturn:[setitimer]
+Soft_Timer call:[Timer_GetTick]

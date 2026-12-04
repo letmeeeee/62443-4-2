@@ -1,0 +1,11 @@
+Merge_Bit8_To_Bit13
+Taida_DataProcess global:[Control_Word3_Buf,PCSPF,PCSactivepower,RegM,Slave1_sys_state1,Slave1_sys_state2,Slave2_sys_state1,Slave2_sys_state2] call:[Get_Out_Sub,Get_Out_Sys,Merge_Bit8_To_Bit13,P_PF_read_to_S_pf_out,Set_PCS_Comm,Success_Out_Sub,Success_Out_Sys,SysConf_GetInfo,Write_Bits_By_Addr,memcpy,printf,roundf,while] noreturn:[Set_PCS_Comm,Success_Out_Sys,printf,while]
+PCS_Power global:[LimPcharge,LimPdischarge,RegM,g_log_mutex] call:[Modbus_TCP_Write06_SingleRegist,dzlog,pthread_mutex_lock,pthread_mutex_unlock,sizeof,while] noreturn:[pthread_mutex_unlock]
+PCS_Taida_Task global:[RegM,g_log_mutex] call:[Create_Modbus_Client_Socket,Get_Out_Sub,Get_Out_Sys,Modbus_Close,Modbus_TCP_Read,Modbus_TCP_Write06_SingleRegist,PCS_Power,Recv_Modbus_Back,Set_PCS_Comm,SysConf_GetInfo,Update_Pcs_Diff_Status,Wait_Out_Sub,Wait_Out_Sys,dzlog,htons,inet_addr,memset,pthread_mutex_lock,pthread_mutex_unlock,sizeof,sleep,usleep,while] noreturn:[Modbus_TCP_Read,Set_PCS_Comm,Wait_Out_Sub,Wait_Out_Sys,pthread_mutex_unlock,usleep,while]
+Pcs_Is_Online global:[RegM]
+Get_Online_Pcs_Num call:[Pcs_Is_Online]
+Check_Pcs_software_version_Diff global:[RegM] call:[Get_Online_Pcs_Num,Pcs_Is_Online]
+Check_Pcs_Mode_Bit_Diff global:[RegM]
+Check_Pcs_Bus_Mode_Bit_Diff global:[RegM]
+Check_Pcs_Master_Slave_diff global:[RegM] call:[Pcs_Is_Online]
+Update_Pcs_Diff_Status global:[RegM] call:[Check_Pcs_Bus_Mode_Bit_Diff,Check_Pcs_Master_Slave_diff,Check_Pcs_Mode_Bit_Diff,Check_Pcs_software_version_Diff]

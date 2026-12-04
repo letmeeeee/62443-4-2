@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;password&apos; can be declared as pointer to const" verbose="Parameter &apos;password&apos; can be declared as pointer to const" cwe="398" hash="4872033118902937750" file0="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c">
+            <location file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="54" column="81" info="Parameter &apos;password&apos; can be declared as pointer to const"/>
+            <symbol>password</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="2806316675951356132" file0="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c">
+            <location file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="114" column="54" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="14011371946810079283" file0="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c">
+            <location file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="123" column="49" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:35:1" call-funcname="StringUtils_copyString" call-argnr="1" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="56" col="51" my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:98:1" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:89:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="46" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:98:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="56" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:92:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="89" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:95:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="95" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:229:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="166" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:243:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="172" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:286:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="204" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:316:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="224" col="5" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:89:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="46" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/iso_connection_parameters.h:95:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_common/iso_connection_parameters.c" line="95" col="12" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_ciphers.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_config.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/iso_connection_parameters.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_encoder.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>15328064438892505658</hash>
+</analyzerinfo>

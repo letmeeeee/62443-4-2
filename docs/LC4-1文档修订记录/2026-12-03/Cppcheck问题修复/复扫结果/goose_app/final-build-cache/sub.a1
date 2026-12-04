@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;dataSetValues&apos; can be declared as pointer to const" verbose="Variable &apos;dataSetValues&apos; can be declared as pointer to const" cwe="398" hash="262410053666408446" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="89" column="15" info="Variable &apos;dataSetValues&apos; can be declared as pointer to const"/>
+            <symbol>dataSetValues</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e0&apos; can be declared as pointer to const" verbose="Variable &apos;e0&apos; can be declared as pointer to const" cwe="398" hash="17244903880473255801" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="105" column="15" info="Variable &apos;e0&apos; can be declared as pointer to const"/>
+            <symbol>e0</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e1&apos; can be declared as pointer to const" verbose="Variable &apos;e1&apos; can be declared as pointer to const" cwe="398" hash="1362203925505125536" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="106" column="15" info="Variable &apos;e1&apos; can be declared as pointer to const"/>
+            <symbol>e1</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e2&apos; can be declared as pointer to const" verbose="Variable &apos;e2&apos; can be declared as pointer to const" cwe="398" hash="8172787681188995447" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="107" column="15" info="Variable &apos;e2&apos; can be declared as pointer to const"/>
+            <symbol>e2</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e3&apos; can be declared as pointer to const" verbose="Variable &apos;e3&apos; can be declared as pointer to const" cwe="398" hash="6406866990412100452" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="108" column="15" info="Variable &apos;e3&apos; can be declared as pointer to const"/>
+            <symbol>e3</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;e4&apos; can be declared as pointer to const" verbose="Variable &apos;e4&apos; can be declared as pointer to const" cwe="398" hash="6734483625346508917" file0="goose/goose_test/sub.c">
+            <location file="goose/goose_test/sub.c" line="109" column="15" info="Variable &apos;e4&apos; can be declared as pointer to const"/>
+            <symbol>e4</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:104:1" call-funcname="MmsValue_getElement" call-argnr="2" file="goose/goose_test/sub.c" line="105" col="39" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/sub.c:47:13" call-funcname="PCS_executeControl" call-argnr="1" file="goose/goose_test/sub.c" line="129" col="23" call-argexpr="&amp;g_pcsCtrl" call-argvaluetype="7" call-argvalue="20" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:84:1" call-funcname="GooseSubscriber_create" call-argnr="2" file="goose/goose_test/sub.c" line="148" col="31" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:171:1" call-funcname="GooseSubscriber_setListener" call-argnr="3" file="goose/goose_test/sub.c" line="157" col="32" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_subscriber.h:100:1" call-funcname="GooseSubscriber_getGoCbRef" call-argnr="1" file="goose/goose_test/sub.c" line="74" col="27" my-id="goose/goose_test/sub.c:70:13" my-argnr="1"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/sub.c:47:13" my-argnr="1" my-argname="ctrl" file="goose/goose_test/sub.c" line="50" col="12" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/sub.c:47:13" my-argnr="1" my-argname="ctrl" file="goose/goose_test/sub.c" line="50" col="12" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_ethernet.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_receiver.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_subscriber.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/r_session/r_session.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>4785005602817626669</hash>
+</analyzerinfo>

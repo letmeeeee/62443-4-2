@@ -1,0 +1,14 @@
+LinkedList_getLastElement
+LinkedList_create call:[Memory_malloc,sizeof]
+LinkedList_destroyDeep call:[Memory_free,valueDeleteFunction,while] noreturn:[Memory_free,valueDeleteFunction,while]
+LinkedList_destroy call:[LinkedList_destroyDeep] noreturn:[LinkedList_destroyDeep]
+LinkedList_destroyStatic call:[Memory_free,while] noreturn:[Memory_free,while]
+LinkedList_size
+LinkedList_add call:[LinkedList_create,LinkedList_getLastElement]
+LinkedList_contains
+LinkedList_remove call:[Memory_free]
+LinkedList_insertAfter call:[LinkedList_create,LinkedList_getNext]
+LinkedList_getNext
+LinkedList_get call:[LinkedList_getNext]
+LinkedList_getData
+LinkedList_printStringList call:[LinkedList_getNext,printf] noreturn:[printf]

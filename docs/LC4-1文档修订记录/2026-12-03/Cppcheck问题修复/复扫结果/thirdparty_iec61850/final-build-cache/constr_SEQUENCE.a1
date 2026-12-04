@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;n&apos; can be reduced." verbose="The scope of the variable &apos;n&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="5377405475627244442" file0="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="628" column="7"/>
+            <symbol>n</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;best&apos; can be declared as pointer to const" verbose="Variable &apos;best&apos; can be declared as pointer to const" cwe="398" hash="12551679817066554189" file0="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="309" column="28" info="Variable &apos;best&apos; can be declared as pointer to const"/>
+            <symbol>best</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;t2m_l&apos; can be declared as pointer to const" verbose="Variable &apos;t2m_l&apos; can be declared as pointer to const" cwe="398" hash="8141654728219359249" file0="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="310" column="36" info="Variable &apos;t2m_l&apos; can be declared as pointer to const"/>
+            <symbol>t2m_l</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/ber_decoder.h:48:34" call-funcname="ber_check_tags" call-argnr="9" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="157" col="24" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_tag.h:46:27" call-funcname="ber_fetch_tag" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="218" col="26" call-argexpr="&amp;tlv_tag" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_length.h:34:27" call-funcname="ber_skip_length" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="345" col="27" call-argexpr="((*(const uint8_t*)ptr)&amp;0x20)?1:0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_tag.h:46:27" call-funcname="ber_fetch_tag" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="421" col="22" call-argexpr="&amp;tlv_tag" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_length.h:34:27" call-funcname="ber_skip_length" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="462" col="24" call-argexpr="((*(const uint8_t*)ptr)&amp;0x20)?1:0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/der_encoder.h:53:27" call-funcname="der_write_tags" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="525" col="22" call-argexpr="computed_size" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="488" col="25" info="Assignment &apos;computed_size=0&apos;, assigned value is 0"/>
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="499" col="19" info="Assuming condition is false"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/der_encoder.h:53:27" call-funcname="der_write_tags" call-argnr="6" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="525" col="22" call-argexpr="cb" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="531" col="5" info="Assuming that condition &apos;!cb&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/asn_internal.h:66:20" call-funcname="ASN_DEBUG" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="526" col="11" call-argexpr="(long)computed_size" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="488" col="25" info="Assignment &apos;computed_size=0&apos;, assigned value is 0"/>
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="499" col="19" info="Assuming condition is false"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:74:9" call-funcname="xer_next_token" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="666" col="27" call-argexpr="&amp;ch_type" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:74:9" call-funcname="xer_next_token" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="666" col="27" call-argexpr="ch_type" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:59:5" call-funcname="per_get_many_bits" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1036" col="23" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:51:9" call-funcname="per_get_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1069" col="34" call-argexpr="&amp;opmd" call-argvaluetype="7" call-argvalue="24" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:91:5" call-funcname="per_put_few_bits" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1186" col="22" call-argexpr="present" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1180" col="14" info="Assignment &apos;present=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/ber_decoder.h:48:34" call-funcname="ber_check_tags" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="157" col="10" my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:111:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/ber_decoder.h:48:34" call-funcname="ber_check_tags" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="157" col="10" my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:111:1" my-argnr="4"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/der_encoder.h:53:27" call-funcname="der_write_tags" call-argnr="7" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="525" col="8" my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:485:1" my-argnr="6"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/asn_internal.h:125:1" call-funcname="_ASN_STACK_OVERFLOW_CHECK" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1015" col="5" my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:1003:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:51:9" call-funcname="per_get_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1027" col="16" my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:1003:1" my-argnr="5"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h:91:5" call-funcname="per_put_few_bits" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1186" col="6" my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:1139:1" my-argnr="4"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:111:1" my-argnr="2" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="116" col="64" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:111:1" my-argnr="3" my-argname="struct_ptr" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="122" col="14" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:485:1" my-argnr="1" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="494" col="31" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:579:1" my-argnr="2" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="586" col="33" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:579:1" my-argnr="3" my-argname="struct_ptr" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="593" col="14" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:1003:1" my-argnr="2" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1005" col="64" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:1003:1" my-argnr="4" my-argname="sptr" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1006" col="14" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:1139:1" my-argnr="1" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1142" col="33" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:111:1" my-argnr="2" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="116" col="64" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:111:1" my-argnr="3" my-argname="struct_ptr" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="122" col="14" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:579:1" my-argnr="2" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="586" col="33" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:579:1" my-argnr="3" my-argname="struct_ptr" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="593" col="14" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:1003:1" my-argnr="2" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1005" col="64" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:1003:1" my-argnr="4" my-argname="sptr" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1006" col="14" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c:1139:1" my-argnr="1" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/constr_SEQUENCE.c" line="1142" col="33" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_application.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_internal.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_system.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_length.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_tag.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_SEQUENCE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_TYPE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constraints.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/der_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_encoder.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>3625493810885641743</hash>
+</analyzerinfo>

@@ -1,0 +1,5 @@
+MmsDevice_create call:[LinkedList_create,Memory_calloc,sizeof]
+MmsDevice_destroy call:[LinkedList_destroyDeep,Memory_free,MmsDomain_destroy] noreturn:[Memory_free,MmsDomain_destroy]
+MmsDevice_getDomain call:[strcmp]
+MmsDevice_getNamedVariableLists
+MmsDevice_getNamedVariableListWithName call:[mmsServer_getNamedVariableListWithName] noreturn:[mmsServer_getNamedVariableListWithName]

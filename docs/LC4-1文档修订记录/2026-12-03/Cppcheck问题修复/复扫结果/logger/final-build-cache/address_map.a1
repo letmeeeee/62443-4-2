@@ -1,0 +1,132 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;offset&gt;=0&apos; is always true" verbose="Condition &apos;offset&gt;=0&apos; is always true" cwe="571" hash="14669343021776749907" file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="29" column="20" info="Condition &apos;offset&gt;=0&apos; is always true"/>
+            <location file="logger/base/address_map.c" line="27" column="16" info="Assuming that condition &apos;offset&gt;=0&apos; is not redundant"/>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;dst&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;dst&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="13666936183824726036" file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="446" column="9" info="Unsigned positive"/>
+            <symbol>dst</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;base&apos; shadows outer variable" verbose="Local variable &apos;base&apos; shadows outer variable" cwe="398" hash="10456812360706396754" file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="148" column="12" info="Shadow local variable"/>
+            <location file="logger/base/address_map.c" line="142" column="12" info="Shadowed variable"/>
+            <symbol>base</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;offset&apos; shadows outer variable" verbose="Local variable &apos;offset&apos; shadows outer variable" cwe="398" hash="14899065723969014486" file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="149" column="12" info="Shadow local variable"/>
+            <location file="logger/base/address_map.c" line="143" column="12" info="Shadowed variable"/>
+            <symbol>offset</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;base&apos; shadows outer variable" verbose="Local variable &apos;base&apos; shadows outer variable" cwe="398" hash="12443010687314029030" file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="168" column="12" info="Shadow local variable"/>
+            <location file="logger/base/address_map.c" line="142" column="12" info="Shadowed variable"/>
+            <symbol>base</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;offset&apos; shadows outer variable" verbose="Local variable &apos;offset&apos; shadows outer variable" cwe="398" hash="4080760206533955690" file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="169" column="12" info="Shadow local variable"/>
+            <location file="logger/base/address_map.c" line="143" column="12" info="Shadowed variable"/>
+            <symbol>offset</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;base&apos; shadows outer variable" verbose="Local variable &apos;base&apos; shadows outer variable" cwe="398" hash="12979644180098472570" file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="188" column="12" info="Shadow local variable"/>
+            <location file="logger/base/address_map.c" line="142" column="12" info="Shadowed variable"/>
+            <symbol>base</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;offset&apos; shadows outer variable" verbose="Local variable &apos;offset&apos; shadows outer variable" cwe="398" hash="5180082347907724158" file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="189" column="12" info="Shadow local variable"/>
+            <location file="logger/base/address_map.c" line="143" column="12" info="Shadowed variable"/>
+            <symbol>offset</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;base&apos; shadows outer variable" verbose="Local variable &apos;base&apos; shadows outer variable" cwe="398" hash="2962921042547912846" file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="209" column="12" info="Shadow local variable"/>
+            <location file="logger/base/address_map.c" line="142" column="12" info="Shadowed variable"/>
+            <symbol>base</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;offset&apos; shadows outer variable" verbose="Local variable &apos;offset&apos; shadows outer variable" cwe="398" hash="4024544731853323154" file0="logger/base/address_map.c">
+            <location file="logger/base/address_map.c" line="210" column="12" info="Shadow local variable"/>
+            <location file="logger/base/address_map.c" line="143" column="12" info="Shadowed variable"/>
+            <symbol>offset</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/base/address_map.c:289:22" call-funcname="bit_u16" call-argnr="2" file="logger/base/address_map.c" line="314" col="9" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/address_map.c:289:22" call-funcname="bit_u16" call-argnr="2" file="logger/base/address_map.c" line="323" col="13" call-argexpr="(unsigned char)i" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/base/address_map.c" line="322" col="18" info="Assignment &apos;i=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/base/address_map.c:289:22" call-funcname="bit_u16" call-argnr="2" file="logger/base/address_map.c" line="336" col="13" call-argexpr="(unsigned char)i" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/base/address_map.c" line="335" col="18" info="Assignment &apos;i=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/base/address_map.c:384:22" call-funcname="map_dst_addr" call-argnr="2" file="logger/base/address_map.c" line="400" col="34" call-argexpr="bit" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/base/address_map.c" line="398" col="22" info="Assignment &apos;bit=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/base/address_map.c:389:22" call-funcname="map_hold_dst_addr" call-argnr="1" file="logger/base/address_map.c" line="457" col="39" call-argexpr="bit" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/base/address_map.c" line="455" col="22" info="Assignment &apos;bit=0&apos;, assigned value is 0"/>
+</function-call>  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>3568205698912811518</hash>
+</analyzerinfo>

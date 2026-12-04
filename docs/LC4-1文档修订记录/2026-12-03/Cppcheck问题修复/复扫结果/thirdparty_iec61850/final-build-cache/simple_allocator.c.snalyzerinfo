@@ -1,0 +1,3 @@
+MemoryAllocator_init
+MemoryAllocator_getAlignedSize call:[sizeof]
+MemoryAllocator_allocate call:[MemoryAllocator_getAlignedSize]

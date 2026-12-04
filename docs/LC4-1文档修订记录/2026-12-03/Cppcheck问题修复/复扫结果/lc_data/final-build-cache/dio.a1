@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="lc_data/build_lc_data/lib/dio.c">
+            <location file="lc_data/build_lc_data/lib/dio.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="16006074578964457251" file0="lc_data/build_lc_data/lib/dio.c">
+            <location file="lc_data/build_lc_data/lib/dio.c" line="125" column="3"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="lc_data/build_lc_data/include/lib/moxadevice.h:77:5" call-funcname="get_din_state" call-argnr="1" file="lc_data/build_lc_data/lib/dio.c" line="96" col="22" call-argexpr="i" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="lc_data/build_lc_data/lib/dio.c" line="94" col="35" info="Assuming condition is false"/>
+</function-call><function-call call-id="lc_data/build_lc_data/include/lib/moxadevice.h:77:5" call-funcname="get_din_state" call-argnr="2" file="lc_data/build_lc_data/lib/dio.c" line="96" col="22" call-argexpr="&amp;state" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="lc_data/build_lc_data/include/lib/moxadevice.h:77:5" call-funcname="get_din_state" call-argnr="2" file="lc_data/build_lc_data/lib/dio.c" line="96" col="22" call-argexpr="state" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <includes>
+    <filename>lc_data/build_lc_data/include/lib/moxadevice.h</filename>
+  </includes>
+  <hash>9779102458379629155</hash>
+</analyzerinfo>

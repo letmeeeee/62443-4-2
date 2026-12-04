@@ -1,0 +1,6 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+asn_generic_no_constraint
+asn_generic_unknown_constraint
+_asn_i_ctfailcb call:[memcpy,sizeof,va_end,va_start,vsnprintf]
+asn_check_constraints call:[check_constraints]

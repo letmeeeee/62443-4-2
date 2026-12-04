@@ -1,0 +1,2 @@
+MV_UPS_Task global:[MV_UPS_List,rx_buffer,tx_buffer] call:[MV_UPS_DataProcess,Modbus_RTU_POLL,sizeof,usleep] noreturn:[usleep]
+MV_UPS_DataProcess global:[RegM] call:[Set_UPS_Comm,printf,while] noreturn:[printf,while]

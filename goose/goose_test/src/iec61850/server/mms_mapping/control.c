@@ -1884,7 +1884,7 @@ Control_readAccessControlObject(MmsMapping* self, MmsDomain* domain, char* varia
     }
 
     if (DEBUG_IED_SERVER)
-        printf("IED_SERVER: read_access control object: objectName: (%s) varName: (%s)\n", objectName, varName);
+        printf("IED_SERVER: read_access control object: objectName: (%s) varName: (%s)\n", objectName, varName ? varName : "");
 
     ControlObject* controlObject = Control_lookupControlObject(self, domain, lnName, objectName);
 
@@ -2081,7 +2081,7 @@ Control_writeAccessControlObject(MmsMapping* self, MmsDomain* domain, const char
     }
 
     if (DEBUG_IED_SERVER)
-        printf("IED_SERVER: write access control: objectName: (%s) varName: (%s)\n", objectName, varName);
+        printf("IED_SERVER: write access control: objectName: (%s) varName: (%s)\n", objectName, varName ? varName : "");
 
     if (varName == NULL)
     {

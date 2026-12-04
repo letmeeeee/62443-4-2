@@ -1,0 +1,4 @@
+Create_Client_Socket call:[close,connect,setsockopt,sizeof,socket]
+Create_Server_Socket call:[bind,close,fcntl,htonl,listen,memset,setsockopt,sizeof,socket]
+Monitor_Socket call:[FD_SET,FD_ZERO,select]
+Recv_Modbus_Back call:[close,handler,memset,printf,recv,sizeof,strerror] noreturn:[handler]

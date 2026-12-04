@@ -1,0 +1,3 @@
+server_handle_data global:[RankM,RegM,new_client_fd] call:[Set_EMS_Comm,close,dzlog,memset,recv,setsockopt,signal,sizeof,strerror,while,write] noreturn:[close,dzlog,signal,while]
+Accept_Client_Connect global:[new_client_fd] call:[accept,close,dzlog,inet_ntoa,memset,ntohs,pthread_attr_init,pthread_attr_setdetachstate,pthread_create,sizeof,strerror,usleep,while] noreturn:[dzlog,usleep]
+Task_EMS_Server call:[Accept_Client_Connect,Create_Server_Socket,Get_EMS_Comm,Set_EMS_Comm,SysConf_GetInfo,dzlog,htons,ntohs,sizeof,sleep,usleep,while] noreturn:[dzlog,usleep,while]

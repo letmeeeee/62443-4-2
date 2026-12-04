@@ -1,0 +1,12 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+_t2e_cmp
+SEQUENCE_decode_ber call:[Memory_calloc,ber_check_tags,ber_decoder,ber_fetch_tag,ber_skip_length,bsearch,sizeof,while] noreturn:[while]
+SEQUENCE_encode_der call:[ASN_DEBUG,der_encoder,der_write_tags,while] noreturn:[ASN_DEBUG,while]
+SEQUENCE_decode_xer call:[ASN_DEBUG,Memory_calloc,while,xer_check_tag,xer_decoder,xer_next_token,xer_skip_unknown] noreturn:[ASN_DEBUG,while]
+SEQUENCE_encode_xer call:[ASN_DEBUG,cb,strlen,while,xer_encoder] noreturn:[while]
+SEQUENCE_print call:[cb,print_struct,return,strlen,while]
+SEQUENCE_free call:[ASN_DEBUG,Memory_free,free_struct] noreturn:[Memory_free,free_struct]
+SEQUENCE_constraint call:[check_constraints,ctfailcb,memb_constraints] noreturn:[ctfailcb]
+SEQUENCE_decode_uper call:[ASN_DEBUG,Memory_calloc,Memory_free,Memory_malloc,_ASN_STACK_OVERFLOW_CHECK,default_value,memset,per_get_few_bits,per_get_many_bits,sizeof,uper_decoder,while] noreturn:[ASN_DEBUG,memset,while]
+SEQUENCE_encode_uper call:[ASN_DEBUG,default_value,per_put_few_bits,uper_encoder,while] noreturn:[while]

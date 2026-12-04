@@ -1,0 +1,5 @@
+Update_Log_Timer global:[LOG_FLAG_CLEAR_TIMER] call:[Timer_GetTick] noreturn:[Timer_GetTick]
+InitLogList global:[TRINA_LOG_LIST,TRINA_LOG_MUTEX,log_list_pos] call:[memset,pthread_mutex_lock,pthread_mutex_unlock,sizeof] noreturn:[pthread_mutex_unlock]
+AddLogFlag global:[TRINA_LOG_LIST,TRINA_LOG_MUTEX,log_list_pos] call:[InitLogList,memset,pthread_mutex_lock,pthread_mutex_unlock,sizeof,sprintf,strcmp,strrchr]
+TrinaLog_Output_Task global:[LOG_FLAG_CLEAR_TIMER,THREAD_FUNC_POOL,g_log_mutex] call:[InitLogList,Timer_GetTick,Update_Log_Timer,dzlog,pthread_mutex_lock,pthread_mutex_unlock,sizeof,strcmp,usleep,while] noreturn:[Update_Log_Timer,pthread_mutex_unlock,usleep]
+format_hex_prefix call:[snprintf] noreturn:[snprintf]

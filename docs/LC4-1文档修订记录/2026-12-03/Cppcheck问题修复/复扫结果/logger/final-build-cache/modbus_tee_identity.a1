@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <FileInfo check="ctu">
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/x509.h:677:5" call-funcname="X509_REQ_set_version" call-argnr="2" file="logger/scripts/modbus_tee_identity.c" line="21" col="65" call-argexpr="0L" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/x509.h:831:5" call-funcname="X509_NAME_add_entry_by_txt" call-argnr="7" file="logger/scripts/modbus_tee_identity.c" line="22" col="36" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/x509v3.h:599:6" call-funcname="X509V3_set_ctx" call-argnr="1" file="logger/scripts/modbus_tee_identity.c" line="24" col="19" call-argexpr="&amp;context" call-argvaluetype="7" call-argvalue="56" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/x509v3.h:599:6" call-funcname="X509V3_set_ctx" call-argnr="2" file="logger/scripts/modbus_tee_identity.c" line="24" col="19" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/x509v3.h:599:6" call-funcname="X509V3_set_ctx" call-argnr="3" file="logger/scripts/modbus_tee_identity.c" line="24" col="19" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/x509v3.h:599:6" call-funcname="X509V3_set_ctx" call-argnr="5" file="logger/scripts/modbus_tee_identity.c" line="24" col="19" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/x509v3.h:599:6" call-funcname="X509V3_set_ctx" call-argnr="6" file="logger/scripts/modbus_tee_identity.c" line="24" col="19" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/x509v3.h:575:17" call-funcname="X509V3_EXT_conf_nid" call-argnr="1" file="logger/scripts/modbus_tee_identity.c" line="30" col="51" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/x509v3.h:575:17" call-funcname="X509V3_EXT_conf_nid" call-argnr="2" file="logger/scripts/modbus_tee_identity.c" line="30" col="51" call-argexpr="&amp;context" call-argvaluetype="7" call-argvalue="56" call-argvalue-ufr="0"/><function-call call-id="logger/scripts/modbus_tee_identity.c:10:12" call-funcname="csr" call-argnr="2" file="logger/scripts/modbus_tee_identity.c" line="64" col="17" call-argexpr="certificate_path" call-argvaluetype="7" call-argvalue="4096" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/pem.h:292:1" call-funcname="PEM_read_bio_X509_REQ" call-argnr="2" file="logger/scripts/modbus_tee_identity.c" line="71" col="49" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/pem.h:292:1" call-funcname="PEM_read_bio_X509_REQ" call-argnr="3" file="logger/scripts/modbus_tee_identity.c" line="71" col="49" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/pem.h:292:1" call-funcname="PEM_read_bio_X509_REQ" call-argnr="4" file="logger/scripts/modbus_tee_identity.c" line="71" col="49" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_identity.h:12:11" call-funcname="Modbus_Identity_Key" call-argnr="2" file="logger/scripts/modbus_tee_identity.c" line="72" col="34" call-argexpr="certificate_path" call-argvaluetype="7" call-argvalue="4096" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_identity.h:11:5" call-funcname="Modbus_Identity_Ensure" call-argnr="2" file="logger/scripts/modbus_tee_identity.c" line="79" col="36" call-argexpr="certificate_path" call-argvaluetype="7" call-argvalue="4096" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/pem.h:290:1" call-funcname="PEM_read_bio_X509" call-argnr="2" file="logger/scripts/modbus_tee_identity.c" line="84" col="42" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/pem.h:290:1" call-funcname="PEM_read_bio_X509" call-argnr="3" file="logger/scripts/modbus_tee_identity.c" line="84" col="42" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/pem.h:290:1" call-funcname="PEM_read_bio_X509" call-argnr="4" file="logger/scripts/modbus_tee_identity.c" line="84" col="42" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_identity.h:13:5" call-funcname="Modbus_Identity_Check" call-argnr="3" file="logger/scripts/modbus_tee_identity.c" line="85" col="43" call-argexpr="certificate_path" call-argvaluetype="7" call-argvalue="4096" call-argvalue-ufr="0"/><function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:75:7" call-funcname="OPENSSL_LH_insert" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:76:7" call-funcname="OPENSSL_LH_delete" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:77:7" call-funcname="OPENSSL_LH_retrieve" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:91:6" call-funcname="OPENSSL_LH_node_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:92:6" call-funcname="OPENSSL_LH_node_usage_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:90:6" call-funcname="OPENSSL_LH_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="196" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:196:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:75:7" call-funcname="OPENSSL_LH_insert" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:76:7" call-funcname="OPENSSL_LH_delete" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:77:7" call-funcname="OPENSSL_LH_retrieve" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:91:6" call-funcname="OPENSSL_LH_node_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:92:6" call-funcname="OPENSSL_LH_node_usage_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:90:6" call-funcname="OPENSSL_LH_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/lhash.h" line="206" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:206:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:75:7" call-funcname="OPENSSL_LH_insert" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/conf.h" line="31" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/conf.h:31:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:76:7" call-funcname="OPENSSL_LH_delete" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/conf.h" line="31" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/conf.h:31:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:77:7" call-funcname="OPENSSL_LH_retrieve" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/conf.h" line="31" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/conf.h:31:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:91:6" call-funcname="OPENSSL_LH_node_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/conf.h" line="31" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/conf.h:31:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:92:6" call-funcname="OPENSSL_LH_node_usage_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/conf.h" line="31" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/conf.h:31:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:90:6" call-funcname="OPENSSL_LH_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/conf.h" line="31" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/conf.h:31:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:75:7" call-funcname="OPENSSL_LH_insert" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/err.h" line="218" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/err.h:218:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:76:7" call-funcname="OPENSSL_LH_delete" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/err.h" line="218" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/err.h:218:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:77:7" call-funcname="OPENSSL_LH_retrieve" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/err.h" line="218" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/err.h:218:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:91:6" call-funcname="OPENSSL_LH_node_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/err.h" line="218" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/err.h:218:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:92:6" call-funcname="OPENSSL_LH_node_usage_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/err.h" line="218" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/err.h:218:1" my-argnr="2"/>
+<function-call call-id="logger/.deps/openssl-arm64/include/openssl/lhash.h:90:6" call-funcname="OPENSSL_LH_stats_bio" call-argnr="2" file="logger/.deps/openssl-arm64/include/openssl/err.h" line="218" col="1" my-id="logger/.deps/openssl-arm64/include/openssl/err.h:218:1" my-argnr="2"/>
+<function-call call-id="logger/lib/modbus_identity.h:11:5" call-funcname="Modbus_Identity_Ensure" call-argnr="2" file="logger/scripts/modbus_tee_identity.c" line="17" col="52" my-id="logger/scripts/modbus_tee_identity.c:10:12" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/scripts/modbus_tee_identity.c:10:12" my-argnr="3" my-argname="name" file="logger/scripts/modbus_tee_identity.c" line="17" col="11" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/scripts/modbus_tee_identity.c:10:12" my-argnr="3" my-argname="name" file="logger/scripts/modbus_tee_identity.c" line="17" col="11" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/.deps/openssl-arm64/include/openssl/asn1.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/asn1err.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/bio.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/bioerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/bn.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/bnerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/buffer.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/buffererr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/conf.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/conferr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/crypto.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/cryptoerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/dh.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/dherr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/dsa.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/dsaerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/e_os2.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/ec.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/ecerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/err.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/evp.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/evperr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/lhash.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/obj_mac.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/objects.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/objectserr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/opensslconf.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/opensslv.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/ossl_typ.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/pem.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/pemerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/pkcs7.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/pkcs7err.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/rand.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/randerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/rsa.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/rsaerr.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/safestack.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/sha.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/stack.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/symhacks.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/x509.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/x509_vfy.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/x509err.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/x509v3.h</filename>
+    <filename>logger/.deps/openssl-arm64/include/openssl/x509v3err.h</filename>
+    <filename>logger/lib/modbus_identity.h</filename>
+  </includes>
+  <hash>18171657137143287969</hash>
+</analyzerinfo>

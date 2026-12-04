@@ -1,0 +1,5 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+SEQUENCE_OF_encode_der call:[ASN_DEBUG,der_encoder,der_write_tags,while] noreturn:[while]
+SEQUENCE_OF_encode_xer call:[ASN_DEBUG,cb,strlen,while,xer_encoder] noreturn:[while]
+SEQUENCE_OF_encode_uper call:[ASN_DEBUG,per_put_few_bits,uper_encoder,uper_put_length,while] noreturn:[while]

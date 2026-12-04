@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+MMSString_constraint global:[asn_DEF_UTF8String] call:[check_constraints] noreturn:[check_constraints]
+MMSString_1_inherit_TYPE_descriptor global:[asn_DEF_UTF8String]
+MMSString_free call:[MMSString_1_inherit_TYPE_descriptor,free_struct] noreturn:[free_struct]
+MMSString_print call:[MMSString_1_inherit_TYPE_descriptor,print_struct] noreturn:[print_struct]
+MMSString_decode_ber call:[MMSString_1_inherit_TYPE_descriptor,ber_decoder] noreturn:[ber_decoder]
+MMSString_encode_der call:[MMSString_1_inherit_TYPE_descriptor,der_encoder] noreturn:[der_encoder]
+MMSString_decode_xer call:[MMSString_1_inherit_TYPE_descriptor,xer_decoder] noreturn:[xer_decoder]
+MMSString_encode_xer call:[MMSString_1_inherit_TYPE_descriptor,xer_encoder] noreturn:[xer_encoder]

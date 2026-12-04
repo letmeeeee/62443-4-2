@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+FloatingPoint_constraint global:[asn_DEF_OCTET_STRING] call:[check_constraints] noreturn:[check_constraints]
+FloatingPoint_1_inherit_TYPE_descriptor global:[asn_DEF_OCTET_STRING]
+FloatingPoint_free call:[FloatingPoint_1_inherit_TYPE_descriptor,free_struct] noreturn:[free_struct]
+FloatingPoint_print call:[FloatingPoint_1_inherit_TYPE_descriptor,print_struct] noreturn:[print_struct]
+FloatingPoint_decode_ber call:[FloatingPoint_1_inherit_TYPE_descriptor,ber_decoder] noreturn:[ber_decoder]
+FloatingPoint_encode_der call:[FloatingPoint_1_inherit_TYPE_descriptor,der_encoder] noreturn:[der_encoder]
+FloatingPoint_decode_xer call:[FloatingPoint_1_inherit_TYPE_descriptor,xer_decoder] noreturn:[xer_decoder]
+FloatingPoint_encode_xer call:[FloatingPoint_1_inherit_TYPE_descriptor,xer_encoder] noreturn:[xer_encoder]

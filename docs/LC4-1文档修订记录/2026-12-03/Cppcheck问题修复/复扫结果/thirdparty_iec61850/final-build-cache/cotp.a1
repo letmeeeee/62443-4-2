@@ -1,0 +1,128 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/mms/iso_cotp/cotp.c">
+            <location file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="0" column="0"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;buffer&apos; can be declared as pointer to const" verbose="Parameter &apos;buffer&apos; can be declared as pointer to const" cwe="398" hash="13647632508988403918" file0="goose/goose_test/src/mms/iso_cotp/cotp.c">
+            <location file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="52" column="20" info="Parameter &apos;buffer&apos; can be declared as pointer to const"/>
+            <symbol>buffer</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;buffer&apos; can be declared as pointer to const" verbose="Parameter &apos;buffer&apos; can be declared as pointer to const" cwe="398" hash="8797251905776443346" file0="goose/goose_test/src/mms/iso_cotp/cotp.c">
+            <location file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="58" column="19" info="Parameter &apos;buffer&apos; can be declared as pointer to const"/>
+            <symbol>buffer</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;buffer&apos; can be declared as pointer to const" verbose="Parameter &apos;buffer&apos; can be declared as pointer to const" cwe="398" hash="14664930910247050601" file0="goose/goose_test/src/mms/iso_cotp/cotp.c">
+            <location file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="458" column="45" info="Parameter &apos;buffer&apos; can be declared as pointer to const"/>
+            <symbol>buffer</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="14568907482423841379" file0="goose/goose_test/src/mms/iso_cotp/cotp.c">
+            <location file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="608" column="43" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="12378544517129559706" file0="goose/goose_test/src/mms/iso_cotp/cotp.c">
+            <location file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="614" column="45" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="9713972841232965665" file0="goose/goose_test/src/mms/iso_cotp/cotp.c">
+            <location file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="620" column="44" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;buffer&apos; can be declared as pointer to const" verbose="Parameter &apos;buffer&apos; can be declared as pointer to const" cwe="398" hash="16275831173062528440" file0="goose/goose_test/src/mms/iso_cotp/cotp.c">
+            <location file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="677" column="51" info="Parameter &apos;buffer&apos; can be declared as pointer to const"/>
+            <symbol>buffer</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/common/inc/byte_buffer.h:64:1" call-funcname="ByteBuffer_setSize" call-argnr="2" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="263" col="23" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/mms/iso_cotp/cotp.c:151:1" call-funcname="writeDataTpduHeader" call-argnr="2" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="334" col="28" call-argexpr="lastUnit" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="324" col="24" info="Assignment &apos;lastUnit=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="goose/libiec61850/src/common/inc/byte_buffer.h:40:1" call-funcname="ByteBuffer_create" call-argnr="1" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="386" col="46" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/mms/iso_cotp/cotp.c:458:1" call-funcname="parseOptions" call-argnr="3" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="645" col="24" call-argexpr="len-6" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="639" col="13" info="Assuming that condition &apos;len&lt;6&apos; is not redundant"/>
+</function-call><function-call call-id="goose/goose_test/src/mms/iso_cotp/cotp.c:458:1" call-funcname="parseOptions" call-argnr="3" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="657" col="24" call-argexpr="len-6" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="651" col="13" info="Assuming that condition &apos;len&lt;6&apos; is not redundant"/>
+</function-call><function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:336:1" call-funcname="Socket_write" call-argnr="2" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="175" col="12" my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:167:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/cotp.h:80:1" call-funcname="CotpConnection_getTpduSize" call-argnr="1" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="276" col="31" my-id="goose/libiec61850/src/mms/inc_private/cotp.h:106:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_cotp/cotp.c:383:1" call-funcname="allocateWriteBuffer" call-argnr="1" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="394" col="5" my-id="goose/libiec61850/src/mms/inc_private/cotp.h:100:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_cotp/cotp.c:383:1" call-funcname="allocateWriteBuffer" call-argnr="1" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="440" col="5" my-id="goose/libiec61850/src/mms/inc_private/cotp.h:103:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/cotp.h:83:1" call-funcname="CotpConnection_setTpduSize" call-argnr="1" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="483" col="17" my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:458:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/mms/iso_cotp/cotp.c:52:1" call-funcname="getUint16" call-argnr="1" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="654" col="23" my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:649:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/src/mms/iso_cotp/cotp.c:58:1" call-funcname="getUint8" call-argnr="1" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="666" col="27" my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:661:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/src/mms/iso_cotp/cotp.c:701:1" call-funcname="parseCotpMessage" call-argnr="1" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="754" col="33" my-id="goose/libiec61850/src/mms/inc_private/cotp.h:91:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:324:1" call-funcname="Socket_read" call-argnr="2" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="799" col="12" my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:769:1" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Bounds checking">
+    <array-index>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:52:1" my-argnr="1" my-argname="buffer" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="54" col="13" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:58:1" my-argnr="1" my-argname="buffer" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="60" col="12" value="0"/>
+    </array-index>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:52:1" my-argnr="1" my-argname="buffer" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="54" col="13" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:58:1" my-argnr="1" my-argname="buffer" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="60" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:64:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="67" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:104:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="108" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:121:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="124" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:138:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="140" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:151:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="154" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:167:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="175" col="25" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:180:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="182" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:216:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="218" col="44" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:106:1" my-argnr="2" my-argname="payload" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="278" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:383:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="385" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:100:1" my-argnr="2" my-argname="isoParameters" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="396" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:86:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="548" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:80:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="587" col="18" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:83:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="604" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:109:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="610" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:112:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="616" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:115:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="622" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:701:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="703" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:94:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="765" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:769:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="789" col="33" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:118:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="806" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:97:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="813" col="23" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:52:1" my-argnr="1" my-argname="buffer" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="54" col="13" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:58:1" my-argnr="1" my-argname="buffer" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="60" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:64:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="67" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:104:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="108" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:121:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="124" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:138:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="140" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:151:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="154" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:180:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="182" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:106:1" my-argnr="2" my-argname="payload" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="278" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:383:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="385" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:100:1" my-argnr="2" my-argname="isoParameters" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="396" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:80:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="587" col="18" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:109:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="610" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:112:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="616" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:115:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="622" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_cotp/cotp.c:701:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="703" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:118:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="806" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/cotp.h:97:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_cotp/cotp.c" line="813" col="23" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_ciphers.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_socket.h</filename>
+    <filename>goose/libiec61850/src/common/inc/buffer_chain.h</filename>
+    <filename>goose/libiec61850/src/common/inc/byte_buffer.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/iso_connection_parameters.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/cotp.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>17524127984050979565</hash>
+</analyzerinfo>

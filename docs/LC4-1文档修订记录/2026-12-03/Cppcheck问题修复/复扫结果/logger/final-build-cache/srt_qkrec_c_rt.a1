@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <FileInfo check="ctu">
+<function-call call-id="logger/dsp/dspsrt_rt.h:250:25" call-funcname="MWDSP_SrtQidFindPivotR" call-argnr="5" file="logger/sort/srt_qkrec_c_rt.c" line="28" col="31" call-argexpr="&amp;pivot" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="logger/dsp/dspsrt_rt.h:250:25" call-funcname="MWDSP_SrtQidFindPivotR" call-argnr="5" file="logger/sort/srt_qkrec_c_rt.c" line="28" col="31" call-argexpr="pivot" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/dsp/dspsrt_rt.h:250:25" call-funcname="MWDSP_SrtQidFindPivotR" call-argnr="2" file="logger/sort/srt_qkrec_c_rt.c" line="28" col="9" my-id="logger/dsp/dspsrt_rt.h:214:20" my-argnr="2"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/dsp/dsp_iso_math_rt.h</filename>
+    <filename>logger/dsp/dsp_rt.h</filename>
+    <filename>logger/dsp/dspsrt_rt.h</filename>
+    <filename>logger/dsp/libmw_src_util.h</filename>
+    <filename>logger/logic/rtwtypes.h</filename>
+  </includes>
+  <hash>12986118977949289743</hash>
+</analyzerinfo>

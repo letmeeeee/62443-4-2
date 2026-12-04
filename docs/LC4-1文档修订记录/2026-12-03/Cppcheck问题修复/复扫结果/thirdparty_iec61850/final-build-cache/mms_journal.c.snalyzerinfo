@@ -1,0 +1,2 @@
+MmsJournal_create call:[Memory_malloc,StringUtils_copyString,printf,sizeof] noreturn:[printf]
+MmsJournal_destroy call:[Memory_free] noreturn:[Memory_free]

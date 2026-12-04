@@ -1,0 +1,33 @@
+setAttributeValuesToNull call:[setAttributeValuesToNull]
+IedModel_setIedName
+IedModel_setAttributeValuesToNull call:[setAttributeValuesToNull]
+IedModel_getLogicalDeviceCount
+IedModel_lookupDataSet call:[IedModel_getDeviceByInst,StringUtils_appendString,memcpy,strchr,strcmp,strlen,strncmp]
+IedModel_getDevice call:[StringUtils_concatString,strcmp]
+IedModel_getDeviceByInst call:[strcmp]
+IedModel_getDeviceByIndex
+ModelNode_getDataAttributeByMmsValue call:[ModelNode_getDataAttributeByMmsValue]
+IedModel_lookupDataAttributeByMmsValue call:[ModelNode_getDataAttributeByMmsValue]
+getChildWithShortAddress call:[getChildWithShortAddress]
+IedModel_getModelNodeByShortAddress call:[getChildWithShortAddress]
+IedModel_getModelNodeByObjectReference call:[IedModel_getDevice,ModelNode_getChild,StringUtils_copyStringMax,assert,return,strchr,strlen] noreturn:[ModelNode_getChild]
+IedModel_getSVControlBlock call:[strcmp]
+IedModel_getModelNodeByShortObjectReference call:[IedModel_getDeviceByInst,ModelNode_getChild,StringUtils_copyStringMax,assert,printf,return,strchr,strlen] noreturn:[ModelNode_getChild,printf]
+DataObject_hasFCData call:[DataObject_hasFCData]
+LogicalNode_hasFCData call:[DataObject_hasFCData]
+LogicalNode_getDataSet call:[StringUtils_createStringInBuffer,assert,printf,strcmp,strlen] noreturn:[printf]
+LogicalDevice_getLogicalNodeCount
+LogicalDevice_getChildByMmsVariableName call:[FunctionalConstraint_fromString,ModelNode_getChildWithFc,StringUtils_replace,strchr,strlen] noreturn:[ModelNode_getChildWithFc]
+createObjectReference call:[StringUtils_appendString,StringUtils_concatString,StringUtils_copyStringMax,createObjectReference,snprintf,strlen] noreturn:[StringUtils_appendString,StringUtils_concatString,StringUtils_copyStringMax]
+ModelNode_getObjectReference call:[ModelNode_getObjectReferenceEx] noreturn:[ModelNode_getObjectReferenceEx]
+ModelNode_getObjectReferenceEx call:[Memory_free,Memory_malloc,createObjectReference] noreturn:[Memory_free]
+ModelNode_getChildCount
+ModelNode_getChild call:[ModelNode_getChild,ModelNode_getChildWithIdx,memcmp,strchr,strlen,strtol] noreturn:[ModelNode_getChild,ModelNode_getChildWithIdx,strlen]
+ModelNode_getChildWithIdx
+ModelNode_getChildWithFc call:[ModelNode_getChildWithFc,memcmp,strchr,strlen] noreturn:[ModelNode_getChildWithFc,strlen]
+ModelNode_getType
+ModelNode_getName
+ModelNode_getParent
+ModelNode_getChildren call:[LinkedList_add,LinkedList_create] noreturn:[LinkedList_create]
+LogicalDevice_getLogicalNode call:[ModelNode_getChild,return] noreturn:[ModelNode_getChild]
+LogicalDevice_getSettingGroupControlBlock call:[LogicalDevice_getLogicalNode,printf] noreturn:[printf]

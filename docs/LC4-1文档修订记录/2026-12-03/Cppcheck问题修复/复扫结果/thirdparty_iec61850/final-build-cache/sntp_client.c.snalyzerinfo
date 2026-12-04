@@ -1,0 +1,21 @@
+nsTimeToMsTime
+ntpTimeToNsTime
+nsTimeToNtpTime
+nsTimeToSeconds
+getUsPartFromNsTime
+encodeUint32
+decodeUint32
+parseResponseMessage call:[Hal_getTimeInNs,Hal_setTimeInNs,decodeUint32,getUsPartFromNsTime,nsTimeToSeconds,ntpTimeToNsTime,printf,userCallback] noreturn:[printf,userCallback]
+sendRequestMessage call:[Hal_getTimeInNs,UdpSocket_sendTo,encodeUint32,memset,nsTimeToNtpTime,printf,sizeof] noreturn:[printf]
+SNTPClient_create call:[Handleset_addSocket,Handleset_new,Memory_calloc,Memory_free,UdpSocket_create,sizeof]
+SNTPClient_getHandleSet
+SNTPClient_addServer call:[StringUtils_copyString]
+SNTPClient_isSynchronized
+SNTPClient_setUserCallback
+SNTPClient_setPollInterval
+SNTPClient_tick call:[Hal_getTimeInNs,printf,sendRequestMessage,userCallback] noreturn:[sendRequestMessage,userCallback]
+SNTPClient_handleIncomingMessage call:[UdpSocket_receiveFrom,parseResponseMessage,printf,sizeof] noreturn:[parseResponseMessage,printf]
+handleThread call:[Handleset_waitReady,SNTPClient_handleIncomingMessage,SNTPClient_tick] noreturn:[SNTPClient_handleIncomingMessage]
+SNTPClient_start call:[Thread_create,Thread_start,UdpSocket_bind,printf] noreturn:[Thread_start,printf]
+SNTPClient_stop call:[Thread_destroy]
+SNTPClient_destroy call:[Memory_free,SNTPClient_stop,Socket_destroy] noreturn:[Memory_free,Socket_destroy]

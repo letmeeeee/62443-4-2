@@ -1,0 +1,227 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="10338847269869647069" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="606" column="25"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="15282932596067421313" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="839" column="21"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="12534150802998270377" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="844" column="19"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sys_num&apos; can be reduced." verbose="The scope of the variable &apos;sys_num&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="9450671554267497881" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="111" column="11"/>
+            <symbol>sys_num</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ref_valid&apos; can be reduced." verbose="The scope of the variable &apos;ref_valid&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7768701469689312154" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="903" column="13"/>
+            <symbol>ref_valid</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ref_val&apos; can be reduced." verbose="The scope of the variable &apos;ref_val&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7250208120975502659" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="905" column="12"/>
+            <symbol>ref_val</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;cur_val&apos; can be reduced." verbose="The scope of the variable &apos;cur_val&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="5752943647467581335" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="957" column="12"/>
+            <symbol>cur_val</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ref_val&apos; can be reduced." verbose="The scope of the variable &apos;ref_val&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="7231789357653800044" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="996" column="12"/>
+            <symbol>ref_val</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;cur_val&apos; can be reduced." verbose="The scope of the variable &apos;cur_val&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="11409631810931500095" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="997" column="12"/>
+            <symbol>cur_val</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs3_val&apos; can be reduced." verbose="The scope of the variable &apos;pcs3_val&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="5131956720968298708" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="1032" column="12"/>
+            <symbol>pcs3_val</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;pcs4_val&apos; can be reduced." verbose="The scope of the variable &apos;pcs4_val&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="2709076034566610687" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="1033" column="12"/>
+            <symbol>pcs4_val</symbol>
+        </error>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;Taida_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;Taida_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" hash="6816692709090394248" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="99" column="46" info="Parameter &apos;ptr&apos; can be declared as pointer to const"/>
+            <location file="logger/pcs/pcs_taida.c" line="812" column="77" info="You might need to cast the function pointer here"/>
+            <symbol>ptr</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="11826722705078340915" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="114" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="3928406086659371033" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="105" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;val&apos; is assigned a value that is never used." verbose="Variable &apos;val&apos; is assigned a value that is never used." cwe="563" hash="5147789491350772289" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="106" column="16"/>
+            <symbol>val</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sum&apos; is assigned a value that is never used." verbose="Variable &apos;sum&apos; is assigned a value that is never used." cwe="563" hash="17645736382665829591" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="107" column="16"/>
+            <symbol>sum</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="14574372237038981455" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="108" column="22"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dataddr&apos; is assigned a value that is never used." verbose="Variable &apos;dataddr&apos; is assigned a value that is never used." cwe="563" hash="11662096948558155834" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="109" column="20"/>
+            <symbol>dataddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;str&apos; is assigned a value that is never used." verbose="Variable &apos;str&apos; is assigned a value that is never used." cwe="563" hash="13766990393451207277" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="110" column="18"/>
+            <symbol>str</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_num&apos; is assigned a value that is never used." verbose="Variable &apos;sys_num&apos; is assigned a value that is never used." cwe="563" hash="13163552892881244654" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="111" column="18"/>
+            <symbol>sys_num</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;index&apos; is assigned a value that is never used." verbose="Variable &apos;index&apos; is assigned a value that is never used." cwe="563" hash="2589423016829001540" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="112" column="15"/>
+            <symbol>index</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="484036836212766069" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="113" column="16"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="9572751555843799058" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="114" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="16222519014420038077" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="124" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="2234885010198271607" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="126" column="15"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="8252953430842222847" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="134" column="19"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="4131083406824500913" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="222" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="6084460911926501271" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="224" column="15"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="32174006664618793" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="232" column="19"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;power_percent&apos; is assigned a value that is never used." verbose="Variable &apos;power_percent&apos; is assigned a value that is never used." cwe="563" hash="11612595020237224580" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="480" column="25"/>
+            <symbol>power_percent</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;socket_fd&apos; is assigned a value that is never used." verbose="Variable &apos;socket_fd&apos; is assigned a value that is never used." cwe="563" hash="13569021541814131101" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="852" column="15"/>
+            <symbol>socket_fd</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_send&apos; is assigned a value that is never used." verbose="Variable &apos;is_send&apos; is assigned a value that is never used." cwe="563" hash="6015026520393285148" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="517" column="9"/>
+            <symbol>is_send</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;recv_bytes&apos; is assigned a value that is never used." verbose="Variable &apos;recv_bytes&apos; is assigned a value that is never used." cwe="563" hash="13382395935651360829" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="553" column="17"/>
+            <symbol>recv_bytes</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;ref_valid&apos; is assigned a value that is never used." verbose="Variable &apos;ref_valid&apos; is assigned a value that is never used." cwe="563" hash="7014536861626144862" file0="logger/pcs/pcs_taida.c">
+            <location file="logger/pcs/pcs_taida.c" line="995" column="23"/>
+            <symbol>ref_valid</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_taida.c" line="120" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="1" file="logger/pcs/pcs_taida.c" line="218" col="21" call-argexpr="num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/pcs/pcs_taida.c" line="273" col="31" info="Assuming that condition &apos;num==0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_taida.c" line="218" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/pf_convert_final.h:16:6" call-funcname="P_PF_read_to_S_pf_out" call-argnr="4" file="logger/pcs/pcs_taida.c" line="306" col="46" call-argexpr="&amp;S_OUT" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="logger/logic/pf_convert_final.h:16:6" call-funcname="P_PF_read_to_S_pf_out" call-argnr="5" file="logger/pcs/pcs_taida.c" line="306" col="46" call-argexpr="&amp;PF_OUT" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="logger/logic/pf_convert_final.h:16:6" call-funcname="P_PF_read_to_S_pf_out" call-argnr="4" file="logger/pcs/pcs_taida.c" line="339" col="46" call-argexpr="&amp;S_OUT" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="logger/logic/pf_convert_final.h:16:6" call-funcname="P_PF_read_to_S_pf_out" call-argnr="5" file="logger/pcs/pcs_taida.c" line="339" col="46" call-argexpr="&amp;PF_OUT" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_taida.c" line="395" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:151:7" call-funcname="Get_Out_Sys" call-argnr="1" file="logger/pcs/pcs_taida.c" line="411" col="55" call-argexpr="sys_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/pcs/pcs_taida.c" line="408" col="19" info="Assignment &apos;sys_num=0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/logic/state_sub.h:97:7" call-funcname="Get_Out_Sub" call-argnr="2" file="logger/pcs/pcs_taida.c" line="452" col="59" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sub.h:107:6" call-funcname="Success_Out_Sub" call-argnr="2" file="logger/pcs/pcs_taida.c" line="454" col="28" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_taida.c" line="465" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/zlog.h:63:6" call-funcname="dzlog" call-argnr="9" file="logger/pcs/pcs_taida.c" line="484" col="5" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_protocol.h:169:6" call-funcname="Modbus_TCP_Write06_SingleRegist" call-argnr="4" file="logger/pcs/pcs_taida.c" line="487" col="36" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_protocol.h:169:6" call-funcname="Modbus_TCP_Write06_SingleRegist" call-argnr="4" file="logger/pcs/pcs_taida.c" line="489" col="36" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_taida.c" line="543" col="26" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sys.h:151:7" call-funcname="Get_Out_Sys" call-argnr="1" file="logger/pcs/pcs_taida.c" line="567" col="55" call-argexpr="sys_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="logger/pcs/pcs_taida.c" line="565" col="46" info="Assignment &apos;sys_num=(pcs_num!=0)?1:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="logger/lib/modbus_protocol.h:169:6" call-funcname="Modbus_TCP_Write06_SingleRegist" call-argnr="4" file="logger/pcs/pcs_taida.c" line="569" col="56" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/modbus_protocol.h:169:6" call-funcname="Modbus_TCP_Write06_SingleRegist" call-argnr="4" file="logger/pcs/pcs_taida.c" line="592" col="56" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/pcs/pcs_taida.c:478:12" call-funcname="PCS_Power" call-argnr="3" file="logger/pcs/pcs_taida.c" line="599" col="34" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/pcs/pcs_taida.c:478:12" call-funcname="PCS_Power" call-argnr="3" file="logger/pcs/pcs_taida.c" line="605" col="34" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sub.h:97:7" call-funcname="Get_Out_Sub" call-argnr="2" file="logger/pcs/pcs_taida.c" line="612" col="59" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/pcs/pcs_taida.c:478:12" call-funcname="PCS_Power" call-argnr="3" file="logger/pcs/pcs_taida.c" line="614" col="34" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/logic/state_sub.h:100:6" call-funcname="Wait_Out_Sub" call-argnr="2" file="logger/pcs/pcs_taida.c" line="615" col="37" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/lib/tcp_socket.h:110:5" call-funcname="Recv_Modbus_Back" call-argnr="2" file="logger/pcs/pcs_taida.c" line="812" col="42" call-argexpr="pcs_num" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="logger/pcs/pcs_taida.c" line="563" col="29" info="Assuming that condition &apos;pcs_num==0&apos; is not redundant"/>
+</function-call><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_taida.c" line="837" col="33" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_taida.c" line="843" col="28" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/pcs/pcs_taida.c:99:13" my-argnr="1" my-argname="ptr" file="logger/pcs/pcs_taida.c" line="115" col="18" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/pcs/pcs_taida.c:99:13" my-argnr="1" my-argname="ptr" file="logger/pcs/pcs_taida.c" line="115" col="18" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_taida.h:3:6" my-argnr="1" my-argname="arg" file="logger/pcs/pcs_taida.c" line="513" col="28" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/taida_lc_ems.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/pf_convert_final.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>10879002244396506809</hash>
+</analyzerinfo>

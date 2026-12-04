@@ -1,0 +1,3 @@
+onSig global:[g_running]
+now_ms call:[clock_gettime,return]
+main global:[g_running,kCfgs,kDstMac,kIface] call:[GoosePublisher_create,GoosePublisher_destroy,GoosePublisher_publish,GoosePublisher_setDataSetRef,GoosePublisher_setGoCbRef,GoosePublisher_setGoID,GoosePublisher_setTimeAllowedToLive,LinkedList_add,LinkedList_create,LinkedList_destroy,MmsValue_delete,MmsValue_getBoolean,MmsValue_newBoolean,MmsValue_newIntegerFromInt32,MmsValue_setBoolean,MmsValue_setInt32,fprintf,memcpy,memset,now_ms,perror,printf,signal,sizeof,usleep] noreturn:[GoosePublisher_destroy,LinkedList_destroy,MmsValue_delete,printf,usleep]

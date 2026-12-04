@@ -1,0 +1,2 @@
+crypto_ta_client.a1:::exec/app/tee/crypto_ta_client.c
+crypto_test_ta.a1:::optee_ta_examples/host/crypto_test_ta.c

@@ -1,0 +1,96 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;ap&apos; can be reduced." verbose="The scope of the variable &apos;ap&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="10608709174017619205" file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="128" column="13"/>
+            <symbol>ap</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;startPos&apos; can be declared as pointer to const" verbose="Parameter &apos;startPos&apos; can be declared as pointer to const" cwe="398" hash="1838579251870188474" file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="27" column="33" info="Parameter &apos;startPos&apos; can be declared as pointer to const"/>
+            <symbol>startPos</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;endPos&apos; can be declared as pointer to const" verbose="Parameter &apos;endPos&apos; can be declared as pointer to const" cwe="398" hash="11451516223278122415" file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="27" column="49" info="Parameter &apos;endPos&apos; can be declared as pointer to const"/>
+            <symbol>endPos</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;str&apos; can be declared as pointer to const" verbose="Variable &apos;str&apos; can be declared as pointer to const" cwe="398" hash="16455784629453153857" file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="138" column="19" info="Variable &apos;str&apos; can be declared as pointer to const"/>
+            <symbol>str</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;str&apos; can be declared as pointer to const" verbose="Variable &apos;str&apos; can be declared as pointer to const" cwe="398" hash="17756702756707636392" file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="159" column="15" info="Variable &apos;str&apos; can be declared as pointer to const"/>
+            <symbol>str</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;str&apos; can be declared as pointer to const" verbose="Variable &apos;str&apos; can be declared as pointer to const" cwe="398" hash="15420954081756050138" file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="174" column="19" info="Variable &apos;str&apos; can be declared as pointer to const"/>
+            <symbol>str</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;hexString&apos; can be declared as pointer to const" verbose="Parameter &apos;hexString&apos; can be declared as pointer to const" cwe="398" hash="9867932107392095929" file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="405" column="45" info="Parameter &apos;hexString&apos; can be declared as pointer to const"/>
+            <symbol>hexString</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;str1&apos; can be declared as pointer to const" verbose="Variable &apos;str1&apos; can be declared as pointer to const" cwe="398" hash="5306545109829865282" file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="552" column="15" info="Variable &apos;str1&apos; can be declared as pointer to const"/>
+            <symbol>str1</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;str2&apos; can be declared as pointer to const" verbose="Variable &apos;str2&apos; can be declared as pointer to const" cwe="398" hash="10587229469767437347" file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="564" column="19" info="Variable &apos;str2&apos; can be declared as pointer to const"/>
+            <symbol>str2</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;hexStr&apos; can be declared as pointer to const" verbose="Parameter &apos;hexStr&apos; can be declared as pointer to const" cwe="398" hash="2125916379296925581" file0="goose/goose_test/src/common/string_utilities.c">
+            <location file="goose/goose_test/src/common/string_utilities.c" line="596" column="29" info="Parameter &apos;hexStr&apos; can be declared as pointer to const"/>
+            <symbol>hexStr</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/src/common/string_utilities.c:596:1" call-funcname="convertHexStrToUint16" call-argnr="1" file="goose/goose_test/src/common/string_utilities.c" line="672" col="38" call-argexpr="tokenBuf" call-argvaluetype="7" call-argvalue="100" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/src/common/string_utilities.c:596:1" call-funcname="convertHexStrToUint16" call-argnr="2" file="goose/goose_test/src/common/string_utilities.c" line="672" col="38" call-argexpr="&amp;blockVal" call-argvaluetype="7" call-argvalue="2" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:41:1" my-argnr="1" my-argname="string" file="goose/goose_test/src/common/string_utilities.c" line="62" col="34" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:41:1" my-argnr="2" my-argname="buffer" file="goose/goose_test/src/common/string_utilities.c" line="64" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:77:1" my-argnr="1" my-argname="newString" file="goose/goose_test/src/common/string_utilities.c" line="107" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:77:1" my-argnr="2" my-argname="buf" file="goose/goose_test/src/common/string_utilities.c" line="107" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:80:1" my-argnr="1" my-argname="newString" file="goose/goose_test/src/common/string_utilities.c" line="119" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:80:1" my-argnr="2" my-argname="buf" file="goose/goose_test/src/common/string_utilities.c" line="119" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:83:1" my-argnr="1" my-argname="string" file="goose/goose_test/src/common/string_utilities.c" line="339" col="22" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:101:1" my-argnr="1" my-argname="hexString" file="goose/goose_test/src/common/string_utilities.c" line="407" col="31" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:107:1" my-argnr="1" my-argname="string" file="goose/goose_test/src/common/string_utilities.c" line="436" col="13" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:110:1" my-argnr="1" my-argname="str" file="goose/goose_test/src/common/string_utilities.c" line="453" col="31" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:110:1" my-argnr="2" my-argname="suffix" file="goose/goose_test/src/common/string_utilities.c" line="454" col="31" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:132:1" my-argnr="1" my-argname="a" file="goose/goose_test/src/common/string_utilities.c" line="513" col="42" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:132:1" my-argnr="2" my-argname="b" file="goose/goose_test/src/common/string_utilities.c" line="513" col="46" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:140:1" my-argnr="1" my-argname="list" file="goose/goose_test/src/common/string_utilities.c" line="531" col="34" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/common/string_utilities.c:596:1" my-argnr="1" my-argname="hexStr" file="goose/goose_test/src/common/string_utilities.c" line="598" col="26" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:41:1" my-argnr="1" my-argname="string" file="goose/goose_test/src/common/string_utilities.c" line="62" col="34" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:77:1" my-argnr="2" my-argname="buf" file="goose/goose_test/src/common/string_utilities.c" line="107" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:80:1" my-argnr="2" my-argname="buf" file="goose/goose_test/src/common/string_utilities.c" line="119" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:83:1" my-argnr="1" my-argname="string" file="goose/goose_test/src/common/string_utilities.c" line="339" col="22" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:101:1" my-argnr="1" my-argname="hexString" file="goose/goose_test/src/common/string_utilities.c" line="407" col="31" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:107:1" my-argnr="1" my-argname="string" file="goose/goose_test/src/common/string_utilities.c" line="436" col="13" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:110:1" my-argnr="1" my-argname="str" file="goose/goose_test/src/common/string_utilities.c" line="453" col="31" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:110:1" my-argnr="2" my-argname="suffix" file="goose/goose_test/src/common/string_utilities.c" line="454" col="31" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:132:1" my-argnr="1" my-argname="a" file="goose/goose_test/src/common/string_utilities.c" line="513" col="42" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:132:1" my-argnr="2" my-argname="b" file="goose/goose_test/src/common/string_utilities.c" line="513" col="46" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/common/inc/string_utilities.h:140:1" my-argnr="1" my-argname="list" file="goose/goose_test/src/common/string_utilities.c" line="531" col="34" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/common/string_utilities.c:596:1" my-argnr="1" my-argname="hexStr" file="goose/goose_test/src/common/string_utilities.c" line="598" col="26" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>11164250823504394439</hash>
+</analyzerinfo>

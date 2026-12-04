@@ -1,0 +1,13 @@
+Trina_Hold_Address
+G2pro_Addr_From_Index
+Find_Bank_N global:[Bank_Base_Address] call:[sizeof]
+Find_Trina_N global:[TrinaPCS_Base_Address] call:[sizeof]
+Taida_Addr_From_Index
+Trina_Addr_From_Index
+bit_u16 call:[return]
+Write_Bits_By_Addr global:[RegM] call:[bit_u16] noreturn:[bit_u16]
+Find_Taida_N global:[Taida_PCS_Base_Address] call:[sizeof]
+map_dst_addr call:[return]
+map_hold_dst_addr call:[return]
+CEM9000_INPUT global:[RegM] call:[map_dst_addr]
+CEM9000_HOLD global:[RegM] call:[map_hold_dst_addr]

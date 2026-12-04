@@ -38,7 +38,10 @@ TEEC_Result TEEC_InvokeCommand(TEEC_Session *session, uint32_t command,
     const char *store = getenv("MODBUS_TEE_TEST_STORE");
     char path[1024];
     if (store) {
-        assert(snprintf(path, sizeof(path), "%s/%u.pem", store, role) < (int)sizeof(path));
+        int path_length = snprintf(path, sizeof(path), "%s/%u.pem", store, role);
+        assert(path_length >= 0 && path_length < (int)sizeof(path));
+        if (path_length < 0 || path_length >= (int)sizeof(path))
+            return 0xffff0006;
         if (!software[role]) {
             FILE *file = fopen(path, "r");
             if (file) { software[role] = PEM_read_PrivateKey(file, NULL, NULL, NULL); fclose(file); }

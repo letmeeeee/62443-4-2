@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/security/goose_transport.c">
+            <location file="goose/goose_test/security/goose_transport.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/security/goose_log.h:14:6" call-funcname="goose_log_packet" call-argnr="5" file="goose/goose_test/security/goose_transport.c" line="81" col="21" call-argexpr="packet" call-argvaluetype="7" call-argvalue="2048" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_security.h:16:5" call-funcname="gsec_hello" call-argnr="2" file="goose/goose_test/security/goose_transport.c" line="84" col="30" call-argexpr="packet" call-argvaluetype="7" call-argvalue="2048" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_security.h:16:5" call-funcname="gsec_hello" call-argnr="5" file="goose/goose_test/security/goose_transport.c" line="84" col="30" call-argexpr="ack" call-argvaluetype="7" call-argvalue="1024" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_security.h:16:5" call-funcname="gsec_hello" call-argnr="6" file="goose/goose_test/security/goose_transport.c" line="84" col="30" call-argexpr="&amp;length" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_log.h:5:6" call-funcname="goose_log_write" call-argnr="10" file="goose/goose_test/security/goose_transport.c" line="88" col="25" call-argexpr="error" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/security/goose_transport.c" line="87" col="42" info="Assignment &apos;error=sent&lt;0?errno:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="goose/goose_test/security/goose_log.h:14:6" call-funcname="goose_log_packet" call-argnr="5" file="goose/goose_test/security/goose_transport.c" line="94" col="29" call-argexpr="ack" call-argvaluetype="7" call-argvalue="1024" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_log.h:5:6" call-funcname="goose_log_write" call-argnr="7" file="goose/goose_test/security/goose_transport.c" line="100" col="17" call-argexpr="error" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/security/goose_transport.c" line="99" col="31" info="Assignment &apos;error=n&lt;0?errno:0&apos;, assigned value is 0"/>
+</function-call><function-call call-id="goose/goose_test/security/goose_log.h:14:6" call-funcname="goose_log_packet" call-argnr="5" file="goose/goose_test/security/goose_transport.c" line="122" col="17" call-argexpr="packet" call-argvaluetype="7" call-argvalue="2048" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_security.h:20:5" call-funcname="gsec_open_frame" call-argnr="2" file="goose/goose_test/security/goose_transport.c" line="125" col="39" call-argexpr="packet" call-argvaluetype="7" call-argvalue="2048" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_security.h:20:5" call-funcname="gsec_open_frame" call-argnr="4" file="goose/goose_test/security/goose_transport.c" line="125" col="39" call-argexpr="plain" call-argvaluetype="7" call-argvalue="2048" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_security.h:20:5" call-funcname="gsec_open_frame" call-argnr="5" file="goose/goose_test/security/goose_transport.c" line="125" col="39" call-argexpr="&amp;first" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/goose/goose_receiver.h:191:1" call-funcname="GooseReceiver_handleMessage" call-argnr="2" file="goose/goose_test/security/goose_transport.c" line="133" col="44" call-argexpr="plain" call-argvaluetype="7" call-argvalue="2048" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_security.h:12:16" call-funcname="gsec_create" call-argnr="3" file="goose/goose_test/security/goose_transport.c" line="154" col="28" call-argexpr="destination" call-argvaluetype="7" call-argvalue="6" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/security/goose_security.h:12:16" call-funcname="gsec_create" call-argnr="1" file="goose/goose_test/security/goose_transport.c" line="154" col="17" my-id="goose/goose_test/security/goose_transport.h:7:17" my-argnr="3"/>
+<function-call call-id="goose/goose_test/security/goose_security.h:12:16" call-funcname="gsec_create" call-argnr="4" file="goose/goose_test/security/goose_transport.c" line="154" col="17" my-id="goose/goose_test/security/goose_transport.h:7:17" my-argnr="6"/>
+  </FileInfo>
+  <includes>
+    <filename>goose/goose_test/security/goose_log.h</filename>
+    <filename>goose/goose_test/security/goose_security.h</filename>
+    <filename>goose/goose_test/security/goose_transport.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_ethernet.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_receiver.h</filename>
+    <filename>goose/libiec61850/src/goose/goose_subscriber.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/r_session/r_session.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>10537481575158404845</hash>
+</analyzerinfo>

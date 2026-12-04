@@ -1,0 +1,7 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+get_asn1c_environment_version
+asn_TYPE_outmost_tag call:[outmost_tag] noreturn:[outmost_tag]
+asn_fprint call:[_print2fp,fflush,print_struct] noreturn:[fflush]
+_print2fp call:[fwrite]
+ASN_DEBUG_f call:[fprintf,va_end,va_start,vfprintf] noreturn:[va_end]

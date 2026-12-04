@@ -1,0 +1,5 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+xer_encode call:[ASN_DEBUG,cb,strlen,while,xer_encoder] noreturn:[while]
+xer__print2fp call:[fwrite]
+xer_fprint call:[fflush,xer_encode] noreturn:[fflush]

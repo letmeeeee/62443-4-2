@@ -1,0 +1,5 @@
+Conversions_intToStringBuffer
+Conversions_msTimeToGeneralizedTime call:[Conversions_intToStringBuffer,gmtime_r]
+getSecondsOffset call:[StringUtils_digitsToInt]
+Conversions_generalizedTimeToMsTime call:[StringUtils_digitsToInt,StringUtils_isDigit,getSecondsOffset,mktime,strlen,timegm]
+memcpyReverseByteOrder

@@ -1,0 +1,2 @@
+MemAllocLinkedList_create call:[MemoryAllocator_allocate,sizeof]
+MemAllocLinkedList_add call:[LinkedList_getLastElement,MemoryAllocator_allocate,sizeof]

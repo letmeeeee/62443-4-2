@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="0" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;path_len&apos; can be reduced." verbose="The scope of the variable &apos;path_len&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="6591099626936039094" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="187" column="9"/>
+            <symbol>path_len</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_rpmsg_path&apos; can be declared as pointer to const" verbose="Variable &apos;sys_rpmsg_path&apos; can be declared as pointer to const" cwe="398" hash="3923333032670204159" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="38" column="11" info="Variable &apos;sys_rpmsg_path&apos; can be declared as pointer to const"/>
+            <symbol>sys_rpmsg_path</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const" verbose="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const" cwe="398" hash="10133553802403761420" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="92" column="11" info="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const"/>
+            <symbol>rpmsg_chdrv</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const" verbose="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const" cwe="398" hash="14425243165872940749" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="153" column="11" info="Variable &apos;rpmsg_chdrv&apos; can be declared as pointer to const"/>
+            <symbol>rpmsg_chdrv</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;rpmsg_ctrl_prefix&apos; can be declared as pointer to const" verbose="Variable &apos;rpmsg_ctrl_prefix&apos; can be declared as pointer to const" cwe="398" hash="9663961392104638671" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="188" column="11" info="Variable &apos;rpmsg_ctrl_prefix&apos; can be declared as pointer to const"/>
+            <symbol>rpmsg_ctrl_prefix</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ent&apos; can be declared as pointer to const" verbose="Variable &apos;ent&apos; can be declared as pointer to const" cwe="398" hash="10092601694319968092" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="190" column="20" info="Variable &apos;ent&apos; can be declared as pointer to const"/>
+            <symbol>ent</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const" verbose="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const" cwe="398" hash="11517813889246869629" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="228" column="27" info="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const"/>
+            <symbol>rpmsg_dev</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const" verbose="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const" cwe="398" hash="6460876537054460180" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="239" column="43" info="Parameter &apos;rpmsg_dev&apos; can be declared as pointer to const"/>
+            <symbol>rpmsg_dev</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;path_len&apos; is assigned a value that is never used." verbose="Variable &apos;path_len&apos; is assigned a value that is never used." cwe="563" hash="13145158370248334051" file0="goose/goose_test/rpch_common.c">
+            <location file="goose/goose_test/rpch_common.c" line="187" column="18"/>
+            <symbol>path_len</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/rpch_common.h:167:5" call-funcname="get_rpmsg_chrdev_fd" call-argnr="2" file="goose/goose_test/rpch_common.c" line="251" col="33" call-argexpr="rpmsg_char_name" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/rpch_common.h:152:5" call-funcname="rpmsg_create_ept" call-argnr="1" file="goose/goose_test/rpch_common.c" line="257" col="27" call-argexpr="charfd" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0" warning="true">
+  <path file="goose/goose_test/rpch_common.c" line="253" col="16" info="Assuming that condition &apos;charfd&lt;0&apos; is not redundant"/>
+</function-call><function-call call-id="goose/goose_test/rpch_common.h:152:5" call-funcname="rpmsg_create_ept" call-argnr="2" file="goose/goose_test/rpch_common.c" line="257" col="27" call-argexpr="&amp;eptinfo" call-argvaluetype="7" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/rpch_common.h:153:7" call-funcname="get_rpmsg_ept_dev_name" call-argnr="1" file="goose/goose_test/rpch_common.c" line="264" col="32" call-argexpr="rpmsg_char_name" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/rpch_common.h:153:7" call-funcname="get_rpmsg_ept_dev_name" call-argnr="3" file="goose/goose_test/rpch_common.c" line="264" col="32" call-argexpr="ept_dev_name" call-argvaluetype="7" call-argvalue="16" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/rpch_common.h:165:5" call-funcname="bind_rpmsg_chrdev" call-argnr="1" file="goose/goose_test/rpch_common.c" line="246" col="11" my-id="goose/goose_test/rpch_common.h:170:5" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/rpch_common.h:163:5" my-argnr="2" my-argname="ept_prop" file="goose/goose_test/rpch_common.c" line="81" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/rpch_common.h:165:5" my-argnr="1" my-argname="rpmsg_dev_name" file="goose/goose_test/rpch_common.c" line="99" col="28" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/rpch_common.h:167:5" my-argnr="1" my-argname="rpmsg_dev_name" file="goose/goose_test/rpch_common.c" line="193" col="58" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/rpch_common.h:169:5" my-argnr="1" my-argname="rpmsg_dev" file="goose/goose_test/rpch_common.c" line="231" col="52" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>goose/goose_test/rpch_common.h</filename>
+  </includes>
+  <hash>2331360110793123063</hash>
+</analyzerinfo>

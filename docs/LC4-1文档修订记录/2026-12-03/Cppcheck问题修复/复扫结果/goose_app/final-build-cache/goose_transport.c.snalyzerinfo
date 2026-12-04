@@ -1,0 +1,4 @@
+receive_loop call:[FD_ISSET,FD_SET,FD_ZERO,GooseReceiver_handleMessage,clock_gettime,goose_log_packet,goose_log_sample,goose_log_write,gsec_hello,gsec_open_frame,inet_ntop,memset,ntohs,on_session,pthread_mutex_lock,pthread_mutex_unlock,recvfrom,select,sendto,sizeof,strerror] noreturn:[goose_log_packet,goose_log_write,memset]
+goose_transport_start call:[bind,calloc,close,free,goose_log_write,gsec_create,gsec_destroy,htonl,htons,if_nametoindex,memcpy,pipe,pthread_create,pthread_mutex_destroy,pthread_mutex_init,setsockopt,sizeof,socket,strerror,strlen] noreturn:[close]
+goose_transport_is_running call:[pthread_mutex_lock,pthread_mutex_unlock]
+goose_transport_stop call:[close,free,gsec_destroy,pthread_join,pthread_mutex_destroy,write] noreturn:[free]

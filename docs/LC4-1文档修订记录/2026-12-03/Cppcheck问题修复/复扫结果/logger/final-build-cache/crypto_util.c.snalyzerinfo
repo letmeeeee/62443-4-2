@@ -1,0 +1,2 @@
+get_random_bytes call:[close,open,read]
+make_xxtea_key_from_ascii call:[memcpy,strlen]

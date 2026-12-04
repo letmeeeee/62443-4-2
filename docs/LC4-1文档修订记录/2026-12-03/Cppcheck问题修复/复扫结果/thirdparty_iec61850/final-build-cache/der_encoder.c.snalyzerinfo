@@ -1,0 +1,7 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+der_encode call:[ASN_DEBUG,der_encoder] noreturn:[der_encoder]
+encode_to_buffer_cb call:[memcpy]
+der_encode_to_buffer call:[assert,der_encoder] noreturn:[assert]
+der_write_tags call:[ASN_DEBUG,der_write_TL,printf]
+der_write_TL call:[ber_tlv_tag_serialize,cb,der_tlv_length_serialize,sizeof]

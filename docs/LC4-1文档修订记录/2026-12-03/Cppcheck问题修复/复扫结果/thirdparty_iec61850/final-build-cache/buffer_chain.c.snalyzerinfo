@@ -1,0 +1,3 @@
+BufferChain_init
+MemoryArea_initialize
+MemoryArea_getNextBlock

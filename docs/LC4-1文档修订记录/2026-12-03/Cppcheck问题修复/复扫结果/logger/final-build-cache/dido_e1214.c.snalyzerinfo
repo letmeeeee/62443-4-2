@@ -1,0 +1,4 @@
+DIDO_E1214_ReceDataProcess global:[e1214_di_data,e1214_do_read] call:[Set_DIDO_Comm,SysConf_GetInfo,case,memcpy]
+Get_WriteDo_Val call:[return] noreturn:[return]
+DIDO_E1214_Control global:[e1214_do_read,e1214_do_set] call:[Modbus_TCP_Write05_SingleCoil,SysConf_GetInfo] noreturn:[Modbus_TCP_Write05_SingleCoil]
+DIDO_E1214_Task global:[THREAD_FUNC_POOL,g_log_mutex] call:[Create_Modbus_Client_Socket,DIDO_E1214_Control,Get_DIDO_Comm,Modbus_Close,Modbus_TCP_Read01_SingleCoil,Modbus_TCP_Read02_InputDiscrete,Recv_Modbus_Timer,Set_DIDO_Comm,SysConf_GetInfo,dzlog,htons,inet_addr,memset,pthread_mutex_lock,pthread_mutex_unlock,sizeof,sleep,strcmp,usleep,while] noreturn:[pthread_mutex_unlock,usleep,while]

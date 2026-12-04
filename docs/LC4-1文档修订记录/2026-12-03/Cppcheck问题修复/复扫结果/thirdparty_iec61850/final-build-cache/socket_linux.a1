@@ -1,0 +1,78 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/hal/socket/linux/socket_linux.c">
+            <location file="goose/goose_test/hal/socket/linux/socket_linux.c" line="0" column="0"/>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;buf&apos; can be declared as pointer to const" verbose="Parameter &apos;buf&apos; can be declared as pointer to const" cwe="398" hash="11075296034965446728" file0="goose/goose_test/hal/socket/linux/socket_linux.c">
+            <location file="goose/goose_test/hal/socket/linux/socket_linux.c" line="764" column="36" info="Parameter &apos;buf&apos; can be declared as pointer to const"/>
+            <symbol>buf</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;msg&apos; can be declared as pointer to const" verbose="Parameter &apos;msg&apos; can be declared as pointer to const" cwe="398" hash="632518296167388562" file0="goose/goose_test/hal/socket/linux/socket_linux.c">
+            <location file="goose/goose_test/hal/socket/linux/socket_linux.c" line="953" column="74" info="Parameter &apos;msg&apos; can be declared as pointer to const"/>
+            <symbol>msg</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:232:1" call-funcname="prepareAddress" call-argnr="3" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="301" col="28" call-argexpr="&amp;serverAddress" call-argvaluetype="7" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:232:1" call-funcname="prepareAddress" call-argnr="3" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="495" col="24" call-argexpr="&amp;localAddress" call-argvaluetype="7" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:232:1" call-funcname="prepareAddress" call-argnr="3" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="522" col="24" call-argexpr="&amp;serverAddress" call-argvaluetype="7" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:621:1" call-funcname="convertAddressToStr" call-argnr="1" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="663" col="35" call-argexpr="&amp;addr" call-argvaluetype="7" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:621:1" call-funcname="convertAddressToStr" call-argnr="1" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="677" col="35" call-argexpr="&amp;addr" call-argvaluetype="7" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:232:1" call-funcname="prepareAddress" call-argnr="3" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="929" col="24" call-argexpr="&amp;localAddress" call-argvaluetype="7" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:232:1" call-funcname="prepareAddress" call-argnr="3" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="958" col="24" call-argexpr="&amp;remoteAddress" call-argvaluetype="7" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:232:1" call-funcname="prepareAddress" call-argnr="1" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="301" col="14" my-id="goose/libiec61850/hal/inc/hal_socket.h:129:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:232:1" call-funcname="prepareAddress" call-argnr="1" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="495" col="10" my-id="goose/libiec61850/hal/inc/hal_socket.h:278:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:283:1" call-funcname="activateTcpNoDelay" call-argnr="1" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="525" col="5" my-id="goose/libiec61850/hal/inc/hal_socket.h:302:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:302:1" call-funcname="Socket_connectAsync" call-argnr="1" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="588" col="9" my-id="goose/libiec61850/hal/inc/hal_socket.h:299:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/hal/inc/hal_socket.h:302:1" call-funcname="Socket_connectAsync" call-argnr="2" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="588" col="9" my-id="goose/libiec61850/hal/inc/hal_socket.h:299:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:232:1" call-funcname="prepareAddress" call-argnr="1" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="929" col="10" my-id="goose/libiec61850/hal/inc/hal_socket.h:170:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/hal/socket/linux/socket_linux.c:232:1" call-funcname="prepareAddress" call-argnr="1" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="958" col="10" my-id="goose/libiec61850/hal/inc/hal_socket.h:173:1" my-argnr="2"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:108:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="118" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/socket/linux/socket_linux.c:276:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="278" col="23" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/socket/linux/socket_linux.c:283:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="287" col="16" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:191:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="344" col="16" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:208:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="359" col="17" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:233:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="394" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:245:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="428" col="14" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:264:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="487" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:305:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="553" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/socket/linux/socket_linux.c:621:1" my-argnr="1" my-argname="addr" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="628" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:353:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="661" col="21" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:339:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="675" col="21" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:370:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="690" col="21" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:324:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="731" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:336:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="766" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:383:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="791" col="14" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:156:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="850" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:167:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="899" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:187:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="995" col="27" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:187:1" my-argnr="4" my-argname="msg" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="995" col="37" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:108:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="118" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/socket/linux/socket_linux.c:283:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="287" col="16" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:191:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="344" col="16" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:208:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="359" col="17" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:245:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="428" col="14" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:305:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="553" col="17" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/hal/socket/linux/socket_linux.c:621:1" my-argnr="1" my-argname="addr" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="628" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:353:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="661" col="21" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:339:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="675" col="21" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:370:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="690" col="21" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:324:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="731" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:336:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="766" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:383:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="791" col="14" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:156:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="850" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:167:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="899" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/hal/inc/hal_socket.h:187:1" my-argnr="1" my-argname="self" file="goose/goose_test/hal/socket/linux/socket_linux.c" line="995" col="27" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_thread.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>13239196194750383188</hash>
+</analyzerinfo>

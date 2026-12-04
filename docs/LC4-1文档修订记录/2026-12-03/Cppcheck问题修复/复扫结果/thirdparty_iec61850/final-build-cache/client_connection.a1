@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;mmsConnection&apos; is always true" verbose="Condition &apos;mmsConnection&apos; is always true" cwe="571" hash="18144248770384994813" file0="goose/goose_test/src/iec61850/server/impl/client_connection.c">
+            <location file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="260" column="13" info="Condition &apos;mmsConnection&apos; is always true"/>
+        </error>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/ied_server_private.h:99:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="64" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/ied_server_private.h:102:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="120" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/ied_server_private.h:105:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="136" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/ied_server_private.h:108:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="150" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/ied_server_private.h:111:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="166" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:801:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="184" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:813:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="207" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:826:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="230" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:838:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="253" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:851:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/impl/client_connection.c" line="286" col="20" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_filesystem.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_thread.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_ciphers.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_config.h</filename>
+    <filename>goose/libiec61850/src/common/inc/byte_buffer.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_cdc.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_common.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_config_file_parser.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_dynamic_model.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_model.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_server.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/control.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/iec61850_common_internal.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/ied_server_private.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/mms_mapping.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/mms_mapping_internal.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/iso_connection_parameters.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_client_connection.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_server.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_type_spec.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/iso_server.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_device_model.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_named_variable_list.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_server_connection.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>13206474113559160156</hash>
+</analyzerinfo>

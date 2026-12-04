@@ -1338,12 +1338,12 @@ checkForChangedTriggers(IedServer self, DataAttribute* dataAttribute)
 void
 IedServer_updateAttributeValue(IedServer self, DataAttribute* dataAttribute, MmsValue* value)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(self != NULL);
     assert(dataAttribute != NULL);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MmsValue_getType(value));
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_equals(dataAttribute->mmsValue, value) == false)
     {
@@ -1374,12 +1374,12 @@ IedServer_updateAttributeValue(IedServer self, DataAttribute* dataAttribute, Mms
 void
 IedServer_updateFloatAttributeValue(IedServer self, DataAttribute* dataAttribute, float value)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(dataAttribute != NULL);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_FLOAT);
     assert(self != NULL);
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_FLOAT)
         return;
@@ -1404,12 +1404,12 @@ IedServer_updateFloatAttributeValue(IedServer self, DataAttribute* dataAttribute
 void
 IedServer_updateInt32AttributeValue(IedServer self, DataAttribute* dataAttribute, int32_t value)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(dataAttribute != NULL);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_INTEGER);
     assert(self != NULL);
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_INTEGER)
         return;
@@ -1435,7 +1435,7 @@ IedServer_updateInt32AttributeValue(IedServer self, DataAttribute* dataAttribute
 void
 IedServer_updateDbposValue(IedServer self, DataAttribute* dataAttribute, Dbpos value)
 {
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
         return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BIT_STRING)
@@ -1462,12 +1462,12 @@ IedServer_updateDbposValue(IedServer self, DataAttribute* dataAttribute, Dbpos v
 void
 IedServer_updateInt64AttributeValue(IedServer self, DataAttribute* dataAttribute, int64_t value)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(dataAttribute != NULL);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_INTEGER);
     assert(self != NULL);
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_INTEGER)
         return;
@@ -1493,12 +1493,12 @@ IedServer_updateInt64AttributeValue(IedServer self, DataAttribute* dataAttribute
 void
 IedServer_updateUnsignedAttributeValue(IedServer self, DataAttribute* dataAttribute, uint32_t value)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(dataAttribute != NULL);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_UNSIGNED);
     assert(self != NULL);
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_UNSIGNED)
         return;
@@ -1524,12 +1524,12 @@ IedServer_updateUnsignedAttributeValue(IedServer self, DataAttribute* dataAttrib
 void
 IedServer_updateBitStringAttributeValue(IedServer self, DataAttribute* dataAttribute, uint32_t value)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(dataAttribute != NULL);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_BIT_STRING);
     assert(self != NULL);
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BIT_STRING)
         return;
@@ -1555,12 +1555,12 @@ IedServer_updateBitStringAttributeValue(IedServer self, DataAttribute* dataAttri
 void
 IedServer_updateBooleanAttributeValue(IedServer self, DataAttribute* dataAttribute, bool value)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(self != NULL);
     assert(dataAttribute != NULL);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_BOOLEAN);
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BOOLEAN)
         return;
@@ -1595,12 +1595,12 @@ IedServer_updateBooleanAttributeValue(IedServer self, DataAttribute* dataAttribu
 void
 IedServer_updateVisibleStringAttributeValue(IedServer self, DataAttribute* dataAttribute, char *value)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(dataAttribute != NULL);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_VISIBLE_STRING);
     assert(self != NULL);
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_VISIBLE_STRING)
         return;
@@ -1626,12 +1626,12 @@ IedServer_updateVisibleStringAttributeValue(IedServer self, DataAttribute* dataA
 void
 IedServer_updateUTCTimeAttributeValue(IedServer self, DataAttribute* dataAttribute, uint64_t value)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(dataAttribute != NULL);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_UTC_TIME);
     assert(self != NULL);
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_UTC_TIME)
         return;
@@ -1657,12 +1657,12 @@ IedServer_updateUTCTimeAttributeValue(IedServer self, DataAttribute* dataAttribu
 void
 IedServer_updateTimestampAttributeValue(IedServer self, DataAttribute* dataAttribute, Timestamp* timestamp)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(dataAttribute != NULL);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_UTC_TIME);
     assert(self != NULL);
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_UTC_TIME)
         return;
@@ -1686,13 +1686,13 @@ IedServer_updateTimestampAttributeValue(IedServer self, DataAttribute* dataAttri
 void
 IedServer_updateQuality(IedServer self, DataAttribute* dataAttribute, Quality quality)
 {
+    if (self == NULL || dataAttribute == NULL || dataAttribute->mmsValue == NULL)
+        return;
+
     assert(strcmp(dataAttribute->name, "q") == 0);
     assert(MmsValue_getType(dataAttribute->mmsValue) == MMS_BIT_STRING);
     assert(MmsValue_getBitStringSize(dataAttribute->mmsValue) >= 12);
     assert(MmsValue_getBitStringSize(dataAttribute->mmsValue) <= 15);
-
-    if ((dataAttribute == NULL) || (dataAttribute->mmsValue == NULL))
-        return;
 
     if (MmsValue_getType(dataAttribute->mmsValue) != MMS_BIT_STRING)
         return;

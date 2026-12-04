@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:106:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="30" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:128:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="36" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:139:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="42" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:154:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="48" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:169:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="55" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:188:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="62" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:213:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="68" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:204:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="76" col="12" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:128:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="36" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:139:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="42" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:154:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="48" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:169:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="55" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:188:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="62" col="12" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:213:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="68" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/logging/logging_api.h:204:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/logging/log_storage.c" line="76" col="12" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/goose_test/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>17119896924246316196</hash>
+</analyzerinfo>

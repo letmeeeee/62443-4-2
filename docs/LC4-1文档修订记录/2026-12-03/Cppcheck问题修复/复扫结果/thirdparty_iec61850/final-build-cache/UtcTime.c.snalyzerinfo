@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+UtcTime_constraint call:[ctfailcb] noreturn:[ctfailcb]
+UtcTime_1_inherit_TYPE_descriptor global:[asn_DEF_OCTET_STRING]
+UtcTime_free call:[UtcTime_1_inherit_TYPE_descriptor,free_struct] noreturn:[free_struct]
+UtcTime_print call:[UtcTime_1_inherit_TYPE_descriptor,print_struct] noreturn:[print_struct]
+UtcTime_decode_ber call:[UtcTime_1_inherit_TYPE_descriptor,ber_decoder] noreturn:[ber_decoder]
+UtcTime_encode_der call:[UtcTime_1_inherit_TYPE_descriptor,der_encoder] noreturn:[der_encoder]
+UtcTime_decode_xer call:[UtcTime_1_inherit_TYPE_descriptor,xer_decoder] noreturn:[xer_decoder]
+UtcTime_encode_xer call:[UtcTime_1_inherit_TYPE_descriptor,xer_encoder] noreturn:[xer_encoder]

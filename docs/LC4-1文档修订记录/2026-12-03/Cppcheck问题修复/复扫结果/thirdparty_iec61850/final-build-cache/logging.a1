@@ -1,0 +1,178 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="0" column="0"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;lnName==NULL&apos; is always false" verbose="Condition &apos;lnName==NULL&apos; is always false" cwe="570" hash="12103322041119888759" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="527" column="16" info="Condition &apos;lnName==NULL&apos; is always false"/>
+        </error>
+        <error id="knownConditionTrueFalse" severity="style" msg="Condition &apos;lnName==NULL&apos; is always false" verbose="Condition &apos;lnName==NULL&apos; is always false" cwe="570" hash="11591810307183368741" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="799" column="16" info="Condition &apos;lnName==NULL&apos; is always false"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;dataRef&apos; can be reduced." verbose="The scope of the variable &apos;dataRef&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="4403259546124272434" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1151" column="14"/>
+            <symbol>dataRef</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;logicalNode&apos; can be declared as pointer to const" verbose="Parameter &apos;logicalNode&apos; can be declared as pointer to const" cwe="398" hash="443848854018037850" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="293" column="62" info="Parameter &apos;logicalNode&apos; can be declared as pointer to const"/>
+            <symbol>logicalNode</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;domain&apos; can be declared as pointer to const" verbose="Parameter &apos;domain&apos; can be declared as pointer to const" cwe="398" hash="13645193239452644990" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="316" column="47" info="Parameter &apos;domain&apos; can be declared as pointer to const"/>
+            <symbol>domain</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;lnName&apos; can be declared as pointer to const" verbose="Parameter &apos;lnName&apos; can be declared as pointer to const" cwe="398" hash="10753471690017335665" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="316" column="61" info="Parameter &apos;lnName&apos; can be declared as pointer to const"/>
+            <symbol>lnName</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;objectName&apos; can be declared as pointer to const" verbose="Parameter &apos;objectName&apos; can be declared as pointer to const" cwe="398" hash="17535330086459487024" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="316" column="75" info="Parameter &apos;objectName&apos; can be declared as pointer to const"/>
+            <symbol>objectName</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;domainName&apos; can be declared as pointer to const" verbose="Variable &apos;domainName&apos; can be declared as pointer to const" cwe="398" hash="10521287773857919225" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="345" column="11" info="Variable &apos;domainName&apos; can be declared as pointer to const"/>
+            <symbol>domainName</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ld&apos; can be declared as pointer to const" verbose="Variable &apos;ld&apos; can be declared as pointer to const" cwe="398" hash="17883541064146609358" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="382" column="32" info="Variable &apos;ld&apos; can be declared as pointer to const"/>
+            <symbol>ld</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;ld&apos; can be declared as pointer to const" verbose="Variable &apos;ld&apos; can be declared as pointer to const" cwe="398" hash="8005075638385400893" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="449" column="24" info="Variable &apos;ld&apos; can be declared as pointer to const"/>
+            <symbol>ld</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;iedName&apos; can be declared as pointer to const" verbose="Variable &apos;iedName&apos; can be declared as pointer to const" cwe="398" hash="15702972409522477754" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="451" column="15" info="Variable &apos;iedName&apos; can be declared as pointer to const"/>
+            <symbol>iedName</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;logControl&apos; can be declared as pointer to const" verbose="Parameter &apos;logControl&apos; can be declared as pointer to const" cwe="398" hash="6970084647217383368" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="463" column="61" info="Parameter &apos;logControl&apos; can be declared as pointer to const"/>
+            <symbol>logControl</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;iedName&apos; can be declared as pointer to const" verbose="Variable &apos;iedName&apos; can be declared as pointer to const" cwe="398" hash="11442684946783025234" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="631" column="26" info="Variable &apos;iedName&apos; can be declared as pointer to const"/>
+            <symbol>iedName</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;variableIdOrig&apos; can be declared as pointer to const" verbose="Parameter &apos;variableIdOrig&apos; can be declared as pointer to const" cwe="398" hash="2441295257602821585" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="785" column="87" info="Parameter &apos;variableIdOrig&apos; can be declared as pointer to const"/>
+            <symbol>variableIdOrig</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;logControlBlock&apos; can be declared as pointer to const" verbose="Parameter &apos;logControlBlock&apos; can be declared as pointer to const" cwe="398" hash="5600569014149128671" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="872" column="31" info="Parameter &apos;logControlBlock&apos; can be declared as pointer to const"/>
+            <symbol>logControlBlock</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="8765118920027915333" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="894" column="37" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="9474936576467999292" file0="goose/goose_test/src/iec61850/server/mms_mapping/logging.c">
+            <location file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="900" column="35" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:1047:1" call-funcname="MmsValue_encodeMmsData" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="104" col="46" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:1047:1" call-funcname="MmsValue_encodeMmsData" call-argnr="3" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="104" col="46" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:1047:1" call-funcname="MmsValue_encodeMmsData" call-argnr="3" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="110" col="35" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:1047:1" call-funcname="MmsValue_encodeMmsData" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="163" col="46" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:1047:1" call-funcname="MmsValue_encodeMmsData" call-argnr="3" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="163" col="46" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:1047:1" call-funcname="MmsValue_encodeMmsData" call-argnr="3" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="169" col="35" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="349" col="30" call-argexpr="refStr" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/iec61850/inc/iec61850_server.h:1221:1" call-funcname="IedServer_updateVisibleStringAttributeValue" call-argnr="3" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="457" col="56" call-argexpr="objRef" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="481" col="42" call-argexpr="datSet" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:83:1" call-funcname="StringUtils_replace" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="483" col="36" call-argexpr="datSet" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:316:1" call-funcname="MmsValue_setVisibleString" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="490" col="38" call-argexpr="datSet" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="519" col="30" call-argexpr="variableId" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="791" col="30" call-argexpr="variableId" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:104:1" call-funcname="MmsValue_getElement" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="896" col="44" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:86:1" call-funcname="StringUtils_concatString" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="945" col="37" call-argexpr="logRef" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:836:1" call-funcname="MmsValue_newVisibleString" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="947" col="80" call-argexpr="logRef" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:83:1" call-funcname="StringUtils_replace" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="949" col="32" call-argexpr="logRef" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:35:1" call-funcname="StringUtils_copyString" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="951" col="56" call-argexpr="logRef" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/iec61850/inc_private/logging.h:96:1" call-funcname="LogInstance_logEntryData" call-argnr="3" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1165" col="41" call-argexpr="dataRef" call-argvaluetype="7" call-argvalue="130" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/iec61850/inc_private/iec61850_common_internal.h:30:1" call-funcname="MmsMapping_getMmsDomainFromObjectReference" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1215" col="51" call-argexpr="domainName" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:86:1" call-funcname="StringUtils_concatString" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1219" col="33" call-argexpr="domainNameWithIEDName" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:86:1" call-funcname="StringUtils_concatString" call-argnr="4" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1219" col="33" call-argexpr="domainName" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_device_model.h:185:1" call-funcname="MmsDevice_getDomain" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1221" col="51" call-argexpr="domainNameWithIEDName" call-argvaluetype="7" call-argvalue="65" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:35:1" call-funcname="StringUtils_copyString" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="55" col="22" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:81:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:1047:1" call-funcname="MmsValue_encodeMmsData" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="104" col="24" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:90:1" my-argnr="3"/>
+<function-call call-id="goose/libiec61850/src/logging/logging_api.h:154:1" call-funcname="LogStorage_addEntryData" call-argnr="3" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="171" col="13" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:96:1" my-argnr="3"/>
+<function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:1047:1" call-funcname="MmsValue_encodeMmsData" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="163" col="24" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:96:1" my-argnr="4"/>
+<function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="3" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="349" col="5" my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:342:1" my-argnr="2"/>
+<function-call call-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:316:1" call-funcname="lookupLogControl" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="542" col="30" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:127:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:316:1" call-funcname="lookupLogControl" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="542" col="30" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:127:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="3" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="519" col="5" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:127:1" my-argnr="3"/>
+<function-call call-id="goose/libiec61850/src/mms/inc/mms_value.h:293:1" call-funcname="MmsValue_getBoolean" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="585" col="23" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:127:1" my-argnr="4"/>
+<function-call call-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:316:1" call-funcname="lookupLogControl" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="812" col="30" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:124:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:316:1" call-funcname="lookupLogControl" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="812" col="30" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:124:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/common/inc/string_utilities.h:38:1" call-funcname="StringUtils_copyStringMax" call-argnr="3" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="791" col="5" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:124:1" my-argnr="3"/>
+<function-call call-id="goose/libiec61850/src/iec61850/inc_private/ied_server_private.h:93:1" call-funcname="private_IedServer_getClientConnectionByHandle" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="820" col="49" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:124:1" my-argnr="4"/>
+<function-call call-id="goose/libiec61850/src/iec61850/inc_private/logging.h:105:1" call-funcname="LogControl_create" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1113" col="38" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:117:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/iec61850/inc_private/logging.h:105:1" call-funcname="LogControl_create" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1113" col="38" my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:117:1" my-argnr="3"/>
+<function-call call-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:342:1" call-funcname="getLogInstanceByLogRef" call-argnr="1" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1207" col="32" my-id="goose/libiec61850/src/iec61850/inc_private/mms_mapping.h:143:1" my-argnr="1"/>
+<function-call call-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:342:1" call-funcname="getLogInstanceByLogRef" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1207" col="32" my-id="goose/libiec61850/src/iec61850/inc_private/mms_mapping.h:143:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/iec61850/inc_private/logging.h:84:1" call-funcname="LogInstance_setLogStorage" call-argnr="2" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1211" col="9" my-id="goose/libiec61850/src/iec61850/inc_private/mms_mapping.h:143:1" my-argnr="3"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:90:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="89" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:93:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="133" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:96:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="159" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:99:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="184" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:87:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="191" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:84:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="201" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:108:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="250" col="5" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:254:1" my-argnr="1" my-argname="logControl" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="256" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:271:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="273" col="10" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:293:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="297" col="32" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:316:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="318" col="45" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:396:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="398" col="32" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:413:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="415" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:429:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="431" col="55" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:463:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="465" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:859:1" my-argnr="1" my-argname="lcb" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="864" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:859:1" my-argnr="2" my-argname="logControl" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="863" col="42" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:894:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="896" col="45" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:1144:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1146" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:121:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1178" col="52" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:90:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="89" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:93:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="133" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:96:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="159" col="29" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/iec61850/inc_private/logging.h:87:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="191" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:254:1" my-argnr="1" my-argname="logControl" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="256" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:271:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="273" col="10" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:293:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="297" col="32" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:396:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="398" col="32" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:413:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="415" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:429:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="431" col="55" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:463:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="465" col="9" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:859:1" my-argnr="1" my-argname="lcb" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="864" col="20" value="0"/>
+    <unsafe-usage my-id="goose/goose_test/src/iec61850/server/mms_mapping/logging.c:1144:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/iec61850/server/mms_mapping/logging.c" line="1146" col="9" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_filesystem.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_thread.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_ciphers.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_config.h</filename>
+    <filename>goose/libiec61850/src/common/inc/byte_buffer.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/mem_alloc_linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/simple_allocator.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_cdc.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_common.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_config_file_parser.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_dynamic_model.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_model.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc/iec61850_server.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/control.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/iec61850_common_internal.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/ied_server_private.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/logging.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/mms_mapping.h</filename>
+    <filename>goose/libiec61850/src/iec61850/inc_private/mms_mapping_internal.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/iso_connection_parameters.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_client_connection.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_server.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_type_spec.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_integer.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/iso_server.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_device_model.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_named_variable_list.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_server_connection.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_value_internal.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>8444559789315342774</hash>
+</analyzerinfo>

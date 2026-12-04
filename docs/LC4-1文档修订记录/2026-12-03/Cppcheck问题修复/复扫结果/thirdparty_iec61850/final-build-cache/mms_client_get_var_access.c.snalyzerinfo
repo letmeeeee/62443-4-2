@@ -1,0 +1,3 @@
+createTypeSpecification call:[Memory_calloc,StringUtils_createStringFromBuffer,asn_INTEGER2long,createTypeSpecification,printf,sizeof] noreturn:[createTypeSpecification]
+mmsClient_parseGetVariableAccessAttributesResponse global:[asn_DEF_MmsPdu] call:[ByteBuffer_getBuffer,ByteBuffer_getSize,ber_decode,createTypeSpecification,free_struct,mmsClient_getInvokeId] noreturn:[createTypeSpecification,mmsClient_getInvokeId]
+mmsClient_createGetVariableAccessAttributesRequest global:[asn_DEF_MmsPdu] call:[der_encode,free_struct,mmsClient_createConfirmedRequestPdu,strlen] noreturn:[strlen]

@@ -1,0 +1,4 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+ber_decode call:[ber_decoder,memset,sizeof] noreturn:[ber_decoder]
+ber_check_tags call:[_ASN_STACK_OVERFLOW_CHECK,assert,ber_fetch_length,ber_fetch_tag,while] noreturn:[assert,while]

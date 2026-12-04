@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="5689222235272024739" file0="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c">
+            <location file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="51" column="46" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="14634397344827836363" file0="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c">
+            <location file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="77" column="48" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;otherValue&apos; can be declared as pointer to const" verbose="Parameter &apos;otherValue&apos; can be declared as pointer to const" cwe="398" hash="10965494471253108874" file0="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c">
+            <location file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="77" column="74" info="Parameter &apos;otherValue&apos; can be declared as pointer to const"/>
+            <symbol>otherValue</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="17917470620933678092" file0="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c">
+            <location file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="91" column="48" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+        <error id="constParameterPointer" severity="style" msg="Parameter &apos;self&apos; can be declared as pointer to const" verbose="Parameter &apos;self&apos; can be declared as pointer to const" cwe="398" hash="14728740980884007168" file0="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c">
+            <location file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="97" column="51" info="Parameter &apos;self&apos; can be declared as pointer to const"/>
+            <symbol>self</symbol>
+        </error>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h:53:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="79" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h:53:1" my-argnr="2" my-argname="otherValue" file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="79" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h:44:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="93" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h:47:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="99" col="9" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h:53:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="79" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h:53:1" my-argnr="2" my-argname="otherValue" file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="79" col="23" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h:44:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="93" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h:47:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/asn1/asn1_ber_primitive_value.c" line="99" col="9" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>18370120223637279396</hash>
+</analyzerinfo>

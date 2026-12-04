@@ -1,0 +1,10 @@
+tcp_socket_printf
+Create_Client_Socket call:[close,connect,inet_ntoa,ntohs,setsockopt,sizeof,socket,strerror,tcp_socket_printf]
+Create_Modbus_Client_Socket global:[g_log_mutex] call:[Create_Client_Socket,Modbus_Client_Attach,close,dzlog,pthread_mutex_lock,pthread_mutex_unlock,sizeof,while] noreturn:[pthread_mutex_unlock]
+Create_Server_Socket call:[bind,close,fcntl,htonl,listen,memset,ntohs,setsockopt,sizeof,socket,strerror,tcp_socket_printf]
+Accept_Client_Outline call:[accept,close,memset,sizeof]
+Accept_Socket_Connect call:[accept,close,inet_ntoa,memset,ntohs,pthread_attr_init,pthread_attr_setdetachstate,pthread_create,sizeof,strerror,tcp_socket_printf,usleep] noreturn:[usleep]
+Monitor_Socket call:[FD_SET,FD_ZERO,select]
+Recv_Modbus_Back call:[Modbus_Recv,close,handler,memset,sizeof,strerror,tcp_socket_printf] noreturn:[close,handler]
+Recv_Modbus_Timer call:[Modbus_Recv,close,handler,memset,set_timer,sizeof,strerror,tcp_socket_printf] noreturn:[close,handler]
+Recv_Modbus_Serial_Timer call:[close,handler,memset,recv,set_timer,sizeof,strerror,tcp_socket_printf] noreturn:[close,handler]

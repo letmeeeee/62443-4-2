@@ -1,0 +1,9 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+GeneralizedTime_constraint call:[asn_GT2time,ctfailcb,strerror] noreturn:[ctfailcb]
+GeneralizedTime_encode_der call:[ASN_DEBUG,Memory_free,OCTET_STRING_encode_der,asn_GT2time_frac,while] noreturn:[while]
+GeneralizedTime_encode_xer global:[asn_DEF_GeneralizedTime] call:[ASN_DEBUG,OCTET_STRING_encode_xer_utf8,asn_GT2time_frac,free_struct,while] noreturn:[OCTET_STRING_encode_xer_utf8,while]
+GeneralizedTime_print call:[asn_GT2time,assert,cb,return,sizeof,snprintf]
+asn_GT2time call:[asn_GT2time_frac] noreturn:[asn_GT2time_frac]
+asn_GT2time_prec call:[asn_GT2time_frac] noreturn:[asn_GT2time_frac]
+asn_GT2time_frac call:[gmtime_r,localtime_r,memset,mktime,sizeof,while] noreturn:[mktime,while]

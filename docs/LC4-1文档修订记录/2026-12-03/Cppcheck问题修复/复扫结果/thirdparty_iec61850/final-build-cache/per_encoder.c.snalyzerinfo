@@ -1,0 +1,6 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+uper_encode call:[ASN_DEBUG,_uper_encode_flush_outp,sizeof,uper_encoder,while] noreturn:[while]
+encode_to_buffer_cb call:[memcpy]
+uper_encode_to_buffer call:[ASN_DEBUG,uper_encode,while] noreturn:[uper_encode,while]
+_uper_encode_flush_outp call:[outper] noreturn:[outper]

@@ -1,0 +1,10 @@
+ASN_DEBUG
+_ASN_STACK_OVERFLOW_CHECK call:[ASN_DEBUG]
+Unsigned8_constraint call:[ctfailcb] noreturn:[ctfailcb]
+Unsigned8_1_inherit_TYPE_descriptor global:[asn_DEF_NativeInteger]
+Unsigned8_free call:[Unsigned8_1_inherit_TYPE_descriptor,free_struct] noreturn:[free_struct]
+Unsigned8_print call:[Unsigned8_1_inherit_TYPE_descriptor,print_struct] noreturn:[print_struct]
+Unsigned8_decode_ber call:[Unsigned8_1_inherit_TYPE_descriptor,ber_decoder] noreturn:[ber_decoder]
+Unsigned8_encode_der call:[Unsigned8_1_inherit_TYPE_descriptor,der_encoder] noreturn:[der_encoder]
+Unsigned8_decode_xer call:[Unsigned8_1_inherit_TYPE_descriptor,xer_decoder] noreturn:[xer_decoder]
+Unsigned8_encode_xer call:[Unsigned8_1_inherit_TYPE_descriptor,xer_encoder] noreturn:[xer_encoder]

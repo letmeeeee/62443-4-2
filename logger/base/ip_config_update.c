@@ -114,7 +114,6 @@ static int interfaces_update(int fragment, const char* file)
     if( fd < 0 )
     {
         LOG_INFO("NET_PATH open for updating failed!");
-        close(fd);
         return -1;
     }
     lseek(fd, 0, SEEK_SET);
@@ -220,7 +219,7 @@ void IP_Config_Update_Task()
     {
         if((NetworkTotalData[Addr(0)].D16 == 0) && (NetworkTotalData[Addr(1)].D16 == 0))
         {
-            sscanf((char*)sys_cfg->bms_ip[i], "%d.%d.%d.%d", &BMS_IP[i][0], &BMS_IP[i][1], &BMS_IP[i][2], &BMS_IP[i][3]);
+            sscanf((char*)sys_cfg->bms_ip[i], "%u.%u.%u.%u", &BMS_IP[i][0], &BMS_IP[i][1], &BMS_IP[i][2], &BMS_IP[i][3]);
             NetworkTotalData[Addr(0)].D8[1] = BMS_IP[i][0];
             NetworkTotalData[Addr(0)].D8[0] = BMS_IP[i][1];
             NetworkTotalData[Addr(1)].D8[1] = BMS_IP[i][2];
@@ -233,7 +232,7 @@ void IP_Config_Update_Task()
     {
         if( NetworkTotalData[Addr(20)].D16 == 0 && NetworkTotalData[Addr(21)].D16 == 0 )
         {
-            sscanf((char*)sys_cfg->pcs_ip[i], "%d.%d.%d.%d", &PCS_IP[i][0], &PCS_IP[i][1], &PCS_IP[i][2], &PCS_IP[i][3]);
+            sscanf((char*)sys_cfg->pcs_ip[i], "%u.%u.%u.%u", &PCS_IP[i][0], &PCS_IP[i][1], &PCS_IP[i][2], &PCS_IP[i][3]);
             NetworkTotalData[Addr(20)].D8[1] = PCS_IP[i][0];
             NetworkTotalData[Addr(20)].D8[0] = PCS_IP[i][1];
             NetworkTotalData[Addr(21)].D8[1] = PCS_IP[i][2];
@@ -246,7 +245,7 @@ void IP_Config_Update_Task()
     {
         if( NetworkTotalData[Addr(40)].D16 == 0 && NetworkTotalData[Addr(41)].D16 == 0 )
         {
-            sscanf((char*)sys_cfg->di_ip[i], "%d.%d.%d.%d", &E1210_IP[i][0], &E1210_IP[i][1], &E1210_IP[i][2], &E1210_IP[i][3]);
+            sscanf((char*)sys_cfg->di_ip[i], "%u.%u.%u.%u", &E1210_IP[i][0], &E1210_IP[i][1], &E1210_IP[i][2], &E1210_IP[i][3]);
             NetworkTotalData[Addr(40)].D8[1] = E1210_IP[i][0];
             NetworkTotalData[Addr(40)].D8[0] = E1210_IP[i][1];
             NetworkTotalData[Addr(41)].D8[1] = E1210_IP[i][2];
@@ -259,7 +258,7 @@ void IP_Config_Update_Task()
     {
         if( NetworkTotalData[Addr(60)].D16 == 0 && NetworkTotalData[Addr(61)].D16 == 0 )
         {
-            sscanf((char*)sys_cfg->dido_ip[i], "%d.%d.%d.%d", &E1214_IP[i][0], &E1214_IP[i][1], &E1214_IP[i][2], &E1214_IP[i][3]);
+            sscanf((char*)sys_cfg->dido_ip[i], "%u.%u.%u.%u", &E1214_IP[i][0], &E1214_IP[i][1], &E1214_IP[i][2], &E1214_IP[i][3]);
             NetworkTotalData[Addr(60)].D8[1] = E1214_IP[i][0];
             NetworkTotalData[Addr(60)].D8[0] = E1214_IP[i][1];
             NetworkTotalData[Addr(61)].D8[1] = E1214_IP[i][2];
@@ -303,7 +302,7 @@ void IP_Config_Update_Task()
             sprintf(iface_buf, "%s", strstr(file_buf, keyword));
             sprintf(addr_buff, "%s", strstr(iface_buf, "address"));
             //提取IP的数据
-            sscanf(addr_buff, "address %d.%d.%d.%d", &LOCAL_IP[i][0], &LOCAL_IP[i][1], &LOCAL_IP[i][2], &LOCAL_IP[i][3]);
+            sscanf(addr_buff, "address %u.%u.%u.%u", &LOCAL_IP[i][0], &LOCAL_IP[i][1], &LOCAL_IP[i][2], &LOCAL_IP[i][3]);
             NetworkTotalData[Addr(80)].D8[1] = LOCAL_IP[i][0];
             NetworkTotalData[Addr(80)].D8[0] = LOCAL_IP[i][1];
             NetworkTotalData[Addr(81)].D8[1] = LOCAL_IP[i][2];
@@ -312,7 +311,7 @@ void IP_Config_Update_Task()
     }
 
     //!读取DI故障屏蔽信息
-    for(i = 0; i < MAX_DISIG_NUM; i++)
+    for(i = 0; i < FAULT_IGNORE_NUM; i++)
     {
         DI_IGNORE[i] = sys_cfg->fault_ignore[i];
     }
@@ -347,7 +346,7 @@ void IP_Config_Update_Task()
                     BMS_IP[i][3] = NetworkTotalData[Addr(1)].D8[0];
 
                     sprintf(field, "bms%d_ip", i + 1);
-                    sprintf(value, "%d.%d.%d.%d", BMS_IP[i][0], BMS_IP[i][1], BMS_IP[i][2], BMS_IP[i][3]);
+                    sprintf(value, "%u.%u.%u.%u", BMS_IP[i][0], BMS_IP[i][1], BMS_IP[i][2], BMS_IP[i][3]);
 
                     ret = ini_update(section, field, value, fileName);
                     if(ret < 0)
@@ -379,7 +378,7 @@ void IP_Config_Update_Task()
                     PCS_IP[i][3] = NetworkTotalData[Addr(21)].D8[0];
 
                     sprintf(field, "pcs%d_ip", i + 1);
-                    sprintf(value, "%d.%d.%d.%d", PCS_IP[i][0], PCS_IP[i][1], PCS_IP[i][2], PCS_IP[i][3]);
+                    sprintf(value, "%u.%u.%u.%u", PCS_IP[i][0], PCS_IP[i][1], PCS_IP[i][2], PCS_IP[i][3]);
 
                     ret = ini_update(section, field, value, fileName);
                     if(ret < 0)
@@ -411,7 +410,7 @@ void IP_Config_Update_Task()
                     E1210_IP[i][3] = NetworkTotalData[Addr(41)].D8[0];
 
                     sprintf(field, "di%d_ip", i + 1);
-                    sprintf(value, "%d.%d.%d.%d", E1210_IP[i][0], E1210_IP[i][1], E1210_IP[i][2], E1210_IP[i][3]);
+                    sprintf(value, "%u.%u.%u.%u", E1210_IP[i][0], E1210_IP[i][1], E1210_IP[i][2], E1210_IP[i][3]);
 
                     ret = ini_update(section, field, value, fileName);
                     if(ret < 0)
@@ -444,7 +443,7 @@ void IP_Config_Update_Task()
                     E1214_IP[i][3] = NetworkTotalData[Addr(61)].D8[0];
 
                     sprintf(field, "dido%d_ip", i + 1);
-                    sprintf(value, "%d.%d.%d.%d", E1214_IP[i][0], E1214_IP[i][1], E1214_IP[i][2], E1214_IP[i][3]);
+                    sprintf(value, "%u.%u.%u.%u", E1214_IP[i][0], E1214_IP[i][1], E1214_IP[i][2], E1214_IP[i][3]);
 
                     ret = ini_update(section, field, value, fileName);
                     if(ret < 0)
@@ -511,7 +510,7 @@ void IP_Config_Update_Task()
 /*         //!更新DI屏蔽配置信息
         memset(section, 0, sizeof(section));
         sprintf(section, "DI_CHANNELS");
-        for(i = 0; i < MAX_DISIG_NUM; i++)
+        for(i = 0; i < FAULT_IGNORE_NUM; i++)
         {
             if(DI_IGNORE[i] != DITotalIgnoration[i])
             {

@@ -1,0 +1,2 @@
+DI_E1210_ReceDataProcess global:[e1210_di_data] call:[Set_DI_Comm,SysConf_GetInfo]
+DI_E1210_Task global:[g_log_mutex] call:[Create_Modbus_Client_Socket,Get_DI_Comm,Modbus_Close,Modbus_TCP_Read02_InputDiscrete,Recv_Modbus_Timer,Set_DI_Comm,SysConf_GetInfo,dzlog,htons,inet_addr,memset,pthread_mutex_lock,pthread_mutex_unlock,sizeof,sleep,usleep,while] noreturn:[pthread_mutex_unlock,usleep,while]

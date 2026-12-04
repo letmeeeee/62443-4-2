@@ -1,0 +1,4 @@
+MEASURE_ReceDataProcess global:[SystemTotalData] call:[Set_MEASU_Comm,SysConf_GetInfo]
+Get_Write_Val
+MEASURE_Control global:[SystemTotalData] call:[Modbus_TCP_Write05_SingleCoil,SysConf_GetInfo] noreturn:[Modbus_TCP_Write05_SingleCoil]
+ETH_MEASURE_Task global:[g_log_mutex] call:[Get_MEASU_Comm,MEASURE_Control,MEASURE_ReceDataProcess,Modbus_Client_Attach,Modbus_Close,Modbus_Recv,Modbus_TCP_Read01_SingleCoil,Set_MEASU_Comm,SysConf_GetInfo,bzero,connect,dzlog,fprintf,htons,inet_addr,memset,printf,pthread_mutex_lock,pthread_mutex_unlock,setsockopt,sizeof,sleep,socket,strerror,usleep,while] noreturn:[MEASURE_ReceDataProcess,fprintf,pthread_mutex_unlock,usleep,while]

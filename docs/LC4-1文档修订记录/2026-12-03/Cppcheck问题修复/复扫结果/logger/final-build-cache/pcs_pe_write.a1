@@ -1,0 +1,240 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="0" column="0"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="12944606393261922838" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="37" column="5"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="10519837546796696598" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="270" column="21"/>
+        </error>
+        <error id="usleepCalled" severity="style" msg="Obsolescent function &apos;usleep&apos; called. It is recommended to use &apos;nanosleep&apos; or &apos;setitimer&apos; instead." verbose="The obsolescent function &apos;usleep&apos; is called. POSIX.1-2001 declares usleep() function obsolescent and POSIX.1-2008 removes it. It is recommended that new applications use the &apos;nanosleep&apos; or &apos;setitimer&apos; function." cwe="477" hash="263478591140958940" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="274" column="21"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sendbuf&apos; can be reduced." verbose="The scope of the variable &apos;sendbuf&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="10565201561753054829" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="46" column="8"/>
+            <symbol>sendbuf</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;value&apos; can be reduced." verbose="The scope of the variable &apos;value&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="9996784903765872371" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="47" column="8"/>
+            <symbol>value</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;RegVal&apos; can be reduced." verbose="The scope of the variable &apos;RegVal&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="9056315573247199021" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="89" column="19"/>
+            <symbol>RegVal</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;i&apos; can be reduced." verbose="The scope of the variable &apos;i&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="16238702602383624621" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="90" column="9"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sum&apos; can be reduced." verbose="The scope of the variable &apos;sum&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="13625556878130243695" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="92" column="12"/>
+            <symbol>sum</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;dataddr&apos; can be reduced." verbose="The scope of the variable &apos;dataddr&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="13762937485526594508" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="94" column="12"/>
+            <symbol>dataddr</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;address&apos; can be reduced." verbose="The scope of the variable &apos;address&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="5947063804779861116" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="96" column="9"/>
+            <symbol>address</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;is_ok&apos; can be reduced." verbose="The scope of the variable &apos;is_ok&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="3029687066740093283" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="97" column="10"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;read_recv_res&apos; can be reduced." verbose="The scope of the variable &apos;read_recv_res&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" hash="12168182395274485323" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="211" column="13"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="unsignedPositive" severity="style" msg="Unsigned expression &apos;startaddr&apos; can&apos;t be negative so it is unnecessary to test it." verbose="Unsigned expression &apos;startaddr&apos; can&apos;t be negative so it is unnecessary to test it." cwe="570" hash="10521810599112432214" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="123" column="22" info="Unsigned positive"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;read_recv_res&apos; shadows outer variable" verbose="Local variable &apos;read_recv_res&apos; shadows outer variable" cwe="398" hash="1091274959674010191" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="211" column="13" info="Shadow local variable"/>
+            <location file="logger/pcs/pcs_pe_write.c" line="182" column="9" info="Shadowed variable"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="10368540170648901505" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="16" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;PCS_PE_Write_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;ptr&apos; can be declared as pointer to const. However it seems that &apos;PCS_PE_Write_DataProcess&apos; is a callback function, if &apos;ptr&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" hash="12385754148673300891" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="84" column="53" info="Parameter &apos;ptr&apos; can be declared as pointer to const"/>
+            <location file="logger/pcs/pcs_pe_write.c" line="244" column="95" info="You might need to cast the function pointer here"/>
+            <symbol>ptr</symbol>
+        </error>
+        <error id="constVariablePointer" severity="style" msg="Variable &apos;sys_cfg&apos; can be declared as pointer to const" verbose="Variable &apos;sys_cfg&apos; can be declared as pointer to const" cwe="398" hash="5445667449794081736" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="99" column="14" info="Variable &apos;sys_cfg&apos; can be declared as pointer to const"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="4620167345208719456" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="16" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;recv_bytes&apos; is assigned a value that is never used." verbose="Variable &apos;recv_bytes&apos; is assigned a value that is never used." cwe="563" hash="429973614056702806" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="17" column="20"/>
+            <symbol>recv_bytes</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;server_addr&apos; is assigned a value that is never used." verbose="Variable &apos;server_addr&apos; is assigned a value that is never used." cwe="563" hash="6234700512197350165" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="19" column="36"/>
+            <symbol>server_addr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;pcs_socket&apos; is assigned a value that is never used." verbose="Variable &apos;pcs_socket&apos; is assigned a value that is never used." cwe="563" hash="11861019009141717516" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="20" column="20"/>
+            <symbol>pcs_socket</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;connect_cnt&apos; is assigned a value that is never used." verbose="Variable &apos;connect_cnt&apos; is assigned a value that is never used." cwe="563" hash="11148884097936907874" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="22" column="22"/>
+            <symbol>connect_cnt</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;i&apos; is assigned a value that is never used." verbose="Variable &apos;i&apos; is assigned a value that is never used." cwe="563" hash="8259274922022656" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="90" column="11"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;val&apos; is assigned a value that is never used." verbose="Variable &apos;val&apos; is assigned a value that is never used." cwe="563" hash="2032970636759603928" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="91" column="16"/>
+            <symbol>val</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sum&apos; is assigned a value that is never used." verbose="Variable &apos;sum&apos; is assigned a value that is never used." cwe="563" hash="17080185098688570562" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="92" column="16"/>
+            <symbol>sum</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="6896917284706355786" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="93" column="22"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;dataddr&apos; is assigned a value that is never used." verbose="Variable &apos;dataddr&apos; is assigned a value that is never used." cwe="563" hash="7718037178176704927" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="94" column="20"/>
+            <symbol>dataddr</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;str&apos; is assigned a value that is never used." verbose="Variable &apos;str&apos; is assigned a value that is never used." cwe="563" hash="18321466863748666284" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="95" column="18"/>
+            <symbol>str</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;address&apos; is assigned a value that is never used." verbose="Variable &apos;address&apos; is assigned a value that is never used." cwe="563" hash="4678669013314996559" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="96" column="17"/>
+            <symbol>address</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_ok&apos; is assigned a value that is never used." verbose="Variable &apos;is_ok&apos; is assigned a value that is never used." cwe="563" hash="5791741393573475144" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="97" column="16"/>
+            <symbol>is_ok</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sys_cfg&apos; is assigned a value that is never used." verbose="Variable &apos;sys_cfg&apos; is assigned a value that is never used." cwe="563" hash="17773212687415857193" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="99" column="22"/>
+            <symbol>sys_cfg</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;startaddr&apos; is assigned a value that is never used." verbose="Variable &apos;startaddr&apos; is assigned a value that is never used." cwe="563" hash="5467133240075855208" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="159" column="19"/>
+            <symbol>startaddr</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: Rack_id" verbose="Unused variable: Rack_id" cwe="563" hash="9517968785849719859" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="98" column="11"/>
+            <symbol>Rack_id</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;Pcs_id&apos; is assigned a value that is never used." verbose="Variable &apos;Pcs_id&apos; is assigned a value that is never used." cwe="563" hash="2088508509588677702" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="180" column="11"/>
+            <symbol>Pcs_id</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;is_jump&apos; is assigned a value that is never used." verbose="Variable &apos;is_jump&apos; is assigned a value that is never used." cwe="563" hash="7347357617848856889" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="181" column="11"/>
+            <symbol>is_jump</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;read_recv_res&apos; is assigned a value that is never used." verbose="Variable &apos;read_recv_res&apos; is assigned a value that is never used." cwe="563" hash="14235212437156308546" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="182" column="9"/>
+            <symbol>read_recv_res</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: i" verbose="Unused variable: i" cwe="563" hash="15247780549247901714" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="183" column="9"/>
+            <symbol>i</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: j" verbose="Unused variable: j" cwe="563" hash="4332382247292078123" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="183" column="12"/>
+            <symbol>j</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;Task_Is_Over&apos; is assigned a value that is never used." verbose="Variable &apos;Task_Is_Over&apos; is assigned a value that is never used." cwe="563" hash="13716520923760338925" file0="logger/pcs/pcs_pe_write.c">
+            <location file="logger/pcs/pcs_pe_write.c" line="185" column="11"/>
+            <symbol>Task_Is_Over</symbol>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="logger/lib/modbus_protocol.h:180:6" call-funcname="Modbus_TCP_Write_Multiple" call-argnr="5" file="logger/pcs/pcs_pe_write.c" line="67" col="29" call-argexpr="sendbuf" call-argvaluetype="7" call-argvalue="200" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_pe_write.c" line="105" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_pe_write.c" line="156" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_pe_write.c" line="163" col="21" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_pe_write.c" line="207" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="3" file="logger/pcs/pcs_pe_write.c" line="207" col="25" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_pe_write.c" line="209" col="25" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="logger/base/timed_check.h:153:6" call-funcname="Set_PCS_Comm" call-argnr="2" file="logger/pcs/pcs_pe_write.c" line="255" col="29" call-argexpr="IsNoFault" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="logger/pcs/pcs_pe_write.h:22:7" my-argnr="1" my-argname="_num" file="logger/pcs/pcs_pe_write.c" line="14" col="28" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_pe_write.c:84:13" my-argnr="1" my-argname="ptr" file="logger/pcs/pcs_pe_write.c" line="100" col="18" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="logger/pcs/pcs_pe_write.h:22:7" my-argnr="1" my-argname="_num" file="logger/pcs/pcs_pe_write.c" line="14" col="28" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_pe_write.c:84:13" my-argnr="1" my-argname="ptr" file="logger/pcs/pcs_pe_write.c" line="100" col="18" value="0"/>
+    <unsafe-usage my-id="logger/pcs/pcs_pe_write.c:10:7" my-argnr="1" my-argname="arg" file="logger/pcs/pcs_pe_write.c" line="175" col="28" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>logger/base/address_map.h</filename>
+    <filename>logger/base/heart_beat.h</filename>
+    <filename>logger/base/ir_log.h</filename>
+    <filename>logger/base/log_g2_mv.h</filename>
+    <filename>logger/base/main.h</filename>
+    <filename>logger/base/serial_device.h</filename>
+    <filename>logger/base/share_ram.h</filename>
+    <filename>logger/base/system.h</filename>
+    <filename>logger/base/timed_check.h</filename>
+    <filename>logger/base/timed_work.h</filename>
+    <filename>logger/bms/bms_g2pro.h</filename>
+    <filename>logger/bms/bms_write_queue.h</filename>
+    <filename>logger/bms/bms_xieneng.h</filename>
+    <filename>logger/bms/bms_xieneng_write.h</filename>
+    <filename>logger/cJSON/cJSON.h</filename>
+    <filename>logger/cJSON/cJSON_app.h</filename>
+    <filename>logger/cem9000/cem9000.h</filename>
+    <filename>logger/dido/di_e1210.h</filename>
+    <filename>logger/dido/dido_e1214.h</filename>
+    <filename>logger/lib/app_config.h</filename>
+    <filename>logger/lib/assist_func.h</filename>
+    <filename>logger/lib/ini.h</filename>
+    <filename>logger/lib/log.h</filename>
+    <filename>logger/lib/modbus_protocol.h</filename>
+    <filename>logger/lib/modbus_rtu_poll.h</filename>
+    <filename>logger/lib/modbus_transport.h</filename>
+    <filename>logger/lib/port.h</filename>
+    <filename>logger/lib/serial.h</filename>
+    <filename>logger/lib/tcp_socket.h</filename>
+    <filename>logger/lib/timer.h</filename>
+    <filename>logger/lib/trina_log.h</filename>
+    <filename>logger/lib/zlog.h</filename>
+    <filename>logger/logic/acl_db.h</filename>
+    <filename>logger/logic/crypto_util.h</filename>
+    <filename>logger/logic/state_sub.h</filename>
+    <filename>logger/logic/state_sys.h</filename>
+    <filename>logger/logic/state_task.h</filename>
+    <filename>logger/logic/xxtea.h</filename>
+    <filename>logger/mysqlib/include/binary_log_types.h</filename>
+    <filename>logger/mysqlib/include/my_alloc.h</filename>
+    <filename>logger/mysqlib/include/my_command.h</filename>
+    <filename>logger/mysqlib/include/my_list.h</filename>
+    <filename>logger/mysqlib/include/mysql.h</filename>
+    <filename>logger/mysqlib/include/mysql/client_plugin.h</filename>
+    <filename>logger/mysqlib/include/mysql/plugin_auth_common.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_base.h</filename>
+    <filename>logger/mysqlib/include/mysql/psi/psi_memory.h</filename>
+    <filename>logger/mysqlib/include/mysql_com.h</filename>
+    <filename>logger/mysqlib/include/mysql_time.h</filename>
+    <filename>logger/mysqlib/include/mysql_version.h</filename>
+    <filename>logger/mysqlib/include/typelib.h</filename>
+    <filename>logger/p2p_server/p2p_server.h</filename>
+    <filename>logger/pcs/pcs_globals.h</filename>
+    <filename>logger/pcs/pcs_pe.h</filename>
+    <filename>logger/pcs/pcs_pe_write.h</filename>
+    <filename>logger/pcs/pcs_shangneng.h</filename>
+    <filename>logger/pcs/pcs_taida.h</filename>
+    <filename>logger/pcs/pcs_taida_write.h</filename>
+    <filename>logger/pcs/pcs_trina.h</filename>
+    <filename>logger/pcs/pcs_trina_write.h</filename>
+    <filename>logger/pcs/pcs_write_queue.h</filename>
+    <filename>logger/serival_device/mv_ups.h</filename>
+    <filename>logger/tcp_server/modbus_tcp_server.h</filename>
+    <filename>logger/web_server/web_server.h</filename>
+    <filename>logger/whitelist/whitelist.h</filename>
+  </includes>
+  <hash>6102874750367117639</hash>
+</analyzerinfo>

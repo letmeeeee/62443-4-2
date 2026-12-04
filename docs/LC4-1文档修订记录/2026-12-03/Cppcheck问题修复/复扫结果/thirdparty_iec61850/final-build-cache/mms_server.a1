@@ -1,0 +1,226 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/mms/iso_mms/server/mms_server.c">
+            <location file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/common/inc/byte_buffer.h:40:1" call-funcname="ByteBuffer_create" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="101" col="49" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/iso_server.h:105:1" call-funcname="IsoServer_create" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="145" col="43" call-argexpr="tlsConfiguration" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="759" col="45" info="Calling function &apos;MmsServer_addAP&apos;, 4th argument &apos;NULL&apos; value is 0"/>
+</function-call><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:56:1" call-funcname="MmsServer_addAP" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="170" col="24" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:56:1" call-funcname="MmsServer_addAP" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="170" col="24" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/linked_list.h:143:1" call-funcname="LinkedList_get" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="173" col="37" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/common/inc/linked_list.h:143:1" call-funcname="LinkedList_get" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="186" col="37" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:56:1" call-funcname="MmsServer_addAP" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="223" col="28" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:56:1" call-funcname="MmsServer_addAP" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="223" col="28" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_value_cache.h:39:1" call-funcname="MmsValueCache_lookupValue" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="509" col="41" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_value_cache.h:42:1" call-funcname="MmsValueCache_lookupValueEx" call-argnr="5" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="531" col="43" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_server_connection.h:46:1" call-funcname="MmsServerConnection_init" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="666" col="62" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:56:1" call-funcname="MmsServer_addAP" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="712" col="28" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:56:1" call-funcname="MmsServer_addAP" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="712" col="28" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:56:1" call-funcname="MmsServer_addAP" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="759" col="28" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:56:1" call-funcname="MmsServer_addAP" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="759" col="28" call-argexpr="NULL" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/iso_server.h:154:1" call-funcname="IsoServer_waitReady" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="804" col="51" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/inc_private/iso_server.h:114:1" call-funcname="IsoServer_setLocalIpAddress" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="149" col="9" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:56:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/iso_server.h:105:1" call-funcname="IsoServer_create" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="145" col="27" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:56:1" my-argnr="4"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/iso_server.h:114:1" call-funcname="IsoServer_setLocalIpAddress" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="179" col="9" my-id="goose/libiec61850/src/mms/inc/mms_server.h:55:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/mms_value_cache.h:45:1" call-funcname="MmsValueCache_destroy" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="456" col="5" my-id="goose/goose_test/src/mms/iso_mms/server/mms_server.c:454:1" my-argnr="1"/>
+<function-call call-id="goose/libiec61850/src/common/inc/map.h:52:1" call-funcname="Map_getEntry" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="506" col="43" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:86:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/mms_value_cache.h:39:1" call-funcname="MmsValueCache_lookupValue" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="509" col="16" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:86:1" my-argnr="3"/>
+<function-call call-id="goose/libiec61850/src/common/inc/map.h:52:1" call-funcname="Map_getEntry" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="517" col="43" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:89:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/mms_value_cache.h:39:1" call-funcname="MmsValueCache_lookupValue" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="520" col="16" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:89:1" my-argnr="3"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/mms_value_cache.h:39:1" call-funcname="MmsValueCache_lookupValue" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="520" col="16" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:89:1" my-argnr="4"/>
+<function-call call-id="goose/libiec61850/src/common/inc/map.h:52:1" call-funcname="Map_getEntry" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="528" col="43" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:92:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/mms_value_cache.h:42:1" call-funcname="MmsValueCache_lookupValueEx" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="531" col="16" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:92:1" my-argnr="3"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/mms_value_cache.h:42:1" call-funcname="MmsValueCache_lookupValueEx" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="531" col="16" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:92:1" my-argnr="5"/>
+<function-call call-id="goose/libiec61850/src/common/inc/map.h:52:1" call-funcname="Map_getEntry" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="539" col="43" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:121:1" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/mms_value_cache.h:36:1" call-funcname="MmsValueCache_insertValue" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="542" col="9" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:121:1" my-argnr="3"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/mms_value_cache.h:36:1" call-funcname="MmsValueCache_insertValue" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="542" col="9" my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:121:1" my-argnr="4"/>
+<function-call call-id="goose/libiec61850/src/mms/inc_private/mms_server_connection.h:46:1" call-funcname="MmsServerConnection_init" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="666" col="38" my-id="goose/goose_test/src/mms/iso_mms/server/mms_server.c:659:1" my-argnr="3"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/server/mms_server.c:32:1" my-argnr="1" my-argname="device" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="37" col="21" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:55:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="168" col="25" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:58:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="186" col="38" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:218:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="203" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:226:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="219" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:237:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="242" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:248:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="248" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:275:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="254" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:286:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="260" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:257:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="266" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:266:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="272" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:107:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="281" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:118:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="289" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:236:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="297" col="20" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:239:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="306" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:59:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="346" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:63:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="353" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:66:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="360" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:70:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="367" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:76:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="374" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:91:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="381" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:111:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="388" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:123:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="395" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:80:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="402" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:205:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="424" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:148:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="433" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:170:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="440" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:86:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="506" col="56" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:89:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="517" col="56" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:92:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="528" col="56" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:121:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="539" col="56" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:417:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="551" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:421:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="583" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:430:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="614" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:433:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="644" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:83:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="655" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:135:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="708" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:143:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="736" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:156:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="755" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:166:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="785" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:177:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="820" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:195:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="867" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:242:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="887" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:203:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="896" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:206:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="915" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:414:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="927" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:417:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="933" col="9" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/goose_test/src/mms/iso_mms/server/mms_server.c:32:1" my-argnr="1" my-argname="device" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="37" col="21" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:218:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="203" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:226:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="219" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:417:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="551" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:421:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="583" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:430:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="614" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:433:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="644" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:83:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="655" col="12" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:135:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="708" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:143:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="736" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:156:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="755" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:166:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="785" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:177:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="820" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:195:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="867" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_internal.h:242:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="887" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:203:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="896" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h:206:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="915" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/inc/mms_server.h:417:1" my-argnr="1" my-argname="self" file="goose/goose_test/src/mms/iso_mms/server/mms_server.c" line="933" col="9" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_filesystem.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_socket.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_thread.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_ciphers.h</filename>
+    <filename>goose/libiec61850/hal/inc/tls_config.h</filename>
+    <filename>goose/libiec61850/src/common/inc/byte_buffer.h</filename>
+    <filename>goose/libiec61850/src/common/inc/conversions.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/map.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/logging/logging_api.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/iso_connection_parameters.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_client_connection.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_server.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_type_spec.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/asn1_ber_primitive_value.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_decode.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/ber_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/iso_server.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/iso_server_private.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_common_internal.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_device_model.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_named_variable_list.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_server_connection.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_server_internal.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_server_libinternal.h</filename>
+    <filename>goose/libiec61850/src/mms/inc_private/mms_value_cache.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/AccessResult.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/Address.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/AlternateAccess.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/AlternateAccessSelection.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/BIT_STRING.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/BOOLEAN.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ConcludeRequestPDU.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ConcludeResponsePDU.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ConfirmedErrorPDU.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ConfirmedRequestPdu.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ConfirmedResponsePdu.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ConfirmedServiceRequest.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ConfirmedServiceResponse.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/Data.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/DataAccessError.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/DataSequence.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/DefineNamedVariableListRequest.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/DefineNamedVariableListResponse.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/DeleteNamedVariableListRequest.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/DeleteNamedVariableListResponse.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/FloatingPoint.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/GeneralizedTime.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/GetNameListRequest.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/GetNameListResponse.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/GetNamedVariableListAttributesRequest.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/GetNamedVariableListAttributesResponse.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/GetVariableAccessAttributesRequest.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/GetVariableAccessAttributesResponse.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/INTEGER.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/Identifier.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/InformationReport.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/InitRequestDetail.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/InitResponseDetail.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/InitiateErrorPdu.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/InitiateRequestPdu.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/InitiateResponsePdu.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/Integer16.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/Integer32.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/Integer8.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ListOfVariableSeq.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/MMSString.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/MmsPdu.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/NULL.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/NativeInteger.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/OCTET_STRING.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ObjectClass.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ObjectName.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ParameterSupportOptions.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ReadRequest.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ReadResponse.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/RejectPDU.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ScatteredAccessDescription.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ServiceError.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ServiceSupportOptions.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/StructComponent.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/TimeOfDay.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/TypeSpecification.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/UTF8String.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/UnconfirmedPDU.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/UnconfirmedService.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/Unsigned32.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/Unsigned8.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/UtcTime.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/VariableAccessSpecification.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/VariableSpecification.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/VisibleString.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/WriteRequest.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/WriteResponse.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_SEQUENCE_OF.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_SET_OF.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_application.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs_prim.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_system.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_length.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_tag.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_CHOICE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_SEQUENCE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_SEQUENCE_OF.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_SET_OF.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_TYPE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constraints.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/der_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_encoder.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>12316854479309296081</hash>
+</analyzerinfo>

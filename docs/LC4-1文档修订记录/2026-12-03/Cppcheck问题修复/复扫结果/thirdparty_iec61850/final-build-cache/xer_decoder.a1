@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<analyzerinfo>
+        <error id="normalCheckLevelMaxBranches" severity="information" msg="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." verbose="Limiting analysis of branches. Use --check-level=exhaustive to analyze all branches." file0="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c">
+            <location file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="0" column="0"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_support.h:49:9" call-funcname="pxml_parse" call-argnr="1" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="69" col="18" call-argexpr="&amp;new_stateContext" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_support.h:49:9" call-funcname="pxml_parse" call-argnr="5" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="69" col="18" call-argexpr="&amp;arg" call-argvaluetype="7" call-argvalue="32" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:74:9" call-funcname="xer_next_token" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="231" col="27" call-argexpr="&amp;ch_type" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:74:9" call-funcname="xer_next_token" call-argnr="4" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="231" col="27" call-argexpr="ch_type" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_support.h:49:9" call-funcname="pxml_parse" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="69" col="8" my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:74:9" my-argnr="2"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:92:17" call-funcname="xer_check_tag" call-argnr="3" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="262" col="9" my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:48:16" my-argnr="4"/>
+<function-call call-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:74:9" call-funcname="xer_next_token" call-argnr="2" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="231" col="13" my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:48:16" my-argnr="5"/>
+  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:20:16" my-argnr="2" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="37" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:74:9" my-argnr="1" my-argname="stateContext" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="65" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:48:16" my-argnr="2" my-argname="ctx" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="222" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:108:5" my-argnr="2" my-argname="depth" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="345" col="10" value="0"/>
+  </FileInfo>
+  <FileInfo check="Uninitialized variables">
+    <unsafe-usage my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:20:16" my-argnr="2" my-argname="td" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="37" col="9" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:74:9" my-argnr="1" my-argname="stateContext" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="65" col="26" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:48:16" my-argnr="2" my-argname="ctx" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="222" col="5" value="0"/>
+    <unsafe-usage my-id="goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h:108:5" my-argnr="2" my-argname="depth" file="goose/goose_test/src/mms/iso_mms/asn1c/xer_decoder.c" line="345" col="10" value="0"/>
+  </FileInfo>
+  <includes>
+    <filename>/usr/aarch64-linux-gnu/include/linux/version.h</filename>
+    <filename>goose/libiec61850/config/stack_config.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_base.h</filename>
+    <filename>goose/libiec61850/hal/inc/hal_time.h</filename>
+    <filename>goose/libiec61850/hal/inc/lib_memory.h</filename>
+    <filename>goose/libiec61850/hal/inc/platform_endian.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_common_api.h</filename>
+    <filename>goose/libiec61850/src/common/inc/libiec61850_platform_includes.h</filename>
+    <filename>goose/libiec61850/src/common/inc/linked_list.h</filename>
+    <filename>goose/libiec61850/src/common/inc/string_utilities.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_common.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_types.h</filename>
+    <filename>goose/libiec61850/src/mms/inc/mms_value.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_application.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_codecs.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_internal.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/asn_system.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_length.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/ber_tlv_tag.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constr_TYPE.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/constraints.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/der_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/per_support.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_decoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_encoder.h</filename>
+    <filename>goose/libiec61850/src/mms/iso_mms/asn1c/xer_support.h</filename>
+    <filename>goose/libiec61850/src/vs/stdbool.h</filename>
+  </includes>
+  <hash>2309641124804843460</hash>
+</analyzerinfo>
