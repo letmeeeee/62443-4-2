@@ -454,6 +454,12 @@ static void check_limit(INT8U sys_num, INT8U sub_num)
     static INT8U   s_summary_stable[MAX_SYS_NUM * MAX_SUB_NUM] = {0};
     static INT8U   s_summary_stable_prev[MAX_SYS_NUM * MAX_SUB_NUM] = {0};
 
+    static INT8U bms_clear_flag[MAX_SYS_NUM * MAX_SUB_NUM] = {0};
+    static INT8U pcs_clear_flag[MAX_SYS_NUM * MAX_SUB_NUM] = {0};
+    static INT8U ems_clear_flag = 0;
+    static INT8U ups_clear_flag = 0;
+    static INT8U measuref_clear_flag = 0;
+
     uint64_t now = Timer_GetTick();
 
     /* ---------------- 先判断系统运行状态 ---------------- */
@@ -565,29 +571,30 @@ static void check_limit(INT8U sys_num, INT8U sub_num)
     INT8U ups_comm_fault   = (Get_UPS_Comm(0)   == 1) ? 1 : 0;
 
     /* 测控通信断联：清测控相关点位 */
-    if (measu_comm_fault)
+    if (measu_comm_fault && (measuref_clear_flag == 0))
     {
         for (int i = 27300; i < 27500; i++) SET_INPUT(i, 0);
         for (int i = 25300; i < 25400; i++) SET_INPUT(i, 0);
         for (int i = 25000; i < 25020; i++) SET_INPUT(i, 0);
         for (int i = 25800; i < 25822; i++) SET_INPUT(i, 0);
-
+        measuref_clear_flag = 1;
         INT16U measureval = (INT16U)GET_INPUT(STATUS_WORD2);
         measureval &= (INT16U)~(1u << 8);
         SET_INPUT(STATUS_WORD2, measureval);
     }
     else
     {
+        measuref_clear_flag = 0;
         INT16U measureval = (INT16U)GET_INPUT(STATUS_WORD2);
         measureval |= (INT16U)(1u << 8);
         SET_INPUT(STATUS_WORD2, measureval);
     }
 
     /* UPS 通信断联 */
-    if (ups_comm_fault)
+    if (ups_comm_fault && (ups_clear_flag == 0))
     {
         for (int i = 27100; i < 27140; i++) SET_INPUT(i, 0);
-
+        ups_clear_flag = 1;
         INT16U upsval = (INT16U)GET_INPUT(STATUS_WORD2);
         upsval &= (INT16U)~(1u << 9);
         SET_INPUT(STATUS_WORD2, upsval);
@@ -601,9 +608,9 @@ static void check_limit(INT8U sys_num, INT8U sub_num)
 
 
         /* EMS 通信断联 */
-    if (ems_comm_fault)
+    if (ems_comm_fault && (ems_clear_flag == 0))
     {
-      
+        ems_clear_flag = 1;
         INT16U emsval = (INT16U)GET_INPUT(STATUS_WORD2);
         emsval &= (INT16U)~(1u << 10);
         SET_INPUT(STATUS_WORD2, emsval);
@@ -618,7 +625,7 @@ static void check_limit(INT8U sys_num, INT8U sub_num)
     /* =========================================================
      * 6) BMS 通信断联清点位
      * ========================================================= */
-    if (Get_BMS_Comm(sub_index) == 1)
+    if (Get_BMS_Comm(sub_index) == 1 && (bms_clear_flag[sub_index] == 0))
     {
         INT16U BMScommstatus = (INT16U)GET_INPUT(STATUS_WORD3);
 
@@ -653,9 +660,11 @@ static void check_limit(INT8U sys_num, INT8U sub_num)
         {
             SET_HOLD(sub_index * 300 + i, 0);
         }
+        bms_clear_flag[sub_index] = 1;
     }
     else
     {
+        bms_clear_flag[sub_index] = 0;
         INT16U BMScommstatus = (INT16U)GET_INPUT(STATUS_WORD3);
 
         if (sub_index < 16U)
