@@ -1,0 +1,33 @@
+LC SSH与测试环境预检查
+检查日期：2026-12-09（会话日期，Asia/Shanghai）
+性质：开发机到指定设备的只读连通性检查，尚未登录设备。
+
+1. SSH
+命令：ssh -o BatchMode=yes -o ConnectTimeout=8 -o ConnectionAttempts=1 -o StrictHostKeyChecking=yes root@192.168.2.138 'id; uname -a'
+本地仓库已有连接资料中用户名为root；本次未使用密码，未进入认证阶段。
+初次沙箱内返回socket: Operation not permitted，该结果不是设备网络故障证据。
+允许网络权限后实际结果：
+ssh: connect to host 192.168.2.138 port 22: Connection timed out
+退出码255；未完成TCP连接，未进行主机指纹或用户认证。不能据此判断账号是否可用。
+
+2. 本机路由与接口（网络权限下执行）
+命令：ip route get 192.168.2.138
+192.168.2.138 via 192.168.135.2 dev ens33 src 192.168.135.129 uid 1000
+命令：ip -br addr
+lo UNKNOWN 127.0.0.1/8 ::1/128
+ens33 UP 192.168.135.129/24 metric 100 fe80::20c:29ff:fe81:59ea/64
+docker0 DOWN 172.17.0.1/16 fe80::42:4fff:fe7d:9d73/64
+未观察到192.168.2.x直连接口；当前目标IP经网关转发。尚不能确认二层GOOSE可达。
+
+3. ICMP
+命令：ping -c 2 -W 2 192.168.2.138
+已发送2个包，已接收0个包，100%包丢失；退出码1。
+ICMP无回应不能单独证明设备关机。可能为网络路径、设备地址、SSH服务或过滤策略问题，原因待查。
+
+4. 测试环境判定
+当前尚不具备“已确认可执行GOOSE实测”的条件，阻塞于设备可达性。
+LC服务状态、固件、net2地址、PKI有效性、UDP30001、127.0.0.1:1502监听、抓包工具/权限均未能核查。
+Modbus为LC已有本地回环服务，不要求另接外部Modbus测试端。
+未发送GOOSE或Modbus控制报文，未改设备配置、证书、网络或服务。
+后续：先核对设备地址/上电/SSH22及开发机到设备网络；若开发机为虚拟机，核对网卡桥接到LC所在有线网络。
+SSH恢复后继续只读核查；GOOSE还需确认同一二层网络或明确支持该二层流量的转发路径。

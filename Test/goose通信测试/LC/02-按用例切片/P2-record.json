@@ -1,0 +1,40 @@
+{
+  "case_id": "P2",
+  "title": "PKI 无效批次与 CRL 回退",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "已有有效代次",
+  "steps": "分别构造不匹配密钥、缺项、过期 CRL、旧 CRL 号、同号冲突；记录失败与代次",
+  "expected": "无效配置拒绝，不覆盖当前有效代次；逐子项记录",
+  "tool_limit": "管理接口；不是线上握手拒绝证据",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

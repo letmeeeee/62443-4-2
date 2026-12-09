@@ -1,0 +1,80 @@
+﻿capture file : W4-expired-cert-r2.publisher-side.pcap
+capture point: publisher board 192.168.2.216, tcpdump on eth1 (sees unicast handshake + GOOSE data frames)
+capture filter: ether proto 0x88b8 or (host 192.168.2.10 and host 192.168.2.216)
+sha256       : cf7ae683bdc9eb49af59bafd19c699e7bec1f30ddd162f7823d67876bd9aa3f8
+size         : 8590 bytes
+
+== packet count by layer ==
+frame                                    frames:12 bytes:8374
+  eth                                    frames:12 bytes:8374
+    ip                                   frames:10 bytes:8272
+      udp                                frames:10 bytes:8272
+        data                             frames:10 bytes:8272
+    arp                                  frames:2 bytes:102
+
+== packets between the two boards that are not GOOSE data frames (handshake, ARP) ==
+1  1795760112.335790000  192.168.2.216  192.168.2.10  46650  30001  827  46650 → 30001 Len=785
+2  1795760114.345608000  192.168.2.216  192.168.2.10  46650  30001  827  46650 → 30001 Len=785
+3  1795760116.356085000  192.168.2.216  192.168.2.10  46650  30001  828  46650 → 30001 Len=786
+4  1795760117.573350000          42  Who has 192.168.2.10? Tell 192.168.2.216
+5  1795760117.573769000          60  192.168.2.10 is at f8:2e:0c:14:3a:c9
+6  1795760118.363876000  192.168.2.216  192.168.2.10  46650  30001  828  46650 → 30001 Len=786
+7  1795760120.377316000  192.168.2.216  192.168.2.10  46650  30001  828  46650 → 30001 Len=786
+8  1795760122.411630000  192.168.2.216  192.168.2.10  46650  30001  826  46650 → 30001 Len=784
+9  1795760124.420773000  192.168.2.216  192.168.2.10  46650  30001  827  46650 → 30001 Len=785
+10  1795760126.438667000  192.168.2.216  192.168.2.10  46650  30001  828  46650 → 30001 Len=786
+11  1795760128.477554000  192.168.2.216  192.168.2.10  46650  30001  827  46650 → 30001 Len=785
+12  1795760130.487062000  192.168.2.216  192.168.2.10  46650  30001  826  46650 → 30001 Len=784
+
+== GOOSE data frames: first 3 and last 1 ==
+(none)
+
+== decode of the first handshake packet (UDP 30001), protocol tree excerpt ==
+Frame 1: Packet, 827 bytes on wire (6616 bits), 827 bytes captured (6616 bits)
+    Frame Number: 1
+    Frame Length: 827 bytes (6616 bits)
+    Capture Length: 827 bytes (6616 bits)
+Ethernet II, Src: TexasInstrum_fc:46:16 (28:b5:e8:fc:46:16), Dst: TexasInstrum_14:3a:c9 (f8:2e:0c:14:3a:c9)
+    Destination: TexasInstrum_14:3a:c9 (f8:2e:0c:14:3a:c9)
+    Source: TexasInstrum_fc:46:16 (28:b5:e8:fc:46:16)
+Internet Protocol Version 4, Src: 192.168.2.216, Dst: 192.168.2.10
+    .... 0101 = Header Length: 20 bytes (5)
+    Total Length: 813
+User Datagram Protocol, Src Port: 46650, Dst Port: 30001
+    Source Port: 46650
+    Destination Port: 30001
+    Length: 793
+Data (785 bytes)
+    [Length: 785]
+Frame 2: Packet, 827 bytes on wire (6616 bits), 827 bytes captured (6616 bits)
+    Frame Number: 2
+    Frame Length: 827 bytes (6616 bits)
+    Capture Length: 827 bytes (6616 bits)
+Ethernet II, Src: TexasInstrum_fc:46:16 (28:b5:e8:fc:46:16), Dst: TexasInstrum_14:3a:c9 (f8:2e:0c:14:3a:c9)
+    Destination: TexasInstrum_14:3a:c9 (f8:2e:0c:14:3a:c9)
+    Source: TexasInstrum_fc:46:16 (28:b5:e8:fc:46:16)
+Internet Protocol Version 4, Src: 192.168.2.216, Dst: 192.168.2.10
+
+hex dump of the first handshake packets (frame header + UDP payload, as shown by tshark -x):
+0000  f8 2e 0c 14 3a c9 28 b5 e8 fc 46 16 08 00 45 00   ....:.(...F...E.
+0010  03 2d df a9 40 00 40 11 d1 e3 c0 a8 02 d8 c0 a8   .-..@.@.........
+0020  02 0a b6 3a 75 31 03 19 8b 7e 01 00 05 47 53 45   ...:u1...~...GSE
+0030  43 31 02 00 01 01 03 00 02 00 01 04 00 41 04 b6   C1...........A..
+0040  4f f1 66 10 c8 06 28 01 b9 24 a4 4b 67 79 e9 56   O.f...(..$.Kgy.V
+0050  ec ec 7a 8d c5 1a cd c7 99 54 6c 67 8d a4 84 53   ..z......Tlg...S
+0060  77 d8 75 ef cd 0f 3d a5 65 a0 84 d6 b9 ea 09 5d   w.u...=.e......]
+0070  1a 45 d8 06 9f c2 e0 c6 49 e0 75 b2 c7 93 42 05   .E......I.u...B.
+0080  00 20 14 68 8b 90 a6 80 f2 98 04 7e e0 a0 7f 0b   . .h.......~....
+0090  ea 7e ce 82 5b 54 38 e1 0f 8b 86 e4 72 5c b5 89   .~..[T8.....r\..
+00a0  37 a4 06 02 29 30 82 02 25 30 82 01 cb a0 03 02   7...)0..%0......
+00b0  01 02 02 14 3f 7b d6 17 38 99 47 6c e5 b9 a5 b5   ....?{..8.Gl....
+00c0  74 98 e0 d7 9c 43 2b e6 30 0a 06 08 2a 86 48 ce   t....C+.0...*.H.
+00d0  3d 04 03 02 30 4e 31 24 30 22 06 03 55 04 03 0c   =...0N1$0"..U...
+00e0  1b 54 53 32 35 30 30 20 50 72 6f 64 20 47 4f 4f   .TS2500 Prod GOO
+00f0  53 45 20 43 41 28 4e 4f 52 54 43 29 31 15 30 13   SE CA(NORTC)1.0.
+0100  06 03 55 04 0a 0c 0c 54 72 69 6e 61 53 74 6f 72   ..U....TrinaStor
+0110  61 67 65 31 0f 30 0d 06 03 55 04 0b 0c 06 54 53   age1.0...U....TS
+0120  32 35 30 30 30 1e 17 0d 32 30 30 31 30 31 30 30   25000...20010100
+
+== decode of the first GOOSE frame (protocol tree excerpt) ==
+(no GOOSE frame in this capture)

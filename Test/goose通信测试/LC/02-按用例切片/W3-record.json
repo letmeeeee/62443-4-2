@@ -1,0 +1,40 @@
+{
+  "case_id": "W3",
+  "title": "发布端证书已吊销",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "LC 使用包含该序列号的有效 CRL",
+  "steps": "发送已吊销身份 HELLO；保存 CRL 序列号与内容",
+  "expected": "LC 吊销检查拒绝，无业务写入",
+  "tool_limit": "需确保发布端实际发出 HELLO",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

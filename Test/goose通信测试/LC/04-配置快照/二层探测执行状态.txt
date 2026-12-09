@@ -1,0 +1,1 @@
+用户已请求二层探测。当前本机wx账号AF_PACKET SOCK_RAW返回EPERM，sudo -n需要密码；因此尚未发出探测帧，不能判定二层可达或不可达。已准备probe_l2.py，须由用户在本机终端sudo执行。脚本双端抓包准备好后发送3个APPID0x7ffe探测帧，不包含控制数据。L2_REACHABLE仅证明测试时该方向、MAC与EtherType的二层可达，不代表安全握手或业务测试通过。

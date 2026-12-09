@@ -1,0 +1,40 @@
+{
+  "case_id": "W5",
+  "title": "正确证书与错误签名私钥",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "证书 A，另一个 P-256 私钥 B",
+  "steps": "用 B 签名携带 A 的 HELLO，确认线上 CERT 与 SIG",
+  "expected": "LC 拒绝签名；不能用发布器本地不匹配异常代替",
+  "tool_limit": "需异常握手工具；CLI 主动拒绝不匹配",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

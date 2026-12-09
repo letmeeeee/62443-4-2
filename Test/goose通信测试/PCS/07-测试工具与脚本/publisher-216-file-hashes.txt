@@ -1,0 +1,21 @@
+# publisher board .216 - files used in round 2 (sha256)
+8c0301204bbef1ca8e16dac64e4b6de36d4391c46b37c2c98c7377897df8d57b  /home/root/gsec/goose_sec_proto_v2
+c7977037d381ba706b99accc77fec97f6babecf7537fd945e9105418e5359b51  /home/root/gsec/goose_sec_proto
+4d50ef7d7cb4740652b79d5e17deea82a8b5e11ae16451e0fd07e98f3c695f99  /home/root/gsec/run_v2.sh
+797c09ed869accf9585c8e0ab9b08c220d69a091bf77214867493643c7e12f56  /home/root/gsec/run.sh
+23b7a5a71a91724c3962950e119b34c02dc6232a9664a231526c1310f7845ee9  /home/root/gsec/enc.crt
+24626663f7a1cb6279629d21973d93359a52d5a76f3505c7724103672e7a87a4  /home/root/gsec/enc.key
+32c6cf8c3a5dc2419023f59075c6166700ac130aa0a647a1ec96dff9f1a3d1e1  /home/root/gsec/peer.crt
+a7b98d61f59e33d5c4397afe6978ab7a709842e251c1f43e37dcfa1380eb5a3e  /home/root/w1test/w1.crt
+0e257e4af0601aec7834eb47db4ee0f0eae5f2af28c4301a7dbc6fad804b23fd  /home/root/w1test/w1-valid.crt
+3430e998a77037679a686d2d9e115380fb3ba6e864ce77c16aa5698e368b0ea2  /home/root/w1test/w1-expired.crt
+8087ae525c19fd9aea5a40b842683d3cef5df904519c151ac3600d5fd95b3a49  /home/root/w1test/w1.key
+
+# run_v2.sh
+#!/bin/sh
+D=/home/root/gsec
+export LD_LIBRARY_PATH="$D/lib:$LD_LIBRARY_PATH"
+exec "$D/goose_sec_proto_v2" "$@"
+
+# tcpdump capture command used per case (filter)
+tcpdump -i eth1 -n -s 0 -U -w /home/root/cap/<CASE>.pcap ether proto 0x88b8 or (host 192.168.2.10 and host 192.168.2.216)

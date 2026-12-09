@@ -1,0 +1,17 @@
+﻿--- frame 1  t=0.000000000s  178 bytes  stNum=1 sqNum=0  PDU content=153  allData=4 bytes  security=19 bytes
+    eth: 00:00:00:00:00:00 -> 01:0c:cd:01:10:02   protocols: 1 0.000000000 00:00:00:00:00:00 01:0c:cd:01:10:02 178 164 1 0 eth:ethertype:goose[8]
+    allData (ciphertext): 51 32 86 fd
+    security [12]: 13 01 00 01 bd 6e 56 5e 0d ac cb f9 36 38 29 f4 66 8b 32
+--- frame 2  t=0.026288000s  178 bytes  stNum=1 sqNum=1  PDU content=153  allData=4 bytes  security=19 bytes
+    eth: 00:00:00:00:00:00 -> 01:0c:cd:01:10:02   protocols: 2 0.026288000 00:00:00:00:00:00 01:0c:cd:01:10:02 178 164 1 1 eth:ethertype:goose[8]
+    allData (ciphertext): 0a 51 cb 0c
+    security [12]: 13 01 00 01 db 59 3a 67 aa 3a da 24 d8 e3 c9 ae 35 d1 33
+capture: T1-final-after-restore-r2.host-side.pcapng  packets: 300  (PDU content length parsed from the bytes and cross-checked against the GOOSE length field and frame.len)
+layout ok (allData immediately followed by security[12] of 19 bytes, PDU ends right after it): 300 ; not ok: 0
+allData lengths: 4 bytes x300
+distinct allData values: 300/300 ; distinct tags: 300/300 ; allData starting with 0x91 (plaintext encoding of INTEGER): 2
+frame lengths: 178 x128, 179 x172
+GOOSE header length field values: 164 x128, 165 x172
+stNum: 1 x300
+sqNum: first 0 last 299 count 300 distinct 300 increasing-in-capture-order: True
+eth: 00:00:00:00:00:00 -> 01:0c:cd:01:10:02 x300

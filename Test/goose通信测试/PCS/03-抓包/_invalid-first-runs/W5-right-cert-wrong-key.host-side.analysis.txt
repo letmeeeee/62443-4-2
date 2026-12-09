@@ -1,0 +1,18 @@
+﻿capture file : W5-right-cert-wrong-key.host-side.pcapng
+capture point: engineering PC 192.168.2.136, Wireshark/dumpcap (sees multicast GOOSE data frames only; unicast handshake is not forwarded to it)
+capture filter: ether proto 0x88b8 or (host 192.168.2.10 and host 192.168.2.216)
+sha256       : 35fb8e932b60dac3dac026858f54403e4873aae7117c580b525b4dc56fa196aa
+size         : 516 bytes
+
+== packet count by layer ==
+
+== packets between the two boards that are not GOOSE data frames (handshake, ARP) ==
+
+== GOOSE data frames: first 3 and last 1 ==
+(none)
+
+== decode of the first handshake packet (UDP 30001), protocol tree excerpt ==
+(no handshake packet in this capture)
+
+== decode of the first GOOSE frame (protocol tree excerpt) ==
+(no GOOSE frame in this capture)

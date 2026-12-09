@@ -1,0 +1,153 @@
+2026-12-04T07:22:24+00:00
+uid=0(root) gid=0(root) groups=0(root)
+Linux EM-1000 6.12.49-g1a86d36433ea-zcf7a38193298 #1 SMP PREEMPT Thu Aug  6 13:56:42 CST 2026 aarch64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.6
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+net1             DOWN           
+can0             DOWN           
+can1             DOWN           
+can2             DOWN           
+net2             UP             192.168.2.136/24 fe80::ccf2:222a:2f48:1cf8/64 
+net4             DOWN           
+net3             DOWN           
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                                                    
+udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*    users:(("avahi-daemon",pid=408,fd=12))                                                                                    
+udp   UNCONN 0      0            0.0.0.0:30001      0.0.0.0:*    users:(("goose_middle",pid=16254,fd=5))                                                                                   
+udp   UNCONN 0      0            0.0.0.0:47592      0.0.0.0:*    users:(("avahi-daemon",pid=408,fd=14))                                                                                    
+udp   UNCONN 0      0                  *:5353             *:*    users:(("avahi-daemon",pid=408,fd=13))                                                                                    
+udp   UNCONN 0      0                  *:37315            *:*    users:(("avahi-daemon",pid=408,fd=15))                                                                                    
+tcp   LISTEN 0      511          0.0.0.0:443        0.0.0.0:*    users:(("nginx",pid=958,fd=5),("nginx",pid=956,fd=5),("nginx",pid=955,fd=5),("nginx",pid=954,fd=5),("nginx",pid=953,fd=5))
+tcp   LISTEN 0      20           0.0.0.0:502        0.0.0.0:*    users:(("tems",pid=5141,fd=8))                                                                                            
+tcp   LISTEN 0      20           0.0.0.0:1502       0.0.0.0:*    users:(("tems",pid=5141,fd=9))                                                                                            
+tcp   LISTEN 0      20           0.0.0.0:2502       0.0.0.0:*    users:(("tems",pid=5141,fd=10))                                                                                           
+tcp   LISTEN 0      58           0.0.0.0:3306       0.0.0.0:*    users:(("mysqld",pid=676,fd=18))                                                                                          
+tcp   LISTEN 0      128          0.0.0.0:22         0.0.0.0:*    users:(("sshd",pid=638,fd=6))                                                                                             
+tcp   LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=958,fd=6),("nginx",pid=956,fd=6),("nginx",pid=955,fd=6),("nginx",pid=954,fd=6),("nginx",pid=953,fd=6))
+tcp   LISTEN 0      128        127.0.0.1:9000       0.0.0.0:*    users:(("python",pid=4194,fd=6))                                                                                          
+tcp   LISTEN 0      128        127.0.0.1:8000       0.0.0.0:*    users:(("python",pid=4103,fd=9))                                                                                          
+tcp   LISTEN 0      128        127.0.0.1:6010       0.0.0.0:*    users:(("sshd-session",pid=80071,fd=11))                                                                                  
+tcp   LISTEN 0      128            [::1]:6010          [::]:*    users:(("sshd-session",pid=80071,fd=10))                                                                                  
+tcp   LISTEN 0      128             [::]:22            [::]:*    users:(("sshd",pid=638,fd=7))                                                                                             
+tcp   LISTEN 0      511             [::]:80            [::]:*    users:(("nginx",pid=958,fd=7),("nginx",pid=956,fd=7),("nginx",pid=955,fd=7),("nginx",pid=954,fd=7),("nginx",pid=953,fd=7))
+MainPID=16254
+ExecMainStartTimestamp=Fri 2026-12-04 14:36:33 CST
+Id=goose_middle.service
+ActiveState=active
+SubState=running
+FragmentPath=/etc/systemd/system/goose_middle.service
+
+MainPID=5141
+ExecMainStartTimestamp=Fri 2026-12-04 14:31:19 CST
+Id=tems.service
+ActiveState=active
+SubState=running
+FragmentPath=/etc/systemd/system/tems.service
+
+MainPID=4103
+ExecMainStartTimestamp=Fri 2026-12-04 14:30:56 CST
+Id=python_app.service
+ActiveState=active
+SubState=running
+FragmentPath=/etc/systemd/system/python_app.service
+  e2scrub_all.service                                                                       loaded    inactive dead    Online ext4 Metadata Check for All Filesystems
+  fstrim.service                                                                            loaded    inactive dead    Discard unused blocks on filesystems from /etc/fstab
+  goose_middle.service                                                                      loaded    active   running Authenticated GOOSE to Modbus TCP bridge
+  lc_data.service                                                                           loaded    active   running LC_DATA Service (delayed start)
+  systemd-remount-fs.service                                                                loaded    active   exited  Remount Root and Kernel File Systems
+  tems.service                                                                              loaded    active   running TEMS Service
+214257f8e48784d493a1591c314f110430cb24cca2c2dc686accc117625e52cd  /home/zlg/goose_middle
+/etc/ems/goose/releases/b89f42412efa4709a342677348ab3bdd
+/etc/ems/goose/current/enc.crt mode=644 uid=0 gid=0 size=871
+/etc/ems/goose/current/enc.key mode=600 uid=0 gid=0 size=241
+/etc/ems/goose/current/ca-roots.crt mode=644 uid=0 gid=0 size=1151
+/etc/ems/goose/current/crls.pem mode=644 uid=0 gid=0 size=2044
+subject=CN=LC400-001-goose
+issuer=CN=LC400 Root CA
+serial=4266F6546AA43A90BDC48373012A70DF82F46FD8
+notBefore=Nov 24 01:49:40 2026 GMT
+notAfter=Nov 24 01:54:40 2027 GMT
+sha256 Fingerprint=3B:77:79:53:8C:80:00:EA:5E:B1:78:6D:45:CC:F3:11:C5:BD:96:3D:29:5A:DC:71:41:23:C8:FF:E6:56:2A:E6
+issuer=CN=LC400 Root CA
+lastUpdate=Nov 23 01:23:31 2026 GMT
+nextUpdate=Dec 23 01:28:31 2026 GMT
+crlNumber=0x06
+/usr/bin/tcpdump
+/usr/bin/python3
+/usr/bin/openssl
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           2.0G  8.0K  2.0G   1% /tmp
+/dev/nvme0n1p1  117G  2.3G  109G   3% /mnt/nvme
+2026-11-24T02:23:10+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:23:15+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:23:20+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:23:25+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:23:31+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:23:36+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:23:41+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:23:46+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:23:52+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:23:57+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:02+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:08+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:13+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:18+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:23+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:29+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:34+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:39+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:44+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:50+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:24:55+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:00+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:05+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:11+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:16+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:21+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:27+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:32+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:37+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:42+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:48+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:53+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:25:58+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:03+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:09+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:14+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:19+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:25+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:30+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:35+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:41+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:46+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:51+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:26:56+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:02+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:07+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:12+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:17+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:23+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:28+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:33+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:39+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:44+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:49+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:27:54+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:28:00+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:28:05+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:28:10+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:28:15+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:28:21+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:28:26+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:28:31+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:28:36+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:28:42+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.
+2026-11-24T02:28:47+00:00 EM-1000 systemd[1]: goose_middle.service: Failed with result 'exit-code'.

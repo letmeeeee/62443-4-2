@@ -1,0 +1,40 @@
+{
+  "case_id": "T1",
+  "title": "正常证书与逐帧加密",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "双方有效身份、CA、CRL，8 个经确认的测试整数",
+  "steps": "normal，300 帧、0.1 秒间隔、固定 stNum；抓包并对照下游",
+  "expected": "双向认证；allData 为密文，security 在 PDU 内；同状态只触发首次业务批次",
+  "tool_limit": "现有 CLI",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

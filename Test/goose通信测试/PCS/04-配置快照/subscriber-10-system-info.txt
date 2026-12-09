@@ -1,0 +1,34 @@
+# system info
+date (UTC): 2026-11-27 06:39:34
+uptime: 2698 s
+uname -a: Linux am335x-evm 6.1.119-rt45-dirty #103 PREEMPT_RT Thu Nov 26 17:20:53 +08 2026 armv7l GNU/Linux
+cmdline:  console=ttyS3,115200n8 root=/dev/dm-0 ro rootfstype=ext4 rootwait dm-mod.waitfor=/dev/mmcblk1p2 dm-mod.create="root,,0,ro,0 1310720 verity 1 /dev/mmcblk1p2 /dev/mmcblk1p2 4096 4096 163840 163841 sha256 5f4cd3864c43109ae9cf38d93a87e7c5dfe425749ce036eae3a786a9cef99f41 5453323530302d726f6f7466732d76382e342d76657269747931"
+ip addr:
+  lo 127.0.0.1/8
+  eth1 192.168.2.10/24
+eth1 mac: f8:2e:0c:14:3a:c9
+processes:
+  321 root 1692 S
+  14149 root 2028 S
+  14157 TrinaSto 47740 S
+  14161 TrinaSto 161m S
+  14165 TrinaSto 2128 S
+  14194 TrinaSto 2092 S
+  14883 root 2340 S
+## marker lines of all cases (raw journal line numbers)
+2142:2026-11-27T06:03:13+0000 am335x-evm QWTEST[3309]: CASE T0-factory-state-r2 BEGIN
+2638:2026-11-27T06:05:34+0000 am335x-evm QWTEST[4228]: CASE T1-correct-cert-r2 BEGIN
+3600:2026-11-27T06:07:11+0000 am335x-evm QWTEST[4679]: CASE N5-tampered-frame-r2 BEGIN
+4571:2026-11-27T06:09:00+0000 am335x-evm QWTEST[4934]: CASE R1-replayed-frame-r2 BEGIN
+5576:2026-11-27T06:11:02+0000 am335x-evm QWTEST[5871]: CASE W1-valid-cert-not-pinned-r2 BEGIN
+5993:2026-11-27T06:12:51+0000 am335x-evm QWTEST[6270]: CASE W2-self-signed-cert-r2 BEGIN
+6417:2026-11-27T06:14:42+0000 am335x-evm QWTEST[6668]: CASE W4-expired-cert-r2 BEGIN
+6869:2026-11-27T06:16:38+0000 am335x-evm QWTEST[7588]: CASE W3-revoked-cert-r3 BEGIN
+7391:2026-11-27T06:18:54+0000 am335x-evm QWTEST[8042]: CASE W5-right-cert-wrong-key-r2 BEGIN
+7829:2026-11-27T06:20:56+0000 am335x-evm QWTEST[8973]: CASE N4-publisher-plaintext-r2 BEGIN
+8250:2026-11-27T06:22:48+0000 am335x-evm QWTEST[9392]: CASE N2-no-peer-cert-r4 BEGIN
+8755:2026-11-27T06:24:57+0000 am335x-evm QWTEST[9826]: CASE N3-no-device-key-r4 BEGIN
+9221:2026-11-27T06:27:09+0000 am335x-evm QWTEST[10846]: CASE W6-subscriber-not-trusted-r4 BEGIN
+9640:2026-11-27T06:29:03+0000 am335x-evm QWTEST[11366]: CASE L1-legacy-format-r2 BEGIN
+10032:2026-11-27T06:30:49+0000 am335x-evm QWTEST[12305]: CASE T1-final-after-restore-r2 BEGIN
+11736:2026-11-27T06:36:13+0000 am335x-evm QWTEST[14120]: CASE L1-legacy-format-r2 BEGIN

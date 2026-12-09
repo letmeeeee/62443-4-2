@@ -1,0 +1,38 @@
+﻿capture file : N4-publisher-plaintext-r2.publisher-side.pcap
+capture point: publisher board 192.168.2.216, tcpdump on eth1 (sees unicast handshake + GOOSE data frames)
+capture filter: ether proto 0x88b8 or (host 192.168.2.10 and host 192.168.2.216)
+sha256       : 864ebc7dc6cd3527370f662a3f4bd13bd74dcd1a35fa3d1bb0cb99c608e16476
+size         : 52096 bytes
+
+== packet count by layer ==
+frame                                    frames:300 bytes:47272
+  eth                                    frames:300 bytes:47272
+    goose                                frames:300 bytes:47272
+
+== packets between the two boards that are not GOOSE data frames (handshake, ARP) ==
+
+== GOOSE data frames: first 3 and last 1 ==
+(none)
+
+== decode of the first handshake packet (UDP 30001), protocol tree excerpt ==
+(no handshake packet in this capture)
+
+== decode of the first GOOSE frame (protocol tree excerpt) ==
+    Encapsulation type: Ethernet (1)
+    Frame Number: 1
+    Frame Length: 157 bytes (1256 bits)
+    Capture Length: 157 bytes (1256 bits)
+    [Protocols in frame: eth:ethertype:goose]
+    Destination: IecTc57_01:10:02 (01:0c:cd:01:10:02)
+    Source: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Type: IEC 61850/GOOSE (0x88b8)
+    APPID: 0x1002 (4098)
+    Length: 143
+        goID: EMS_BSLD0/LLN0$GO$GocbVolt
+        stNum: 1
+        sqNum: 0
+        confRev: 1
+    Encapsulation type: Ethernet (1)
+    Frame Number: 2
+    Frame Length: 157 bytes (1256 bits)
+    Capture Length: 157 bytes (1256 bits)

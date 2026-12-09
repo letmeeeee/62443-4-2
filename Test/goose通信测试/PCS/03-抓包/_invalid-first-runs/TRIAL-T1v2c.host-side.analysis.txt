@@ -1,0 +1,38 @@
+﻿capture file : TRIAL-T1v2c.host-side.pcapng
+capture point: engineering PC 192.168.2.136, Wireshark/dumpcap (sees multicast GOOSE data frames only; unicast handshake is not forwarded to it)
+capture filter: ether proto 0x88b8 or (host 192.168.2.10 and host 192.168.2.216)
+sha256       : 91d7055fdcea79b9951db35f8c8de60c06a9d14248989b975b2d291b00e52a93
+size         : 64116 bytes
+
+== packet count by layer ==
+frame                                    frames:300 bytes:53572
+  eth                                    frames:300 bytes:53572
+    goose                                frames:300 bytes:53572
+      _ws.malformed                      frames:297 bytes:53038
+
+== packets between the two boards that are not GOOSE data frames (handshake, ARP) ==
+
+== GOOSE data frames: first 3 and last 1 ==
+(none)
+
+== decode of the first handshake packet (UDP 30001), protocol tree excerpt ==
+(no handshake packet in this capture)
+
+== decode of the first GOOSE frame (protocol tree excerpt) ==
+        Interface name: \Device\NPF_{30EB5D4D-D2E1-45A8-93D3-2178D3F07135}
+    Encapsulation type: Ethernet (1)
+    Frame Number: 1
+    Frame Length: 178 bytes (1424 bits)
+    Capture Length: 178 bytes (1424 bits)
+    [Protocols in frame: eth:ethertype:goose]
+    Destination: IecTc57_01:10:02 (01:0c:cd:01:10:02)
+    Source: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Type: IEC 61850/GOOSE (0x88b8)
+    APPID: 0x1002 (4098)
+    Length: 164
+        goID: EMS_BSLD0/LLN0$GO$GocbVolt
+        stNum: 1
+        sqNum: 0
+        confRev: 1
+        Interface name: \Device\NPF_{30EB5D4D-D2E1-45A8-93D3-2178D3F07135}
+    Encapsulation type: Ethernet (1)

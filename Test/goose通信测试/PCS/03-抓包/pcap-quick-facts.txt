@@ -1,0 +1,15 @@
+03-captures/L1-legacy-format-r2.publisher-side.pcap                    packets=3606  goose(0x88b8)=3600  udp30001(handshake)=2    first=14:36:44.033267 IP last=0x00a0: f56f
+03-captures/N2-no-peer-cert-r4.publisher-side.pcap                     packets=24    goose(0x88b8)=0     udp30001(handshake)=10   first=14:23:18.193486 IP last=14:23:36.292393 IP
+03-captures/N3-no-device-key-r4.publisher-side.pcap                    packets=24    goose(0x88b8)=0     udp30001(handshake)=10   first=14:25:27.563851 IP last=14:25:45.672380 IP
+03-captures/N4-publisher-plaintext-r2.publisher-side.pcap              packets=3000  goose(0x88b8)=3000  udp30001(handshake)=0    first=14:21:26.479602 00:0 last=0x0080: 0088
+03-captures/N5-tampered-frame-r2.publisher-side.pcap                   packets=3606  goose(0x88b8)=3600  udp30001(handshake)=2    first=14:07:41.616793 IP last=0x00a0: ed20
+03-captures/R1-replayed-frame-r2.publisher-side.pcap                   packets=3618  goose(0x88b8)=3612  udp30001(handshake)=2    first=14:09:31.193609 IP last=0x00a0: 944e
+03-captures/T0-factory-state-r2.publisher-side.pcap                    packets=24    goose(0x88b8)=0     udp30001(handshake)=10   first=14:03:43.631870 IP last=14:04:01.767886 IP
+03-captures/T1-correct-cert-r2.publisher-side.pcap                     packets=3606  goose(0x88b8)=3600  udp30001(handshake)=2    first=14:06:04.958574 IP last=0x00a0: 0438
+03-captures/T1-final-after-restore-r2.publisher-side.pcap              packets=3606  goose(0x88b8)=3600  udp30001(handshake)=2    first=14:31:19.297639 IP last=0x00a0: 7540
+03-captures/W1-valid-cert-not-pinned-r2.publisher-side.pcap            packets=12    goose(0x88b8)=0     udp30001(handshake)=10   first=14:11:32.414704 IP last=14:11:50.524318 IP
+03-captures/W2-self-signed-cert-r2.publisher-side.pcap                 packets=12    goose(0x88b8)=0     udp30001(handshake)=10   first=14:13:21.824876 IP last=14:13:39.982819 IP
+03-captures/W3-revoked-cert-r3.publisher-side.pcap                     packets=12    goose(0x88b8)=0     udp30001(handshake)=10   first=14:17:08.283732 IP last=14:17:26.365719 IP
+03-captures/W4-expired-cert-r2.publisher-side.pcap                     packets=12    goose(0x88b8)=0     udp30001(handshake)=10   first=14:15:12.335790 IP last=14:15:30.487062 IP
+03-captures/W5-right-cert-wrong-key-r2.publisher-side.pcap             packets=12    goose(0x88b8)=0     udp30001(handshake)=10   first=14:19:24.118112 IP last=14:19:42.231628 IP
+03-captures/W6-subscriber-not-trusted-r4.publisher-side.pcap           packets=15    goose(0x88b8)=0     udp30001(handshake)=11   first=14:27:39.607823 IP last=14:27:57.666335 IP

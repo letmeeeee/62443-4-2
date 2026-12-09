@@ -1,0 +1,65 @@
+﻿Method invocation failed because [System.Char] does not contain a method named 'Split'.
+At C:\Users\kang.zhang02\.qwenworkcn\workspace\2026-11-25\mwvumf2c8eaqlj62\goose-pub-v2\check_frames.ps1:26 char:5
++     $f = $fl[$k].Split("`t"); $h = $hexes[$k]
++     ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : MethodNotFound
+ 
+Cannot index into a null array.
+At C:\Users\kang.zhang02\.qwenworkcn\workspace\2026-11-25\mwvumf2c8eaqlj62\goose-pub-v2\check_frames.ps1:27 char:5
++     $no = [int]$f[0]; $len = [int]$f[4]
++     ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : NullArray
+ 
+Cannot index into a null array.
+At C:\Users\kang.zhang02\.qwenworkcn\workspace\2026-11-25\mwvumf2c8eaqlj62\goose-pub-v2\check_frames.ps1:27 char:23
++     $no = [int]$f[0]; $len = [int]$f[4]
++                       ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : NullArray
+ 
+Index operation failed; the array index evaluated to null.
+At C:\Users\kang.zhang02\.qwenworkcn\workspace\2026-11-25\mwvumf2c8eaqlj62\goose-pub-v2\check_frames.ps1:28 char:5
++     $lens[$len] = 1 + [int]$lens[$len]; $pduLens[$f[5]] = 1 + [int]$p ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : NullArrayIndex
+ 
+Cannot index into a null array.
+At C:\Users\kang.zhang02\.qwenworkcn\workspace\2026-11-25\mwvumf2c8eaqlj62\goose-pub-v2\check_frames.ps1:28 char:41
++ ...  [int]$lens[$len]; $pduLens[$f[5]] = 1 + [int]$pduLens[$f[5]]; $stSet ...
++                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : NullArray
+ 
+Cannot index into a null array.
+At C:\Users\kang.zhang02\.qwenworkcn\workspace\2026-11-25\mwvumf2c8eaqlj62\goose-pub-v2\check_frames.ps1:28 char:85
++ ...  [int]$pduLens[$f[5]]; $stSet[$f[6]] = 1 + [int]$stSet[$f[6]]; $sqLis ...
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : NullArray
+ 
+Cannot index into a null array.
+At C:\Users\kang.zhang02\.qwenworkcn\workspace\2026-11-25\mwvumf2c8eaqlj62\goose-pub-v2\check_frames.ps1:28 char:125
++ ... $f[5]]; $stSet[$f[6]] = 1 + [int]$stSet[$f[6]]; $sqList += [int]$f[7]
++                                                     ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : NullArray
+ 
+Cannot index into a null array.
+At C:\Users\kang.zhang02\.qwenworkcn\workspace\2026-11-25\mwvumf2c8eaqlj62\goose-pub-v2\check_frames.ps1:30 char:9
++     if ($f[8] -notlike '*goose*') { $badLines += "  frame $no : not G ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : NullArray
+ 
+capture: TRIAL-T1v2.host-side.pcapng  packets: 1  (PDU content length parsed from the bytes and cross-checked against the GOOSE length field and frame.len)
+layout ok (allData immediately followed by security[12] of 19 bytes, PDU ends right after it): 0 ; not ok: 1
+allData lengths: 
+distinct allData values: 0/0 ; distinct tags: 0/0 ; allData starting with 0x91 (plaintext encoding of INTEGER): 0
+frame lengths: 
+GOOSE header length field values: 
+stNum: 
+sqNum: first  last  count 0 distinct 0 increasing-in-capture-order: True
+eth: f8:2e:0c:14:3a:c9 -> ff:ff:ff:ff:ff:ff x1

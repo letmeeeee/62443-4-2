@@ -1,0 +1,1006 @@
+# PCS subscriber (.10) journal slice for case 'R1-replayed-frame-r2' - lines 4571-5575 of 01-raw-logs/journal-full.log (total 12958 lines)
+2026-11-27T06:09:00+0000 am335x-evm QWTEST[4934]: CASE R1-replayed-frame-r2 BEGIN
+2026-11-27T06:09:01+0000 am335x-evm sh[4726]: [2026-11-27 06:09:01.009886] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[864.941]: master offset     -53812 s2 freq -1000000 path delay     16950|
+2026-11-27T06:09:01+0000 am335x-evm systemd[1]: mdioinit.service: Main process exited, code=killed, status=15/TERM
+2026-11-27T06:09:01+0000 am335x-evm systemd[1]: mdioinit.service: Killing process 4745 (arm_2.5mw_app) with signal SIGKILL.
+2026-11-27T06:09:01+0000 am335x-evm systemd[1]: mdioinit.service: Failed with result 'signal'.
+2026-11-27T06:09:01+0000 am335x-evm systemd[1]: Stopped Initialize MDIO registers at boot.
+2026-11-27T06:09:03+0000 am335x-evm su[4917]: pam_unix(su:session): session closed for user root
+2026-11-27T06:09:03+0000 am335x-evm systemd[1]: Starting Initialize MDIO registers at boot...
+2026-11-27T06:09:03+0000 am335x-evm systemd[1]: session-c13.scope: Deactivated successfully.
+2026-11-27T06:09:03+0000 am335x-evm dropbear[4915]: Exit (ops) from <192.168.2.136:55852>: Disconnect received
+2026-11-27T06:09:03+0000 am335x-evm systemd[1]: dropbear@31-192.168.2.10:22-192.168.2.136:55852.service: Deactivated successfully.
+2026-11-27T06:09:03+0000 am335x-evm systemd-logind[305]: Session c13 logged out. Waiting for processes to exit.
+2026-11-27T06:09:03+0000 am335x-evm systemd-logind[305]: Removed session c13.
+2026-11-27T06:09:04+0000 am335x-evm app-verify[4963]: [fw_verify][INFO] [fw_verify] 固件/配置验签已启用: 算法=ECDSA-P256/SHA-256, 公钥指纹=be816b765c8b1a8751ffd91a9a507015d68ae3576fbd28c09d4393bf0a21c42a, 过渡放行=0
+2026-11-27T06:09:04+0000 am335x-evm app-verify[4963]: [fw_verify][INFO] [fw_verify] 验签通过: /etc/app-signing/manifest.txt (sig 70 字节, 公钥指纹 be816b765c8b1a87...)
+2026-11-27T06:09:05+0000 am335x-evm app-verify[4963]: [fw_verify][INFO] [fw_verify] 启动清单校验通过: /etc/app-signing/manifest.txt（154 个文件）
+2026-11-27T06:09:05+0000 am335x-evm app-verify[4963]: app-verify: ✅ ARM 应用软件校验通过，允许启动
+2026-11-27T06:09:07+0000 am335x-evm ts2500-healthwatch[4973]:   ❌ 重启后 arm_daemon 仍未起来；若硬件看门狗复位，开机自检会再兜一层
+2026-11-27T06:09:07+0000 am335x-evm systemd[1]: ts2500-healthwatch.service: Deactivated successfully.
+2026-11-27T06:09:07+0000 am335x-evm systemd[1]: Finished TS2500 运行期业务健康看护（每 2 分钟探测一次）.
+2026-11-27T06:09:07+0000 am335x-evm systemd[1]: Starting TS2500 运行期业务健康看护（每 2 分钟探测一次）...
+2026-11-27T06:09:09+0000 am335x-evm ts2500-healthwatch[5098]: ⚠️ arm_daemon 不在，但距上次动作 208s < 1800s ⇒ 跳过（防风暴）
+2026-11-27T06:09:09+0000 am335x-evm systemd[1]: ts2500-healthwatch.service: Deactivated successfully.
+2026-11-27T06:09:09+0000 am335x-evm systemd[1]: Finished TS2500 运行期业务健康看护（每 2 分钟探测一次）.
+2026-11-27T06:09:10+0000 am335x-evm sh[5101]: sh: line 1: pkill: command not found
+2026-11-27T06:09:11+0000 am335x-evm sh[5104]: sh: line 1: pkill: command not found
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.279509] [INFO] ===== 应用启动 pid=5105 boot_id=eadd2627-473e-48c9-9a03-8b4b3e7b923f uptime=875s 构建=Nov 26 2026 08:28:19（本行之后为本进程输出）=====
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.285912] [INFO] [ReadIpAddress]: read ip address 192.168.2.10
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.286173] [INFO] [SystemDataInit]: extern ip addr 192.168.2.10
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.293501] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.296911] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.299939] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.300051] [INFO] [SystemRoleCfg]: 解析系统角色：节点值=master
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.300151] [INFO] [SystemRoleCfg]: 系统角色：MASTER
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.303058] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.303178] [INFO] [FindAllXmlChild]: 查找子节点：找到Device节点5个
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.303234] [INFO] [ReadInnerEthernetCfgFromFile]: 所有以太网设备配置（共5个）：
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.307407] [INFO] [ReadInnerEthernetCfgFromFile]设备1：名称=jboard_dsp1，IP=192.168.1.15
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.307531] [INFO] [ReadInnerEthernetCfgFromFile]设备2：名称=jboard_dsp2，IP=192.168.1.18
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.307587] [INFO] [ReadInnerEthernetCfgFromFile]设备3：名称=system_dsp，IP=192.168.1.16
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.307644] [INFO] [ReadInnerEthernetCfgFromFile]设备4：名称=control_dsp，IP=192.168.1.17
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.307692] [INFO] [ReadInnerEthernetCfgFromFile]设备5：名称=ms_slaver1，IP=192.168.1.14
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.308562] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.308701] [INFO] [ReadSystemSn]: 解析系统序列号：节点值=CIDf55b9c79
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.345530] [INFO] [LoadLastTotals]: 支路0 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.347726] [INFO] IsSameDayWithToday: 2026-11-27 06:00:00 → 是今天
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.349130] [INFO] IsSameHourWithNow: 2026-11-27 06:00:00 → 是现在
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.350482] [ERROR] LoadLastTotals: 读取数据库数 据 [索引:753]
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   小时充电量: 0.00 | 小时放电量: 0.00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   日充电量: 0.00 | 日放电量: 0.00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   日充电时长: 0.00 | 日放电时长: 0.00 | 日运行时长: 13997.00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   总充电量: 0.00 | 总放电量: 0.00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   总充电时长: 0.00 | 总放电时长: 0.00 | 总运行时长: 289086.00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   最后记录小时: 6 | 时间戳: 2026-11-27 06:00:00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.367561] [INFO] [LoadLastTotals]: 支路1 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.368168] [INFO] IsSameDayWithToday: 2026-11-27 06:00:00 → 是今天
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.371457] [INFO] IsSameHourWithNow: 2026-11-27 06:00:00 → 是现在
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.371627] [ERROR] LoadLastTotals: 读取数据库数 据 [索引:754]
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   小时充电量: 0.00 | 小时放电量: 0.00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   日充电量: 0.00 | 日放电量: 0.00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   日充电时长: 0.00 | 日放电时长: 0.00 | 日运行时长: 13997.00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   总充电量: 0.00 | 总放电量: 0.00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   总充电时长: 0.00 | 总放电时长: 0.00 | 总运行时长: 289086.00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]:   最后记录小时: 6 | 时间戳: 2026-11-27 06:00:00
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.386671] [INFO] [InitSystemLogDatabase]: 3张表初始化成功
+2026-11-27T06:09:11+0000 am335x-evm sh[5102]: [session] restored 0 session(s) from /home/root/pcs-web/data/pcs_web_session.dat (format=v3(mac), expired=0, user_gone=0, bad=0, clamped=0, clock_odd=0)
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.774896] [INFO] [AlignPhcToSystem]: PHC 无法在本进程内写入（Operation not supported）⇒ 交由 root 服务开机对齐（相差 1795758876.7 秒）
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.778077] [INFO] [StartChildren]: ptp4l(pid=5110) 已启动（phc2sys 待锁定主钟后再起）, 配置角色=AUTO
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.780877] [INFO] [PtpTimeSyncStart]: PTP 对时监控已启动
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.785611] [INFO] [EmsEthernetServerTask]listening on 192.168.2.10:502 (maxConn=8, perIp=2, rate=8/s)
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.786503] [INFO] [EmsEthernetServerTask]白名单已载入 1 条（回环始终放行），文件 /etc/arm_2.5mw/modbus_whitelist.conf
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.786623] [INFO] [EmsEthernetServerTask]  ACL 192.168.2.136/32
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.789488] [WARN] [PtpMonitorTask]: 对时状态 启动中 -> 不可用, 角色=未确定, 偏移=0ns(REALTIME/PHC) 0ns(PHC/主钟), 伺服=0/0
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.798483] [INFO] [FindIpByName]: find ip by name control_dsp
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.799674] [INFO] [FindIpByName]: find ip by name system_dsp
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.804466] [INFO] [FindIpByName]: find ip by name jboard_dsp1
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.806384] [INFO] [FindIpByName]: find ip by name jboard_dsp2
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.817066] [INFO] [CreateEnergyCalculateTimer]: 能耗计算定时器线程创建成功
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.820527] [WARN] [ReadDeviceOrder]: 打不开 ./config/system_cfg/goose_device.cfg, 默认按第一台(device_order=0)处理
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.821787] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.990728] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[875.930]: port 1: INITIALIZING to LISTENING on INIT_COMPLETE|
+2026-11-27T06:09:11+0000 am335x-evm sh[5105]: [2026-11-27 06:09:11.990915] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[875.934]: port 0: INITIALIZING to LISTENING on INIT_COMPLETE|
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.333046] [INFO] WriteToDb: 支路0 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.340695] [INFO] WriteToDb: 支路0 找到上一次记录（ID=753，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.376907] [INFO] WriteToDb: 支路0 更新上一次记录（ID=753，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.385134] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未落盘），设备指纹 1d4f30567d0663c9
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.393096] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, 安全模式=加密(AES-128-GCM)
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [GPIO] init ok: base=0x481AE000, pinMask=0x00000004
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.398231] [INFO] [BlackStartTask]: Black start task started
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.403062] [INFO] [main]:system inint  success  --------------time:08:28:19  date:Nov 26 2026------------------
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [goose_sec_link] APPID 白名单 7 项: 4096 4097 4098 4099 4100 4101 4102
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.413537] [INFO] WriteToDb: 支路0 写入数据库成功
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.431888] [INFO] WriteToDb: 支路1 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.435748] [INFO] WriteToDb: 支路1 找到上一次记录（ID=754，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.444403] [INFO] WriteToDb: 支路1 更新上一次记录（ID=754，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.472182] [INFO] WriteToDb: 支路1 写入数据库成功
+2026-11-27T06:09:13+0000 am335x-evm sh[5105]: [goose_sec_link] 握手 socket 已绑定网口 eth1
+2026-11-27T06:09:13+0000 am335x-evm sh[5105]: [goose_sec_link] 等待发布端握手（HELLO）…
+2026-11-27T06:09:14+0000 am335x-evm systemd[1]: Stopping User Manager for UID 0...
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Activating special unit Exit the Session...
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Stopped target Main User Target.
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Stopped target Basic System.
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Stopped target Paths.
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Stopped target Sockets.
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Stopped target Timers.
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Closed D-Bus User Message Bus Socket.
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Removed slice User Application Slice.
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Reached target Shutdown.
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Finished Exit the Session.
+2026-11-27T06:09:14+0000 am335x-evm systemd[4921]: Reached target Exit the Session.
+2026-11-27T06:09:14+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:14+0000 am335x-evm systemd[4922]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8004 service=[systemd-user] terminal=[<unknown>] user=[root] ruser=[<unknown>] rhost=[<unknown>]
+2026-11-27T06:09:14+0000 am335x-evm systemd[1]: user@0.service: Deactivated successfully.
+2026-11-27T06:09:14+0000 am335x-evm systemd[1]: Stopped User Manager for UID 0.
+2026-11-27T06:09:14+0000 am335x-evm systemd[1]: Stopping User Runtime Directory /run/user/0...
+2026-11-27T06:09:14+0000 am335x-evm systemd[1]: run-user-0.mount: Deactivated successfully.
+2026-11-27T06:09:14+0000 am335x-evm systemd[1]: user-runtime-dir@0.service: Deactivated successfully.
+2026-11-27T06:09:14+0000 am335x-evm systemd[1]: Stopped User Runtime Directory /run/user/0.
+2026-11-27T06:09:14+0000 am335x-evm systemd[1]: Removed slice User Slice of UID 0.
+2026-11-27T06:09:16+0000 am335x-evm sh[5105]: [2026-11-27 06:09:16.040789] [INFO] [InsertExceptionLog]: 告警信息插入成功（类型：警告，异常码：7038）
+2026-11-27T06:09:16+0000 am335x-evm sh[5102]: [integrity] 模式=enforce 清单=307 个文件 被改=0 缺失=0 已自愈=0 清单外=0 耗时=4714ms
+2026-11-27T06:09:16+0000 am335x-evm sh[5102]: [boot] web server started: pid=5102 boot=1795759751
+2026-11-27T06:09:17+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:17+0000 am335x-evm sh[5105]: [2026-11-27 06:09:17.398090] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[881.269]: port 1: LISTENING to UNCALIBRATED on RS_SLAVE|
+2026-11-27T06:09:19+0000 am335x-evm sh[5105]: [2026-11-27 06:09:19.000641] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[882.943]: master offset    -535996 s0 freq -1000000 path delay     15383|
+2026-11-27T06:09:19+0000 am335x-evm systemd[1]: Starting TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）...
+2026-11-27T06:09:20+0000 am335x-evm sh[5105]: [2026-11-27 06:09:20.002340] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[883.943]: master offset    -563101 s1 freq -1000000 path delay     15383|
+2026-11-27T06:09:20+0000 am335x-evm systemd[1]: ts2500-secctl-guard.service: Deactivated successfully.
+2026-11-27T06:09:20+0000 am335x-evm systemd[1]: Finished TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）.
+2026-11-27T06:09:20+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:21+0000 am335x-evm sh[5105]: [2026-11-27 06:09:21.003924] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[884.943]: master offset     -26850 s2 freq -1000000 path delay     15383|
+2026-11-27T06:09:21+0000 am335x-evm sh[5105]: [2026-11-27 06:09:21.005575] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[884.943]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:09:21+0000 am335x-evm sh[5105]: [2026-11-27 06:09:21.059976] [INFO] [StartPhc2sys]: 已锁定外部主钟 ⇒ 启动 phc2sys(pid=5148)，系统钟将按 -S 1 一次跳齐外部时间
+2026-11-27T06:09:21+0000 am335x-evm sh[5105]: [2026-11-27 06:09:21.260676] [WARN] [PtpMonitorTask]: 对时状态 不可用 -> 启动中, 角色=从钟, 偏移=0ns(REALTIME/PHC) -26850ns(PHC/主钟), 伺服=2/0
+2026-11-27T06:09:22+0000 am335x-evm sh[5105]: [2026-11-27 06:09:22.062560] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[885.943]: master offset     -53783 s2 freq -1000000 path delay     15383|
+2026-11-27T06:09:23+0000 am335x-evm sh[5105]: [2026-11-27 06:09:23.066024] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[886.943]: master offset     -82617 s2 freq -1000000 path delay     17452|
+2026-11-27T06:09:23+0000 am335x-evm systemd-resolved[509]: Clock change detected. Flushing caches.
+2026-11-27T06:09:23+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:23+0000 am335x-evm sh[5102]: [tls_key] 私钥已解密到内存（227 字节 PEM，iter=20000，全程未写入磁盘）
+2026-11-27T06:09:24+0000 am335x-evm sh[5105]: [2026-11-27 06:09:24.068192] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[887.943]: master offset    -110897 s2 freq -1000000 path delay     18971|
+2026-11-27T06:09:25+0000 am335x-evm sh[5105]: [2026-11-27 06:09:25.069672] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[888.944]: master offset    -137743 s2 freq -1000000 path delay     18971|
+2026-11-27T06:09:26+0000 am335x-evm sh[5105]: [2026-11-27 06:09:26.071415] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[889.944]: master offset    -163947 s2 freq -1000000 path delay     18258|
+2026-11-27T06:09:26+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:27+0000 am335x-evm sh[5105]: [2026-11-27 06:09:27.074289] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[890.944]: master offset    -190112 s2 freq -1000000 path delay     17594|
+2026-11-27T06:09:28+0000 am335x-evm sh[5105]: [2026-11-27 06:09:28.075774] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[891.944]: master offset    -217471 s0 freq -1000000 path delay     18107|
+2026-11-27T06:09:28+0000 am335x-evm sh[5105]: [2026-11-27 06:09:28.075955] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[891.944]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:09:29+0000 am335x-evm sh[5105]: [2026-11-27 06:09:29.078170] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[892.944]: master offset    -244268 s0 freq -1000000 path delay     17903|
+2026-11-27T06:09:29+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:30+0000 am335x-evm sh[5105]: [2026-11-27 06:09:30.080026] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[893.946]: master offset    -270624 s1 freq -1000000 path delay     17324|
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.081531] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[894.947]: master offset     -26697 s2 freq -1000000 path delay     17324|
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.082383] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[894.947]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] ✅ 对端证书信任校验通过
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] ✅ 握手签名验证通过
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] ✅ 会话已建立（ECDHE P-256 + HKDF-SHA256，AES-128-GCM 逐帧）
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] 本端(订阅端) 会话密钥指纹(前8字节): 9496a820732142c8
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.260164] [INFO] [GooseSecLinkConnectTask]: GOOSE 安全链路已建立（ECDSA 双向认证 + AES-128-GCM 逐帧）
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec_link] 收帧线程已设 SCHED_FIFO 98
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.450774] [INFO] [GooseLogRxFrame]: RX #1 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=6 confRev=1 TAL=500 元素数=1 本机第0个=545
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.450968] [INFO] [GooseChannelListener]: 收到首帧 EMS_BSLD0/LLN0$GO$GocbVolt (APPID=4098, 数据集 1 个元素, 本机取第 0 个)
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.451039] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=545.0 发送值=545 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.471474] [INFO] [GooseLogRxFrame]: RX #2 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=7 confRev=1 TAL=500 元素数=1 本机第0个=550
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.471641] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=550.0 发送值=550 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.492572] [INFO] [GooseLogRxFrame]: RX #3 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=8 confRev=1 TAL=500 元素数=1 本机第0个=555
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.492792] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=555.0 发送值=555 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.513638] [INFO] [GooseLogRxFrame]: RX #4 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=9 confRev=1 TAL=500 元素数=1 本机第0个=560
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.513822] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=560.0 发送值=560 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.534744] [INFO] [GooseLogRxFrame]: RX #5 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=10 confRev=1 TAL=500 元素数=1 本机第0个=565
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.534918] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=565.0 发送值=565 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.555611] [INFO] [GooseLogRxFrame]: RX #6 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=11 confRev=1 TAL=500 元素数=1 本机第0个=570
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.555812] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=570.0 发送值=570 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.576777] [INFO] [GooseLogRxFrame]: RX #7 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=12 confRev=1 TAL=500 元素数=1 本机第0个=575
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.576933] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=575.0 发送值=575 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.597804] [INFO] [GooseLogRxFrame]: RX #8 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=13 confRev=1 TAL=500 元素数=1 本机第0个=580
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.597946] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=580.0 发送值=580 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.618834] [INFO] [GooseLogRxFrame]: RX #9 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=14 confRev=1 TAL=500 元素数=1 本机第0个=585
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.619020] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=585.0 发送值=585 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.639942] [INFO] [GooseLogRxFrame]: RX #10 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=15 confRev=1 TAL=500 元素数=1 本机第0个=590
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.640121] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=590.0 发送值=590 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.660937] [INFO] [GooseLogRxFrame]: RX #11 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=16 confRev=1 TAL=500 元素数=1 本机第0个=595
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.661102] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=595.0 发送值=595 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.681922] [INFO] [GooseLogRxFrame]: RX #12 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=17 confRev=1 TAL=500 元素数=1 本机第0个=600
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.682089] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=600.0 发送值=600 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.702969] [INFO] [GooseLogRxFrame]: RX #13 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=18 confRev=1 TAL=500 元素数=1 本机第0个=605
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.703116] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=605.0 发送值=605 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.723935] [INFO] [GooseLogRxFrame]: RX #14 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=19 confRev=1 TAL=500 元素数=1 本机第0个=610
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.724111] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=610.0 发送值=610 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.744945] [INFO] [GooseLogRxFrame]: RX #15 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=20 confRev=1 TAL=500 元素数=1 本机第0个=615
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.745105] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=615.0 发送值=615 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.765941] [INFO] [GooseLogRxFrame]: RX #16 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=21 confRev=1 TAL=500 元素数=1 本机第0个=620
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.766105] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=620.0 发送值=620 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.787106] [INFO] [GooseLogRxFrame]: RX #17 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=22 confRev=1 TAL=500 元素数=1 本机第0个=625
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.787265] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=625.0 发送值=625 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.808313] [INFO] [GooseLogRxFrame]: RX #18 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=23 confRev=1 TAL=500 元素数=1 本机第0个=630
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.808452] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=630.0 发送值=630 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.829421] [INFO] [GooseLogRxFrame]: RX #19 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=24 confRev=1 TAL=500 元素数=1 本机第0个=635
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.829578] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=635.0 发送值=635 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.850404] [INFO] [GooseLogRxFrame]: RX #20 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=25 confRev=1 TAL=500 元素数=1 本机第0个=640
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.850561] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=640.0 发送值=640 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.871457] [INFO] [GooseLogRxFrame]: RX #21 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=26 confRev=1 TAL=500 元素数=1 本机第0个=645
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.871621] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=645.0 发送值=645 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.892494] [INFO] [GooseLogRxFrame]: RX #22 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=27 confRev=1 TAL=500 元素数=1 本机第0个=650
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.892654] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=650.0 发送值=650 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.913596] [INFO] [GooseLogRxFrame]: RX #23 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=28 confRev=1 TAL=500 元素数=1 本机第0个=655
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.913794] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=655.0 发送值=655 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.934680] [INFO] [GooseLogRxFrame]: RX #24 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=29 confRev=1 TAL=500 元素数=1 本机第0个=660
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.934881] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=660.0 发送值=660 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.955792] [INFO] [GooseLogRxFrame]: RX #25 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=30 confRev=1 TAL=500 元素数=1 本机第0个=665
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.955965] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=665.0 发送值=665 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.976920] [INFO] [GooseLogRxFrame]: RX #26 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=31 confRev=1 TAL=500 元素数=1 本机第0个=670
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.977107] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=670.0 发送值=670 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.997991] [INFO] [GooseLogRxFrame]: RX #27 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=32 confRev=1 TAL=500 元素数=1 本机第0个=675
+2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.998137] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=675.0 发送值=675 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.018989] [INFO] [GooseLogRxFrame]: RX #28 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=33 confRev=1 TAL=500 元素数=1 本机第0个=680
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.019155] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=680.0 发送值=680 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.039993] [INFO] [GooseLogRxFrame]: RX #29 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=34 confRev=1 TAL=500 元素数=1 本机第0个=685
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.040163] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=685.0 发送值=685 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.060922] [INFO] [GooseLogRxFrame]: RX #30 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=35 confRev=1 TAL=500 元素数=1 本机第0个=690
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.061078] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=690.0 发送值=690 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.081918] [INFO] [GooseLogRxFrame]: RX #31 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=36 confRev=1 TAL=500 元素数=1 本机第0个=695
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.082090] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=695.0 发送值=695 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.084285] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[895.947]: master offset     -53869 s2 freq -1000000 path delay     17324|
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.103014] [INFO] [GooseLogRxFrame]: RX #32 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=37 confRev=1 TAL=500 元素数=1 本机第0个=700
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.103162] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=700.0 发送值=700 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.123966] [INFO] [GooseLogRxFrame]: RX #33 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=38 confRev=1 TAL=500 元素数=1 本机第0个=705
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.124129] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=705.0 发送值=705 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.144950] [INFO] [GooseLogRxFrame]: RX #34 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=39 confRev=1 TAL=500 元素数=1 本机第0个=710
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.145134] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=710.0 发送值=710 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.166172] [INFO] [GooseLogRxFrame]: RX #35 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=40 confRev=1 TAL=500 元素数=1 本机第0个=715
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.166335] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=715.0 发送值=715 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.187341] [INFO] [GooseLogRxFrame]: RX #36 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=41 confRev=1 TAL=500 元素数=1 本机第0个=720
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.187506] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=720.0 发送值=720 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.208426] [INFO] [GooseLogRxFrame]: RX #37 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=42 confRev=1 TAL=500 元素数=1 本机第0个=725
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.208573] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=725.0 发送值=725 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.229537] [INFO] [GooseLogRxFrame]: RX #38 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=43 confRev=1 TAL=500 元素数=1 本机第0个=730
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.229768] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=730.0 发送值=730 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.250567] [INFO] [GooseLogRxFrame]: RX #39 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=44 confRev=1 TAL=500 元素数=1 本机第0个=735
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.250767] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=735.0 发送值=735 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.271558] [INFO] [GooseLogRxFrame]: RX #40 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=45 confRev=1 TAL=500 元素数=1 本机第0个=740
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.271768] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=740.0 发送值=740 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.292578] [INFO] [GooseLogRxFrame]: RX #41 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=46 confRev=1 TAL=500 元素数=1 本机第0个=745
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.292785] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=745.0 发送值=745 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.313884] [INFO] [GooseLogRxFrame]: RX #42 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=47 confRev=1 TAL=500 元素数=1 本机第0个=750
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.314088] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=750.0 发送值=750 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.334959] [INFO] [GooseLogRxFrame]: RX #43 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=48 confRev=1 TAL=500 元素数=1 本机第0个=755
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.335167] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=755.0 发送值=755 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.356096] [INFO] [GooseLogRxFrame]: RX #44 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=49 confRev=1 TAL=500 元素数=1 本机第0个=760
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.356269] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=760.0 发送值=760 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.377283] [INFO] [GooseLogRxFrame]: RX #45 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=50 confRev=1 TAL=500 元素数=1 本机第0个=765
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.377453] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=765.0 发送值=765 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.399016] [INFO] [GooseLogRxFrame]: RX #46 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=51 confRev=1 TAL=500 元素数=1 本机第0个=770
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.399154] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=770.0 发送值=770 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.419886] [INFO] [GooseLogRxFrame]: RX #47 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=52 confRev=1 TAL=500 元素数=1 本机第0个=775
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.420051] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=775.0 发送值=775 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.440981] [INFO] [GooseLogRxFrame]: RX #48 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=53 confRev=1 TAL=500 元素数=1 本机第0个=780
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.441140] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=780.0 发送值=780 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.461980] [INFO] [GooseLogRxFrame]: RX #49 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=54 confRev=1 TAL=500 元素数=1 本机第0个=785
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.462138] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=785.0 发送值=785 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.483058] [INFO] [GooseLogRxFrame]: RX #50 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=55 confRev=1 TAL=500 元素数=1 本机第0个=790
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.483231] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=790.0 发送值=790 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.504487] [INFO] [GooseLogRxFrame]: RX #51 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=56 confRev=1 TAL=500 元素数=1 本机第0个=795
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.504630] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=795.0 发送值=795 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.525629] [INFO] [GooseLogRxFrame]: RX #52 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=57 confRev=1 TAL=500 元素数=1 本机第0个=800
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.525851] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=800.0 发送值=800 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.546652] [INFO] [GooseLogRxFrame]: RX #53 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=58 confRev=1 TAL=500 元素数=1 本机第0个=805
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.546866] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=805.0 发送值=805 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.567781] [INFO] [GooseLogRxFrame]: RX #54 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=59 confRev=1 TAL=500 元素数=1 本机第0个=810
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.567952] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=810.0 发送值=810 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.588832] [INFO] [GooseLogRxFrame]: RX #55 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=60 confRev=1 TAL=500 元素数=1 本机第0个=815
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.589005] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=815.0 发送值=815 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.609844] [INFO] [GooseLogRxFrame]: RX #56 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=61 confRev=1 TAL=500 元素数=1 本机第0个=820
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.609989] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=820.0 发送值=820 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.630890] [INFO] [GooseLogRxFrame]: RX #57 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=62 confRev=1 TAL=500 元素数=1 本机第0个=825
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.631047] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=825.0 发送值=825 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.651886] [INFO] [GooseLogRxFrame]: RX #58 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=63 confRev=1 TAL=500 元素数=1 本机第0个=830
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.652047] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=830.0 发送值=830 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.672862] [INFO] [GooseLogRxFrame]: RX #59 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=64 confRev=1 TAL=500 元素数=1 本机第0个=835
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.673017] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=835.0 发送值=835 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.693959] [INFO] [GooseLogRxFrame]: RX #60 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=65 confRev=1 TAL=500 元素数=1 本机第0个=840
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.694119] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=840.0 发送值=840 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.714937] [INFO] [GooseLogRxFrame]: RX #61 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=66 confRev=1 TAL=500 元素数=1 本机第0个=845
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.715081] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=845.0 发送值=845 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.735995] [INFO] [GooseLogRxFrame]: RX #62 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=67 confRev=1 TAL=500 元素数=1 本机第0个=850
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.736172] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=850.0 发送值=850 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.756982] [INFO] [GooseLogRxFrame]: RX #63 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=68 confRev=1 TAL=500 元素数=1 本机第0个=855
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.757150] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=855.0 发送值=855 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.778045] [INFO] [GooseLogRxFrame]: RX #64 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=69 confRev=1 TAL=500 元素数=1 本机第0个=860
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.778201] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=860.0 发送值=860 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.799102] [INFO] [GooseLogRxFrame]: RX #65 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=70 confRev=1 TAL=500 元素数=1 本机第0个=865
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.799254] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=865.0 发送值=865 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.820299] [INFO] [GooseLogRxFrame]: RX #66 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=71 confRev=1 TAL=500 元素数=1 本机第0个=870
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.820469] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=870.0 发送值=870 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.841407] [INFO] [GooseLogRxFrame]: RX #67 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=72 confRev=1 TAL=500 元素数=1 本机第0个=875
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.841575] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=875.0 发送值=875 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.862404] [INFO] [GooseLogRxFrame]: RX #68 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=73 confRev=1 TAL=500 元素数=1 本机第0个=880
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.862590] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=880.0 发送值=880 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.883493] [INFO] [GooseLogRxFrame]: RX #69 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=74 confRev=1 TAL=500 元素数=1 本机第0个=885
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.883653] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=885.0 发送值=885 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.904596] [INFO] [GooseLogRxFrame]: RX #70 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=75 confRev=1 TAL=500 元素数=1 本机第0个=890
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.904810] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=890.0 发送值=890 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.925662] [INFO] [GooseLogRxFrame]: RX #71 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=76 confRev=1 TAL=500 元素数=1 本机第0个=895
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.925901] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=895.0 发送值=895 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.946922] [INFO] [GooseLogRxFrame]: RX #72 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=77 confRev=1 TAL=500 元素数=1 本机第0个=900
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.947116] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=900.0 发送值=900 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.968011] [INFO] [GooseLogRxFrame]: RX #73 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=78 confRev=1 TAL=500 元素数=1 本机第0个=905
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.968176] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=905.0 发送值=905 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.989072] [INFO] [GooseLogRxFrame]: RX #74 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=79 confRev=1 TAL=500 元素数=1 本机第0个=910
+2026-11-27T06:09:32+0000 am335x-evm sh[5105]: [2026-11-27 06:09:32.989246] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=910.0 发送值=910 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.010043] [INFO] [GooseLogRxFrame]: RX #75 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=80 confRev=1 TAL=500 元素数=1 本机第0个=915
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.010178] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=915.0 发送值=915 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.031074] [INFO] [GooseLogRxFrame]: RX #76 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=81 confRev=1 TAL=500 元素数=1 本机第0个=920
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.031234] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=920.0 发送值=920 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.052054] [INFO] [GooseLogRxFrame]: RX #77 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=82 confRev=1 TAL=500 元素数=1 本机第0个=925
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.052211] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=925.0 发送值=925 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.073147] [INFO] [GooseLogRxFrame]: RX #78 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=83 confRev=1 TAL=500 元素数=1 本机第0个=930
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.073304] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=930.0 发送值=930 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.086092] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[896.947]: master offset     -80702 s2 freq -1000000 path delay     17547|
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.094237] [INFO] [GooseLogRxFrame]: RX #79 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=84 confRev=1 TAL=500 元素数=1 本机第0个=935
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.094414] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=935.0 发送值=935 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.115220] [INFO] [GooseLogRxFrame]: RX #80 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=85 confRev=1 TAL=500 元素数=1 本机第0个=940
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.115361] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=940.0 发送值=940 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.136280] [INFO] [GooseLogRxFrame]: RX #81 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=86 confRev=1 TAL=500 元素数=1 本机第0个=945
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.136439] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=945.0 发送值=945 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.157342] [INFO] [GooseLogRxFrame]: RX #82 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=87 confRev=1 TAL=500 元素数=1 本机第0个=950
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.157499] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=950.0 发送值=950 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.178449] [INFO] [GooseLogRxFrame]: RX #83 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=88 confRev=1 TAL=500 元素数=1 本机第0个=955
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.178627] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=955.0 发送值=955 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.200011] [INFO] [GooseLogRxFrame]: RX #84 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=89 confRev=1 TAL=500 元素数=1 本机第0个=960
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.200172] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=960.0 发送值=960 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.220996] [INFO] [GooseLogRxFrame]: RX #85 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=90 confRev=1 TAL=500 元素数=1 本机第0个=965
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.221175] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=965.0 发送值=965 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.242071] [INFO] [GooseLogRxFrame]: RX #86 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=91 confRev=1 TAL=500 元素数=1 本机第0个=970
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.242249] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=970.0 发送值=970 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.263067] [INFO] [GooseLogRxFrame]: RX #87 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=92 confRev=1 TAL=500 元素数=1 本机第0个=975
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.263231] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=975.0 发送值=975 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.284065] [INFO] [GooseLogRxFrame]: RX #88 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=93 confRev=1 TAL=500 元素数=1 本机第0个=980
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.284244] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=980.0 发送值=980 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.305072] [INFO] [GooseLogRxFrame]: RX #89 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=94 confRev=1 TAL=500 元素数=1 本机第0个=985
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.305211] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=985.0 发送值=985 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.326249] [INFO] [GooseLogRxFrame]: RX #90 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=95 confRev=1 TAL=500 元素数=1 本机第0个=990
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.326405] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=990.0 发送值=990 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.347373] [INFO] [GooseLogRxFrame]: RX #91 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=96 confRev=1 TAL=500 元素数=1 本机第0个=995
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.347537] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=995.0 发送值=995 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.368496] [INFO] [GooseLogRxFrame]: RX #92 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=97 confRev=1 TAL=500 元素数=1 本机第0个=1000
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.368678] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=1000.0 发送值=1000 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.389558] [INFO] [GooseLogRxFrame]: RX #93 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=98 confRev=1 TAL=500 元素数=1 本机第0个=515
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.389776] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=515.0 发送值=515 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.410611] [INFO] [GooseLogRxFrame]: RX #94 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=99 confRev=1 TAL=500 元素数=1 本机第0个=520
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.410791] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=520.0 发送值=520 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.431749] [INFO] [GooseLogRxFrame]: RX #95 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=100 confRev=1 TAL=500 元素数=1 本机第0个=525
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.431927] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=525.0 发送值=525 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.452771] [INFO] [GooseLogRxFrame]: RX #96 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=101 confRev=1 TAL=500 元素数=1 本机第0个=530
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.452930] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=530.0 发送值=530 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.473818] [INFO] [GooseLogRxFrame]: RX #97 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=102 confRev=1 TAL=500 元素数=1 本机第0个=535
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.473977] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=535.0 发送值=535 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.494914] [INFO] [GooseLogRxFrame]: RX #98 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=103 confRev=1 TAL=500 元素数=1 本机第0个=540
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.495082] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=540.0 发送值=540 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.517011] [INFO] [GooseLogRxFrame]: RX #99 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=104 confRev=1 TAL=500 元素数=1 本机第0个=545
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.517153] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=545.0 发送值=545 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.542217] [INFO] [GooseLogRxFrame]: RX #100 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=105 confRev=1 TAL=500 元素数=1 本机第0个=550
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.542381] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=550.0 发送值=550 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.563253] [INFO] [GooseLogRxFrame]: RX #101 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=106 confRev=1 TAL=500 元素数=1 本机第0个=555
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.563411] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=555.0 发送值=555 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.584399] [INFO] [GooseLogRxFrame]: RX #102 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=107 confRev=1 TAL=500 元素数=1 本机第0个=560
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.584565] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=560.0 发送值=560 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.605577] [INFO] [GooseLogRxFrame]: RX #103 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=108 confRev=1 TAL=500 元素数=1 本机第0个=565
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.605771] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=565.0 发送值=565 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.626913] [INFO] [GooseLogRxFrame]: RX #104 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=109 confRev=1 TAL=500 元素数=1 本机第0个=570
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.627070] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=570.0 发送值=570 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.647920] [INFO] [GooseLogRxFrame]: RX #105 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=110 confRev=1 TAL=500 元素数=1 本机第0个=575
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.648080] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=575.0 发送值=575 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.669105] [INFO] [GooseLogRxFrame]: RX #106 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=111 confRev=1 TAL=500 元素数=1 本机第0个=580
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.669288] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=580.0 发送值=580 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.690511] [INFO] [GooseLogRxFrame]: RX #107 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=112 confRev=1 TAL=500 元素数=1 本机第0个=585
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.690668] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=585.0 发送值=585 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.711764] [INFO] [GooseLogRxFrame]: RX #108 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=113 confRev=1 TAL=500 元素数=1 本机第0个=590
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.711915] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=590.0 发送值=590 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.732806] [INFO] [GooseLogRxFrame]: RX #109 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=114 confRev=1 TAL=500 元素数=1 本机第0个=595
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.732977] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=595.0 发送值=595 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.753909] [INFO] [GooseLogRxFrame]: RX #110 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=115 confRev=1 TAL=500 元素数=1 本机第0个=600
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.754078] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=600.0 发送值=600 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.774905] [INFO] [GooseLogRxFrame]: RX #111 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=116 confRev=1 TAL=500 元素数=1 本机第0个=605
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.775095] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=605.0 发送值=605 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.795997] [INFO] [GooseLogRxFrame]: RX #112 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=117 confRev=1 TAL=500 元素数=1 本机第0个=610
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.796178] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=610.0 发送值=610 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.817053] [INFO] [GooseLogRxFrame]: RX #113 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=118 confRev=1 TAL=500 元素数=1 本机第0个=615
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.817197] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=615.0 发送值=615 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.858790] [INFO] [GooseLogRxFrame]: RX #114 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=119 confRev=1 TAL=500 元素数=1 本机第0个=620
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.858954] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=620.0 发送值=620 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.879980] [INFO] [GooseLogRxFrame]: RX #115 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=120 confRev=1 TAL=500 元素数=1 本机第0个=625
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.880138] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=625.0 发送值=625 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.901037] [INFO] [GooseLogRxFrame]: RX #116 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=121 confRev=1 TAL=500 元素数=1 本机第0个=630
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.901195] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=630.0 发送值=630 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.922018] [INFO] [GooseLogRxFrame]: RX #117 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=122 confRev=1 TAL=500 元素数=1 本机第0个=635
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.922171] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=635.0 发送值=635 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.946486] [INFO] [GooseLogRxFrame]: RX #118 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=123 confRev=1 TAL=500 元素数=1 本机第0个=640
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.946662] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=640.0 发送值=640 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.967904] [INFO] [GooseLogRxFrame]: RX #119 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=124 confRev=1 TAL=500 元素数=1 本机第0个=645
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.968074] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=645.0 发送值=645 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.988972] [INFO] [GooseLogRxFrame]: RX #120 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=125 confRev=1 TAL=500 元素数=1 本机第0个=650
+2026-11-27T06:09:33+0000 am335x-evm sh[5105]: [2026-11-27 06:09:33.989130] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=650.0 发送值=650 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.010067] [INFO] [GooseLogRxFrame]: RX #121 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=126 confRev=1 TAL=500 元素数=1 本机第0个=655
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.010214] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=655.0 发送值=655 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.031026] [INFO] [GooseLogRxFrame]: RX #122 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=127 confRev=1 TAL=500 元素数=1 本机第0个=660
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.031194] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=660.0 发送值=660 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.052009] [INFO] [GooseLogRxFrame]: RX #123 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=128 confRev=1 TAL=500 元素数=1 本机第0个=665
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.052168] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=665.0 发送值=665 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.072967] [INFO] [GooseLogRxFrame]: RX #124 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=129 confRev=1 TAL=500 元素数=1 本机第0个=670
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.073130] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=670.0 发送值=670 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.089444] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[897.948]: master offset    -107796 s2 freq -1000000 path delay     17547|
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.094008] [INFO] [GooseLogRxFrame]: RX #125 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=130 confRev=1 TAL=500 元素数=1 本机第0个=675
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.094159] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=675.0 发送值=675 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.114892] [INFO] [GooseLogRxFrame]: RX #126 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=131 confRev=1 TAL=500 元素数=1 本机第0个=680
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.115035] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=680.0 发送值=680 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.135913] [INFO] [GooseLogRxFrame]: RX #127 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=132 confRev=1 TAL=500 元素数=1 本机第0个=685
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.136070] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=685.0 发送值=685 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.156859] [INFO] [GooseLogRxFrame]: RX #128 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=133 confRev=1 TAL=500 元素数=1 本机第0个=690
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.157024] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=690.0 发送值=690 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.177855] [INFO] [GooseLogRxFrame]: RX #129 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=134 confRev=1 TAL=500 元素数=1 本机第0个=695
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.178014] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=695.0 发送值=695 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.198870] [INFO] [GooseLogRxFrame]: RX #130 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=135 confRev=1 TAL=500 元素数=1 本机第0个=700
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.199053] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=700.0 发送值=700 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.219890] [INFO] [GooseLogRxFrame]: RX #131 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=136 confRev=1 TAL=500 元素数=1 本机第0个=705
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.220034] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=705.0 发送值=705 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.240864] [INFO] [GooseLogRxFrame]: RX #132 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=137 confRev=1 TAL=500 元素数=1 本机第0个=710
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.241022] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=710.0 发送值=710 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.261876] [INFO] [GooseLogRxFrame]: RX #133 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=138 confRev=1 TAL=500 元素数=1 本机第0个=715
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.262058] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=715.0 发送值=715 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.282866] [INFO] [GooseLogRxFrame]: RX #134 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=139 confRev=1 TAL=500 元素数=1 本机第0个=720
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.283026] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=720.0 发送值=720 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.303772] [INFO] [GooseLogRxFrame]: RX #135 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=140 confRev=1 TAL=500 元素数=1 本机第0个=725
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.303944] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=725.0 发送值=725 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.324921] [INFO] [GooseLogRxFrame]: RX #136 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=141 confRev=1 TAL=500 元素数=1 本机第0个=730
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.325085] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=730.0 发送值=730 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.346020] [INFO] [GooseLogRxFrame]: RX #137 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=142 confRev=1 TAL=500 元素数=1 本机第0个=735
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.346226] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=735.0 发送值=735 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.367056] [INFO] [GooseLogRxFrame]: RX #138 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=143 confRev=1 TAL=500 元素数=1 本机第0个=740
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.367260] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=740.0 发送值=740 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.388075] [INFO] [GooseLogRxFrame]: RX #139 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=144 confRev=1 TAL=500 元素数=1 本机第0个=745
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.388276] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=745.0 发送值=745 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.409032] [INFO] [GooseLogRxFrame]: RX #140 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=145 confRev=1 TAL=500 元素数=1 本机第0个=750
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.409177] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=750.0 发送值=750 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.430002] [INFO] [GooseLogRxFrame]: RX #141 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=146 confRev=1 TAL=500 元素数=1 本机第0个=755
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.430169] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=755.0 发送值=755 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.451086] [INFO] [GooseLogRxFrame]: RX #142 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=147 confRev=1 TAL=500 元素数=1 本机第0个=760
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.451246] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=760.0 发送值=760 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.472143] [INFO] [GooseLogRxFrame]: RX #143 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=148 confRev=1 TAL=500 元素数=1 本机第0个=765
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.472293] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=765.0 发送值=765 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.493237] [INFO] [GooseLogRxFrame]: RX #144 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=149 confRev=1 TAL=500 元素数=1 本机第0个=770
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.493398] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=770.0 发送值=770 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.516553] [INFO] [GooseLogRxFrame]: RX #145 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=150 confRev=1 TAL=500 元素数=1 本机第0个=775
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.516756] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=775.0 发送值=775 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.537664] [INFO] [GooseLogRxFrame]: RX #146 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=151 confRev=1 TAL=500 元素数=1 本机第0个=780
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.537878] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=780.0 发送值=780 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.558787] [INFO] [GooseLogRxFrame]: RX #147 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=152 confRev=1 TAL=500 元素数=1 本机第0个=785
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.558963] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=785.0 发送值=785 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.579883] [INFO] [GooseLogRxFrame]: RX #148 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=153 confRev=1 TAL=500 元素数=1 本机第0个=790
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.580067] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=790.0 发送值=790 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.600847] [INFO] [GooseLogRxFrame]: RX #149 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=154 confRev=1 TAL=500 元素数=1 本机第0个=795
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.601031] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=795.0 发送值=795 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.621885] [INFO] [GooseLogRxFrame]: RX #150 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=155 confRev=1 TAL=500 元素数=1 本机第0个=800
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.622031] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=800.0 发送值=800 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.643005] [INFO] [GooseLogRxFrame]: RX #151 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=156 confRev=1 TAL=500 元素数=1 本机第0个=805
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.643181] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=805.0 发送值=805 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.663973] [INFO] [GooseLogRxFrame]: RX #152 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=157 confRev=1 TAL=500 元素数=1 本机第0个=810
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.664170] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=810.0 发送值=810 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.684971] [INFO] [GooseLogRxFrame]: RX #153 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=158 confRev=1 TAL=500 元素数=1 本机第0个=815
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.685131] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=815.0 发送值=815 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.705934] [INFO] [GooseLogRxFrame]: RX #154 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=159 confRev=1 TAL=500 元素数=1 本机第0个=820
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.706105] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=820.0 发送值=820 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.730009] [INFO] [GooseLogRxFrame]: RX #155 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=160 confRev=1 TAL=500 元素数=1 本机第0个=825
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.730180] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=825.0 发送值=825 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.750965] [INFO] [GooseLogRxFrame]: RX #156 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=161 confRev=1 TAL=500 元素数=1 本机第0个=830
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.751124] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=830.0 发送值=830 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.772032] [INFO] [GooseLogRxFrame]: RX #157 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=162 confRev=1 TAL=500 元素数=1 本机第0个=835
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.772207] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=835.0 发送值=835 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.793102] [INFO] [GooseLogRxFrame]: RX #158 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=163 confRev=1 TAL=500 元素数=1 本机第0个=840
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.793264] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=840.0 发送值=840 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.814477] [INFO] [GooseLogRxFrame]: RX #159 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=164 confRev=1 TAL=500 元素数=1 本机第0个=845
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.814624] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=845.0 发送值=845 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.835550] [INFO] [GooseLogRxFrame]: RX #160 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=165 confRev=1 TAL=500 元素数=1 本机第0个=850
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.835780] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=850.0 发送值=850 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.856789] [INFO] [GooseLogRxFrame]: RX #161 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=166 confRev=1 TAL=500 元素数=1 本机第0个=855
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.856971] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=855.0 发送值=855 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.878049] [INFO] [GooseLogRxFrame]: RX #162 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=167 confRev=1 TAL=500 元素数=1 本机第0个=860
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.878208] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=860.0 发送值=860 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.890406] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[898.947]: master offset    -134675 s2 freq -1000000 path delay     17733|
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.899104] [INFO] [GooseLogRxFrame]: RX #163 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=168 confRev=1 TAL=500 元素数=1 本机第0个=865
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.899279] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=865.0 发送值=865 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.920253] [INFO] [GooseLogRxFrame]: RX #164 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=169 confRev=1 TAL=500 元素数=1 本机第0个=870
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.920396] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=870.0 发送值=870 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.941342] [INFO] [GooseLogRxFrame]: RX #165 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=170 confRev=1 TAL=500 元素数=1 本机第0个=875
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.941527] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=875.0 发送值=875 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.962335] [INFO] [GooseLogRxFrame]: RX #166 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=171 confRev=1 TAL=500 元素数=1 本机第0个=880
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.962494] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=880.0 发送值=880 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.983408] [INFO] [GooseLogRxFrame]: RX #167 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=172 confRev=1 TAL=500 元素数=1 本机第0个=885
+2026-11-27T06:09:34+0000 am335x-evm sh[5105]: [2026-11-27 06:09:34.983591] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=885.0 发送值=885 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.004457] [INFO] [GooseLogRxFrame]: RX #168 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=173 confRev=1 TAL=500 元素数=1 本机第0个=890
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.004632] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=890.0 发送值=890 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.025510] [INFO] [GooseLogRxFrame]: RX #169 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=174 confRev=1 TAL=500 元素数=1 本机第0个=895
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.025755] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=895.0 发送值=895 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.046496] [INFO] [GooseLogRxFrame]: RX #170 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=175 confRev=1 TAL=500 元素数=1 本机第0个=900
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.046662] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=900.0 发送值=900 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.067501] [INFO] [GooseLogRxFrame]: RX #171 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=176 confRev=1 TAL=500 元素数=1 本机第0个=905
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.067672] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=905.0 发送值=905 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.088526] [INFO] [GooseLogRxFrame]: RX #172 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=177 confRev=1 TAL=500 元素数=1 本机第0个=910
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.088751] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=910.0 发送值=910 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.109560] [INFO] [GooseLogRxFrame]: RX #173 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=178 confRev=1 TAL=500 元素数=1 本机第0个=915
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.109768] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=915.0 发送值=915 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.130525] [INFO] [GooseLogRxFrame]: RX #174 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=179 confRev=1 TAL=500 元素数=1 本机第0个=920
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.130736] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=920.0 发送值=920 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.151578] [INFO] [GooseLogRxFrame]: RX #175 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=180 confRev=1 TAL=500 元素数=1 本机第0个=925
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.151796] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=925.0 发送值=925 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.172620] [INFO] [GooseLogRxFrame]: RX #176 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=181 confRev=1 TAL=500 元素数=1 本机第0个=930
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.172831] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=930.0 发送值=930 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.193738] [INFO] [GooseLogRxFrame]: RX #177 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=182 confRev=1 TAL=500 元素数=1 本机第0个=935
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.193904] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=935.0 发送值=935 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.214764] [INFO] [GooseLogRxFrame]: RX #178 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=183 confRev=1 TAL=500 元素数=1 本机第0个=940
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.214921] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=940.0 发送值=940 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.235788] [INFO] [GooseLogRxFrame]: RX #179 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=184 confRev=1 TAL=500 元素数=1 本机第0个=945
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.235974] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=945.0 发送值=945 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.257018] [INFO] [GooseLogRxFrame]: RX #180 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=185 confRev=1 TAL=500 元素数=1 本机第0个=950
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.257173] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=950.0 发送值=950 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.278010] [INFO] [GooseLogRxFrame]: RX #181 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=186 confRev=1 TAL=500 元素数=1 本机第0个=955
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.278186] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=955.0 发送值=955 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.298894] [INFO] [GooseLogRxFrame]: RX #182 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=187 confRev=1 TAL=500 元素数=1 本机第0个=960
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.299064] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=960.0 发送值=960 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.319923] [INFO] [GooseLogRxFrame]: RX #183 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=188 confRev=1 TAL=500 元素数=1 本机第0个=965
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.320064] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=965.0 发送值=965 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.340969] [INFO] [GooseLogRxFrame]: RX #184 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=189 confRev=1 TAL=500 元素数=1 本机第0个=970
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.341130] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=970.0 发送值=970 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.361993] [INFO] [GooseLogRxFrame]: RX #185 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=190 confRev=1 TAL=500 元素数=1 本机第0个=975
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.362166] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=975.0 发送值=975 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.383044] [INFO] [GooseLogRxFrame]: RX #186 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=191 confRev=1 TAL=500 元素数=1 本机第0个=980
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.383211] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=980.0 发送值=980 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.404169] [INFO] [GooseLogRxFrame]: RX #187 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=192 confRev=1 TAL=500 元素数=1 本机第0个=985
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.404354] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=985.0 发送值=985 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.425203] [INFO] [GooseLogRxFrame]: RX #188 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=193 confRev=1 TAL=500 元素数=1 本机第0个=990
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.425344] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=990.0 发送值=990 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.446285] [INFO] [GooseLogRxFrame]: RX #189 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=194 confRev=1 TAL=500 元素数=1 本机第0个=995
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.446475] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=995.0 发送值=995 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.467293] [INFO] [GooseLogRxFrame]: RX #190 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=195 confRev=1 TAL=500 元素数=1 本机第0个=1000
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.467453] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=1000.0 发送值=1000 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.488368] [INFO] [GooseLogRxFrame]: RX #191 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=196 confRev=1 TAL=500 元素数=1 本机第0个=515
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.488551] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=515.0 发送值=515 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.509423] [INFO] [GooseLogRxFrame]: RX #192 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=197 confRev=1 TAL=500 元素数=1 本机第0个=520
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.509600] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=520.0 发送值=520 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.530430] [INFO] [GooseLogRxFrame]: RX #193 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=198 confRev=1 TAL=500 元素数=1 本机第0个=525
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.530602] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=525.0 发送值=525 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.551441] [INFO] [GooseLogRxFrame]: RX #194 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=199 confRev=1 TAL=500 元素数=1 本机第0个=530
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.551604] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=530.0 发送值=530 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.574197] [INFO] [GooseLogRxFrame]: RX #195 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=200 confRev=1 TAL=500 元素数=1 本机第0个=535
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.574357] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=535.0 发送值=535 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.595334] [INFO] [GooseLogRxFrame]: RX #196 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=201 confRev=1 TAL=500 元素数=1 本机第0个=540
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.595500] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=540.0 发送值=540 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.616394] [INFO] [GooseLogRxFrame]: RX #197 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=202 confRev=1 TAL=500 元素数=1 本机第0个=545
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.616531] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=545.0 发送值=545 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.637771] [INFO] [GooseLogRxFrame]: RX #198 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=203 confRev=1 TAL=500 元素数=1 本机第0个=550
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.637944] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=550.0 发送值=550 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.658846] [INFO] [GooseLogRxFrame]: RX #199 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=204 confRev=1 TAL=500 元素数=1 本机第0个=555
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.659000] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=555.0 发送值=555 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.679895] [INFO] [GooseLogRxFrame]: RX #200 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=205 confRev=1 TAL=500 元素数=1 本机第0个=560
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.680052] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=560.0 发送值=560 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.700926] [INFO] [GooseLogRxFrame]: RX #201 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=206 confRev=1 TAL=500 元素数=1 本机第0个=565
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.701082] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=565.0 发送值=565 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.721868] [INFO] [GooseLogRxFrame]: RX #202 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=207 confRev=1 TAL=500 元素数=1 本机第0个=570
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.722004] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=570.0 发送值=570 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.742830] [INFO] [GooseLogRxFrame]: RX #203 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=208 confRev=1 TAL=500 元素数=1 本机第0个=575
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.742989] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=575.0 发送值=575 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.763629] [INFO] [GooseLogRxFrame]: RX #204 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=209 confRev=1 TAL=500 元素数=1 本机第0个=580
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.763835] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=580.0 发送值=580 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.784641] [INFO] [GooseLogRxFrame]: RX #205 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=210 confRev=1 TAL=500 元素数=1 本机第0个=585
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.784849] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=585.0 发送值=585 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.805451] [INFO] [GooseLogRxFrame]: RX #206 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=211 confRev=1 TAL=500 元素数=1 本机第0个=590
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.805609] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=590.0 发送值=590 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.826528] [INFO] [GooseLogRxFrame]: RX #207 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=212 confRev=1 TAL=500 元素数=1 本机第0个=595
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.826671] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=595.0 发送值=595 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.847755] [INFO] [GooseLogRxFrame]: RX #208 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=213 confRev=1 TAL=500 元素数=1 本机第0个=600
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.847916] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=600.0 发送值=600 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.868636] [INFO] [GooseLogRxFrame]: RX #209 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=214 confRev=1 TAL=500 元素数=1 本机第0个=605
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.868845] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=605.0 发送值=605 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.889656] [INFO] [GooseLogRxFrame]: RX #210 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=215 confRev=1 TAL=500 元素数=1 本机第0个=610
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.889880] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=610.0 发送值=610 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.892208] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[899.947]: master offset    -161538 s2 freq -1000000 path delay     17502|
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.910984] [INFO] [GooseLogRxFrame]: RX #211 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=216 confRev=1 TAL=500 元素数=1 本机第0个=615
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.911195] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=615.0 发送值=615 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.931952] [INFO] [GooseLogRxFrame]: RX #212 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=217 confRev=1 TAL=500 元素数=1 本机第0个=620
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.932119] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=620.0 发送值=620 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.952982] [INFO] [GooseLogRxFrame]: RX #213 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=218 confRev=1 TAL=500 元素数=1 本机第0个=625
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.953147] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=625.0 发送值=625 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.973980] [INFO] [GooseLogRxFrame]: RX #214 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=219 confRev=1 TAL=500 元素数=1 本机第0个=630
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.974143] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=630.0 发送值=630 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.994994] [INFO] [GooseLogRxFrame]: RX #215 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=220 confRev=1 TAL=500 元素数=1 本机第0个=635
+2026-11-27T06:09:35+0000 am335x-evm sh[5105]: [2026-11-27 06:09:35.995150] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=635.0 发送值=635 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.016173] [INFO] [GooseLogRxFrame]: RX #216 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=221 confRev=1 TAL=500 元素数=1 本机第0个=640
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.016315] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=640.0 发送值=640 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.037314] [INFO] [GooseLogRxFrame]: RX #217 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=222 confRev=1 TAL=500 元素数=1 本机第0个=645
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.037488] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=645.0 发送值=645 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.058961] [INFO] [GooseLogRxFrame]: RX #218 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=223 confRev=1 TAL=500 元素数=1 本机第0个=650
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.059125] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=650.0 发送值=650 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.080127] [INFO] [GooseLogRxFrame]: RX #219 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=224 confRev=1 TAL=500 元素数=1 本机第0个=655
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.080297] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=655.0 发送值=655 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.101458] [INFO] [GooseLogRxFrame]: RX #220 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=225 confRev=1 TAL=500 元素数=1 本机第0个=660
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.101663] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=660.0 发送值=660 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.122798] [INFO] [GooseLogRxFrame]: RX #221 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=226 confRev=1 TAL=500 元素数=1 本机第0个=665
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.122992] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=665.0 发送值=665 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.143936] [INFO] [GooseLogRxFrame]: RX #222 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=227 confRev=1 TAL=500 元素数=1 本机第0个=670
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.144156] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=670.0 发送值=670 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm systemd[1]: Starting Cleanup of Temporary Directories...
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.164971] [INFO] [GooseLogRxFrame]: RX #223 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=228 confRev=1 TAL=500 元素数=1 本机第0个=675
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.165156] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=675.0 发送值=675 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.186018] [INFO] [GooseLogRxFrame]: RX #224 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=229 confRev=1 TAL=500 元素数=1 本机第0个=680
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.186206] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=680.0 发送值=680 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.207059] [INFO] [GooseLogRxFrame]: RX #225 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=230 confRev=1 TAL=500 元素数=1 本机第0个=685
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.207264] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=685.0 发送值=685 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.228095] [INFO] [GooseLogRxFrame]: RX #226 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=231 confRev=1 TAL=500 元素数=1 本机第0个=690
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.228310] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=690.0 发送值=690 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.249128] [INFO] [GooseLogRxFrame]: RX #227 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=232 confRev=1 TAL=500 元素数=1 本机第0个=695
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.249327] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=695.0 发送值=695 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm systemd-tmpfiles[5169]: /usr/lib/tmpfiles.d/legacy.conf:13: Duplicate line for path "/run/lock", ignoring.
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.270159] [INFO] [GooseLogRxFrame]: RX #228 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=233 confRev=1 TAL=500 元素数=1 本机第0个=700
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.270344] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=700.0 发送值=700 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.291172] [INFO] [GooseLogRxFrame]: RX #229 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=234 confRev=1 TAL=500 元素数=1 本机第0个=705
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.291366] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=705.0 发送值=705 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.312199] [INFO] [GooseLogRxFrame]: RX #230 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=235 confRev=1 TAL=500 元素数=1 本机第0个=710
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.312398] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=710.0 发送值=710 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.333061] [INFO] [GooseLogRxFrame]: RX #231 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=236 confRev=1 TAL=500 元素数=1 本机第0个=715
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.333253] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=715.0 发送值=715 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.354371] [INFO] [GooseLogRxFrame]: RX #232 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=237 confRev=1 TAL=500 元素数=1 本机第0个=720
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.354549] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=720.0 发送值=720 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.375373] [INFO] [GooseLogRxFrame]: RX #233 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=238 confRev=1 TAL=500 元素数=1 本机第0个=725
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.375535] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=725.0 发送值=725 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.396762] [INFO] [GooseLogRxFrame]: RX #234 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=239 confRev=1 TAL=500 元素数=1 本机第0个=730
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.397021] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=730.0 发送值=730
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.417862] [INFO] [GooseLogRxFrame]: RX #235 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=240 confRev=1 TAL=500 元素数=1 本机第0个=735
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.418079] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=735.0 发送值=735 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.438881] [INFO] [GooseLogRxFrame]: RX #236 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=241 confRev=1 TAL=500 元素数=1 本机第0个=740
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.439087] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=740.0 发送值=740 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.459942] [INFO] [GooseLogRxFrame]: RX #237 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=242 confRev=1 TAL=500 元素数=1 本机第0个=745
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.460136] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=745.0 发送值=745 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.480958] [INFO] [GooseLogRxFrame]: RX #238 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=243 confRev=1 TAL=500 元素数=1 本机第0个=750
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.481157] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=750.0 发送值=750 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
+2026-11-27T06:09:36+0000 am335x-evm systemd[1]: Finished Cleanup of Temporary Directories.
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.502125] [INFO] [GooseLogRxFrame]: RX #239 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=244 confRev=1 TAL=500 元素数=1 本机第0个=755
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.502314] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=755.0 发送值=755 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.522948] [INFO] [GooseLogRxFrame]: RX #240 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=245 confRev=1 TAL=500 元素数=1 本机第0个=760
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.523128] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=760.0 发送值=760 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.544106] [INFO] [GooseLogRxFrame]: RX #241 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=246 confRev=1 TAL=500 元素数=1 本机第0个=765
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.544283] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=765.0 发送值=765 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.565065] [INFO] [GooseLogRxFrame]: RX #242 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=247 confRev=1 TAL=500 元素数=1 本机第0个=770
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.565233] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=770.0 发送值=770 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.586229] [INFO] [GooseLogRxFrame]: RX #243 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=248 confRev=1 TAL=500 元素数=1 本机第0个=775
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.586415] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=775.0 发送值=775 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.607329] [INFO] [GooseLogRxFrame]: RX #244 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=249 confRev=1 TAL=500 元素数=1 本机第0个=780
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.607486] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=780.0 发送值=780 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.628319] [INFO] [GooseLogRxFrame]: RX #245 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=250 confRev=1 TAL=500 元素数=1 本机第0个=785
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.628458] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=785.0 发送值=785 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.649338] [INFO] [GooseLogRxFrame]: RX #246 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=251 confRev=1 TAL=500 元素数=1 本机第0个=790
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.649496] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=790.0 发送值=790 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.670352] [INFO] [GooseLogRxFrame]: RX #247 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=252 confRev=1 TAL=500 元素数=1 本机第0个=795
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.670512] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=795.0 发送值=795 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.691426] [INFO] [GooseLogRxFrame]: RX #248 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=253 confRev=1 TAL=500 元素数=1 本机第0个=800
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.691602] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=800.0 发送值=800 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.712407] [INFO] [GooseLogRxFrame]: RX #249 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=254 confRev=1 TAL=500 元素数=1 本机第0个=805
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.712567] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=805.0 发送值=805 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.733445] [INFO] [GooseLogRxFrame]: RX #250 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=255 confRev=1 TAL=500 元素数=1 本机第0个=810
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.733611] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=810.0 发送值=810 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.754451] [INFO] [GooseLogRxFrame]: RX #251 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=256 confRev=1 TAL=500 元素数=1 本机第0个=815
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.754607] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=815.0 发送值=815 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.775459] [INFO] [GooseLogRxFrame]: RX #252 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=257 confRev=1 TAL=500 元素数=1 本机第0个=820
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.775612] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=820.0 发送值=820 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.796496] [INFO] [GooseLogRxFrame]: RX #253 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=258 confRev=1 TAL=500 元素数=1 本机第0个=825
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.796732] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=825.0 发送值=825 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.817630] [INFO] [GooseLogRxFrame]: RX #254 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=259 confRev=1 TAL=500 元素数=1 本机第0个=830
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.817825] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=830.0 发送值=830 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.838623] [INFO] [GooseLogRxFrame]: RX #255 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=260 confRev=1 TAL=500 元素数=1 本机第0个=835
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.838841] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=835.0 发送值=835 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.859804] [INFO] [GooseLogRxFrame]: RX #256 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=261 confRev=1 TAL=500 元素数=1 本机第0个=840
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.859964] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=840.0 发送值=840 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.880677] [INFO] [GooseLogRxFrame]: RX #257 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=262 confRev=1 TAL=500 元素数=1 本机第0个=845
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.880890] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=845.0 发送值=845 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.894405] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[900.947]: master offset    -188305 s2 freq -1000000 path delay     17580|
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.901733] [INFO] [GooseLogRxFrame]: RX #258 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=263 confRev=1 TAL=500 元素数=1 本机第0个=850
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.901907] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=850.0 发送值=850 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.924807] [INFO] [GooseLogRxFrame]: RX #259 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=264 confRev=1 TAL=500 元素数=1 本机第0个=855
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.924956] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=855.0 发送值=855 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.945863] [INFO] [GooseLogRxFrame]: RX #260 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=265 confRev=1 TAL=500 元素数=1 本机第0个=860
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.946027] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=860.0 发送值=860 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.966820] [INFO] [GooseLogRxFrame]: RX #261 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=266 confRev=1 TAL=500 元素数=1 本机第0个=865
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.966980] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=865.0 发送值=865 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.987793] [INFO] [GooseLogRxFrame]: RX #262 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=267 confRev=1 TAL=500 元素数=1 本机第0个=870
+2026-11-27T06:09:36+0000 am335x-evm sh[5105]: [2026-11-27 06:09:36.987950] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=870.0 发送值=870 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.008779] [INFO] [GooseLogRxFrame]: RX #263 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=268 confRev=1 TAL=500 元素数=1 本机第0个=875
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.008939] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=875.0 发送值=875 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.029899] [INFO] [GooseLogRxFrame]: RX #264 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=269 confRev=1 TAL=500 元素数=1 本机第0个=880
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.030052] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=880.0 发送值=880 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.050912] [INFO] [GooseLogRxFrame]: RX #265 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=270 confRev=1 TAL=500 元素数=1 本机第0个=885
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.051093] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=885.0 发送值=885 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.071894] [INFO] [GooseLogRxFrame]: RX #266 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=271 confRev=1 TAL=500 元素数=1 本机第0个=890
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.072059] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=890.0 发送值=890 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.092880] [INFO] [GooseLogRxFrame]: RX #267 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=272 confRev=1 TAL=500 元素数=1 本机第0个=895
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.093036] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=895.0 发送值=895 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.113879] [INFO] [GooseLogRxFrame]: RX #268 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=273 confRev=1 TAL=500 元素数=1 本机第0个=900
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.114043] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=900.0 发送值=900 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.134915] [INFO] [GooseLogRxFrame]: RX #269 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=274 confRev=1 TAL=500 元素数=1 本机第0个=905
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.135088] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=905.0 发送值=905 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.155873] [INFO] [GooseLogRxFrame]: RX #270 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=275 confRev=1 TAL=500 元素数=1 本机第0个=910
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.156034] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=910.0 发送值=910 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.176919] [INFO] [GooseLogRxFrame]: RX #271 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=276 confRev=1 TAL=500 元素数=1 本机第0个=915
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.177085] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=915.0 发送值=915 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.197995] [INFO] [GooseLogRxFrame]: RX #272 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=277 confRev=1 TAL=500 元素数=1 本机第0个=920
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.198190] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=920.0 发送值=920 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.218953] [INFO] [GooseLogRxFrame]: RX #273 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=278 confRev=1 TAL=500 元素数=1 本机第0个=925
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.219100] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=925.0 发送值=925 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.250250] [INFO] [GooseLogRxFrame]: RX #274 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=279 confRev=1 TAL=500 元素数=1 本机第0个=930
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.250448] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=930.0 发送值=930 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.271593] [INFO] [GooseLogRxFrame]: RX #275 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=280 confRev=1 TAL=500 元素数=1 本机第0个=935
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.271804] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=935.0 发送值=935 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.292608] [INFO] [GooseLogRxFrame]: RX #276 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=281 confRev=1 TAL=500 元素数=1 本机第0个=940
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.292826] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=940.0 发送值=940 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.313907] [INFO] [GooseLogRxFrame]: RX #277 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=282 confRev=1 TAL=500 元素数=1 本机第0个=945
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.314103] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=945.0 发送值=945 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.335156] [INFO] [GooseLogRxFrame]: RX #278 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=283 confRev=1 TAL=500 元素数=1 本机第0个=950
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.335295] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=950.0 发送值=950 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.356617] [INFO] [GooseLogRxFrame]: RX #279 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=284 confRev=1 TAL=500 元素数=1 本机第0个=955
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.356828] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=955.0 发送值=955 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.377625] [INFO] [GooseLogRxFrame]: RX #280 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=285 confRev=1 TAL=500 元素数=1 本机第0个=960
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.377837] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=960.0 发送值=960 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.398683] [INFO] [GooseLogRxFrame]: RX #281 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=286 confRev=1 TAL=500 元素数=1 本机第0个=965
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.398883] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=965.0 发送值=965 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.419627] [INFO] [GooseLogRxFrame]: RX #282 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=287 confRev=1 TAL=500 元素数=1 本机第0个=970
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.419816] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=970.0 发送值=970 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.440757] [INFO] [GooseLogRxFrame]: RX #283 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=288 confRev=1 TAL=500 元素数=1 本机第0个=975
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.440946] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=975.0 发送值=975 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.465782] [INFO] [GooseLogRxFrame]: RX #284 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=289 confRev=1 TAL=500 元素数=1 本机第0个=980
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.465946] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=980.0 发送值=980 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.486750] [INFO] [GooseLogRxFrame]: RX #285 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=290 confRev=1 TAL=500 元素数=1 本机第0个=985
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.486921] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=985.0 发送值=985 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.507683] [INFO] [GooseLogRxFrame]: RX #286 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=291 confRev=1 TAL=500 元素数=1 本机第0个=990
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.507891] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=990.0 发送值=990 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.528775] [INFO] [GooseLogRxFrame]: RX #287 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=292 confRev=1 TAL=500 元素数=1 本机第0个=995
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.528916] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=995.0 发送值=995 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.549814] [INFO] [GooseLogRxFrame]: RX #288 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=293 confRev=1 TAL=500 元素数=1 本机第0个=1000
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.549996] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=1000.0 发送值=1000 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.570795] [INFO] [GooseLogRxFrame]: RX #289 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=294 confRev=1 TAL=500 元素数=1 本机第0个=515
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.570966] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=515.0 发送值=515 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.591767] [INFO] [GooseLogRxFrame]: RX #290 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=295 confRev=1 TAL=500 元素数=1 本机第0个=520
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.591929] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=520.0 发送值=520 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.612907] [INFO] [GooseLogRxFrame]: RX #291 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=296 confRev=1 TAL=500 元素数=1 本机第0个=525
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.613070] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=525.0 发送值=525 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.634021] [INFO] [GooseLogRxFrame]: RX #292 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=297 confRev=1 TAL=500 元素数=1 本机第0个=530
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.634165] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=530.0 发送值=530 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.655063] [INFO] [GooseLogRxFrame]: RX #293 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=298 confRev=1 TAL=500 元素数=1 本机第0个=535
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.655241] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=535.0 发送值=535 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.676063] [INFO] [GooseLogRxFrame]: RX #294 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=299 confRev=1 TAL=500 元素数=1 本机第0个=540
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.676241] [INFO] [GooseChannelListener]: →DSP EMS_BSLD0/LLN0$GO$GocbVolt reg=3015 原始=540.0 发送值=540 [控制DSP链路未通，本帧未真正下发]
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.896110] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[901.947]: master offset    -215216 s0 freq -1000000 path delay     17707|
+2026-11-27T06:09:37+0000 am335x-evm sh[5105]: [2026-11-27 06:09:37.896322] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[901.948]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:09:38+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:38+0000 am335x-evm sh[5105]: [2026-11-27 06:09:38.898917] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[902.949]: master offset    -242355 s0 freq -1000000 path delay     17707|
+2026-11-27T06:09:39+0000 am335x-evm sh[5105]: [2026-11-27 06:09:39.900411] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[903.949]: master offset    -268420 s1 freq -1000000 path delay     17072|
+2026-11-27T06:09:40+0000 am335x-evm sh[5105]: [2026-11-27 06:09:40.903073] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[904.949]: master offset     -27102 s2 freq -1000000 path delay     17072|
+2026-11-27T06:09:40+0000 am335x-evm sh[5105]: [2026-11-27 06:09:40.903331] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[904.949]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:09:41+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:41+0000 am335x-evm sh[5105]: [2026-11-27 06:09:41.904740] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[905.949]: master offset     -53715 s2 freq -1000000 path delay     17072|
+2026-11-27T06:09:42+0000 am335x-evm sh[5105]: [2026-11-27 06:09:42.908118] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[906.950]: master offset     -81055 s2 freq -1000000 path delay     17235|
+2026-11-27T06:09:43+0000 am335x-evm systemd[1]: SSH Key Generation was skipped because of a failed condition check (ConditionPathExists=!/etc/dropbear/dropbear_rsa_host_key).
+2026-11-27T06:09:43+0000 am335x-evm systemd[1]: Started SSH Per-Connection Server (192.168.2.136:58229).
+2026-11-27T06:09:43+0000 am335x-evm dropbear[5178]: Child connection from 192.168.2.136:58229
+2026-11-27T06:09:43+0000 am335x-evm dropbear[5178]: Password auth succeeded for 'ops' from 192.168.2.136:58229
+2026-11-27T06:09:43+0000 am335x-evm dropbear[5178]: Exit (ops) from <192.168.2.136:58229>: Disconnect received
+2026-11-27T06:09:43+0000 am335x-evm systemd[1]: dropbear@32-192.168.2.10:22-192.168.2.136:58229.service: Deactivated successfully.
+2026-11-27T06:09:43+0000 am335x-evm sh[5105]: [2026-11-27 06:09:43.911918] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[907.950]: master offset    -108449 s2 freq -1000000 path delay     17791|
+2026-11-27T06:09:43+0000 am335x-evm systemd[1]: SSH Key Generation was skipped because of a failed condition check (ConditionPathExists=!/etc/dropbear/dropbear_rsa_host_key).
+2026-11-27T06:09:43+0000 am335x-evm systemd[1]: Started SSH Per-Connection Server (192.168.2.136:58233).
+2026-11-27T06:09:44+0000 am335x-evm dropbear[5183]: Child connection from 192.168.2.136:58233
+2026-11-27T06:09:44+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:44+0000 am335x-evm sh[5105]: [2026-11-27 06:09:44.915037] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[908.950]: master offset    -135555 s2 freq -1000000 path delay     17963|
+2026-11-27T06:09:44+0000 am335x-evm dropbear[5183]: Password auth succeeded for 'ops' from 192.168.2.136:58233
+2026-11-27T06:09:45+0000 am335x-evm su[5187]: pam_ts2500auth(su:auth): ts2500auth: PBKDF2 校验通过 user=root
+2026-11-27T06:09:45+0000 am335x-evm su[5187]: Successful su for root by ops
+2026-11-27T06:09:45+0000 am335x-evm su[5187]: + /dev/tty ops:root
+2026-11-27T06:09:45+0000 am335x-evm su[5187]: pam_unix(su:session): session opened for user root(uid=0) by (uid=1001)
+2026-11-27T06:09:45+0000 am335x-evm systemd-logind[305]: New session c14 of user root.
+2026-11-27T06:09:45+0000 am335x-evm systemd[1]: Created slice User Slice of UID 0.
+2026-11-27T06:09:45+0000 am335x-evm sh[5105]: [2026-11-27 06:09:45.918132] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[909.950]: master offset    -162243 s2 freq -1000000 path delay     17963|
+2026-11-27T06:09:45+0000 am335x-evm systemd[1]: Starting User Runtime Directory /run/user/0...
+2026-11-27T06:09:46+0000 am335x-evm systemd[1]: Finished User Runtime Directory /run/user/0.
+2026-11-27T06:09:46+0000 am335x-evm systemd[1]: Starting User Manager for UID 0...
+2026-11-27T06:09:46+0000 am335x-evm systemd[5189]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8002 service=[systemd-user] terminal=[<unknown>] user=[root] ruser=[<unknown>] rhost=[<unknown>]
+2026-11-27T06:09:46+0000 am335x-evm sh[5105]: [2026-11-27 06:09:46.921040] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[910.950]: master offset    -188452 s2 freq -1000000 path delay     17250|
+2026-11-27T06:09:47+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:47+0000 am335x-evm sh[5105]: [2026-11-27 06:09:47.923873] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[911.950]: master offset    -215213 s0 freq -1000000 path delay     17250|
+2026-11-27T06:09:47+0000 am335x-evm sh[5105]: [2026-11-27 06:09:47.924227] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[911.950]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:09:48+0000 am335x-evm sh[5105]: [2026-11-27 06:09:48.927426] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[912.950]: master offset    -243051 s0 freq -1000000 path delay     18335|
+2026-11-27T06:09:49+0000 am335x-evm sh[5105]: [2026-11-27 06:09:49.930789] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[913.950]: master offset    -269973 s1 freq -1000000 path delay     18335|
+2026-11-27T06:09:50+0000 am335x-evm systemd[1]: Starting TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）...
+2026-11-27T06:09:50+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:50+0000 am335x-evm systemd[1]: ts2500-secctl-guard.service: Deactivated successfully.
+2026-11-27T06:09:50+0000 am335x-evm systemd[1]: Finished TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）.
+2026-11-27T06:09:50+0000 am335x-evm sh[5105]: [2026-11-27 06:09:50.932405] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[914.950]: master offset     -27069 s2 freq -1000000 path delay     18335|
+2026-11-27T06:09:50+0000 am335x-evm sh[5105]: [2026-11-27 06:09:50.932628] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[914.951]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:09:51+0000 am335x-evm sh[5105]: [2026-11-27 06:09:51.935237] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[915.951]: master offset     -53480 s2 freq -1000000 path delay     18165|
+2026-11-27T06:09:52+0000 am335x-evm sh[5105]: [2026-11-27 06:09:52.938373] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[916.951]: master offset     -79682 s2 freq -1000000 path delay     17386|
+2026-11-27T06:09:53+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:53+0000 am335x-evm systemd[5189]: Queued start job for default target Main User Target.
+2026-11-27T06:09:53+0000 am335x-evm systemd[5189]: Created slice User Application Slice.
+2026-11-27T06:09:53+0000 am335x-evm systemd[5189]: Reached target Paths.
+2026-11-27T06:09:53+0000 am335x-evm systemd[5189]: Reached target Timers.
+2026-11-27T06:09:53+0000 am335x-evm systemd[5189]: Starting D-Bus User Message Bus Socket...
+2026-11-27T06:09:53+0000 am335x-evm sh[5105]: [2026-11-27 06:09:53.941324] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[917.951]: master offset    -105918 s2 freq -1000000 path delay     16968|
+2026-11-27T06:09:54+0000 am335x-evm systemd[5189]: Listening on D-Bus User Message Bus Socket.
+2026-11-27T06:09:54+0000 am335x-evm systemd[5189]: Reached target Sockets.
+2026-11-27T06:09:54+0000 am335x-evm systemd[5189]: Reached target Basic System.
+2026-11-27T06:09:54+0000 am335x-evm systemd[1]: Started User Manager for UID 0.
+2026-11-27T06:09:54+0000 am335x-evm systemd[5189]: Reached target Main User Target.
+2026-11-27T06:09:54+0000 am335x-evm systemd[5189]: Startup finished in 7.749s.
+2026-11-27T06:09:54+0000 am335x-evm systemd[1]: Started Session c14 of User root.
+2026-11-27T06:09:54+0000 am335x-evm sh[5105]: [2026-11-27 06:09:54.944812] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[918.951]: master offset    -132730 s2 freq -1000000 path delay     16968|
+2026-11-27T06:09:55+0000 am335x-evm sh[5105]: [2026-11-27 06:09:55.947886] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[919.951]: master offset    -159565 s2 freq -1000000 path delay     16749|
+2026-11-27T06:09:56+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:56+0000 am335x-evm sh[5105]: [2026-11-27 06:09:56.951424] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[920.951]: master offset    -185802 s2 freq -1000000 path delay     16329|
+2026-11-27T06:09:56+0000 am335x-evm sh[5105]: [2026-11-27 06:09:56.951768] [WARN] [PtpMonitorTask]: 对时状态 启动中 -> 故障, 角色=从钟, 偏移=15803ns(REALTIME/PHC) -185802ns(PHC/主钟), 伺服=2/2
+2026-11-27T06:09:57+0000 am335x-evm sh[5105]: [2026-11-27 06:09:57.955255] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[921.951]: master offset    -212611 s0 freq -1000000 path delay     16329|
+2026-11-27T06:09:57+0000 am335x-evm sh[5105]: [2026-11-27 06:09:57.955453] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[921.951]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:09:58+0000 am335x-evm sh[5105]: [2026-11-27 06:09:58.958512] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[922.951]: master offset    -240308 s0 freq -1000000 path delay     17056|
+2026-11-27T06:09:59+0000 am335x-evm su[5187]: pam_unix(su:session): session closed for user root
+2026-11-27T06:09:59+0000 am335x-evm systemd-logind[305]: Session c14 logged out. Waiting for processes to exit.
+2026-11-27T06:09:59+0000 am335x-evm systemd[1]: session-c14.scope: Deactivated successfully.
+2026-11-27T06:09:59+0000 am335x-evm systemd-logind[305]: Removed session c14.
+2026-11-27T06:09:59+0000 am335x-evm dropbear[5183]: Exit (ops) from <192.168.2.136:58233>: Exited normally
+2026-11-27T06:09:59+0000 am335x-evm systemd[1]: dropbear@33-192.168.2.10:22-192.168.2.136:58233.service: Deactivated successfully.
+2026-11-27T06:09:59+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:09:59+0000 am335x-evm sh[5105]: [2026-11-27 06:09:59.961357] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[923.952]: master offset    -267630 s1 freq -1000000 path delay     17481|
+2026-11-27T06:10:00+0000 am335x-evm systemd[1]: Starting TS2500 安全加固层审计日志采集（IEC 62443-4-2 CR 2.08/2.09/2.10）...
+2026-11-27T06:10:00+0000 am335x-evm sh[5105]: [2026-11-27 06:10:00.964327] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[924.952]: master offset     -26889 s2 freq -1000000 path delay     17481|
+2026-11-27T06:10:00+0000 am335x-evm sh[5105]: [2026-11-27 06:10:00.964569] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[924.952]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:10:01+0000 am335x-evm sh[5105]: [2026-11-27 06:10:01.970445] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[925.952]: master offset     -53386 s2 freq -1000000 path delay     17481|
+2026-11-27T06:10:02+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:02+0000 am335x-evm sh[5105]: [2026-11-27 06:10:02.975324] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[926.952]: master offset     -80476 s2 freq -1000000 path delay     17446|
+2026-11-27T06:10:03+0000 am335x-evm sh[5105]: [2026-11-27 06:10:03.977173] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[927.952]: master offset    -107132 s2 freq -1000000 path delay     17452|
+2026-11-27T06:10:04+0000 am335x-evm sh[5105]: [2026-11-27 06:10:04.980525] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[928.952]: master offset    -133594 s2 freq -1000000 path delay     17173|
+2026-11-27T06:10:05+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:05+0000 am335x-evm sh[5105]: [2026-11-27 06:10:05.983797] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[929.952]: master offset    -160411 s2 freq -1000000 path delay     17173|
+2026-11-27T06:10:06+0000 am335x-evm sh[5105]: [2026-11-27 06:10:06.987389] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[930.952]: master offset    -187329 s2 freq -1000000 path delay     17350|
+2026-11-27T06:10:07+0000 am335x-evm sh[5105]: [2026-11-27 06:10:07.989153] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[931.953]: master offset    -214140 s0 freq -1000000 path delay     17035|
+2026-11-27T06:10:07+0000 am335x-evm sh[5105]: [2026-11-27 06:10:07.989401] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[931.953]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:10:08+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:08+0000 am335x-evm sh[5105]: [2026-11-27 06:10:08.992610] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[932.953]: master offset    -240865 s0 freq -1000000 path delay     17035|
+2026-11-27T06:10:09+0000 am335x-evm systemd[1]: Stopping User Manager for UID 0...
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Activating special unit Exit the Session...
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Stopped target Main User Target.
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Stopped target Basic System.
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Stopped target Paths.
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Stopped target Sockets.
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Stopped target Timers.
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Closed D-Bus User Message Bus Socket.
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Removed slice User Application Slice.
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Reached target Shutdown.
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Finished Exit the Session.
+2026-11-27T06:10:09+0000 am335x-evm systemd[5189]: Reached target Exit the Session.
+2026-11-27T06:10:09+0000 am335x-evm sh[5105]: [2026-11-27 06:10:09.996076] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[933.953]: master offset    -268275 s1 freq -1000000 path delay     17720|
+2026-11-27T06:10:10+0000 am335x-evm systemd[5190]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8004 service=[systemd-user] terminal=[<unknown>] user=[root] ruser=[<unknown>] rhost=[<unknown>]
+2026-11-27T06:10:10+0000 am335x-evm systemd[1]: user@0.service: Deactivated successfully.
+2026-11-27T06:10:10+0000 am335x-evm systemd[1]: Stopped User Manager for UID 0.
+2026-11-27T06:10:10+0000 am335x-evm systemd[1]: Stopping User Runtime Directory /run/user/0...
+2026-11-27T06:10:10+0000 am335x-evm systemd[1]: run-user-0.mount: Deactivated successfully.
+2026-11-27T06:10:10+0000 am335x-evm systemd[1]: user-runtime-dir@0.service: Deactivated successfully.
+2026-11-27T06:10:10+0000 am335x-evm systemd[1]: Stopped User Runtime Directory /run/user/0.
+2026-11-27T06:10:10+0000 am335x-evm systemd[1]: Removed slice User Slice of UID 0.
+2026-11-27T06:10:11+0000 am335x-evm sh[5105]: [2026-11-27 06:10:11.000173] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[934.953]: master offset     -26802 s2 freq -1000000 path delay     17720|
+2026-11-27T06:10:11+0000 am335x-evm sh[5105]: [2026-11-27 06:10:11.000413] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[934.953]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:10:11+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:12+0000 am335x-evm sh[5105]: [2026-11-27 06:10:12.003328] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[935.953]: master offset     -54274 s2 freq -1000000 path delay     18475|
+2026-11-27T06:10:12+0000 am335x-evm sh[5105]: [2026-11-27 06:10:12.330996] [INFO] WriteToDb: 支路0 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:10:12+0000 am335x-evm sh[5105]: [2026-11-27 06:10:12.333973] [INFO] WriteToDb: 支路0 找到上一次记录（ID=753，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:10:12+0000 am335x-evm sh[5105]: [2026-11-27 06:10:12.372166] [INFO] WriteToDb: 支路0 更新上一次记录（ID=753，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:10:12+0000 am335x-evm sh[5105]: [2026-11-27 06:10:12.398265] [INFO] WriteToDb: 支路0 写入数据库成功
+2026-11-27T06:10:12+0000 am335x-evm sh[5105]: [2026-11-27 06:10:12.410950] [INFO] WriteToDb: 支路1 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:10:12+0000 am335x-evm sh[5105]: [2026-11-27 06:10:12.414547] [INFO] WriteToDb: 支路1 找到上一次记录（ID=754，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:10:12+0000 am335x-evm sh[5105]: [2026-11-27 06:10:12.422632] [INFO] WriteToDb: 支路1 更新上一次记录（ID=754，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:10:12+0000 am335x-evm sh[5105]: [2026-11-27 06:10:12.448466] [INFO] WriteToDb: 支路1 写入数据库成功
+2026-11-27T06:10:13+0000 am335x-evm sh[5105]: [2026-11-27 06:10:13.006571] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[936.953]: master offset     -81238 s2 freq -1000000 path delay     18475|
+2026-11-27T06:10:14+0000 am335x-evm sh[5105]: [2026-11-27 06:10:14.008130] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[937.957]: master offset    -108529 s2 freq -1000000 path delay     18972|
+2026-11-27T06:10:14+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:15+0000 am335x-evm sh[5105]: [2026-11-27 06:10:15.024627] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[938.953]: master offset    -135402 s2 freq -1000000 path delay     18972|
+2026-11-27T06:10:16+0000 am335x-evm sh[5105]: [2026-11-27 06:10:16.028352] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[939.954]: master offset    -162252 s2 freq -1000000 path delay     19265|
+2026-11-27T06:10:17+0000 am335x-evm sh[5105]: [2026-11-27 06:10:17.030387] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[940.954]: master offset    -190156 s2 freq -1000000 path delay     20052|
+2026-11-27T06:10:17+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:18+0000 am335x-evm sh[5105]: [2026-11-27 06:10:18.034154] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[941.954]: master offset    -216950 s0 freq -1000000 path delay     20052|
+2026-11-27T06:10:18+0000 am335x-evm sh[5105]: [2026-11-27 06:10:18.034404] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[941.954]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:10:19+0000 am335x-evm sh[5105]: [2026-11-27 06:10:19.037409] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[942.954]: master offset    -243047 s0 freq -1000000 path delay     19437|
+2026-11-27T06:10:20+0000 am335x-evm sh[5105]: [2026-11-27 06:10:20.039424] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[943.954]: master offset    -270088 s1 freq -1000000 path delay     19684|
+2026-11-27T06:10:20+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:20+0000 am335x-evm systemd[1]: Starting TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）...
+2026-11-27T06:10:21+0000 am335x-evm sh[5105]: [2026-11-27 06:10:21.042430] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[944.954]: master offset     -26621 s2 freq -1000000 path delay     19684|
+2026-11-27T06:10:21+0000 am335x-evm sh[5105]: [2026-11-27 06:10:21.042884] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[944.955]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:10:21+0000 am335x-evm systemd[1]: ts2500-secctl-guard.service: Deactivated successfully.
+2026-11-27T06:10:21+0000 am335x-evm systemd[1]: Finished TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）.
+2026-11-27T06:10:22+0000 am335x-evm sh[5105]: [2026-11-27 06:10:22.046159] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[945.956]: master offset     -53194 s2 freq -1000000 path delay     19237|
+2026-11-27T06:10:23+0000 am335x-evm sh[5105]: [2026-11-27 06:10:23.048956] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[946.957]: master offset     -79421 s2 freq -1000000 path delay     18754|
+2026-11-27T06:10:23+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:24+0000 am335x-evm sh[5105]: [2026-11-27 06:10:24.052247] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[947.956]: master offset    -106006 s2 freq -1000000 path delay     18474|
+2026-11-27T06:10:25+0000 am335x-evm sh[5105]: [2026-11-27 06:10:25.057482] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[948.957]: master offset    -133012 s2 freq -1000000 path delay     18680|
+2026-11-27T06:10:26+0000 am335x-evm sh[5105]: [2026-11-27 06:10:26.060572] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[949.957]: master offset    -159848 s2 freq -1000000 path delay     18798|
+2026-11-27T06:10:26+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:27+0000 am335x-evm sh[5105]: [2026-11-27 06:10:27.063351] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[950.957]: master offset    -186222 s2 freq -1000000 path delay     18135|
+2026-11-27T06:10:28+0000 am335x-evm sh[5105]: [2026-11-27 06:10:28.066291] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[951.957]: master offset    -212164 s0 freq -1000000 path delay     17451|
+2026-11-27T06:10:28+0000 am335x-evm sh[5105]: [2026-11-27 06:10:28.066535] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[951.957]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:10:29+0000 am335x-evm sh[5105]: [2026-11-27 06:10:29.069637] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[952.957]: master offset    -238960 s0 freq -1000000 path delay     17451|
+2026-11-27T06:10:30+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:30+0000 am335x-evm sh[5105]: [2026-11-27 06:10:30.074426] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[953.957]: master offset    -265640 s1 freq -1000000 path delay     17417|
+2026-11-27T06:10:30+0000 am335x-evm ts2500-audit[5815]: 采集完成：本次新增 74 条，累计 3380 条
+2026-11-27T06:10:30+0000 am335x-evm systemd[1]: ts2500-audit.service: Deactivated successfully.
+2026-11-27T06:10:30+0000 am335x-evm systemd[1]: Finished TS2500 安全加固层审计日志采集（IEC 62443-4-2 CR 2.08/2.09/2.10）.
+2026-11-27T06:10:31+0000 am335x-evm sh[5105]: [2026-11-27 06:10:31.076223] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[954.957]: master offset     -26793 s2 freq -1000000 path delay     17417|
+2026-11-27T06:10:31+0000 am335x-evm sh[5105]: [2026-11-27 06:10:31.076397] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[954.958]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:10:32+0000 am335x-evm sh[5105]: [2026-11-27 06:10:32.079619] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[955.957]: master offset     -53586 s2 freq -1000000 path delay     17417|
+2026-11-27T06:10:33+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:33+0000 am335x-evm sh[5105]: [2026-11-27 06:10:33.083021] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[956.958]: master offset     -80537 s2 freq -1000000 path delay     17419|
+2026-11-27T06:10:34+0000 am335x-evm sh[5105]: [2026-11-27 06:10:34.085933] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[957.958]: master offset    -106804 s2 freq -1000000 path delay     16892|
+2026-11-27T06:10:35+0000 am335x-evm sh[5105]: [2026-11-27 06:10:35.089096] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[958.959]: master offset    -133293 s2 freq -1000000 path delay     16749|
+2026-11-27T06:10:36+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:36+0000 am335x-evm sh[5105]: [2026-11-27 06:10:36.091592] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[959.958]: master offset    -160584 s2 freq -1000000 path delay     17067|
+2026-11-27T06:10:37+0000 am335x-evm sh[5105]: [2026-11-27 06:10:37.094557] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[960.958]: master offset    -187309 s2 freq -1000000 path delay     16826|
+2026-11-27T06:10:38+0000 am335x-evm sh[5105]: [2026-11-27 06:10:38.096791] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[961.958]: master offset    -214296 s0 freq -1000000 path delay     17172|
+2026-11-27T06:10:38+0000 am335x-evm sh[5105]: [2026-11-27 06:10:38.096966] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[961.958]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:10:38+0000 am335x-evm sh[5105]: [2026-11-27 06:10:38.899919] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[962.958]: master offset    -241584 s0 freq -1000000 path delay     17647|
+2026-11-27T06:10:39+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:39+0000 am335x-evm sh[5105]: [2026-11-27 06:10:39.901549] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[963.958]: master offset    -267884 s1 freq -1000000 path delay     16974|
+2026-11-27T06:10:40+0000 am335x-evm sh[5105]: [2026-11-27 06:10:40.903042] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[964.959]: master offset     -26737 s2 freq -1000000 path delay     16974|
+2026-11-27T06:10:40+0000 am335x-evm sh[5105]: [2026-11-27 06:10:40.903343] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[964.959]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:10:41+0000 am335x-evm sh[5105]: [2026-11-27 06:10:41.904859] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[965.959]: master offset     -53563 s2 freq -1000000 path delay     16974|
+2026-11-27T06:10:42+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:42+0000 am335x-evm sh[5105]: [2026-11-27 06:10:42.906282] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[966.959]: master offset     -81593 s2 freq -1000000 path delay     18195|
+2026-11-27T06:10:43+0000 am335x-evm sh[5105]: [2026-11-27 06:10:43.907914] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[967.959]: master offset    -108422 s2 freq -1000000 path delay     18195|
+2026-11-27T06:10:44+0000 am335x-evm sh[5105]: [2026-11-27 06:10:44.909515] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[968.959]: master offset    -135749 s2 freq -1000000 path delay     18621|
+2026-11-27T06:10:45+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:45+0000 am335x-evm sh[5105]: [2026-11-27 06:10:45.911831] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[969.959]: master offset    -162562 s2 freq -1000000 path delay     18540|
+2026-11-27T06:10:46+0000 am335x-evm sh[5105]: [2026-11-27 06:10:46.913486] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[970.960]: master offset    -189151 s2 freq -1000000 path delay     18540|
+2026-11-27T06:10:47+0000 am335x-evm sh[5105]: [2026-11-27 06:10:47.394334] [INFO] [InsertExceptionLog]: 告警信息插入成功（类型：警告，异常码：7072）
+2026-11-27T06:10:47+0000 am335x-evm sh[5105]: [2026-11-27 06:10:47.464938] [INFO] [InsertExceptionLog]: 告警信息插入成功（类型：警告，异常码：7104）
+2026-11-27T06:10:47+0000 am335x-evm sh[5105]: [2026-11-27 06:10:47.915755] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[971.959]: master offset    -216051 s0 freq -1000000 path delay     18542|
+2026-11-27T06:10:47+0000 am335x-evm sh[5105]: [2026-11-27 06:10:47.915941] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[971.960]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:10:48+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:48+0000 am335x-evm sh[5105]: [2026-11-27 06:10:48.917476] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[972.960]: master offset    -243036 s0 freq -1000000 path delay     18542|
+2026-11-27T06:10:49+0000 am335x-evm sh[5105]: [2026-11-27 06:10:49.919581] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[973.960]: master offset    -270151 s1 freq -1000000 path delay     18828|
+2026-11-27T06:10:50+0000 am335x-evm sh[5105]: [2026-11-27 06:10:50.921306] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[974.960]: master offset     -26665 s2 freq -1000000 path delay     18828|
+2026-11-27T06:10:50+0000 am335x-evm sh[5105]: [2026-11-27 06:10:50.921542] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[974.960]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:10:51+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:51+0000 am335x-evm systemd[1]: Starting TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）...
+2026-11-27T06:10:51+0000 am335x-evm systemd[1]: ts2500-secctl-guard.service: Deactivated successfully.
+2026-11-27T06:10:51+0000 am335x-evm systemd[1]: Finished TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）.
+2026-11-27T06:10:51+0000 am335x-evm systemd[1]: SSH Key Generation was skipped because of a failed condition check (ConditionPathExists=!/etc/dropbear/dropbear_rsa_host_key).
+2026-11-27T06:10:51+0000 am335x-evm systemd[1]: Started SSH Per-Connection Server (192.168.2.136:61573).
+2026-11-27T06:10:51+0000 am335x-evm dropbear[5846]: Child connection from 192.168.2.136:61573
+2026-11-27T06:10:51+0000 am335x-evm sh[5105]: [2026-11-27 06:10:51.923122] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[975.960]: master offset     -53412 s2 freq -1000000 path delay     18746|
+2026-11-27T06:10:52+0000 am335x-evm dropbear[5846]: Password auth succeeded for 'ops' from 192.168.2.136:61573
+2026-11-27T06:10:52+0000 am335x-evm dropbear[5846]: Exit (ops) from <192.168.2.136:61573>: Disconnect received
+2026-11-27T06:10:52+0000 am335x-evm systemd[1]: dropbear@34-192.168.2.10:22-192.168.2.136:61573.service: Deactivated successfully.
+2026-11-27T06:10:52+0000 am335x-evm systemd[1]: SSH Key Generation was skipped because of a failed condition check (ConditionPathExists=!/etc/dropbear/dropbear_rsa_host_key).
+2026-11-27T06:10:52+0000 am335x-evm systemd[1]: Started SSH Per-Connection Server (192.168.2.136:61574).
+2026-11-27T06:10:52+0000 am335x-evm dropbear[5851]: Child connection from 192.168.2.136:61574
+2026-11-27T06:10:52+0000 am335x-evm sh[5105]: [2026-11-27 06:10:52.927982] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[976.960]: master offset     -79652 s2 freq -1000000 path delay     18156|
+2026-11-27T06:10:53+0000 am335x-evm dropbear[5851]: Password auth succeeded for 'ops' from 192.168.2.136:61574
+2026-11-27T06:10:53+0000 am335x-evm sh[5105]: [2026-11-27 06:10:53.929612] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[977.960]: master offset    -106848 s2 freq -1000000 path delay     18527|
+2026-11-27T06:10:54+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:54+0000 am335x-evm su[5855]: pam_ts2500auth(su:auth): ts2500auth: PBKDF2 校验通过 user=root
+2026-11-27T06:10:54+0000 am335x-evm su[5855]: Successful su for root by ops
+2026-11-27T06:10:54+0000 am335x-evm su[5855]: + /dev/tty ops:root
+2026-11-27T06:10:54+0000 am335x-evm su[5855]: pam_unix(su:session): session opened for user root(uid=0) by (uid=1001)
+2026-11-27T06:10:54+0000 am335x-evm systemd-logind[305]: New session c15 of user root.
+2026-11-27T06:10:54+0000 am335x-evm systemd[1]: Created slice User Slice of UID 0.
+2026-11-27T06:10:54+0000 am335x-evm systemd[1]: Starting User Runtime Directory /run/user/0...
+2026-11-27T06:10:54+0000 am335x-evm systemd[1]: Finished User Runtime Directory /run/user/0.
+2026-11-27T06:10:54+0000 am335x-evm systemd[1]: Starting User Manager for UID 0...
+2026-11-27T06:10:54+0000 am335x-evm systemd[5857]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8002 service=[systemd-user] terminal=[<unknown>] user=[root] ruser=[<unknown>] rhost=[<unknown>]
+2026-11-27T06:10:54+0000 am335x-evm sh[5105]: [2026-11-27 06:10:54.931455] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[978.960]: master offset    -133753 s2 freq -1000000 path delay     18439|
+2026-11-27T06:10:55+0000 am335x-evm sh[5105]: [2026-11-27 06:10:55.934813] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[979.960]: master offset    -160435 s2 freq -1000000 path delay     18536|
+2026-11-27T06:10:56+0000 am335x-evm sh[5105]: [2026-11-27 06:10:56.936619] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[980.961]: master offset    -187357 s2 freq -1000000 path delay     18324|
+2026-11-27T06:10:57+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:10:57+0000 am335x-evm sh[5105]: [2026-11-27 06:10:57.938591] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[981.961]: master offset    -214298 s0 freq -1000000 path delay     18536|
+2026-11-27T06:10:57+0000 am335x-evm sh[5105]: [2026-11-27 06:10:57.938826] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[981.961]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:10:58+0000 am335x-evm sh[5105]: [2026-11-27 06:10:58.941380] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[982.961]: master offset    -240745 s0 freq -1000000 path delay     18085|
+2026-11-27T06:10:59+0000 am335x-evm sh[5105]: [2026-11-27 06:10:59.943184] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[983.961]: master offset    -267007 s1 freq -1000000 path delay     17702|
+2026-11-27T06:11:00+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:11:00+0000 am335x-evm sh[5105]: [2026-11-27 06:11:00.945102] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[984.961]: master offset     -26881 s2 freq -1000000 path delay     17702|
+2026-11-27T06:11:00+0000 am335x-evm sh[5105]: [2026-11-27 06:11:00.945288] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[984.961]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:11:01+0000 am335x-evm sh[5105]: [2026-11-27 06:11:01.948639] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[985.961]: master offset     -53398 s2 freq -1000000 path delay     17566|
+2026-11-27T06:11:02+0000 am335x-evm systemd[5857]: Queued start job for default target Main User Target.
+2026-11-27T06:11:02+0000 am335x-evm systemd[5857]: Created slice User Application Slice.
+2026-11-27T06:11:02+0000 am335x-evm systemd[5857]: Reached target Paths.
+2026-11-27T06:11:02+0000 am335x-evm systemd[5857]: Reached target Timers.
+2026-11-27T06:11:02+0000 am335x-evm systemd[5857]: Starting D-Bus User Message Bus Socket...
+2026-11-27T06:11:02+0000 am335x-evm systemd[5857]: Listening on D-Bus User Message Bus Socket.
+2026-11-27T06:11:02+0000 am335x-evm systemd[5857]: Reached target Sockets.
+2026-11-27T06:11:02+0000 am335x-evm systemd[5857]: Reached target Basic System.
+2026-11-27T06:11:02+0000 am335x-evm systemd[1]: Started User Manager for UID 0.
+2026-11-27T06:11:02+0000 am335x-evm systemd[5857]: Reached target Main User Target.
+2026-11-27T06:11:02+0000 am335x-evm systemd[5857]: Startup finished in 7.597s.
+2026-11-27T06:11:02+0000 am335x-evm systemd[1]: Started Session c15 of User root.

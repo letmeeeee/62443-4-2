@@ -1,0 +1,4 @@
+当前工作区选定源文件快照，非完整构建包；CLI依赖protocol.py与requirements.txt已包含。
+Git HEAD=441283d18fe2d97aae420ad378fab3af37a3fe29
+冻结日期=2026-12-09；以逐文件SHA256为准，不代表设备已安装版本。
+旧README中502端口以middle.c的1502为当前准备基线。

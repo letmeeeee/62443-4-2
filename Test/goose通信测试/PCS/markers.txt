@@ -1,0 +1,16 @@
+2142 T0-factory-state-r2
+2638 T1-correct-cert-r2
+3600 N5-tampered-frame-r2
+4571 R1-replayed-frame-r2
+5576 W1-valid-cert-not-pinned-r2
+5993 W2-self-signed-cert-r2
+6417 W4-expired-cert-r2
+6869 W3-revoked-cert-r3
+7391 W5-right-cert-wrong-key-r2
+7829 N4-publisher-plaintext-r2
+8250 N2-no-peer-cert-r4
+8755 N3-no-device-key-r4
+9221 W6-subscriber-not-trusted-r4
+9640 L1-legacy-format-r2
+10032 T1-final-after-restore-r2
+11736 L1-legacy-format-r2

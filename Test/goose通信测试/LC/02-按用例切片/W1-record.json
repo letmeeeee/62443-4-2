@@ -1,0 +1,40 @@
+{
+  "case_id": "W1",
+  "title": "同受信 CA 的另一有效身份",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "另签发有效 P-256 非 CA 证书，匹配私钥和有效 CRL",
+  "steps": "换发布端身份；新会话运行 normal",
+  "expected": "按当前信任策略允许；无 peer.crt 指纹固定。若需求限定指定 EMS，登记需求差异",
+  "tool_limit": "现有 CLI；PCS W1 预期不能照搬",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

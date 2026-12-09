@@ -1,0 +1,18 @@
+﻿capture file : N3-no-device-key-v3.host-side.pcapng
+capture point: engineering PC 192.168.2.136, Wireshark/dumpcap (sees multicast GOOSE data frames only; unicast handshake is not forwarded to it)
+capture filter: ether proto 0x88b8 or (host 192.168.2.10 and host 192.168.2.216)
+sha256       : f04160a1d1c06dc774759fa88a56cd2babf180fe0ef02f1a2382a39dfb44c7f3
+size         : 516 bytes
+
+== packet count by layer ==
+
+== packets between the two boards that are not GOOSE data frames (handshake, ARP) ==
+
+== GOOSE data frames: first 3 and last 1 ==
+(none)
+
+== decode of the first handshake packet (UDP 30001), protocol tree excerpt ==
+(no handshake packet in this capture)
+
+== decode of the first GOOSE frame (protocol tree excerpt) ==
+(no GOOSE frame in this capture)

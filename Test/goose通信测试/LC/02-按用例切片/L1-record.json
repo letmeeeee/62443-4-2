@@ -1,0 +1,40 @@
+{
+  "case_id": "L1",
+  "title": "旧逐帧格式拒绝",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "新会话，明确旧格式定义",
+  "steps": "allData 明文占位，安全域追加在 PDU 外；保留构造脚本与帧",
+  "expected": "LC 拒绝，不输出占位值、不下发；不得继承 PCS 的旧格式接受结论",
+  "tool_limit": "需适配旧格式工具",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

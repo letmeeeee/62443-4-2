@@ -1,0 +1,17 @@
+﻿capture: N4-publisher-plaintext.host-side.pcapng  packets: 300  (PDU content length parsed from the bytes and cross-checked against the GOOSE length field and frame.len)
+layout ok (allData immediately followed by security[12] of 19 bytes, PDU ends right after it): 0 ; not ok: 300
+  frame 1 : allData/security layout (abPos=306 next= end=312/312)
+  frame 2 : allData/security layout (abPos=306 next= end=312/312)
+  frame 3 : allData/security layout (abPos=306 next= end=312/312)
+  frame 4 : allData/security layout (abPos=306 next= end=312/312)
+  frame 5 : allData/security layout (abPos=306 next= end=312/312)
+  frame 6 : allData/security layout (abPos=306 next= end=312/312)
+  frame 7 : allData/security layout (abPos=306 next= end=312/312)
+  frame 8 : allData/security layout (abPos=306 next= end=312/312)
+allData lengths: 
+distinct allData values: 0/0 ; distinct tags: 0/0 ; allData starting with 0x91 (plaintext encoding of INTEGER): 0
+frame lengths: 156 x128, 157 x172
+GOOSE header length field values: 142 x128, 143 x172
+stNum: 1 x300
+sqNum: first 0 last 299 count 300 distinct 300 increasing-in-capture-order: True
+eth: 00:00:00:00:00:00 -> 01:0c:cd:01:10:02 x300

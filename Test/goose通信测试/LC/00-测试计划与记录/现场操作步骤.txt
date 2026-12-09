@@ -1,0 +1,35 @@
+LC现场操作步骤（示例仅供隔离测试；本轮未执行）
+1. 先填写现场参数：LC=192.168.2.136，SSH_USER=待填，PC_IF=待填，LC_IF=现场核实net2，MODBUS_PORT=现场核实1502。
+   不假设SSH账号或固件版本；无需在聊天或报告中提供密码。
+2. 将07目录collect_device.py复制到设备，使用具备读日志权限的账号运行：
+   python3 collect_device.py --output /tmp/LC-pre-T1-r1 --since '2026-12-09 00:00:00 UTC'
+   --since必须换成本轮实际开始时间。输出目录必须不存在；每轮另建，随后通过scp导回04或01目录。
+   检查collection-status.json；非零返回或命令失败项须补采。脚本不改服务、不读私钥内容、不发业务包。
+   另按实际审计路径导出GOOSE材料导入/apply的脱敏审计；脚本不假设审计路径。
+3. 三终端分别启动抓包（将网卡、文件名改为现场实际值，结束时Ctrl-C正常落盘并保存tcpdump统计）：
+   发布端：sudo tcpdump -i PC_IF -s 0 -U -w T1-r1.publisher.pcap 'ether proto 0x88b8 or udp port 30001 or (vlan and (ether proto 0x88b8 or udp port 30001))'
+   LC：sudo tcpdump -i net2 -s 0 -U -w T1-r1.lc-net2.pcap 'ether proto 0x88b8 or udp port 30001 or (vlan and (ether proto 0x88b8 or udp port 30001))'
+   LC：sudo tcpdump -i lo -s 0 -U -w T1-r1.modbus.pcap 'tcp port 1502'
+   正式执行前用已知带/不带VLAN帧验证过滤器能捕获目标流；不支持过滤表达式时限定隔离接口全量抓取后离线过滤。
+4. 项目根目录运行现有发布器，预先设置PC_IF/PUB_PKI/TEST_VALUES为现场值；不要将占位符直接执行。
+   TEST_VALUES必须为8个逗号分隔整数，经确认不会控制真实设备。保存准确命令（不含凭据）。
+   bash中开启set -o pipefail，让tee不掩盖发布端退出码：
+   sudo .venv-goose-test/bin/python goose_publisher.py --interface "$PC_IF" --target 192.168.2.136 --cert "$PUB_PKI/enc.crt" --key "$PUB_PKI/enc.key" --ca "$PUB_PKI/ca-roots.crt" --crl "$PUB_PKI/crls.pem" --values "$TEST_VALUES" --count 300 --interval 0.1 --mode normal 2>&1 | tee T1-r1.publisher.log
+   T2：--count 10 --change-state。N5：--mode tamper。N4：--mode plaintext。
+   R1：--mode replay。R3：--mode tamper-recover --change-state。W7：--mode bad-signature。
+   每次独立运行需会话隔离；记录等待超过30秒或维护重启，不把活跃会话拒绝误判为证书失败。
+5. 保留LC完整journal和日业务日志；每轮记录UTC开始/结束、boot_id与本轮输入/计数。测试后再采集post快照。
+   发布器当前不会输出完整输入值序列，需将实际TEST_VALUES、--change-state及准确命令写入record.json。
+   日志可能抽样，不足时以下游抓包为准；抓包缺包也必须标明，不能补造日志。
+6. 离线分析例：
+   tshark -r T1-r1.publisher.pcap -Y 'udp.port == 30001' -V > T1-r1.handshake.txt
+   tshark -r T1-r1.publisher.pcap -Y 'eth.type == 0x88b8' -x > T1-r1.goose-bytes.txt
+   tshark -r T1-r1.modbus.pcap -d tcp.port==1502,mbtcp -V > T1-r1.modbus-analysis.txt
+   另记录tshark版本、源MAC/APPID/控制块，排除其他发布端；用BER解析核对PDU内AB与9C、长度、计数及重复帧。
+   当前准备包未提供经过验证的LC逐帧pcap分析器；PCS check_frames.ps1仅作参考，不直接据此出LC结论。
+7. 每用例填写02目录记录：抓包帧号、原始日志行号/哈希、下游写请求及响应、实际计数与结论；截图关联同一帧。
+8. 恢复正确材料和服务状态，做T1R；归档前运行：
+   python3 07-测试工具与脚本/manifest.py <证据包目录>
+   python3 07-测试工具与脚本/manifest.py <证据包目录> --verify
+   打包提交整个公开证据目录（包括报告、原始证据、工具源码和SHA256SUMS），人工复核不含秘密信息。
+   当前包只能提交为测试准备材料；正式包必须按记录填写真实结果并保留失败/缺项。

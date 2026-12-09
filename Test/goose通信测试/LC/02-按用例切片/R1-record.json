@@ -1,0 +1,40 @@
+{
+  "case_id": "R1",
+  "title": "相同帧重放",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "新会话",
+  "steps": "--mode replay；保存重复帧号及 stNum/sqNum",
+  "expected": "原帧可处理，完全相同的重复帧拒绝；不增加重复写入",
+  "tool_limit": "现有 CLI；不能要求整轮零写入",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

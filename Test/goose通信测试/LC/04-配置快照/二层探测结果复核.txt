@@ -1,0 +1,10 @@
+2026-12-09 二层探测复核
+原始证据：03-抓包/L2-PROBE-20261209T032920Z-46da38/
+用户在本机sudo执行probe_l2.py，发送3帧，APPID0x7ffe，不含业务数据。
+本机publisher.pcap确有3个68字节以太网帧，源MAC00:0c:29:81:59:ea，目的MAC01:0c:cd:01:00:00，EtherType0x88b8，唯一标记与result.json一致。
+两端tcpdump均成功启动，均报告0 packets dropped by kernel；LC net2捕获0帧。本机filter统计4而实际保存3，以pcap实际3帧为准。
+remote_capture_exit=124为预定15秒timeout结束码，不代表SSH认证失败。
+结论：本轮探测未证明Ubuntu ens33到LC net2的GOOSE二层组播可达。当前路径不能作为已验证的GOOSE测试路径。
+已知开发机为VMware、192.168.135.129，至LC192.168.2.136经192.168.135.2；结合探测结果，优先检查虚拟机NAT/桥接与宿主机物理网卡绑定。尚未读取宿主VMware配置，不能断言唯一根因。
+后续：将发布端接入LC同一二层网络（可增加桥接到LC有线网卡的第二块虚拟网卡），分配无冲突地址，确认接口名称后以--interface指定接口重跑。若仍失败，检查交换机VLAN/组播转发与虚拟交换过滤。
+未修改设备或虚拟机网络，未发业务控制指令。本结果不是LC认证解密功能失败结论。

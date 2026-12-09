@@ -1,0 +1,7 @@
+设备只读复查：系统与RTC均为2026-12-09 11:24 CST对应时刻，日期已纠正；timedatectl仍显示System clock synchronized=no，不能声称NTP已同步。
+goose_middle到127.0.0.1:1502仍CLOSE-WAIT；tems与python有其他ESTAB连接，不能用于证明GOOSE连接正常。
+当前源码middle.c发送线程等待业务队列；写入/响应失败才关闭旧socket并重连，失败批次不自动重发。因此空闲CLOSE-WAIT可能持续，首个后续业务批次可能失败，需抓包验证。
+未修改或重启服务，未发送控制指令。
+2026-12-09.log尚不存在，tail失败导致远程复查整体退出码1；SSH本身登录成功，其他查询输出已保存。
+本机确认VMware虚拟机；ens33=192.168.135.129/24，到LC经192.168.135.2，符合NAT路径特征，但未读取VMware宿主配置，不能直接判定其网络模式。
+二层验证方法：发布端桥接/接入LC同一二层网络，双端抓包关联发布端源MAC、EtherType0x88b8、APPID、stNum/sqNum；不能以SSH或UDP握手替代二层验证。

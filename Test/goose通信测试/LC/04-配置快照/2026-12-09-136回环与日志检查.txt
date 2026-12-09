@@ -1,0 +1,74 @@
+2026-12-04T07:22:46+00:00
+               Local time: Fri 2026-12-04 15:22:47 CST
+           Universal time: Fri 2026-12-04 07:22:47 UTC
+                 RTC time: Wed 2026-12-09 03:17:58
+                Time zone: Asia/Shanghai (CST, +0800)
+System clock synchronized: no
+              NTP service: active
+          RTC in local TZ: no
+State      Recv-Q Send-Q Local Address:Port   Peer Address:Port Process                                                                   
+CLOSE-WAIT 1      0          127.0.0.1:39168     127.0.0.1:1502  users:(("goose_middle",pid=16254,fd=3))                                  
+CLOSE-WAIT 1      0          127.0.0.1:60664     127.0.0.1:1502  users:(("python",pid=4103,fd=7))                                         
+ExecStart={ path=/home/zlg/goose_middle ; argv[]=/home/zlg/goose_middle ; ignore_errors=no ; start_time=[Fri 2026-12-04 14:36:33 CST] ; stop_time=[n/a] ; pid=16254 ; code=(null) ; status=0/0 }
+StandardOutput=journal
+StandardError=journal
+/home/zlg/goose_middle
+214257f8e48784d493a1591c314f110430cb24cca2c2dc686accc117625e52cd  /proc/16254/exe
+total 8292
+-rw-r----- 1 root root  343101 Dec  4 14:37 2026-12-04.log
+-rw-r----- 1 root root 2505762 Dec  3 19:23 2026-12-03.log
+-rw-r----- 1 root root  362246 Dec  2 12:36 2026-12-02.log
+-rw-r----- 1 root root 1321520 Dec  1 19:05 2026-12-01.log
+-rw-r----- 1 root root 1316398 Nov 30 15:52 2026-11-30.log
+-rw-r----- 1 root root 2352467 Nov 27 14:12 2026-11-27.log
+-rw-r----- 1 root root   61920 Nov 26 17:16 2026-11-26.log
+[2026-12-04 14:31:16.059717] [goose_transport.c:110] [receive_loop] [WARNING] GOOSE Ethernet receive invalid/failed bytes=7678 errno=0 reason=empty/oversized frame
+[2026-12-04 14:31:16.059751] [goose_transport.c:110] [receive_loop] [WARNING] GOOSE Ethernet receive invalid/failed bytes=8246 errno=0 reason=empty/oversized frame
+[2026-12-04 14:31:16.059786] [goose_transport.c:110] [receive_loop] [WARNING] GOOSE Ethernet receive invalid/failed bytes=5894 errno=0 reason=empty/oversized frame
+[2026-12-04 14:31:16.060658] [goose_transport.c:110] [receive_loop] [WARNING] GOOSE Ethernet receive invalid/failed bytes=2974 errno=0 reason=empty/oversized frame
+[2026-12-04 14:31:16.060769] [goose_transport.c:110] [receive_loop] [WARNING] GOOSE Ethernet receive invalid/failed bytes=5326 errno=0 reason=empty/oversized frame
+[2026-12-04 14:31:16.060845] [goose_transport.c:110] [receive_loop] [WARNING] GOOSE Ethernet receive invalid/failed bytes=6786 errno=0 reason=empty/oversized frame
+[2026-12-04 14:31:16.060881] [goose_transport.c:110] [receive_loop] [WARNING] GOOSE Ethernet receive invalid/failed bytes=4434 errno=0 reason=empty/oversized frame
+[2026-12-04 14:31:16.061068] [goose_transport.c:110] [receive_loop] [WARNING] GOOSE Ethernet receive invalid/failed bytes=3866 errno=0 reason=empty/oversized frame
+[2026-12-04 14:31:16.061242] [goose_transport.c:110] [receive_loop] [WARNING] GOOSE Ethernet receive invalid/failed bytes=6786 errno=0 reason=empty/oversized frame
+[2026-12-04 14:31:16.061283] [goose_transport.c:110] [receive_loop] [WARNING] GOOSE Ethernet receive invalid/failed bytes=2606 errno=0 reason=empty/oversized frame
+[2026-12-04 14:32:16.180731] [goose_transport.c:141] [receive_loop] [INFO] GOOSE secure receive loop stopped
+[2026-12-04 14:32:16.196577] [middle.c:1079] [main] [INFO] =============================================================
+[2026-12-04 14:32:16.196662] [middle.c:1080] [main] [INFO] =========================== Bye Bye =========================
+[2026-12-04 14:32:16.196678] [middle.c:1081] [main] [INFO] =============================================================
+[2026-12-04 14:36:33.281263] [middle.c:1017] [main] [INFO] =============================================================
+[2026-12-04 14:36:33.281621] [middle.c:1018] [main] [INFO] ================== Start Goose Log pthread ==================
+[2026-12-04 14:36:33.281636] [middle.c:1025] [main] [INFO] =============================================================
+[2026-12-04 14:36:33.281669] [middle.c:1026] [main] [INFO] ====================== Start Succeed! =======================
+[2026-12-04 14:36:33.281682] [middle.c:1027] [main] [INFO] =================== goose --> modbus tcp ====================
+[2026-12-04 14:36:33.281702] [middle.c:1028] [main] [INFO] =============================================================
+[2026-12-04 14:36:33.281723] [middle.c:97] [initial_modbus_addr_list] [INFO] 双BUS模式启动
+[2026-12-04 14:36:33.282563] [middle.c:223] [initModbusClient] [INFO] Modbus TCP connected to 127.0.0.1:1502
+[2026-12-04 14:36:33.282998] [middle.c:1044] [main] [INFO] ==================Modbus sender thread started===============
+[2026-12-04 14:36:33.310918] [goose_security.c:177] [gsec_create] [INFO] GOOSE PKI loaded: P-256 identity, CA root, CRL; APPID=0x1000 stream=TEMPLATEPIGO/LLN0$GO$gocb1
+[2026-12-04 14:36:33.337039] [middle.c:984] [initUpstreamSubscriber] [INFO] =============================================================
+[2026-12-04 14:36:33.337566] [middle.c:985] [initUpstreamSubscriber] [INFO] ================ Upstream subscriber ready ==================
+[2026-12-04 14:36:33.337785] [middle.c:986] [initUpstreamSubscriber] [INFO] ====================== ifname  : net2 =======================
+[2026-12-04 14:36:33.337843] [middle.c:987] [initUpstreamSubscriber] [INFO] =============================================================
+[2026-12-04 14:36:33.337860] [middle.c:1059] [main] [INFO] =============================================================
+[2026-12-04 14:36:33.337884] [middle.c:1060] [main] [INFO] ================ GOOSE fast bridge started ==================
+[2026-12-04 14:36:33.337907] [middle.c:1061] [main] [INFO] ======== Upper -> Lower immediate forwarding enabled ========
+[2026-12-04 14:36:33.337920] [middle.c:1062] [main] [INFO] =================== Press Ctrl+C to exit ====================
+[2026-12-04 14:36:33.337941] [middle.c:1063] [main] [INFO] =============================================================
+[2026-12-04 14:36:33.338741] [goose_transport.c:31] [receive_loop] [INFO] GOOSE secure listener ready: UDP/30001 and Ethernet/0x88b8; plaintext disabled
+[2026-12-04 14:37:03.342148] [goose_transport.c:52] [receive_loop] [WARNING] No session after initial 30s wait; continuing to listen for authenticated HELLO
+/etc/ems/goose/current/enc.crt: OK
+1.net2 [Up, Running, Connected]
+2.any (Pseudo-device that captures on all interfaces) [Up, Running]
+3.lo [Up, Running, Loopback]
+4.net1 [Up, Disconnected]
+5.net4 [Up, Disconnected]
+6.net3 [Up, Disconnected]
+7.can0 [none]
+8.can1 [none]
+9.can2 [none]
+10.bluetooth-monitor (Bluetooth Linux Monitor) [Wireless]
+11.nflog (Linux netfilter log (NFLOG) interface) [none]
+12.nfqueue (Linux netfilter queue (NFQUEUE) interface) [none]
+13.dbus-system (D-Bus system bus) [none]
+14.dbus-session (D-Bus session bus) [none]

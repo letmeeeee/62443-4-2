@@ -1,0 +1,40 @@
+{
+  "case_id": "W6",
+  "title": "发布端不信任 LC",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "发布端信任材料不接受 LC，但其自身身份仍可本地校验",
+  "steps": "发 HELLO，接收 ACK，记录发布端校验失败",
+  "expected": "发布端拒绝 ACK，不发送业务；LC 可能已记录会话建立",
+  "tool_limit": "受控 CA 布置；双端日志",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

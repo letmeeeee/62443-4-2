@@ -1,0 +1,48 @@
+﻿host capture started 11/27/2026 10:00:09.ToUniversalTime().ToString('HH:mm:ss') pid=31224
+===== CASE W3-revoked-cert-v2  (start 2026-11-27 02:00:12 UTC) =====
+[fw-pre]
+[t0] 2026-11-27 02:00:22 UTC (business restarted, marker logged)
+[.216 capture] pid=1654 started=2026-11-27 02:00:48 tcpdump: listening on eth1, link-type EN10MB (Ethernet), sna
+----- publisher (.216): key=/home/root/w1test/w1.key cert=/home/root/w1test/w1-valid.crt pass=w1 extra= -----
+  > [pub start] 2026-11-27 02:00:49
+  > 本端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+  > [握手] 已发送 HELLO（784 字节），等待 ACK…
+  > [握手] 已发送 HELLO（785 字节），等待 ACK…
+  > [握手] 已发送 HELLO（785 字节），等待 ACK…
+  > [握手] 已发送 HELLO（782 字节），等待 ACK…
+  > [握手] 已发送 HELLO（784 字节），等待 ACK…
+  > [握手] 已发送 HELLO（785 字节），等待 ACK…
+  > [握手] 已发送 HELLO（784 字节），等待 ACK…
+  > [握手] 已发送 HELLO（783 字节），等待 ACK…
+  > [握手] 已发送 HELLO（784 字节），等待 ACK…
+  > [握手] 已发送 HELLO（784 字节），等待 ACK…
+  > ❌ 握手失败：未收到有效 ACK
+[.216 capture stopped] 2026-11-27 02:01:14 13 packets received by filter 0 packets dropped by kernel 
+[handshake lines since marker]
+  | 2026-11-27T02:00:19+0000 am335x-evm QWTEST[13107]: CASE W3-revoked-cert-v2 BEGIN
+  | 2026-11-27T02:00:34+0000 am335x-evm sh[13233]: [2026-11-27 02:00:34.558666] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  | 2026-11-27T02:00:34+0000 am335x-evm sh[13233]: [2026-11-27 02:00:34.566888] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  | 2026-11-27T02:00:34+0000 am335x-evm sh[13233]: [goose_sec_link] APPID 白名单 7 项: 4096 4097 4098 4099 4100 4101 4102
+  | 2026-11-27T02:00:36+0000 am335x-evm sh[13233]: [goose_sec_link] 握手 socket 已绑定网口 eth1
+  | 2026-11-27T02:00:36+0000 am335x-evm sh[13233]: [goose_sec_link] 等待发布端握手（HELLO）…
+  | 2026-11-27T02:00:50+0000 am335x-evm sh[13233]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+  | 2026-11-27T02:00:50+0000 am335x-evm sh[13233]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  | 2026-11-27T02:00:50+0000 am335x-evm ts2500-goose-sec[13233]: CT-016 goose_hs_fail src=216.2.168.192 fails=1/5
+  | 2026-11-27T02:00:50+0000 am335x-evm sh[13233]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+  | 2026-11-27T02:00:50+0000 am335x-evm sh[13233]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  | 2026-11-27T02:00:52+0000 am335x-evm sh[13233]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+  | 2026-11-27T02:00:52+0000 am335x-evm sh[13233]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  | 2026-11-27T02:00:52+0000 am335x-evm ts2500-goose-sec[13233]: CT-016 goose_hs_fail src=216.2.168.192 fails=2/5
+  | 2026-11-27T02:00:52+0000 am335x-evm sh[13233]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+  | 2026-11-27T02:00:54+0000 am335x-evm sh[13233]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+  | 2026-11-27T02:00:54+0000 am335x-evm sh[13233]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  | 2026-11-27T02:00:54+0000 am335x-evm ts2500-goose-sec[13233]: CT-016 goose_hs_fail src=216.2.168.192 fails=3/5
+[rx frames since marker] 0
+[blackhole events since marker] 1
+[firewall rule for the publisher] 1 line(s) with 30001; DROP rules: 0
+[.216 pcap] 8578 B, packets: 12 ; publisher console: 12 lines -> /tmp/qw_gt/out2/cap/W3-revoked-cert-v2.*
+===== END W3-revoked-cert-v2  2026-11-27 02:01:36 UTC =====
+host capture ended (exit ) 11/27/2026 10:01:36.ToUniversalTime().ToString('HH:mm:ss')
+host pcap: 516 bytes
+|---------------------------------|
+===================================

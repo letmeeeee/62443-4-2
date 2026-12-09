@@ -1,0 +1,6 @@
+仅标识参考输入；PCS文件不是LC证据。测试源码哈希对应本地验证。
+e030ae725e73b0f692421e6a98b73102bf16705988bc9d2270713dca57a0ed4b  Test/goose通信测试/PCS/README-证据包说明.txt
+da483c38105c509a90f2b3792630236f4fa290bfabe410ddad535767b51e742a  Test/goose通信测试/PCS/PCS-GOOSE通信加密-证书鉴别测试记录-逐帧加密重测-20261127.docx
+e96a49db435d37dc9af8466720022d6495175014c76b90d9b71e424ad0d7abf9  Test/goose通信测试/PCS/02-按用例切片/per-case-summary.txt
+4189bb5f1673e9612eb0c6e952e65c328d2341fd1d03f3eff0988ac88bd35813  tools/goose_publisher/test_protocol.py
+2f6c55be631ab41f7227ee81b65d0e68b0ef1e8c4d324e00362007dec9233194  goose/goose_test/tests/test_goose_security.py

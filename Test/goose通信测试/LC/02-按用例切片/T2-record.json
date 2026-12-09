@@ -1,0 +1,40 @@
+{
+  "case_id": "T2",
+  "title": "新状态正确下发",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "T1 通过，本地回环服务可观察写请求及响应",
+  "steps": "normal --change-state，10 帧；记录输入与寄存器映射",
+  "expected": "每个被接受的新状态对应业务写批次，值/地址/数量/响应正确",
+  "tool_limit": "现有 CLI",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

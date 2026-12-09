@@ -1,0 +1,40 @@
+{
+  "case_id": "P1",
+  "title": "PKI 导入与生效",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "测试设备管理员，四文件有效",
+  "steps": "经现有界面/API 同批上传并 apply，保存脱敏响应/status、服务和 current 代次",
+  "expected": "四文件整套切换；重启成功；不改 TLS 材料",
+  "tool_limit": "现有 PKI 管理；不保存令牌或私钥",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

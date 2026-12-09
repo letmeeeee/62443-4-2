@@ -1,0 +1,31 @@
+﻿host capture started 11/27/2026 09:52:54.ToUniversalTime().ToString('HH:mm:ss') pid=25656
+===== CASE N4-publisher-plaintext  (start 2026-11-27 01:52:57 UTC) =====
+[fw-pre]
+[t0] 2026-11-27 01:53:03 UTC (business restarted, marker logged)
+[.216 capture] pid=1441 started=2026-11-27 01:53:29 tcpdump: listening on eth1, link-type EN10MB (Ethernet), sna
+----- publisher (.216): key=/home/root/gsec/enc.key cert=/home/root/gsec/enc.crt pass=dev extra=--no-sec -----
+  > [pub start] 2026-11-27 01:53:30
+  > *** --no-sec：不加密，仅走同一条代码路径用于 A/B 对比 ***
+  >   已发送 200 帧，最新值 535
+[.216 capture stopped] 2026-11-27 01:53:41 300 packets received by filter 0 packets dropped by kernel 
+[handshake lines since marker]
+  | 2026-11-27T01:53:00+0000 am335x-evm QWTEST[10686]: CASE N4-publisher-plaintext BEGIN
+  | 2026-11-27T01:53:12+0000 am335x-evm sh[10726]: [2026-11-27 01:53:12.079723] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  | 2026-11-27T01:53:12+0000 am335x-evm sh[10726]: [2026-11-27 01:53:12.084076] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  | 2026-11-27T01:53:12+0000 am335x-evm sh[10726]: [goose_sec_link] APPID 白名单 7 项: 4096 4097 4098 4099 4100 4101 4102
+  | 2026-11-27T01:53:13+0000 am335x-evm sh[10726]: [goose_sec_link] 握手 socket 已绑定网口 eth1
+  | 2026-11-27T01:53:13+0000 am335x-evm sh[10726]: [goose_sec_link] 等待发布端握手（HELLO）…
+  | 2026-11-27T01:53:43+0000 am335x-evm sh[10726]: [goose_sec_link] 等待 HELLO 超时
+  | 2026-11-27T01:53:43+0000 am335x-evm sh[10726]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-closed）
+  | 2026-11-27T01:53:43+0000 am335x-evm sh[10726]: [2026-11-27 01:53:43.415755] [WARN] [GooseSecLinkConnectTask]: 与 EMS(发布端) 握手未成功，GOOSE 输入暂不可�
+  | 2026-11-27T01:53:45+0000 am335x-evm sh[10726]: [goose_sec_link] 等待发布端握手（HELLO）…
+[rx frames since marker] 0
+[blackhole events since marker] 0
+[firewall rule for the publisher] 1 line(s) with 30001; DROP rules: 0
+[.216 pcap] 51796 B, packets: 3000 ; publisher console: 5 lines -> /tmp/qw_gt/out2/cap/N4-publisher-plaintext.*
+===== END N4-publisher-plaintext  2026-11-27 01:54:00 UTC =====
+host capture ended (exit ) 11/27/2026 09:54:18.ToUniversalTime().ToString('HH:mm:ss')
+host pcap: 57604 bytes
+| 0.000 <> 6.335 |    300 | 46972 |
+===================================
+     300  00:00:00:00:00:00	01:0c:cd:01:10:02	0x88b8	GOOSE

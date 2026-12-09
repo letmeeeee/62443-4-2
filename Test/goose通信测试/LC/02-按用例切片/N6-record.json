@@ -1,0 +1,40 @@
+{
+  "case_id": "N6",
+  "title": "密文与 AAD 篡改",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "新会话，保留原始正确帧",
+  "steps": "分别翻转 allData 密文字节、有效 AAD 字节；每次只变一项且保留原标签",
+  "expected": "GCM 拒绝；记录改动偏移与前后字节，不仅是 BER 解析失败",
+  "tool_limit": "需逐字节注入工具",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

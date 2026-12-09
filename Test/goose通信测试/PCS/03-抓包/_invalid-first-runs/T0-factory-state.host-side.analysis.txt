@@ -1,0 +1,22 @@
+﻿capture file : T0-factory-state.host-side.pcapng
+capture point: engineering PC 192.168.2.136, Wireshark/dumpcap (sees multicast GOOSE data frames only; unicast handshake is not forwarded to it)
+capture filter: ether proto 0x88b8 or (host 192.168.2.10 and host 192.168.2.216)
+sha256       : c384527c194c10fe85537132bc844e5ddcab2b6377bb9cccc050670d6a0cbb11
+size         : 608 bytes
+
+== packet count by layer ==
+frame                                    frames:1 bytes:60
+  eth                                    frames:1 bytes:60
+    arp                                  frames:1 bytes:60
+
+== packets between the two boards that are not GOOSE data frames (handshake, ARP) ==
+1  1795743443.796168100          60  Who has 192.168.2.10? Tell 192.168.2.216
+
+== GOOSE data frames: first 3 and last 1 ==
+(none)
+
+== decode of the first handshake packet (UDP 30001), protocol tree excerpt ==
+(no handshake packet in this capture)
+
+== decode of the first GOOSE frame (protocol tree excerpt) ==
+(no GOOSE frame in this capture)

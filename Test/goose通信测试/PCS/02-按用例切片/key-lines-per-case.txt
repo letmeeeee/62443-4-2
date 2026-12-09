@@ -1,0 +1,231 @@
+CASE T0-factory-state-r2  lines 2142-2637
+  journal line 2142: 2026-11-27T06:03:13+0000 am335x-evm QWTEST[3309]: CASE T0-factory-state-r2 BEGIN
+  journal line 2143: 2026-11-27T06:03:13+0000 am335x-evm sh[1530]: [goose_sec_link] 等待 HELLO 超时
+  journal line 2144: 2026-11-27T06:03:13+0000 am335x-evm sh[1530]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-closed）
+  journal line 2145: 2026-11-27T06:03:13+0000 am335x-evm sh[1530]: [2026-11-27 06:03:13.537036] [WARN] [GooseSecLinkConnectTask]: 与 EMS(发布端) 握手未成功，GOOSE 输入暂不可�
+  journal line 2221: 2026-11-27T06:03:24+0000 am335x-evm sh[3357]: [2026-11-27 06:03:24.286967] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  rx frame lines in slice: 0
+CASE T1-correct-cert-r2  lines 2638-3599
+  journal line 2638: 2026-11-27T06:05:34+0000 am335x-evm QWTEST[4228]: CASE T1-correct-cert-r2 BEGIN
+  journal line 2748: 2026-11-27T06:05:50+0000 am335x-evm sh[4467]: [2026-11-27 06:05:50.551283] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 2749: 2026-11-27T06:05:50+0000 am335x-evm sh[4467]: [2026-11-27 06:05:50.559480] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  journal line 2763: 2026-11-27T06:05:51+0000 am335x-evm sh[4467]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 2787: 2026-11-27T06:06:05+0000 am335x-evm sh[4467]: [goose_sec] 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d
+  journal line 2788: 2026-11-27T06:06:05+0000 am335x-evm sh[4467]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  journal line 2789: 2026-11-27T06:06:05+0000 am335x-evm sh[4467]: [goose_sec] ✅ 对端证书信任校验通过
+  journal line 2790: 2026-11-27T06:06:05+0000 am335x-evm sh[4467]: [goose_sec] ✅ 握手签名验证通过
+  journal line 2791: 2026-11-27T06:06:05+0000 am335x-evm sh[4467]: [goose_sec] ✅ 会话已建立（ECDHE P-256 + HKDF-SHA256，AES-128-GCM 逐帧）
+  journal line 2792: 2026-11-27T06:06:05+0000 am335x-evm sh[4467]: [goose_sec] 本端(订阅端) 会话密钥指纹(前8字节): b1669bc748133ac8
+  journal line 2793: 2026-11-27T06:06:05+0000 am335x-evm sh[4467]: [2026-11-27 06:06:05.124025] [INFO] [GooseSecLinkConnectTask]: GOOSE 安全链路已建立（ECDSA 双向认证 + AES-128-G
+  rx frame lines in slice: 295
+CASE N5-tampered-frame-r2  lines 3600-4570
+  journal line 3600: 2026-11-27T06:07:11+0000 am335x-evm QWTEST[4679]: CASE N5-tampered-frame-r2 BEGIN
+  journal line 3676: 2026-11-27T06:07:20+0000 am335x-evm sh[4726]: [2026-11-27 06:07:20.531421] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 3677: 2026-11-27T06:07:20+0000 am335x-evm sh[4726]: [2026-11-27 06:07:20.539263] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  journal line 3691: 2026-11-27T06:07:21+0000 am335x-evm sh[4726]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 3744: 2026-11-27T06:07:41+0000 am335x-evm sh[4726]: [goose_sec] 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d
+  journal line 3745: 2026-11-27T06:07:41+0000 am335x-evm sh[4726]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  journal line 3746: 2026-11-27T06:07:41+0000 am335x-evm sh[4726]: [goose_sec] ✅ 对端证书信任校验通过
+  journal line 3747: 2026-11-27T06:07:41+0000 am335x-evm sh[4726]: [goose_sec] ✅ 握手签名验证通过
+  journal line 3748: 2026-11-27T06:07:41+0000 am335x-evm sh[4726]: [goose_sec] ✅ 会话已建立（ECDHE P-256 + HKDF-SHA256，AES-128-GCM 逐帧）
+  journal line 3749: 2026-11-27T06:07:41+0000 am335x-evm sh[4726]: [goose_sec] 本端(订阅端) 会话密钥指纹(前8字节): 9210bdbb30e5dd90
+  journal line 3750: 2026-11-27T06:07:41+0000 am335x-evm sh[4726]: [2026-11-27 06:07:41.678703] [INFO] [GooseSecLinkConnectTask]: GOOSE 安全链路已建立（ECDSA 双向认证 + AES-128-G
+  rx frame lines in slice: 293
+CASE R1-replayed-frame-r2  lines 4571-5575
+  journal line 4571: 2026-11-27T06:09:00+0000 am335x-evm QWTEST[4934]: CASE R1-replayed-frame-r2 BEGIN
+  journal line 4656: 2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.385134] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 4657: 2026-11-27T06:09:12+0000 am335x-evm sh[5105]: [2026-11-27 06:09:12.393096] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  journal line 4668: 2026-11-27T06:09:13+0000 am335x-evm sh[5105]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 4722: 2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d
+  journal line 4723: 2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  journal line 4724: 2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] ✅ 对端证书信任校验通过
+  journal line 4725: 2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] ✅ 握手签名验证通过
+  journal line 4726: 2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] ✅ 会话已建立（ECDHE P-256 + HKDF-SHA256，AES-128-GCM 逐帧）
+  journal line 4727: 2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [goose_sec] 本端(订阅端) 会话密钥指纹(前8字节): 9496a820732142c8
+  journal line 4728: 2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.260164] [INFO] [GooseSecLinkConnectTask]: GOOSE 安全链路已建立（ECDSA 双向认证 + AES-128-G
+  rx frame lines in slice: 294
+CASE W1-valid-cert-not-pinned-r2  lines 5576-5992
+  journal line 5576: 2026-11-27T06:11:02+0000 am335x-evm QWTEST[5871]: CASE W1-valid-cert-not-pinned-r2 BEGIN
+  journal line 5653: 2026-11-27T06:11:13+0000 am335x-evm sh[6034]: [2026-11-27 06:11:13.809366] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 5656: 2026-11-27T06:11:13+0000 am335x-evm sh[6034]: [2026-11-27 06:11:13.819101] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  journal line 5668: 2026-11-27T06:11:14+0000 am335x-evm sh[6034]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 5720: 2026-11-27T06:11:32+0000 am335x-evm sh[6034]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 5721: 2026-11-27T06:11:32+0000 am335x-evm ts2500-goose-sec[6034]: CT-016 goose_hs_fail src=216.2.168.192 fails=1/5
+  journal line 5722: 2026-11-27T06:11:32+0000 am335x-evm sh[6034]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+  journal line 5723: 2026-11-27T06:11:32+0000 am335x-evm sh[6034]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  journal line 5724: 2026-11-27T06:11:32+0000 am335x-evm sh[6034]: [goose_sec] ✅ 对端证书信任校验通过
+  journal line 5725: 2026-11-27T06:11:32+0000 am335x-evm sh[6034]: [goose_sec] ❌ 对端指纹与预置值不符 —— 拒绝（可能中间人）
+  journal line 5730: 2026-11-27T06:11:34+0000 am335x-evm sh[6034]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 5731: 2026-11-27T06:11:34+0000 am335x-evm ts2500-goose-sec[6034]: CT-016 goose_hs_fail src=216.2.168.192 fails=2/5
+  journal line 5732: 2026-11-27T06:11:34+0000 am335x-evm sh[6034]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+  journal line 5733: 2026-11-27T06:11:34+0000 am335x-evm sh[6034]: [goose_sec] ✅ 对端证书信任校验通过
+  journal line 5734: 2026-11-27T06:11:34+0000 am335x-evm sh[6034]: [goose_sec] ❌ 对端指纹与预置值不符 —— 拒绝（可能中间人）
+  journal line 5737: 2026-11-27T06:11:36+0000 am335x-evm sh[6034]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  rx frame lines in slice: 0
+CASE W2-self-signed-cert-r2  lines 5993-6416
+  journal line 5993: 2026-11-27T06:12:51+0000 am335x-evm QWTEST[6270]: CASE W2-self-signed-cert-r2 BEGIN
+  journal line 6070: 2026-11-27T06:13:03+0000 am335x-evm sh[6317]: [2026-11-27 06:13:03.129836] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 6071: 2026-11-27T06:13:03+0000 am335x-evm sh[6317]: [2026-11-27 06:13:03.134830] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  journal line 6085: 2026-11-27T06:13:04+0000 am335x-evm sh[6317]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 6150: 2026-11-27T06:13:21+0000 am335x-evm sh[6317]: [goose_sec] ❌ 对端证书信任校验失败：self-signed certificate
+  journal line 6151: 2026-11-27T06:13:21+0000 am335x-evm sh[6317]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 6152: 2026-11-27T06:13:21+0000 am335x-evm ts2500-goose-sec[6317]: CT-016 goose_hs_fail src=216.2.168.192 fails=1/5
+  journal line 6153: 2026-11-27T06:13:22+0000 am335x-evm sh[6317]: [goose_sec] 对端证书指纹 SHA256=dcc5ad87bfa1627ade42d7c94a13bf0d7a35ad14fac0e345b3cfbc6c3ebcd9ec
+  journal line 6154: 2026-11-27T06:13:22+0000 am335x-evm sh[6317]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  journal line 6158: 2026-11-27T06:13:23+0000 am335x-evm sh[6317]: [goose_sec] ❌ 对端证书信任校验失败：self-signed certificate
+  journal line 6159: 2026-11-27T06:13:23+0000 am335x-evm sh[6317]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 6160: 2026-11-27T06:13:23+0000 am335x-evm ts2500-goose-sec[6317]: CT-016 goose_hs_fail src=216.2.168.192 fails=2/5
+  journal line 6164: 2026-11-27T06:13:24+0000 am335x-evm sh[6317]: [goose_sec] 对端证书指纹 SHA256=dcc5ad87bfa1627ade42d7c94a13bf0d7a35ad14fac0e345b3cfbc6c3ebcd9ec
+  journal line 6167: 2026-11-27T06:13:25+0000 am335x-evm sh[6317]: [goose_sec] ❌ 对端证书信任校验失败：self-signed certificate
+  journal line 6168: 2026-11-27T06:13:25+0000 am335x-evm sh[6317]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 6169: 2026-11-27T06:13:25+0000 am335x-evm ts2500-goose-sec[6317]: CT-016 goose_hs_fail src=216.2.168.192 fails=3/5
+  rx frame lines in slice: 0
+CASE W4-expired-cert-r2  lines 6417-6868
+  journal line 6417: 2026-11-27T06:14:42+0000 am335x-evm QWTEST[6668]: CASE W4-expired-cert-r2 BEGIN
+  journal line 6491: 2026-11-27T06:14:53+0000 am335x-evm sh[6708]: [2026-11-27 06:14:53.691529] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 6492: 2026-11-27T06:14:53+0000 am335x-evm sh[6708]: [2026-11-27 06:14:53.697546] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  journal line 6506: 2026-11-27T06:14:54+0000 am335x-evm sh[6708]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 6559: 2026-11-27T06:15:12+0000 am335x-evm sh[6708]: [goose_sec] ❌ 对端证书信任校验失败：证书不在有效期内
+  journal line 6560: 2026-11-27T06:15:12+0000 am335x-evm sh[6708]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 6561: 2026-11-27T06:15:12+0000 am335x-evm ts2500-goose-sec[6708]: CT-016 goose_hs_fail src=216.2.168.192 fails=1/5
+  journal line 6562: 2026-11-27T06:15:12+0000 am335x-evm sh[6708]: [goose_sec] 对端证书指纹 SHA256=2cc025661d839ddd27ef47ef2b9e65ba3150c4b92f4475df913c9cc9631d54cc
+  journal line 6563: 2026-11-27T06:15:12+0000 am335x-evm sh[6708]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  journal line 6568: 2026-11-27T06:15:14+0000 am335x-evm sh[6708]: [goose_sec] ❌ 对端证书信任校验失败：证书不在有效期内
+  journal line 6569: 2026-11-27T06:15:14+0000 am335x-evm sh[6708]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 6570: 2026-11-27T06:15:14+0000 am335x-evm ts2500-goose-sec[6708]: CT-016 goose_hs_fail src=216.2.168.192 fails=2/5
+  journal line 6571: 2026-11-27T06:15:14+0000 am335x-evm sh[6708]: [goose_sec] 对端证书指纹 SHA256=2cc025661d839ddd27ef47ef2b9e65ba3150c4b92f4475df913c9cc9631d54cc
+  journal line 6574: 2026-11-27T06:15:16+0000 am335x-evm sh[6708]: [goose_sec] ❌ 对端证书信任校验失败：证书不在有效期内
+  journal line 6575: 2026-11-27T06:15:16+0000 am335x-evm sh[6708]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 6576: 2026-11-27T06:15:16+0000 am335x-evm ts2500-goose-sec[6708]: CT-016 goose_hs_fail src=216.2.168.192 fails=3/5
+  rx frame lines in slice: 0
+CASE W3-revoked-cert-r3  lines 6869-7390
+  journal line 6869: 2026-11-27T06:16:38+0000 am335x-evm QWTEST[7588]: CASE W3-revoked-cert-r3 BEGIN
+  journal line 6948: 2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.718834] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 6949: 2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.726752] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  journal line 6963: 2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 7015: 2026-11-27T06:17:08+0000 am335x-evm sh[7653]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+  journal line 7016: 2026-11-27T06:17:08+0000 am335x-evm sh[7653]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 7017: 2026-11-27T06:17:08+0000 am335x-evm ts2500-goose-sec[7653]: CT-016 goose_hs_fail src=216.2.168.192 fails=1/5
+  journal line 7018: 2026-11-27T06:17:09+0000 am335x-evm sh[7653]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+  journal line 7019: 2026-11-27T06:17:09+0000 am335x-evm sh[7653]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  journal line 7025: 2026-11-27T06:17:10+0000 am335x-evm sh[7653]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+  journal line 7026: 2026-11-27T06:17:10+0000 am335x-evm sh[7653]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 7027: 2026-11-27T06:17:10+0000 am335x-evm ts2500-goose-sec[7653]: CT-016 goose_hs_fail src=216.2.168.192 fails=2/5
+  journal line 7028: 2026-11-27T06:17:11+0000 am335x-evm sh[7653]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+  journal line 7034: 2026-11-27T06:17:12+0000 am335x-evm sh[7653]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+  journal line 7035: 2026-11-27T06:17:12+0000 am335x-evm sh[7653]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 7036: 2026-11-27T06:17:12+0000 am335x-evm ts2500-goose-sec[7653]: CT-016 goose_hs_fail src=216.2.168.192 fails=3/5
+  rx frame lines in slice: 0
+CASE W5-right-cert-wrong-key-r2  lines 7391-7828
+  journal line 7391: 2026-11-27T06:18:54+0000 am335x-evm QWTEST[8042]: CASE W5-right-cert-wrong-key-r2 BEGIN
+  journal line 7468: 2026-11-27T06:19:05+0000 am335x-evm sh[8088]: [2026-11-27 06:19:05.797359] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 7469: 2026-11-27T06:19:05+0000 am335x-evm sh[8088]: [2026-11-27 06:19:05.804914] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  journal line 7483: 2026-11-27T06:19:06+0000 am335x-evm sh[8088]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 7535: 2026-11-27T06:19:24+0000 am335x-evm sh[8088]: [goose_sec] ❌ 握手签名验证失败 —— 拒绝建立会话
+  journal line 7536: 2026-11-27T06:19:24+0000 am335x-evm sh[8088]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 7537: 2026-11-27T06:19:24+0000 am335x-evm ts2500-goose-sec[8088]: CT-016 goose_hs_fail src=216.2.168.192 fails=1/5
+  journal line 7538: 2026-11-27T06:19:25+0000 am335x-evm sh[8088]: [goose_sec] 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d
+  journal line 7539: 2026-11-27T06:19:25+0000 am335x-evm sh[8088]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  journal line 7540: 2026-11-27T06:19:25+0000 am335x-evm sh[8088]: [goose_sec] ✅ 对端证书信任校验通过
+  journal line 7545: 2026-11-27T06:19:26+0000 am335x-evm sh[8088]: [goose_sec] ❌ 握手签名验证失败 —— 拒绝建立会话
+  journal line 7546: 2026-11-27T06:19:26+0000 am335x-evm sh[8088]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  journal line 7547: 2026-11-27T06:19:26+0000 am335x-evm ts2500-goose-sec[8088]: CT-016 goose_hs_fail src=216.2.168.192 fails=2/5
+  journal line 7548: 2026-11-27T06:19:27+0000 am335x-evm sh[8088]: [goose_sec] 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d
+  journal line 7549: 2026-11-27T06:19:27+0000 am335x-evm sh[8088]: [goose_sec] ✅ 对端证书信任校验通过
+  journal line 7555: 2026-11-27T06:19:28+0000 am335x-evm sh[8088]: [goose_sec] ❌ 握手签名验证失败 —— 拒绝建立会话
+  rx frame lines in slice: 0
+CASE N4-publisher-plaintext-r2  lines 7829-8249
+  journal line 7829: 2026-11-27T06:20:56+0000 am335x-evm QWTEST[8973]: CASE N4-publisher-plaintext-r2 BEGIN
+  journal line 7906: 2026-11-27T06:21:07+0000 am335x-evm sh[9021]: [2026-11-27 06:21:07.680263] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 7907: 2026-11-27T06:21:07+0000 am335x-evm sh[9021]: [2026-11-27 06:21:07.683962] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  journal line 7921: 2026-11-27T06:21:08+0000 am335x-evm sh[9021]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 8002: 2026-11-27T06:21:38+0000 am335x-evm sh[9021]: [goose_sec_link] 等待 HELLO 超时
+  journal line 8003: 2026-11-27T06:21:38+0000 am335x-evm sh[9021]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-closed）
+  journal line 8004: 2026-11-27T06:21:38+0000 am335x-evm sh[9021]: [2026-11-27 06:21:38.931334] [WARN] [GooseSecLinkConnectTask]: 与 EMS(发布端) 握手未成功，GOOSE 输入暂不可�
+  journal line 8019: 2026-11-27T06:21:40+0000 am335x-evm sh[9021]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 8128: 2026-11-27T06:22:11+0000 am335x-evm sh[9021]: [goose_sec_link] 等待 HELLO 超时
+  journal line 8129: 2026-11-27T06:22:11+0000 am335x-evm sh[9021]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-closed）
+  journal line 8130: 2026-11-27T06:22:11+0000 am335x-evm sh[9021]: [2026-11-27 06:22:11.171232] [WARN] [GooseSecLinkConnectTask]: 与 EMS(发布端) 握手未成功，GOOSE 输入暂不可�
+  journal line 8138: 2026-11-27T06:22:15+0000 am335x-evm sh[9021]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 8231: 2026-11-27T06:22:45+0000 am335x-evm sh[9021]: [goose_sec_link] 等待 HELLO 超时
+  journal line 8232: 2026-11-27T06:22:45+0000 am335x-evm sh[9021]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-closed）
+  journal line 8233: 2026-11-27T06:22:45+0000 am335x-evm sh[9021]: [2026-11-27 06:22:45.411253] [WARN] [GooseSecLinkConnectTask]: 与 EMS(发布端) 握手未成功，GOOSE 输入暂不可�
+  rx frame lines in slice: 0
+CASE N2-no-peer-cert-r4  lines 8250-8754
+  journal line 8250: 2026-11-27T06:22:48+0000 am335x-evm QWTEST[9392]: CASE N2-no-peer-cert-r4 BEGIN
+  journal line 8324: 2026-11-27T06:22:59+0000 am335x-evm sh[9432]: [2026-11-27 06:22:59.293444] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 8325: 2026-11-27T06:22:59+0000 am335x-evm sh[9432]: [2026-11-27 06:22:59.303025] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  journal line 8338: 2026-11-27T06:23:00+0000 am335x-evm sh[9432]: [goose_sec] 打不开对端证书 /home/root/gsec/peer.crt: No such file or directory
+  journal line 8340: 2026-11-27T06:23:00+0000 am335x-evm sh[9432]: [2026-11-27 06:23:00.284884] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/网
+  journal line 8366: 2026-11-27T06:23:02+0000 am335x-evm sh[9432]: [goose_sec] 打不开对端证书 /home/root/gsec/peer.crt: No such file or directory
+  journal line 8368: 2026-11-27T06:23:02+0000 am335x-evm sh[9432]: [2026-11-27 06:23:02.422949] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/网
+  journal line 8377: 2026-11-27T06:23:06+0000 am335x-evm sh[9432]: [goose_sec] 打不开对端证书 /home/root/gsec/peer.crt: No such file or directory
+  journal line 8379: 2026-11-27T06:23:06+0000 am335x-evm sh[9432]: [2026-11-27 06:23:06.568629] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/网
+  journal line 8402: 2026-11-27T06:23:14+0000 am335x-evm sh[9432]: [goose_sec] 打不开对端证书 /home/root/gsec/peer.crt: No such file or directory
+  journal line 8404: 2026-11-27T06:23:14+0000 am335x-evm sh[9432]: [2026-11-27 06:23:14.767393] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/网
+  journal line 8430: 2026-11-27T06:23:30+0000 am335x-evm sh[9432]: [goose_sec] 打不开对端证书 /home/root/gsec/peer.crt: No such file or directory
+  journal line 8432: 2026-11-27T06:23:30+0000 am335x-evm sh[9432]: [2026-11-27 06:23:30.884667] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/网
+  journal line 8524: 2026-11-27T06:24:01+0000 am335x-evm sh[9432]: [goose_sec] 打不开对端证书 /home/root/gsec/peer.crt: No such file or directory
+  journal line 8526: 2026-11-27T06:24:01+0000 am335x-evm sh[9432]: [2026-11-27 06:24:01.053448] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/网
+  journal line 8633: 2026-11-27T06:24:31+0000 am335x-evm sh[9432]: [goose_sec_link] 等待发布端握手（HELLO）…
+  rx frame lines in slice: 0
+CASE N3-no-device-key-r4  lines 8755-9220
+  journal line 8755: 2026-11-27T06:24:57+0000 am335x-evm QWTEST[9826]: CASE N3-no-device-key-r4 BEGIN
+  journal line 8862: 2026-11-27T06:25:12+0000 am335x-evm sh[10209]: [2026-11-27 06:25:12.806304] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 8863: 2026-11-27T06:25:12+0000 am335x-evm sh[10209]: [2026-11-27 06:25:12.814036] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, 
+  journal line 8869: 2026-11-27T06:25:14+0000 am335x-evm sh[10209]: [goose_sec] 打不开私钥 /home/root/gsec/enc.key: No such file or directory
+  journal line 8871: 2026-11-27T06:25:14+0000 am335x-evm sh[10209]: [2026-11-27 06:25:14.307353] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/�
+  journal line 8874: 2026-11-27T06:25:16+0000 am335x-evm sh[10209]: [goose_sec] 打不开私钥 /home/root/gsec/enc.key: No such file or directory
+  journal line 8876: 2026-11-27T06:25:16+0000 am335x-evm sh[10209]: [2026-11-27 06:25:16.423452] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/�
+  journal line 8883: 2026-11-27T06:25:20+0000 am335x-evm sh[10209]: [goose_sec] 打不开私钥 /home/root/gsec/enc.key: No such file or directory
+  journal line 8885: 2026-11-27T06:25:20+0000 am335x-evm sh[10209]: [2026-11-27 06:25:20.558267] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/�
+  journal line 8905: 2026-11-27T06:25:29+0000 am335x-evm sh[10209]: [goose_sec] 打不开私钥 /home/root/gsec/enc.key: No such file or directory
+  journal line 8907: 2026-11-27T06:25:29+0000 am335x-evm sh[10209]: [2026-11-27 06:25:29.140969] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/�
+  journal line 8944: 2026-11-27T06:25:45+0000 am335x-evm sh[10209]: [goose_sec] 打不开私钥 /home/root/gsec/enc.key: No such file or directory
+  journal line 8946: 2026-11-27T06:25:45+0000 am335x-evm sh[10209]: [2026-11-27 06:25:45.191270] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/�
+  journal line 9043: 2026-11-27T06:26:15+0000 am335x-evm sh[10209]: [goose_sec] 打不开私钥 /home/root/gsec/enc.key: No such file or directory
+  journal line 9045: 2026-11-27T06:26:15+0000 am335x-evm sh[10209]: [2026-11-27 06:26:15.233185] [WARN] [GooseSecLinkConnectTask]: GOOSE 安全链路初始化失败（口令/密钥/证书/�
+  journal line 9146: 2026-11-27T06:26:45+0000 am335x-evm sh[10209]: [goose_sec_link] 等待发布端握手（HELLO）…
+  rx frame lines in slice: 0
+CASE W6-subscriber-not-trusted-r4  lines 9221-9639
+  journal line 9221: 2026-11-27T06:27:09+0000 am335x-evm QWTEST[10846]: CASE W6-subscriber-not-trusted-r4 BEGIN
+  journal line 9299: 2026-11-27T06:27:21+0000 am335x-evm sh[11009]: [2026-11-27 06:27:21.802664] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 9300: 2026-11-27T06:27:21+0000 am335x-evm sh[11009]: [2026-11-27 06:27:21.811018] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, 
+  journal line 9329: 2026-11-27T06:27:23+0000 am335x-evm sh[11009]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 9371: 2026-11-27T06:27:36+0000 am335x-evm ts2500-config-verify[11067]:      app-verify: 拒绝启动 ARM 应用（fail-closed）
+  journal line 9372: 2026-11-27T06:27:36+0000 am335x-evm ts2500-config-verify[11062]: ── [A2] 现场可变安全配置（fail-closed）──
+  journal line 9381: 2026-11-27T06:27:39+0000 am335x-evm sh[11009]: [goose_sec] 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d
+  journal line 9382: 2026-11-27T06:27:39+0000 am335x-evm sh[11009]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  journal line 9383: 2026-11-27T06:27:39+0000 am335x-evm sh[11009]: [goose_sec] ✅ 对端证书信任校验通过
+  journal line 9384: 2026-11-27T06:27:39+0000 am335x-evm sh[11009]: [goose_sec] ✅ 握手签名验证通过
+  journal line 9385: 2026-11-27T06:27:39+0000 am335x-evm sh[11009]: [goose_sec] ✅ 会话已建立（ECDHE P-256 + HKDF-SHA256，AES-128-GCM 逐帧）
+  journal line 9386: 2026-11-27T06:27:39+0000 am335x-evm sh[11009]: [goose_sec] 本端(订阅端) 会话密钥指纹(前8字节): 63907c9362ea69a0
+  journal line 9387: 2026-11-27T06:27:39+0000 am335x-evm sh[11009]: [2026-11-27 06:27:39.807729] [INFO] [GooseSecLinkConnectTask]: GOOSE 安全链路已建立（ECDSA 双向认证 + AES-128-
+  rx frame lines in slice: 0
+CASE L1-legacy-format-r2  lines 9640-10031
+  journal line 9640: 2026-11-27T06:29:03+0000 am335x-evm QWTEST[11366]: CASE L1-legacy-format-r2 BEGIN
+  journal line 9735: 2026-11-27T06:29:15+0000 am335x-evm sh[11492]: [2026-11-27 06:29:15.475429] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未�
+  journal line 9736: 2026-11-27T06:29:15+0000 am335x-evm sh[11492]: [2026-11-27 06:29:15.481113] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, 
+  journal line 9743: 2026-11-27T06:29:16+0000 am335x-evm sh[11492]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 9839: 2026-11-27T06:29:46+0000 am335x-evm sh[11492]: [goose_sec_link] 等待 HELLO 超时
+  journal line 9840: 2026-11-27T06:29:46+0000 am335x-evm sh[11492]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-closed）
+  journal line 9841: 2026-11-27T06:29:46+0000 am335x-evm sh[11492]: [2026-11-27 06:29:46.852889] [WARN] [GooseSecLinkConnectTask]: 与 EMS(发布端) 握手未成功，GOOSE 输入暂不可�
+  journal line 9845: 2026-11-27T06:29:48+0000 am335x-evm sh[11492]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 9943: 2026-11-27T06:30:19+0000 am335x-evm sh[11492]: [goose_sec_link] 等待 HELLO 超时
+  journal line 9944: 2026-11-27T06:30:19+0000 am335x-evm sh[11492]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-closed）
+  journal line 9945: 2026-11-27T06:30:19+0000 am335x-evm sh[11492]: [2026-11-27 06:30:19.092896] [WARN] [GooseSecLinkConnectTask]: 与 EMS(发布端) 握手未成功，GOOSE 输入暂不可�
+  journal line 9952: 2026-11-27T06:30:23+0000 am335x-evm sh[11492]: [goose_sec_link] 等待发布端握手（HELLO）…
+  rx frame lines in slice: 0
+CASE T1-final-after-restore-r2  lines 10032-11735
+  journal line 10032: 2026-11-27T06:30:49+0000 am335x-evm QWTEST[12305]: CASE T1-final-after-restore-r2 BEGIN
+  journal line 10106: 2026-11-27T06:31:00+0000 am335x-evm sh[12344]: [2026-11-27 06:31:00.527975] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未
+  journal line 10107: 2026-11-27T06:31:00+0000 am335x-evm sh[12344]: [2026-11-27 06:31:00.535606] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块,
+  journal line 10121: 2026-11-27T06:31:01+0000 am335x-evm sh[12344]: [goose_sec_link] 等待发布端握手（HELLO）…
+  journal line 10177: 2026-11-27T06:31:19+0000 am335x-evm sh[12344]: [goose_sec] 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d
+  journal line 10178: 2026-11-27T06:31:19+0000 am335x-evm sh[12344]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  journal line 10179: 2026-11-27T06:31:19+0000 am335x-evm sh[12344]: [goose_sec] ✅ 对端证书信任校验通过
+  journal line 10180: 2026-11-27T06:31:19+0000 am335x-evm sh[12344]: [goose_sec] ✅ 握手签名验证通过
+  journal line 10181: 2026-11-27T06:31:19+0000 am335x-evm sh[12344]: [goose_sec] ✅ 会话已建立（ECDHE P-256 + HKDF-SHA256，AES-128-GCM 逐帧）
+  journal line 10182: 2026-11-27T06:31:19+0000 am335x-evm sh[12344]: [goose_sec] 本端(订阅端) 会话密钥指纹(前8字节): a6be9e086fd0a837
+  journal line 10183: 2026-11-27T06:31:19+0000 am335x-evm sh[12344]: [2026-11-27 06:31:19.362225] [INFO] [GooseSecLinkConnectTask]: GOOSE 安全链路已建立（ECDSA 双向认证 + AES-128
+  rx frame lines in slice: 289

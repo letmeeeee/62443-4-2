@@ -1,0 +1,14 @@
+{
+  "target": "192.168.2.136",
+  "interface": "ens33",
+  "remote_interface": "net2",
+  "marker": "LC-L2-PROBE-fa5f4d29051949c8b37d0e42f98d3d3f",
+  "source_mac": "00:0c:29:81:59:ea",
+  "appid": "0x7ffe",
+  "sent": 3,
+  "status": "NOT_OBSERVED_AT_LC",
+  "note": "Connectivity probe only; not a valid or authenticated GOOSE business frame.",
+  "remote_capture_exit": 124,
+  "local_captured": 3,
+  "lc_captured": 0
+}

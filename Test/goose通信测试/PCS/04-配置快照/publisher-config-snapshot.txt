@@ -1,0 +1,43 @@
+Warning: Permanently added '192.168.2.216' (RSA) to the list of known hosts.
+# publisher .216 = 192.168.2.216 (development board, root) - configuration snapshot after the test
+# exported (UTC): 2026-11-27 06:39:47   uname: Linux 6.1.119-rt45-dirty armv7l   uptime: 19315 s
+eth1 mac: 28:b5:e8:fc:46:16
+
+## files and permissions
+  -rwxr-xr-x root 11208 device_bind_tool
+  -rw-r--r-- root 802 enc.crt
+  -rw------- root 308 enc.key
+  -rwxr-xr-x root 52988 goose_sec_proto
+  -rwxr-xr-x root 16528 gskey_tool
+  -rw-r----- root 851 peer.crt
+  -rwxr-xr-x root 165 run.sh
+
+## enc.crt
+  subject=O = TrinaStorage, OU = TS2500, CN = TS2500-PUB216
+  issuer=CN = TS2500 Prod GOOSE CA(NORTC), O = TrinaStorage, OU = TS2500
+  serial=23C328D73266A41D1AAF03FBEE14649D91CE62E0
+  notBefore=Jan  1 00:00:00 2020 GMT
+  notAfter=Nov 25 06:14:31 2031 GMT
+  sha256 Fingerprint=33:EB:EE:05:55:E1:5D:0E:DE:B9:11:09:4F:F9:C0:F9:CF:3F:9C:9F:EF:E8:B5:97:F4:4B:B4:EC:CF:EF:98:1D
+## peer.crt
+  subject=O = TrinaStorage, OU = TS2500, CN = TS2500-TS2782KBS01251021001
+  issuer=CN = TS2500 Prod GOOSE CA(NORTC), O = TrinaStorage, OU = TS2500
+  serial=749BFE8A9FD859D33DA8C5DDDB918BEFD508AE04
+  notBefore=Jan  1 00:00:00 2020 GMT
+  notAfter=Nov 26 01:31:57 2031 GMT
+  sha256 Fingerprint=7A:57:8A:8A:49:F3:FE:F8:79:67:A0:A0:8E:B9:8E:7A:B6:B2:94:BD:C0:87:E2:67:1F:4F:62:51:D4:0E:44:18
+
+## allowlist (goose_peer_allow.txt): 7a578a8a49f3fef87967a0a08eb98e7ab6b294bdc087e2671f4f6251d40e4418
+## app-signing dir
+  drwxr-xr-x root 4096 ..  
+  -rw-r--r-- root 65 goose_peer_allow.txt  
+## W1 test identity (negative cases)
+  -rw-r--r-- root 406 w1-revoked.crl
+  -rw-r--r-- root 802 w1-valid.crt
+  -rw-r--r-- root 522 w1.crt
+  -rw-r--r-- root 469 w1.csr
+  -rw------- root 308 w1.key
+  subject=CN = TS2500-PUB216-W1, O = TrinaStorage|issuer=CN = TS2500-PUB216-W1, O = TrinaStorage|serial=6B07FBA2|notAfter=Nov  2 09:28:02 2125 GMT|
+  subject=O = TrinaStorage, OU = TS2500, CN = TS2500-PUB216-W1|issuer=CN = TS2500 Prod GOOSE CA(NORTC), O = TrinaStorage, OU = TS2500|serial=0D0C0C7F9547AD6AF6B5D06C66D47E2B9411B561|notAfter=Nov 26 01:31:58 2031 GMT|
+  subject=O = TrinaStorage, OU = TS2500, CN = TS2500-PUB216-W1|issuer=CN = TS2500 Prod GOOSE CA(NORTC), O = TrinaStorage, OU = TS2500|serial=3F7BD6173899476CE5B9A5B57498E0D79C432BE6|notAfter=Jan  1 00:00:00 2021 GMT|
+  CRL:  Issuer: CN = TS2500 Prod GOOSE CA(NORTC), O = TrinaStorage, OU = TS2500  Serial Number: 0D0C0C7F9547AD6AF6B5D06C66D47E2B9411B561 

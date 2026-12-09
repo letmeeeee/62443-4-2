@@ -1,0 +1,40 @@
+{
+  "case_id": "B1",
+  "title": "业务字段限制",
+  "attempt_id": "",
+  "status": "NOT_TESTED",
+  "preconditions": "合法认证但业务字段不符",
+  "steps": "分别修改 datSet/confRev/test或simulation/ndsCom；重新正确加密签名",
+  "expected": "业务拒绝，无对应下发；修正后使用更大的计数",
+  "tool_limit": "需可配置字段工具",
+  "start_utc": "",
+  "end_utc": "",
+  "boot_id": "",
+  "firmware": "",
+  "binary_sha256": "",
+  "operator": "",
+  "reviewer": "",
+  "exact_command": "",
+  "input_values": [],
+  "material_fingerprints": {},
+  "actual_result": "",
+  "counts": {
+    "sent": null,
+    "captured_at_lc": null,
+    "authenticated": null,
+    "new_states": null,
+    "enqueued_batches": null,
+    "modbus_requests": null,
+    "modbus_success_responses": null
+  },
+  "evidence": {
+    "journal_source": "",
+    "journal_sha256": "",
+    "line_ranges": [],
+    "pcap_files": [],
+    "frame_numbers": [],
+    "screenshots": []
+  },
+  "restoration": "",
+  "issues": ""
+}

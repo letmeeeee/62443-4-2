@@ -1,0 +1,17 @@
+﻿capture: T1-final-after-restore.host-side.pcapng  packets: 300  (PDU content length parsed from the bytes and cross-checked against the GOOSE length field and frame.len)
+layout ok (allData immediately followed by security[12] of 19 bytes, PDU ends right after it): 0 ; not ok: 300
+  frame 1 : length mismatch (tag=61 PDU content=131 goose.length=165 frame.len=179)
+  frame 2 : length mismatch (tag=61 PDU content=131 goose.length=165 frame.len=179)
+  frame 3 : length mismatch (tag=61 PDU content=131 goose.length=165 frame.len=179)
+  frame 4 : length mismatch (tag=61 PDU content=131 goose.length=165 frame.len=179)
+  frame 5 : length mismatch (tag=61 PDU content=131 goose.length=165 frame.len=179)
+  frame 6 : length mismatch (tag=61 PDU content=131 goose.length=165 frame.len=179)
+  frame 7 : length mismatch (tag=61 PDU content=131 goose.length=165 frame.len=179)
+  frame 8 : length mismatch (tag=61 PDU content=131 goose.length=165 frame.len=179)
+allData lengths: 
+distinct allData values: 0/0 ; distinct tags: 0/0 ; allData starting with 0x91 (plaintext encoding of INTEGER): 0
+frame lengths: 179 x128, 180 x172
+GOOSE header length field values: 165 x128, 166 x172
+stNum: 1 x300
+sqNum: first 0 last 299 count 300 distinct 300 increasing-in-capture-order: True
+eth: 00:00:00:00:00:00 -> 01:0c:cd:01:10:02 x300

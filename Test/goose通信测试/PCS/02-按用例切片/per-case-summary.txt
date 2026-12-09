@@ -1,0 +1,127 @@
+# per-case summary of /tmp/qw_gt/out2/evidence/journal-full.log (12958 lines, sha256 10aa169dec819a9b8cdbd6a45aecdb415877a7dcc7cd5afdf114e59aedfb6457)
+
+=== T0-factory-state-r2  (journal lines 2142-2637, 496 lines)
+  link: 2026-11-27T06:03:13+0000 am335x-evm sh[1530]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-clos
+  goose_sec: 
+  rx frames: 0   blackhole lines: 0
+  goose warnings/errors: 3
+
+=== T1-correct-cert-r2  (journal lines 2638-3599, 962 lines)
+  link: 2026-11-27T06:06:05+0000 am335x-evm sh[4467]: [2026-11-27 06:06:05.124025] [INFO] [GooseSecLinkConnectTask]: G
+  goose_sec: 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d;✅ 对端证书信任校验通过;✅ 握手签名验证通过;本端(订阅端) 会话密钥指纹(前8字节): b1669bc748133ac8;
+  rx frames: 295   blackhole lines: 0
+  sqNum: 0..299 distinct=295 missing: 1 2 3 4 5  repeated: none
+  values: 515..1000 distinct=98 ; mismatches vs 515+5*(sqNum mod 98) = 0 ; sqNum 149-151 -> [149:770] [150:775] [151:780]
+  first rx: RX #1 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=0 value=515
+  last  rx: RX #295 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=299 value=540
+  listener lines: 296 (non-DSP: 1)
+    | 收到首帧 EMS_BSLD0/LLN0$GO$GocbVolt (APPID=4098, 数据集 1 个元素, 本机取第 0 个)
+  goose warnings/errors: 1
+
+=== N5-tampered-frame-r2  (journal lines 3600-4570, 971 lines)
+  link: 2026-11-27T06:07:41+0000 am335x-evm sh[4726]: [2026-11-27 06:07:41.678703] [INFO] [GooseSecLinkConnectTask]: G
+  goose_sec: 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d;✅ 对端证书信任校验通过;✅ 握手签名验证通过;本端(订阅端) 会话密钥指纹(前8字节): 9210bdbb30e5dd90;
+  rx frames: 293   blackhole lines: 0
+  sqNum: 6..299 distinct=293 missing: 149  repeated: none
+  values: 515..1000 distinct=98 ; mismatches vs 515+5*(sqNum mod 98) = 0 ; sqNum 149-151 -> [150:775] [151:780]
+  first rx: RX #1 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=6 value=545
+  last  rx: RX #293 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=299 value=540
+  listener lines: 294 (non-DSP: 1)
+    | 收到首帧 EMS_BSLD0/LLN0$GO$GocbVolt (APPID=4098, 数据集 1 个元素, 本机取第 0 个)
+  goose warnings/errors: 1
+
+=== R1-replayed-frame-r2  (journal lines 4571-5575, 1005 lines)
+  link: 2026-11-27T06:09:31+0000 am335x-evm sh[5105]: [2026-11-27 06:09:31.260164] [INFO] [GooseSecLinkConnectTask]: G
+  goose_sec: 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d;✅ 对端证书信任校验通过;✅ 握手签名验证通过;本端(订阅端) 会话密钥指纹(前8字节): 9496a820732142c8;
+  rx frames: 294   blackhole lines: 0
+  sqNum: 6..299 distinct=294 missing:  repeated: none
+  values: 515..1000 distinct=98 ; mismatches vs 515+5*(sqNum mod 98) = 0 ; sqNum 149-151 -> [149:770] [150:775] [151:780]
+  first rx: RX #1 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=6 value=545
+  last  rx: RX #294 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=299 value=540
+  listener lines: 295 (non-DSP: 1)
+    | 收到首帧 EMS_BSLD0/LLN0$GO$GocbVolt (APPID=4098, 数据集 1 个元素, 本机取第 0 个)
+  goose warnings/errors: 1
+
+=== W1-valid-cert-not-pinned-r2  (journal lines 5576-5992, 417 lines)
+  link: 2026-11-27T06:11:44+0000 am335x-evm sh[6034]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-clos
+  goose_sec: 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f;✅ 对端证书信任校验通过;❌ 对端指纹与预置值不符 —— 拒绝（可能中间人）;对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f;
+  rx frames: 0   blackhole lines: 1
+  goose warnings/errors: 22
+
+=== W2-self-signed-cert-r2  (journal lines 5993-6416, 424 lines)
+  link: 2026-11-27T06:13:33+0000 am335x-evm sh[6317]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-clos
+  goose_sec: ❌ 对端证书信任校验失败：self-signed certificate;对端证书指纹 SHA256=dcc5ad87bfa1627ade42d7c94a13bf0d7a35ad14fac0e345b3cfbc6c3ebcd9ec;❌ 对端证书信任校验失败：self-signed certificate;对端证书指纹 SHA256=dcc5ad87bfa1627ade42d7c94a13bf0d7a35ad14fac0e345b3cfbc6c3ebcd9ec;
+  rx frames: 0   blackhole lines: 1
+  goose warnings/errors: 22
+
+=== W4-expired-cert-r2  (journal lines 6417-6868, 452 lines)
+  link: 2026-11-27T06:15:24+0000 am335x-evm sh[6708]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-clos
+  goose_sec: ❌ 对端证书信任校验失败：证书不在有效期内;对端证书指纹 SHA256=2cc025661d839ddd27ef47ef2b9e65ba3150c4b92f4475df913c9cc9631d54cc;❌ 对端证书信任校验失败：证书不在有效期内;对端证书指纹 SHA256=2cc025661d839ddd27ef47ef2b9e65ba3150c4b92f4475df913c9cc9631d54cc;
+  rx frames: 0   blackhole lines: 1
+  goose warnings/errors: 22
+
+=== W3-revoked-cert-r3  (journal lines 6869-7390, 522 lines)
+  link: 2026-11-27T06:17:20+0000 am335x-evm sh[7653]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-clos
+  goose_sec: ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）;对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f;❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）;对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f;
+  rx frames: 0   blackhole lines: 1
+  goose warnings/errors: 22
+
+=== W5-right-cert-wrong-key-r2  (journal lines 7391-7828, 438 lines)
+  link: 2026-11-27T06:19:36+0000 am335x-evm sh[8088]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-clos
+  goose_sec: ❌ 握手签名验证失败 —— 拒绝建立会话;对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d;✅ 对端证书信任校验通过;❌ 握手签名验证失败 —— 拒绝建立会话;
+  rx frames: 0   blackhole lines: 1
+  goose warnings/errors: 22
+
+=== N4-publisher-plaintext-r2  (journal lines 7829-8249, 421 lines)
+  link: 2026-11-27T06:21:38+0000 am335x-evm sh[9021]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-clos
+  goose_sec: 
+  rx frames: 0   blackhole lines: 0
+  goose warnings/errors: 7
+
+=== N2-no-peer-cert-r4  (journal lines 8250-8754, 505 lines)
+  link: 2026-11-27T06:23:00+0000 am335x-evm sh[9432]: [2026-11-27 06:23:00.284884] [WARN] [GooseSecLinkConnectTask]: G
+  goose_sec: 
+  rx frames: 0   blackhole lines: 0
+  goose warnings/errors: 13
+
+=== N3-no-device-key-r4  (journal lines 8755-9220, 466 lines)
+  link: 2026-11-27T06:25:14+0000 am335x-evm sh[10209]: [2026-11-27 06:25:14.307353] [WARN] [GooseSecLinkConnectTask]: 
+  goose_sec: 
+  rx frames: 0   blackhole lines: 0
+  goose warnings/errors: 13
+
+=== W6-subscriber-not-trusted-r4  (journal lines 9221-9639, 419 lines)
+  link: 2026-11-27T06:27:36+0000 am335x-evm ts2500-config-verify[11067]:      app-verify: 拒绝启动 ARM 应用（fa
+  goose_sec: 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d;✅ 对端证书信任校验通过;✅ 握手签名验证通过;本端(订阅端) 会话密钥指纹(前8字节): 63907c9362ea69a0;
+  rx frames: 0   blackhole lines: 0
+  goose warnings/errors: 1
+
+=== L1-legacy-format-r2  (journal lines 9640-10031, 392 lines)
+  link: 2026-11-27T06:29:46+0000 am335x-evm sh[11492]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-clo
+  goose_sec: 
+  rx frames: 0   blackhole lines: 0
+  goose warnings/errors: 5
+
+=== T1-final-after-restore-r2  (journal lines 10032-11735, 1704 lines)
+  link: 2026-11-27T06:31:19+0000 am335x-evm sh[12344]: [2026-11-27 06:31:19.362225] [INFO] [GooseSecLinkConnectTask]: 
+  goose_sec: 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d;✅ 对端证书信任校验通过;✅ 握手签名验证通过;本端(订阅端) 会话密钥指纹(前8字节): a6be9e086fd0a837;
+  rx frames: 289   blackhole lines: 0
+  sqNum: 11..299 distinct=289 missing:  repeated: none
+  values: 515..1000 distinct=98 ; mismatches vs 515+5*(sqNum mod 98) = 0 ; sqNum 149-151 -> [149:770] [150:775] [151:780]
+  first rx: RX #1 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=11 value=570
+  last  rx: RX #289 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=299 value=540
+  listener lines: 290 (non-DSP: 1)
+    | 收到首帧 EMS_BSLD0/LLN0$GO$GocbVolt (APPID=4098, 数据集 1 个元素, 本机取第 0 个)
+  goose warnings/errors: 1
+
+=== L1-legacy-format-r2  (journal lines 11736-12958, 1223 lines)
+  link: 2026-11-27T06:36:44+0000 am335x-evm sh[14161]: [2026-11-27 06:36:44.097371] [INFO] [GooseSecLinkConnectTask]: 
+  goose_sec: 对端证书指纹 SHA256=33ebee0555e15d0edeb911094ff9c0f9cf3f9c9fefe8b597f44bb4eccfef981d;✅ 对端证书信任校验通过;✅ 握手签名验证通过;本端(订阅端) 会话密钥指纹(前8字节): 5abe6adf3f9cdea1;
+  rx frames: 293   blackhole lines: 0
+  sqNum: 7..299 distinct=293 missing:  repeated: none
+  values: 0..0 distinct=1 ; mismatches vs 515+5*(sqNum mod 98) = 293 ; sqNum 149-151 -> [149:0] [150:0] [151:0]
+  first rx: RX #1 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=7 value=0
+  last  rx: RX #293 EMS_BSLD0/LLN0$GO$GocbVolt APPID=4098 stNum=1 sqNum=299 value=0
+  listener lines: 294 (non-DSP: 1)
+    | 收到首帧 EMS_BSLD0/LLN0$GO$GocbVolt (APPID=4098, 数据集 1 个元素, 本机取第 0 个)
+  goose warnings/errors: 1

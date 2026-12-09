@@ -1,0 +1,73 @@
+# PCS (TS2500) subscriber .10 = 192.168.2.10 - configuration snapshot after the test
+# exported (UTC): 2026-11-27 06:39:31   uptime: 2695 s
+
+## firmware
+kernel cmdline root hash: 5f4cd3864c43109ae9cf38d93a87e7c5dfe425749ce036eae3a786a9cef99f41
+rootfs: /dev/dm-0 on / type ext4 (ro,relatime)
+uname: Linux 6.1.119-rt45-dirty armv7l
+  361a273a84cd61b4e3e550407c2fd157ce6d889594d0a3b307546bedf8910fa1  /home/root/arm_2.5mw_app
+  323d513576af9746a594f9cda2321b57f09b19c7ebff2ac13a07762e83ae1d4d  /home/root/pcs-web/build/pcs-web
+  b801a3e1d9f07212cc0fad111254e72dbcc0976f7d33dac3c8b1d6119ac45220  /usr/local/sbin/fw-install
+  701a75c6bc4cb199b0bcaca483980afaa9234c30f886f56bd5c3f37396fcdfd8  /usr/local/sbin/app-verify
+GOOSE sec module: 52964
+
+## GOOSE security mode (system_config.xml)
+    </SystemInfo>
+    <GooseSecurity>
+      <encrypt>1</encrypt>
+    </GooseSecurity>
+  </Config>
+
+## files and permissions
+  -rw-r--r-- root root 851 /home/root/gsec/enc.crt
+  -rw-r----- root TrinaSto 294 /home/root/gsec/enc.key
+  -rw-r----- root TrinaSto 802 /home/root/gsec/peer.crt
+  drwxr-x--- root TrinaSto 4096 ..  
+  -rw-r--r-- root root 2162 goose_ca.pem  
+  -rw-r--r-- root root 403 goose_crl.pem  
+  -rw-r--r-- root root 384 secctl-audit.log  
+
+## /home/root/gsec/enc.crt
+  subject=O = TrinaStorage, OU = TS2500, CN = TS2500-TS2782KBS01251021001
+  issuer=CN = TS2500 Prod GOOSE CA(NORTC), O = TrinaStorage, OU = TS2500
+  serial=749BFE8A9FD859D33DA8C5DDDB918BEFD508AE04
+  notBefore=Jan  1 00:00:00 2020 GMT
+  notAfter=Nov 26 01:31:57 2031 GMT
+  sha256 Fingerprint=7A:57:8A:8A:49:F3:FE:F8:79:67:A0:A0:8E:B9:8E:7A:B6:B2:94:BD:C0:87:E2:67:1F:4F:62:51:D4:0E:44:18
+  X509v3 Basic Constraints: critical
+      CA:FALSE
+  X509v3 Extended Key Usage: 
+      TLS Web Client Authentication, TLS Web Server Authentication
+  X509v3 Subject Alternative Name: 
+      IP Address:192.168.2.10, DNS:TS2782KBS01251021001
+## /home/root/gsec/peer.crt
+  subject=O = TrinaStorage, OU = TS2500, CN = TS2500-PUB216
+  issuer=CN = TS2500 Prod GOOSE CA(NORTC), O = TrinaStorage, OU = TS2500
+  serial=23C328D73266A41D1AAF03FBEE14649D91CE62E0
+  notBefore=Jan  1 00:00:00 2020 GMT
+  notAfter=Nov 25 06:14:31 2031 GMT
+  sha256 Fingerprint=33:EB:EE:05:55:E1:5D:0E:DE:B9:11:09:4F:F9:C0:F9:CF:3F:9C:9F:EF:E8:B5:97:F4:4B:B4:EC:CF:EF:98:1D
+  X509v3 Basic Constraints: critical
+      CA:FALSE
+  X509v3 Extended Key Usage: 
+      TLS Web Client Authentication, TLS Web Server Authentication
+  X509v3 Subject Alternative Name: 
+      IP Address:192.168.2.216
+
+## trusted CAs (goose_ca.pem)
+  subject=CN = TS2500 Root CA(NORTC), O = TrinaStorage, OU = TS2500|issuer=CN = TS2500 Root CA(NORTC), O = TrinaStorage, OU = TS2500|notBefore=Jan  1 00:00:00 2020 GMT|notAfter=Jan  1 00:00:00 2125 GMT|
+  subject=O = TrinaStorage, OU = TS2500, CN = TS2500 PCS-Web Issuing CA (NORTC)|issuer=CN = TS2500 Root CA(NORTC), O = TrinaStorage, OU = TS2500|notBefore=Jan  1 00:00:00 2020 GMT|notAfter=Nov  2 09:16:57 2036 GMT|
+  subject=CN = TS2500 Prod GOOSE CA(NORTC), O = TrinaStorage, OU = TS2500|issuer=CN = TS2500 Root CA(NORTC), O = TrinaStorage, OU = TS2500|notBefore=Jan  1 00:00:00 2020 GMT|notAfter=Jan  1 00:00:00 2125 GMT|
+## CRL (goose_crl.pem)
+  issuer=CN = TS2500 Prod GOOSE CA(NORTC), O = TrinaStorage, OU = TS2500
+  lastUpdate=Jan  1 00:00:00 2020 GMT
+  nextUpdate=Jan  1 00:00:00 2125 GMT
+   Serial Number: 42FB231997EC0EADEFCAD2396C93FF19BCD582FB  Revocation Date: Jan 1 00:00:00 2020 GMT 
+## allowlist (goose_peer_allow.txt):  entries
+
+## chain verification with the device's own CA / CRL files
+  /home/root/gsec/peer.crt: OK
+  /home/root/gsec/peer.crt: OK
+
+## firewall rule for GOOSE handshake (UDP 30001 from the publisher)
+  -A INPUT -s 192.168.2.216/32 -p udp -m udp --dport 30001 -m limit --limit 5/sec --limit-burst 10 -j ACCEPT

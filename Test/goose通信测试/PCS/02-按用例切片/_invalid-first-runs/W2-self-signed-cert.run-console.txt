@@ -1,0 +1,48 @@
+﻿host capture started 11/27/2026 09:47:01.ToUniversalTime().ToString('HH:mm:ss') pid=29604
+===== CASE W2-self-signed-cert  (start 2026-11-27 01:47:04 UTC) =====
+[fw-pre]
+[t0] 2026-11-27 01:47:09 UTC (business restarted, marker logged)
+[.216 capture] pid=1249 started=2026-11-27 01:47:35 tcpdump: listening on eth1, link-type EN10MB (Ethernet), sna
+----- publisher (.216): key=/home/root/w1test/w1.key cert=/home/root/w1test/w1.crt pass=w1 extra= -----
+  > [pub start] 2026-11-27 01:47:36
+  > 本端证书指纹 SHA256=dcc5ad87bfa1627ade42d7c94a13bf0d7a35ad14fac0e345b3cfbc6c3ebcd9ec
+  > [握手] 已发送 HELLO（577 字节），等待 ACK…
+  > [握手] 已发送 HELLO（577 字节），等待 ACK…
+  > [握手] 已发送 HELLO（576 字节），等待 ACK…
+  > [握手] 已发送 HELLO（577 字节），等待 ACK…
+  > [握手] 已发送 HELLO（578 字节），等待 ACK…
+  > [握手] 已发送 HELLO（577 字节），等待 ACK…
+  > [握手] 已发送 HELLO（578 字节），等待 ACK…
+  > [握手] 已发送 HELLO（577 字节），等待 ACK…
+  > [握手] 已发送 HELLO（577 字节），等待 ACK…
+  > [握手] 已发送 HELLO（576 字节），等待 ACK…
+  > ❌ 握手失败：未收到有效 ACK
+[.216 capture stopped] 2026-11-27 01:48:01 12 packets received by filter 0 packets dropped by kernel 
+[handshake lines since marker]
+  | 2026-11-27T01:47:06+0000 am335x-evm QWTEST[8908]: CASE W2-self-signed-cert BEGIN
+  | 2026-11-27T01:47:18+0000 am335x-evm sh[8949]: [2026-11-27 01:47:18.275052] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未落
+  | 2026-11-27T01:47:18+0000 am335x-evm sh[8949]: [2026-11-27 01:47:18.281860] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, �
+  | 2026-11-27T01:47:18+0000 am335x-evm sh[8949]: [goose_sec_link] APPID 白名单 7 项: 4096 4097[2026-11-27 01:47:18.286696] [INFO] [main]:system inint  success  ---------
+  | 2026-11-27T01:47:19+0000 am335x-evm sh[8949]: [goose_sec_link] 握手 socket 已绑定网口 eth1
+  | 2026-11-27T01:47:19+0000 am335x-evm sh[8949]: [goose_sec_link] 等待发布端握手（HELLO）…
+  | 2026-11-27T01:47:36+0000 am335x-evm sh[8949]: [goose_sec] ❌ 对端证书信任校验失败：self-signed certificate
+  | 2026-11-27T01:47:36+0000 am335x-evm sh[8949]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  | 2026-11-27T01:47:36+0000 am335x-evm ts2500-goose-sec[8949]: CT-016 goose_hs_fail src=216.2.168.192 fails=1/5
+  | 2026-11-27T01:47:37+0000 am335x-evm sh[8949]: [goose_sec] 对端证书指纹 SHA256=dcc5ad87bfa1627ade42d7c94a13bf0d7a35ad14fac0e345b3cfbc6c3ebcd9ec
+  | 2026-11-27T01:47:37+0000 am335x-evm sh[8949]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+  | 2026-11-27T01:47:38+0000 am335x-evm sh[8949]: [goose_sec] ❌ 对端证书信任校验失败：self-signed certificate
+  | 2026-11-27T01:47:38+0000 am335x-evm sh[8949]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  | 2026-11-27T01:47:38+0000 am335x-evm ts2500-goose-sec[8949]: CT-016 goose_hs_fail src=216.2.168.192 fails=2/5
+  | 2026-11-27T01:47:39+0000 am335x-evm sh[8949]: [goose_sec] 对端证书指纹 SHA256=dcc5ad87bfa1627ade42d7c94a13bf0d7a35ad14fac0e345b3cfbc6c3ebcd9ec
+  | 2026-11-27T01:47:40+0000 am335x-evm sh[8949]: [goose_sec] ❌ 对端证书信任校验失败：self-signed certificate
+  | 2026-11-27T01:47:40+0000 am335x-evm sh[8949]: [goose_sec_link] HELLO 处理失败（已丢弃）
+  | 2026-11-27T01:47:40+0000 am335x-evm ts2500-goose-sec[8949]: CT-016 goose_hs_fail src=216.2.168.192 fails=3/5
+[rx frames since marker] 0
+[blackhole events since marker] 1
+[firewall rule for the publisher] 1 line(s) with 30001; DROP rules: 0
+[.216 pcap] 6508 B, packets: 12 ; publisher console: 12 lines -> /tmp/qw_gt/out2/cap/W2-self-signed-cert.*
+===== END W2-self-signed-cert  2026-11-27 01:48:21 UTC =====
+host capture ended (exit ) 11/27/2026 09:48:25.ToUniversalTime().ToString('HH:mm:ss')
+host pcap: 516 bytes
+|---------------------------------|
+===================================

@@ -1,0 +1,523 @@
+# PCS subscriber (.10) journal slice for case 'W3-revoked-cert-r3' - lines 6869-7390 of 01-raw-logs/journal-full.log (total 12958 lines)
+2026-11-27T06:16:38+0000 am335x-evm QWTEST[7588]: CASE W3-revoked-cert-r3 BEGIN
+2026-11-27T06:16:38+0000 am335x-evm systemd[1]: mdioinit.service: Main process exited, code=killed, status=15/TERM
+2026-11-27T06:16:38+0000 am335x-evm systemd[1]: mdioinit.service: Killing process 6728 (arm_2.5mw_app) with signal SIGKILL.
+2026-11-27T06:16:38+0000 am335x-evm systemd[1]: mdioinit.service: Failed with result 'signal'.
+2026-11-27T06:16:38+0000 am335x-evm systemd[1]: Stopped Initialize MDIO registers at boot.
+2026-11-27T06:16:39+0000 am335x-evm systemd-journald[144]: Runtime Journal (/run/log/journal/8bfbda07c49c4e0cae7e81310b5a2133) is 14.4M, max 64.0M, 49.5M free.
+2026-11-27T06:16:39+0000 am335x-evm systemd-journald[144]: Received client request to rotate journal, rotating.
+2026-11-27T06:16:39+0000 am335x-evm systemd-journald[144]: Vacuuming done, freed 0B of archived journals from /run/log/journal/8bfbda07c49c4e0cae7e81310b5a2133.
+2026-11-27T06:16:39+0000 am335x-evm systemd[1]: audit-archive.service: Deactivated successfully.
+2026-11-27T06:16:39+0000 am335x-evm systemd[1]: Finished 归档认证事件到持久存储（IEC 62443-4-2 CR 6.1 / CR 2.8）.
+2026-11-27T06:16:41+0000 am335x-evm su[7578]: pam_unix(su:session): session closed for user root
+2026-11-27T06:16:41+0000 am335x-evm systemd[1]: Starting Initialize MDIO registers at boot...
+2026-11-27T06:16:41+0000 am335x-evm systemd[1]: session-c22.scope: Deactivated successfully.
+2026-11-27T06:16:41+0000 am335x-evm dropbear[7575]: Exit (ops) from <192.168.2.136:59224>: Disconnect received
+2026-11-27T06:16:41+0000 am335x-evm systemd[1]: dropbear@50-192.168.2.10:22-192.168.2.136:59224.service: Deactivated successfully.
+2026-11-27T06:16:41+0000 am335x-evm systemd-logind[305]: Session c22 logged out. Waiting for processes to exit.
+2026-11-27T06:16:41+0000 am335x-evm systemd-logind[305]: Removed session c22.
+2026-11-27T06:16:42+0000 am335x-evm app-verify[7640]: [fw_verify][INFO] [fw_verify] 固件/配置验签已启用: 算法=ECDSA-P256/SHA-256, 公钥指纹=be816b765c8b1a8751ffd91a9a507015d68ae3576fbd28c09d4393bf0a21c42a, 过渡放行=0
+2026-11-27T06:16:42+0000 am335x-evm app-verify[7640]: [fw_verify][INFO] [fw_verify] 验签通过: /etc/app-signing/manifest.txt (sig 70 字节, 公钥指纹 be816b765c8b1a87...)
+2026-11-27T06:16:43+0000 am335x-evm app-verify[7640]: [fw_verify][INFO] [fw_verify] 启动清单校验通过: /etc/app-signing/manifest.txt（154 个文件）
+2026-11-27T06:16:43+0000 am335x-evm app-verify[7640]: app-verify: ✅ ARM 应用软件校验通过，允许启动
+2026-11-27T06:16:48+0000 am335x-evm sh[7648]: sh: line 1: pkill: command not found
+2026-11-27T06:16:48+0000 am335x-evm sh[7651]: sh: line 1: pkill: command not found
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.715176] [INFO] ===== 应用启动 pid=7653 boot_id=eadd2627-473e-48c9-9a03-8b4b3e7b923f uptime=1332s 构建=Nov 26 2026 08:28:19（本行之后为本进程输出）=====
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.721504] [INFO] [ReadIpAddress]: read ip address 192.168.2.10
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.721763] [INFO] [SystemDataInit]: extern ip addr 192.168.2.10
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.728656] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.733037] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.733906] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.734044] [INFO] [SystemRoleCfg]: 解析系统角色：节点值=master
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.734140] [INFO] [SystemRoleCfg]: 系统角色：MASTER
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.734793] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.734874] [INFO] [FindAllXmlChild]: 查找子节点：找到Device节点5个
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.739384] [INFO] [ReadInnerEthernetCfgFromFile]: 所有以太网设备配置（共5个）：
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.739502] [INFO] [ReadInnerEthernetCfgFromFile]设备1：名称=jboard_dsp1，IP=192.168.1.15
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.739557] [INFO] [ReadInnerEthernetCfgFromFile]设备2：名称=jboard_dsp2，IP=192.168.1.18
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.739607] [INFO] [ReadInnerEthernetCfgFromFile]设备3：名称=system_dsp，IP=192.168.1.16
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.739655] [INFO] [ReadInnerEthernetCfgFromFile]设备4：名称=control_dsp，IP=192.168.1.17
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.739707] [INFO] [ReadInnerEthernetCfgFromFile]设备5：名称=ms_slaver1，IP=192.168.1.14
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.742693] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.742876] [INFO] [ReadSystemSn]: 解析系统序列号：节点值=CIDf55b9c79
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.779247] [INFO] [LoadLastTotals]: 支路0 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.781391] [INFO] IsSameDayWithToday: 2026-11-27 06:00:00 → 是今天
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.784170] [INFO] IsSameHourWithNow: 2026-11-27 06:00:00 → 是现在
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.785366] [ERROR] LoadLastTotals: 读取数据库数 据 [索引:753]
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   小时充电量: 0.00 | 小时放电量: 0.00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   日充电量: 0.00 | 日放电量: 0.00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   日充电时长: 0.00 | 日放电时长: 0.00 | 日运行时长: 14238.00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   总充电量: 0.00 | 总放电量: 0.00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   总充电时长: 0.00 | 总放电时长: 0.00 | 总运行时长: 289327.00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   最后记录小时: 6 | 时间戳: 2026-11-27 06:00:00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.799617] [INFO] [LoadLastTotals]: 支路1 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.802511] [INFO] IsSameDayWithToday: 2026-11-27 06:00:00 → 是今天
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.802698] [INFO] IsSameHourWithNow: 2026-11-27 06:00:00 → 是现在
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.802771] [ERROR] LoadLastTotals: 读取数据库数 据 [索引:754]
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   小时充电量: 0.00 | 小时放电量: 0.00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   日充电量: 0.00 | 日放电量: 0.00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   日充电时长: 0.00 | 日放电时长: 0.00 | 日运行时长: 14238.00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   总充电量: 0.00 | 总放电量: 0.00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   总充电时长: 0.00 | 总放电时长: 0.00 | 总运行时长: 289327.00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]:   最后记录小时: 6 | 时间戳: 2026-11-27 06:00:00
+2026-11-27T06:16:48+0000 am335x-evm sh[7653]: [2026-11-27 06:16:48.818813] [INFO] [InitSystemLogDatabase]: 3张表初始化成功
+2026-11-27T06:16:49+0000 am335x-evm sh[7649]: [session] restored 0 session(s) from /home/root/pcs-web/data/pcs_web_session.dat (format=v3(mac), expired=0, user_gone=0, bad=0, clamped=0, clock_odd=0)
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.193558] [INFO] [AlignPhcToSystem]: PHC 无法在本进程内写入（Operation not supported）⇒ 交由 root 服务开机对齐（相差 1795758877.2 秒）
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.197530] [INFO] [StartChildren]: ptp4l(pid=7658) 已启动（phc2sys 待锁定主钟后再起）, 配置角色=AUTO
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.199614] [INFO] [PtpTimeSyncStart]: PTP 对时监控已启动
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.204264] [INFO] [EmsEthernetServerTask]listening on 192.168.2.10:502 (maxConn=8, perIp=2, rate=8/s)
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.205164] [INFO] [EmsEthernetServerTask]白名单已载入 1 条（回环始终放行），文件 /etc/arm_2.5mw/modbus_whitelist.conf
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.205284] [INFO] [EmsEthernetServerTask]  ACL 192.168.2.136/32
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.207794] [WARN] [PtpMonitorTask]: 对时状态 启动中 -> 不可用, 角色=未确定, 偏移=0ns(REALTIME/PHC) 0ns(PHC/主钟), 伺服=0/0
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.216100] [INFO] [FindIpByName]: find ip by name control_dsp
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.219205] [INFO] [FindIpByName]: find ip by name system_dsp
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.222130] [INFO] [FindIpByName]: find ip by name jboard_dsp1
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.225067] [INFO] [FindIpByName]: find ip by name jboard_dsp2
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.234886] [INFO] [CreateEnergyCalculateTimer]: 能耗计算定时器线程创建成功
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.237787] [WARN] [ReadDeviceOrder]: 打不开 ./config/system_cfg/goose_device.cfg, 默认按第一台(device_order=0)处理
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.246126] [INFO] [ParseXmlConfig]: XML解析成功：根节点包含5个子节点
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.408998] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1333.354]: port 1: INITIALIZING to LISTENING on INIT_COMPLETE|
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.409179] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1333.354]: port 0: INITIALIZING to LISTENING on INIT_COMPLETE|
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.718834] [INFO] [GooseSubscriberInit]: GOOSE 私钥口令来源 = 设备绑定派生（eMMC CID，未落盘），设备指纹 1d4f30567d0663c9
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.726752] [INFO] [GooseSubscriberInit]: GOOSE 订阅完成, 本机 device_order=0, 共 7 个控制块, 安全模式=加密(AES-128-GCM)
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [GPIO] init ok: base=0x481AE000, pinMask=0x00000004
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.729991] [INFO] [BlackStartTask]: Black start task started
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [2026-11-27 06:16:49.730250] [INFO] [main]:system inint  success  --------------time:08:28:19  date:Nov 26 2026------------------
+2026-11-27T06:16:49+0000 am335x-evm sh[7653]: [goose_sec_link] APPID 白名单 7 项: 4096 4097 4098 4099 4100 4101 4102
+2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [2026-11-27 06:16:50.500831] [INFO] WriteToDb: 支路0 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [2026-11-27 06:16:50.502742] [INFO] WriteToDb: 支路0 找到上一次记录（ID=753，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [2026-11-27 06:16:50.542172] [INFO] WriteToDb: 支路0 更新上一次记录（ID=753，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [2026-11-27 06:16:50.568278] [INFO] WriteToDb: 支路0 写入数据库成功
+2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [2026-11-27 06:16:50.583372] [INFO] WriteToDb: 支路1 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [2026-11-27 06:16:50.585367] [INFO] WriteToDb: 支路1 找到上一次记录（ID=754，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [2026-11-27 06:16:50.594586] [INFO] WriteToDb: 支路1 更新上一次记录（ID=754，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [2026-11-27 06:16:50.622335] [INFO] WriteToDb: 支路1 写入数据库成功
+2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [goose_sec_link] 握手 socket 已绑定网口 eth1
+2026-11-27T06:16:50+0000 am335x-evm sh[7653]: [goose_sec_link] 等待发布端握手（HELLO）…
+2026-11-27T06:16:51+0000 am335x-evm systemd[1]: Stopping User Manager for UID 0...
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Activating special unit Exit the Session...
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Stopped target Main User Target.
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Stopped target Basic System.
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Stopped target Paths.
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Stopped target Sockets.
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Stopped target Timers.
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Closed D-Bus User Message Bus Socket.
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Removed slice User Application Slice.
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Reached target Shutdown.
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Finished Exit the Session.
+2026-11-27T06:16:51+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:16:51+0000 am335x-evm systemd[7535]: Reached target Exit the Session.
+2026-11-27T06:16:51+0000 am335x-evm systemd[7536]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8004 service=[systemd-user] terminal=[<unknown>] user=[root] ruser=[<unknown>] rhost=[<unknown>]
+2026-11-27T06:16:51+0000 am335x-evm systemd[1]: user@0.service: Deactivated successfully.
+2026-11-27T06:16:51+0000 am335x-evm systemd[1]: Stopped User Manager for UID 0.
+2026-11-27T06:16:52+0000 am335x-evm systemd[1]: Stopping User Runtime Directory /run/user/0...
+2026-11-27T06:16:52+0000 am335x-evm systemd[1]: run-user-0.mount: Deactivated successfully.
+2026-11-27T06:16:52+0000 am335x-evm systemd[1]: user-runtime-dir@0.service: Deactivated successfully.
+2026-11-27T06:16:52+0000 am335x-evm systemd[1]: Stopped User Runtime Directory /run/user/0.
+2026-11-27T06:16:52+0000 am335x-evm systemd[1]: Removed slice User Slice of UID 0.
+2026-11-27T06:16:53+0000 am335x-evm sh[7653]: [2026-11-27 06:16:53.483838] [INFO] [InsertExceptionLog]: 告警信息插入成功（类型：警告，异常码：7038）
+2026-11-27T06:16:53+0000 am335x-evm sh[7649]: [integrity] 模式=enforce 清单=307 个文件 被改=0 缺失=0 已自愈=0 清单外=0 耗时=4664ms
+2026-11-27T06:16:53+0000 am335x-evm sh[7649]: [boot] web server started: pid=7649 boot=1795760208
+2026-11-27T06:16:54+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:16:55+0000 am335x-evm sh[7653]: [2026-11-27 06:16:55.332082] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1339.300]: port 1: LISTENING to UNCALIBRATED on RS_SLAVE|
+2026-11-27T06:16:56+0000 am335x-evm systemd[1]: Starting TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）...
+2026-11-27T06:16:56+0000 am335x-evm systemd[1]: ts2500-secctl-guard.service: Deactivated successfully.
+2026-11-27T06:16:56+0000 am335x-evm systemd[1]: Finished TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）.
+2026-11-27T06:16:57+0000 am335x-evm sh[7653]: [2026-11-27 06:16:57.135616] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1341.023]: master offset    -638775 s0 freq -1000000 path delay     12426|
+2026-11-27T06:16:57+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:16:58+0000 am335x-evm sh[7653]: [2026-11-27 06:16:58.137380] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1342.023]: master offset    -665728 s1 freq -1000000 path delay     12426|
+2026-11-27T06:16:59+0000 am335x-evm sh[7653]: [2026-11-27 06:16:59.138951] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1343.023]: master offset     -26866 s2 freq -1000000 path delay     12426|
+2026-11-27T06:16:59+0000 am335x-evm sh[7653]: [2026-11-27 06:16:59.139127] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1343.024]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:16:59+0000 am335x-evm sh[7653]: [2026-11-27 06:16:59.194910] [INFO] [StartPhc2sys]: 已锁定外部主钟 ⇒ 启动 phc2sys(pid=7695)，系统钟将按 -S 1 一次跳齐外部时间
+2026-11-27T06:16:59+0000 am335x-evm sh[7653]: [2026-11-27 06:16:59.397040] [WARN] [PtpMonitorTask]: 对时状态 不可用 -> 启动中, 角色=从钟, 偏移=0ns(REALTIME/PHC) -26866ns(PHC/主钟), 伺服=2/0
+2026-11-27T06:16:59+0000 am335x-evm sh[7653]: [2026-11-27 06:16:59.998351] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1344.024]: master offset     -53723 s2 freq -1000000 path delay     12426|
+2026-11-27T06:17:00+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:01+0000 am335x-evm sh[7653]: [2026-11-27 06:17:01.000466] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1345.024]: master offset     -85662 s2 freq -1000000 path delay     17431|
+2026-11-27T06:17:01+0000 am335x-evm sh[7649]: [tls_key] 私钥已解密到内存（227 字节 PEM，iter=20000，全程未写入磁盘）
+2026-11-27T06:17:01+0000 am335x-evm systemd-resolved[509]: Clock change detected. Flushing caches.
+2026-11-27T06:17:02+0000 am335x-evm sh[7653]: [2026-11-27 06:17:02.003154] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1346.024]: master offset    -113010 s2 freq -1000000 path delay     17987|
+2026-11-27T06:17:03+0000 am335x-evm sh[7653]: [2026-11-27 06:17:03.004746] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1347.024]: master offset    -140510 s2 freq -1000000 path delay     18389|
+2026-11-27T06:17:03+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:04+0000 am335x-evm sh[7653]: [2026-11-27 06:17:04.006642] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1348.024]: master offset    -167287 s2 freq -1000000 path delay     18389|
+2026-11-27T06:17:05+0000 am335x-evm sh[7653]: [2026-11-27 06:17:05.008198] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1349.024]: master offset    -192549 s2 freq -1000000 path delay     16942|
+2026-11-27T06:17:06+0000 am335x-evm sh[7653]: [2026-11-27 06:17:06.009793] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1350.024]: master offset    -221046 s0 freq -1000000 path delay     18422|
+2026-11-27T06:17:06+0000 am335x-evm sh[7653]: [2026-11-27 06:17:06.010020] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1350.024]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:17:06+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:07+0000 am335x-evm sh[7653]: [2026-11-27 06:17:07.011538] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1351.024]: master offset    -247216 s0 freq -1000000 path delay     17879|
+2026-11-27T06:17:08+0000 am335x-evm sh[7653]: [2026-11-27 06:17:08.014576] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1352.025]: master offset    -274184 s1 freq -1000000 path delay     17879|
+2026-11-27T06:17:08+0000 am335x-evm sh[7653]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+2026-11-27T06:17:08+0000 am335x-evm sh[7653]: [goose_sec_link] HELLO 处理失败（已丢弃）
+2026-11-27T06:17:08+0000 am335x-evm ts2500-goose-sec[7653]: CT-016 goose_hs_fail src=216.2.168.192 fails=1/5
+2026-11-27T06:17:09+0000 am335x-evm sh[7653]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+2026-11-27T06:17:09+0000 am335x-evm sh[7653]: [goose_sec] 信任策略: CA=1 CRL=1 允许表=0(0 条)
+2026-11-27T06:17:09+0000 am335x-evm sh[7653]: [2026-11-27 06:17:09.016159] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1353.025]: master offset     -26955 s2 freq -1000000 path delay     17879|
+2026-11-27T06:17:09+0000 am335x-evm sh[7653]: [2026-11-27 06:17:09.016348] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1353.025]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:17:09+0000 am335x-evm systemd[1]: Starting TS2500 运行期业务健康看护（每 2 分钟探测一次）...
+2026-11-27T06:17:09+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:10+0000 am335x-evm sh[7653]: [2026-11-27 06:17:10.018084] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1354.025]: master offset     -53676 s2 freq -1000000 path delay     17879|
+2026-11-27T06:17:10+0000 am335x-evm sh[7653]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+2026-11-27T06:17:10+0000 am335x-evm sh[7653]: [goose_sec_link] HELLO 处理失败（已丢弃）
+2026-11-27T06:17:10+0000 am335x-evm ts2500-goose-sec[7653]: CT-016 goose_hs_fail src=216.2.168.192 fails=2/5
+2026-11-27T06:17:11+0000 am335x-evm sh[7653]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+2026-11-27T06:17:11+0000 am335x-evm sh[7653]: [2026-11-27 06:17:11.020267] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1355.025]: master offset     -81220 s2 freq -1000000 path delay     18550|
+2026-11-27T06:17:11+0000 am335x-evm ts2500-healthwatch[7835]: ℹ️ 业务正常，但 Web 界面异常（pcs-web=7649, 8080=未监听）—— 按设计不作为触发条件，仅记录
+2026-11-27T06:17:11+0000 am335x-evm systemd[1]: ts2500-healthwatch.service: Deactivated successfully.
+2026-11-27T06:17:11+0000 am335x-evm systemd[1]: Finished TS2500 运行期业务健康看护（每 2 分钟探测一次）.
+2026-11-27T06:17:12+0000 am335x-evm sh[7653]: [2026-11-27 06:17:12.022404] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1356.025]: master offset    -108181 s2 freq -1000000 path delay     18550|
+2026-11-27T06:17:12+0000 am335x-evm sh[7653]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+2026-11-27T06:17:12+0000 am335x-evm sh[7653]: [goose_sec_link] HELLO 处理失败（已丢弃）
+2026-11-27T06:17:12+0000 am335x-evm ts2500-goose-sec[7653]: CT-016 goose_hs_fail src=216.2.168.192 fails=3/5
+2026-11-27T06:17:12+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:13+0000 am335x-evm sh[7653]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+2026-11-27T06:17:13+0000 am335x-evm sh[7653]: [2026-11-27 06:17:13.023938] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1357.025]: master offset    -135254 s2 freq -1000000 path delay     18581|
+2026-11-27T06:17:14+0000 am335x-evm sh[7653]: [2026-11-27 06:17:14.025507] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1358.025]: master offset    -162216 s2 freq -1000000 path delay     18581|
+2026-11-27T06:17:14+0000 am335x-evm sh[7653]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+2026-11-27T06:17:14+0000 am335x-evm sh[7653]: [goose_sec_link] HELLO 处理失败（已丢弃）
+2026-11-27T06:17:14+0000 am335x-evm ts2500-goose-sec[7653]: CT-016 goose_hs_fail src=216.2.168.192 fails=4/5
+2026-11-27T06:17:15+0000 am335x-evm sh[7653]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+2026-11-27T06:17:15+0000 am335x-evm sh[7653]: [2026-11-27 06:17:15.026994] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1359.025]: master offset    -188865 s2 freq -1000000 path delay     18438|
+2026-11-27T06:17:15+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:16+0000 am335x-evm sh[7653]: [2026-11-27 06:17:16.028626] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1360.026]: master offset    -215863 s0 freq -1000000 path delay     18630|
+2026-11-27T06:17:16+0000 am335x-evm sh[7653]: [2026-11-27 06:17:16.030247] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1360.026]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:17:16+0000 am335x-evm sh[7653]: [goose_sec] ❌ 对端证书信任校验失败：证书已被吊销（CRL 命中）
+2026-11-27T06:17:16+0000 am335x-evm sh[7653]: [goose_sec_link] HELLO 处理失败（已丢弃）
+2026-11-27T06:17:16+0000 am335x-evm sh[7653]: [goose_sec_link] ⛔ 源 216.2.168.192 握手失败达阈值，黑洞 300 秒
+2026-11-27T06:17:16+0000 am335x-evm ts2500-goose-sec[7653]: CT-016 goose_hs_blackhole src=216.2.168.192 window=60s threshold=5 block=300s
+2026-11-27T06:17:17+0000 am335x-evm sh[7653]: [goose_sec] 对端证书指纹 SHA256=24d12d67fe1ae61bce978d1e5c892fd49991ac9ec35a7bb985145b8ee77e1f1f
+2026-11-27T06:17:17+0000 am335x-evm sh[7653]: [2026-11-27 06:17:17.031698] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1361.026]: master offset    -242671 s0 freq -1000000 path delay     18630|
+2026-11-27T06:17:18+0000 am335x-evm sh[7653]: [2026-11-27 06:17:18.033159] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1362.026]: master offset    -269233 s1 freq -1000000 path delay     18142|
+2026-11-27T06:17:18+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:19+0000 am335x-evm sh[7653]: [2026-11-27 06:17:19.034645] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1363.026]: master offset     -26902 s2 freq -1000000 path delay     18142|
+2026-11-27T06:17:19+0000 am335x-evm sh[7653]: [2026-11-27 06:17:19.034832] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1363.026]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:17:20+0000 am335x-evm sh[7653]: [2026-11-27 06:17:20.036283] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1364.026]: master offset     -54301 s2 freq -1000000 path delay     18563|
+2026-11-27T06:17:20+0000 am335x-evm sh[7653]: [goose_sec_link] 等待 HELLO 超时
+2026-11-27T06:17:20+0000 am335x-evm sh[7653]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-closed）
+2026-11-27T06:17:20+0000 am335x-evm sh[7653]: [2026-11-27 06:17:20.843103] [WARN] [GooseSecLinkConnectTask]: 与 EMS(发布端) 握手未成功，GOOSE 输入暂不可用（不影响其他功能），2 秒后重试
+2026-11-27T06:17:21+0000 am335x-evm sh[7653]: [2026-11-27 06:17:21.037926] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1365.026]: master offset     -81286 s2 freq -1000000 path delay     18563|
+2026-11-27T06:17:21+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:22+0000 am335x-evm sh[7653]: [2026-11-27 06:17:22.039479] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1366.026]: master offset    -108148 s2 freq -1000000 path delay     18760|
+2026-11-27T06:17:22+0000 am335x-evm sh[7653]: [goose_sec_link] 等待发布端握手（HELLO）…
+2026-11-27T06:17:23+0000 am335x-evm sh[7653]: [2026-11-27 06:17:23.041010] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1367.027]: master offset    -135201 s2 freq -1000000 path delay     18671|
+2026-11-27T06:17:24+0000 am335x-evm sh[7653]: [2026-11-27 06:17:24.042613] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1368.026]: master offset    -162020 s2 freq -1000000 path delay     18669|
+2026-11-27T06:17:24+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:25+0000 am335x-evm sh[7653]: [2026-11-27 06:17:25.044254] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1369.027]: master offset    -188443 s2 freq -1000000 path delay     18424|
+2026-11-27T06:17:26+0000 am335x-evm sh[7653]: [2026-11-27 06:17:26.045787] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1370.026]: master offset    -216432 s0 freq -1000000 path delay     19279|
+2026-11-27T06:17:26+0000 am335x-evm sh[7653]: [2026-11-27 06:17:26.047300] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1370.027]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:17:26+0000 am335x-evm systemd[1]: Starting TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）...
+2026-11-27T06:17:26+0000 am335x-evm systemd[1]: ts2500-secctl-guard.service: Deactivated successfully.
+2026-11-27T06:17:26+0000 am335x-evm systemd[1]: Finished TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）.
+2026-11-27T06:17:27+0000 am335x-evm sh[7653]: [2026-11-27 06:17:27.048965] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1371.027]: master offset    -243430 s0 freq -1000000 path delay     19279|
+2026-11-27T06:17:27+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:28+0000 am335x-evm sh[7653]: [2026-11-27 06:17:28.050451] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1372.027]: master offset    -270547 s1 freq -1000000 path delay     19494|
+2026-11-27T06:17:29+0000 am335x-evm sh[7653]: [2026-11-27 06:17:29.052070] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1373.027]: master offset     -26832 s2 freq -1000000 path delay     19494|
+2026-11-27T06:17:29+0000 am335x-evm sh[7653]: [2026-11-27 06:17:29.052246] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1373.027]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:17:30+0000 am335x-evm sh[7653]: [2026-11-27 06:17:30.053581] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1374.027]: master offset     -53665 s2 freq -1000000 path delay     19494|
+2026-11-27T06:17:30+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:31+0000 am335x-evm sh[7653]: [2026-11-27 06:17:31.054933] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1375.027]: master offset     -80184 s2 freq -1000000 path delay     19187|
+2026-11-27T06:17:32+0000 am335x-evm sh[7653]: [2026-11-27 06:17:32.056469] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1376.028]: master offset    -107102 s2 freq -1000000 path delay     19187|
+2026-11-27T06:17:33+0000 am335x-evm sh[7653]: [2026-11-27 06:17:33.057925] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1377.028]: master offset    -134283 s2 freq -1000000 path delay     19204|
+2026-11-27T06:17:33+0000 am335x-evm systemd[1]: SSH Key Generation was skipped because of a failed condition check (ConditionPathExists=!/etc/dropbear/dropbear_rsa_host_key).
+2026-11-27T06:17:33+0000 am335x-evm systemd[1]: Started SSH Per-Connection Server (192.168.2.136:54163).
+2026-11-27T06:17:33+0000 am335x-evm dropbear[7865]: Child connection from 192.168.2.136:54163
+2026-11-27T06:17:33+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:34+0000 am335x-evm sh[7653]: [2026-11-27 06:17:34.059810] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1378.028]: master offset    -160782 s2 freq -1000000 path delay     18865|
+2026-11-27T06:17:34+0000 am335x-evm dropbear[7865]: Password auth succeeded for 'ops' from 192.168.2.136:54163
+2026-11-27T06:17:34+0000 am335x-evm dropbear[7865]: Exit (ops) from <192.168.2.136:54163>: Disconnect received
+2026-11-27T06:17:34+0000 am335x-evm systemd[1]: dropbear@51-192.168.2.10:22-192.168.2.136:54163.service: Deactivated successfully.
+2026-11-27T06:17:34+0000 am335x-evm systemd[1]: SSH Key Generation was skipped because of a failed condition check (ConditionPathExists=!/etc/dropbear/dropbear_rsa_host_key).
+2026-11-27T06:17:34+0000 am335x-evm sh[7653]: [2026-11-27 06:17:34.260251] [WARN] [PtpMonitorTask]: 对时状态 启动中 -> 故障, 角色=从钟, 偏移=32738ns(REALTIME/PHC) -160782ns(PHC/主钟), 伺服=2/2
+2026-11-27T06:17:34+0000 am335x-evm systemd[1]: Started SSH Per-Connection Server (192.168.2.136:54165).
+2026-11-27T06:17:34+0000 am335x-evm dropbear[7871]: Child connection from 192.168.2.136:54165
+2026-11-27T06:17:35+0000 am335x-evm sh[7653]: [2026-11-27 06:17:35.065480] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1379.028]: master offset    -187841 s2 freq -1000000 path delay     18923|
+2026-11-27T06:17:35+0000 am335x-evm dropbear[7871]: Password auth succeeded for 'ops' from 192.168.2.136:54165
+2026-11-27T06:17:35+0000 am335x-evm su[7874]: pam_ts2500auth(su:auth): ts2500auth: PBKDF2 校验通过 user=root
+2026-11-27T06:17:35+0000 am335x-evm su[7874]: Successful su for root by ops
+2026-11-27T06:17:35+0000 am335x-evm su[7874]: + /dev/tty ops:root
+2026-11-27T06:17:35+0000 am335x-evm su[7874]: pam_unix(su:session): session opened for user root(uid=0) by (uid=1001)
+2026-11-27T06:17:36+0000 am335x-evm sh[7653]: [2026-11-27 06:17:36.067203] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1380.028]: master offset    -214582 s0 freq -1000000 path delay     18582|
+2026-11-27T06:17:36+0000 am335x-evm sh[7653]: [2026-11-27 06:17:36.067432] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1380.028]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:17:36+0000 am335x-evm systemd-logind[305]: New session c23 of user root.
+2026-11-27T06:17:36+0000 am335x-evm systemd[1]: Created slice User Slice of UID 0.
+2026-11-27T06:17:36+0000 am335x-evm systemd[1]: Starting User Runtime Directory /run/user/0...
+2026-11-27T06:17:36+0000 am335x-evm systemd[1]: Finished User Runtime Directory /run/user/0.
+2026-11-27T06:17:36+0000 am335x-evm systemd[1]: Starting User Manager for UID 0...
+2026-11-27T06:17:36+0000 am335x-evm systemd[7876]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8002 service=[systemd-user] terminal=[<unknown>] user=[root] ruser=[<unknown>] rhost=[<unknown>]
+2026-11-27T06:17:36+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:37+0000 am335x-evm sh[7653]: [2026-11-27 06:17:37.069457] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1381.028]: master offset    -241255 s0 freq -1000000 path delay     18582|
+2026-11-27T06:17:38+0000 am335x-evm sh[7653]: [2026-11-27 06:17:38.071187] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1382.028]: master offset    -267894 s1 freq -1000000 path delay     18311|
+2026-11-27T06:17:39+0000 am335x-evm sh[7653]: [2026-11-27 06:17:39.072850] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1383.028]: master offset     -26993 s2 freq -1000000 path delay     18311|
+2026-11-27T06:17:39+0000 am335x-evm sh[7653]: [2026-11-27 06:17:39.073096] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1383.029]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:17:39+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:40+0000 am335x-evm sh[7653]: [2026-11-27 06:17:40.074542] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1384.029]: master offset     -53332 s2 freq -1000000 path delay     17742|
+2026-11-27T06:17:41+0000 am335x-evm sh[7653]: [2026-11-27 06:17:41.077628] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1385.029]: master offset     -80848 s2 freq -1000000 path delay     18189|
+2026-11-27T06:17:42+0000 am335x-evm sh[7653]: [2026-11-27 06:17:42.079353] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1386.029]: master offset    -107582 s2 freq -1000000 path delay     18189|
+2026-11-27T06:17:42+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:43+0000 am335x-evm sh[7653]: [2026-11-27 06:17:43.081062] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1387.029]: master offset    -134265 s2 freq -1000000 path delay     17979|
+2026-11-27T06:17:43+0000 am335x-evm systemd[7876]: Queued start job for default target Main User Target.
+2026-11-27T06:17:43+0000 am335x-evm systemd[7876]: Created slice User Application Slice.
+2026-11-27T06:17:43+0000 am335x-evm systemd[7876]: Reached target Paths.
+2026-11-27T06:17:43+0000 am335x-evm systemd[7876]: Reached target Timers.
+2026-11-27T06:17:43+0000 am335x-evm systemd[7876]: Starting D-Bus User Message Bus Socket...
+2026-11-27T06:17:43+0000 am335x-evm systemd[7876]: Listening on D-Bus User Message Bus Socket.
+2026-11-27T06:17:43+0000 am335x-evm systemd[7876]: Reached target Sockets.
+2026-11-27T06:17:43+0000 am335x-evm systemd[7876]: Reached target Basic System.
+2026-11-27T06:17:43+0000 am335x-evm systemd[1]: Started User Manager for UID 0.
+2026-11-27T06:17:43+0000 am335x-evm systemd[7876]: Reached target Main User Target.
+2026-11-27T06:17:43+0000 am335x-evm systemd[7876]: Startup finished in 7.473s.
+2026-11-27T06:17:44+0000 am335x-evm systemd[1]: Started Session c23 of User root.
+2026-11-27T06:17:44+0000 am335x-evm sh[7653]: [2026-11-27 06:17:44.083105] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1388.029]: master offset    -160819 s2 freq -1000000 path delay     17655|
+2026-11-27T06:17:45+0000 am335x-evm sh[7653]: [2026-11-27 06:17:45.084890] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1389.029]: master offset    -187776 s2 freq -1000000 path delay     17655|
+2026-11-27T06:17:45+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:46+0000 am335x-evm sh[7653]: [2026-11-27 06:17:46.086983] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1390.029]: master offset    -213982 s0 freq -1000000 path delay     17071|
+2026-11-27T06:17:46+0000 am335x-evm sh[7653]: [2026-11-27 06:17:46.089229] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1390.029]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:17:47+0000 am335x-evm sh[7653]: [2026-11-27 06:17:47.090796] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1391.030]: master offset    -240848 s0 freq -1000000 path delay     16988|
+2026-11-27T06:17:48+0000 am335x-evm sh[7653]: [2026-11-27 06:17:48.092545] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1392.030]: master offset    -267476 s1 freq -1000000 path delay     16988|
+2026-11-27T06:17:48+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:49+0000 am335x-evm sh[7653]: [2026-11-27 06:17:49.094245] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1393.030]: master offset     -26950 s2 freq -1000000 path delay     16988|
+2026-11-27T06:17:49+0000 am335x-evm sh[7653]: [2026-11-27 06:17:49.094436] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1393.030]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:17:49+0000 am335x-evm sh[7653]: [2026-11-27 06:17:49.251381] [INFO] WriteToDb: 支路0 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:17:49+0000 am335x-evm sh[7653]: [2026-11-27 06:17:49.256391] [INFO] WriteToDb: 支路0 找到上一次记录（ID=753，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:17:49+0000 am335x-evm sh[7653]: [2026-11-27 06:17:49.297802] [INFO] WriteToDb: 支路0 更新上一次记录（ID=753，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:17:49+0000 am335x-evm sh[7653]: [2026-11-27 06:17:49.395565] [INFO] WriteToDb: 支路0 写入数据库成功
+2026-11-27T06:17:49+0000 am335x-evm sh[7653]: [2026-11-27 06:17:49.411592] [INFO] WriteToDb: 支路1 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:17:49+0000 am335x-evm sh[7653]: [2026-11-27 06:17:49.416082] [INFO] WriteToDb: 支路1 找到上一次记录（ID=754，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:17:49+0000 am335x-evm sh[7653]: [2026-11-27 06:17:49.429242] [INFO] WriteToDb: 支路1 更新上一次记录（ID=754，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:17:49+0000 am335x-evm sh[7653]: [2026-11-27 06:17:49.463565] [INFO] WriteToDb: 支路1 写入数据库成功
+2026-11-27T06:17:50+0000 am335x-evm sh[7653]: [2026-11-27 06:17:50.095920] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1394.030]: master offset     -53680 s2 freq -1000000 path delay     16937|
+2026-11-27T06:17:51+0000 am335x-evm sh[7653]: [2026-11-27 06:17:51.097751] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1395.030]: master offset     -81143 s2 freq -1000000 path delay     17458|
+2026-11-27T06:17:51+0000 am335x-evm su[7874]: pam_unix(su:session): session closed for user root
+2026-11-27T06:17:51+0000 am335x-evm systemd-logind[305]: Session c23 logged out. Waiting for processes to exit.
+2026-11-27T06:17:51+0000 am335x-evm systemd[1]: session-c23.scope: Deactivated successfully.
+2026-11-27T06:17:51+0000 am335x-evm systemd-logind[305]: Removed session c23.
+2026-11-27T06:17:51+0000 am335x-evm dropbear[7871]: Exit (ops) from <192.168.2.136:54165>: Exited normally
+2026-11-27T06:17:51+0000 am335x-evm systemd[1]: dropbear@52-192.168.2.10:22-192.168.2.136:54165.service: Deactivated successfully.
+2026-11-27T06:17:52+0000 am335x-evm sh[7653]: [2026-11-27 06:17:52.099610] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1396.030]: master offset    -108237 s2 freq -1000000 path delay     17527|
+2026-11-27T06:17:52+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:52+0000 am335x-evm sh[7653]: [goose_sec_link] 等待 HELLO 超时
+2026-11-27T06:17:52+0000 am335x-evm sh[7653]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-closed）
+2026-11-27T06:17:52+0000 am335x-evm sh[7653]: [2026-11-27 06:17:52.571104] [WARN] [GooseSecLinkConnectTask]: 与 EMS(发布端) 握手未成功，GOOSE 输入暂不可用（不影响其他功能），4 秒后重试
+2026-11-27T06:17:53+0000 am335x-evm sh[7653]: [2026-11-27 06:17:53.101299] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1397.031]: master offset    -134854 s2 freq -1000000 path delay     17527|
+2026-11-27T06:17:54+0000 am335x-evm sh[7653]: [2026-11-27 06:17:54.102743] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1398.030]: master offset    -162132 s2 freq -1000000 path delay     17699|
+2026-11-27T06:17:55+0000 am335x-evm sh[7653]: [2026-11-27 06:17:55.104309] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1399.030]: master offset    -188753 s2 freq -1000000 path delay     17699|
+2026-11-27T06:17:55+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:56+0000 am335x-evm sh[7653]: [2026-11-27 06:17:56.105829] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1400.031]: master offset    -216162 s0 freq -1000000 path delay     17923|
+2026-11-27T06:17:56+0000 am335x-evm sh[7653]: [2026-11-27 06:17:56.106107] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1400.031]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:17:56+0000 am335x-evm sh[7653]: [goose_sec_link] 等待发布端握手（HELLO）…
+2026-11-27T06:17:56+0000 am335x-evm systemd[1]: Starting TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）...
+2026-11-27T06:17:57+0000 am335x-evm systemd[1]: ts2500-secctl-guard.service: Deactivated successfully.
+2026-11-27T06:17:57+0000 am335x-evm systemd[1]: Finished TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）.
+2026-11-27T06:17:57+0000 am335x-evm sh[7653]: [2026-11-27 06:17:57.107577] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1401.031]: master offset    -242628 s0 freq -1000000 path delay     17923|
+2026-11-27T06:17:58+0000 am335x-evm sh[7653]: [2026-11-27 06:17:58.109094] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1402.031]: master offset    -270047 s1 freq -1000000 path delay     18393|
+2026-11-27T06:17:58+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:17:59+0000 am335x-evm sh[7653]: [2026-11-27 06:17:59.110619] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1403.031]: master offset     -26793 s2 freq -1000000 path delay     18393|
+2026-11-27T06:17:59+0000 am335x-evm sh[7653]: [2026-11-27 06:17:59.112249] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1403.031]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:18:00+0000 am335x-evm sh[7653]: [2026-11-27 06:18:00.113686] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1404.031]: master offset     -53313 s2 freq -1000000 path delay     18116|
+2026-11-27T06:18:00+0000 am335x-evm systemd[1]: SSH Key Generation was skipped because of a failed condition check (ConditionPathExists=!/etc/dropbear/dropbear_rsa_host_key).
+2026-11-27T06:18:00+0000 am335x-evm systemd[1]: Started SSH Per-Connection Server (192.168.2.136:54203).
+2026-11-27T06:18:00+0000 am335x-evm dropbear[7938]: Child connection from 192.168.2.136:54203
+2026-11-27T06:18:01+0000 am335x-evm sh[7653]: [2026-11-27 06:18:01.115216] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1405.032]: master offset     -81051 s2 freq -1000000 path delay     18661|
+2026-11-27T06:18:01+0000 am335x-evm dropbear[7938]: Password auth succeeded for 'ops' from 192.168.2.136:54203
+2026-11-27T06:18:01+0000 am335x-evm dropbear[7938]: Exit (ops) from <192.168.2.136:54203>: Disconnect received
+2026-11-27T06:18:01+0000 am335x-evm systemd[1]: dropbear@53-192.168.2.10:22-192.168.2.136:54203.service: Deactivated successfully.
+2026-11-27T06:18:01+0000 am335x-evm systemd[1]: Stopping User Manager for UID 0...
+2026-11-27T06:18:01+0000 am335x-evm systemd[1]: SSH Key Generation was skipped because of a failed condition check (ConditionPathExists=!/etc/dropbear/dropbear_rsa_host_key).
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Activating special unit Exit the Session...
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Stopped target Main User Target.
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Stopped target Basic System.
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Stopped target Paths.
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Stopped target Sockets.
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Stopped target Timers.
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Closed D-Bus User Message Bus Socket.
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Removed slice User Application Slice.
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Reached target Shutdown.
+2026-11-27T06:18:01+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Finished Exit the Session.
+2026-11-27T06:18:01+0000 am335x-evm systemd[1]: Started SSH Per-Connection Server (192.168.2.136:54205).
+2026-11-27T06:18:01+0000 am335x-evm systemd[7876]: Reached target Exit the Session.
+2026-11-27T06:18:01+0000 am335x-evm dropbear[7945]: Child connection from 192.168.2.136:54205
+2026-11-27T06:18:01+0000 am335x-evm systemd[7877]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8004 service=[systemd-user] terminal=[<unknown>] user=[root] ruser=[<unknown>] rhost=[<unknown>]
+2026-11-27T06:18:01+0000 am335x-evm systemd[1]: user@0.service: Deactivated successfully.
+2026-11-27T06:18:01+0000 am335x-evm systemd[1]: Stopped User Manager for UID 0.
+2026-11-27T06:18:01+0000 am335x-evm systemd[1]: Stopping User Runtime Directory /run/user/0...
+2026-11-27T06:18:02+0000 am335x-evm systemd[1]: run-user-0.mount: Deactivated successfully.
+2026-11-27T06:18:02+0000 am335x-evm systemd[1]: user-runtime-dir@0.service: Deactivated successfully.
+2026-11-27T06:18:02+0000 am335x-evm systemd[1]: Stopped User Runtime Directory /run/user/0.
+2026-11-27T06:18:02+0000 am335x-evm sh[7653]: [2026-11-27 06:18:02.117194] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1406.032]: master offset    -107861 s2 freq -1000000 path delay     18661|
+2026-11-27T06:18:02+0000 am335x-evm systemd[1]: Removed slice User Slice of UID 0.
+2026-11-27T06:18:02+0000 am335x-evm dropbear[7945]: Password auth succeeded for 'ops' from 192.168.2.136:54205
+2026-11-27T06:18:03+0000 am335x-evm sh[7653]: [2026-11-27 06:18:03.119573] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1407.032]: master offset    -134565 s2 freq -1000000 path delay     18492|
+2026-11-27T06:18:03+0000 am335x-evm su[7948]: pam_ts2500auth(su:auth): ts2500auth: PBKDF2 校验通过 user=root
+2026-11-27T06:18:03+0000 am335x-evm su[7948]: Successful su for root by ops
+2026-11-27T06:18:03+0000 am335x-evm su[7948]: + /dev/tty ops:root
+2026-11-27T06:18:03+0000 am335x-evm su[7948]: pam_unix(su:session): session opened for user root(uid=0) by (uid=1001)
+2026-11-27T06:18:03+0000 am335x-evm systemd-logind[305]: New session c24 of user root.
+2026-11-27T06:18:03+0000 am335x-evm systemd[1]: Created slice User Slice of UID 0.
+2026-11-27T06:18:03+0000 am335x-evm systemd[1]: Starting User Runtime Directory /run/user/0...
+2026-11-27T06:18:03+0000 am335x-evm systemd[1]: Finished User Runtime Directory /run/user/0.
+2026-11-27T06:18:03+0000 am335x-evm systemd[1]: Starting User Manager for UID 0...
+2026-11-27T06:18:03+0000 am335x-evm systemd[7952]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8002 service=[systemd-user] terminal=[<unknown>] user=[root] ruser=[<unknown>] rhost=[<unknown>]
+2026-11-27T06:18:04+0000 am335x-evm sh[7653]: [2026-11-27 06:18:04.123597] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1408.032]: master offset    -161735 s2 freq -1000000 path delay     18938|
+2026-11-27T06:18:04+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:05+0000 am335x-evm sh[7653]: [2026-11-27 06:18:05.125456] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1409.032]: master offset    -188681 s2 freq -1000000 path delay     18938|
+2026-11-27T06:18:06+0000 am335x-evm sh[7653]: [2026-11-27 06:18:06.127833] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1410.032]: master offset    -215259 s0 freq -1000000 path delay     18711|
+2026-11-27T06:18:06+0000 am335x-evm sh[7653]: [2026-11-27 06:18:06.128447] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1410.032]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:18:07+0000 am335x-evm sh[7653]: [2026-11-27 06:18:07.131800] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1411.032]: master offset    -242216 s0 freq -1000000 path delay     18711|
+2026-11-27T06:18:07+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:08+0000 am335x-evm sh[7653]: [2026-11-27 06:18:08.134620] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1412.033]: master offset    -269169 s1 freq -1000000 path delay     18711|
+2026-11-27T06:18:09+0000 am335x-evm sh[7653]: [2026-11-27 06:18:09.138228] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1413.033]: master offset     -26793 s2 freq -1000000 path delay     18711|
+2026-11-27T06:18:09+0000 am335x-evm sh[7653]: [2026-11-27 06:18:09.138462] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1413.033]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:18:10+0000 am335x-evm sh[7653]: [2026-11-27 06:18:10.140095] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1414.033]: master offset     -53663 s2 freq -1000000 path delay     18711|
+2026-11-27T06:18:10+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:11+0000 am335x-evm sh[7653]: [2026-11-27 06:18:11.142046] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1415.033]: master offset     -80385 s2 freq -1000000 path delay     18655|
+2026-11-27T06:18:11+0000 am335x-evm systemd[7952]: Queued start job for default target Main User Target.
+2026-11-27T06:18:11+0000 am335x-evm systemd[7952]: Created slice User Application Slice.
+2026-11-27T06:18:11+0000 am335x-evm systemd[7952]: Reached target Paths.
+2026-11-27T06:18:11+0000 am335x-evm systemd[7952]: Reached target Timers.
+2026-11-27T06:18:11+0000 am335x-evm systemd[7952]: Starting D-Bus User Message Bus Socket...
+2026-11-27T06:18:11+0000 am335x-evm systemd[7952]: Listening on D-Bus User Message Bus Socket.
+2026-11-27T06:18:11+0000 am335x-evm systemd[7952]: Reached target Sockets.
+2026-11-27T06:18:11+0000 am335x-evm systemd[7952]: Reached target Basic System.
+2026-11-27T06:18:11+0000 am335x-evm systemd[1]: Started User Manager for UID 0.
+2026-11-27T06:18:11+0000 am335x-evm systemd[7952]: Reached target Main User Target.
+2026-11-27T06:18:11+0000 am335x-evm systemd[7952]: Startup finished in 7.500s.
+2026-11-27T06:18:11+0000 am335x-evm systemd[1]: Started Session c24 of User root.
+2026-11-27T06:18:11+0000 am335x-evm su[7948]: pam_unix(su:session): session closed for user root
+2026-11-27T06:18:11+0000 am335x-evm systemd-logind[305]: Session c24 logged out. Waiting for processes to exit.
+2026-11-27T06:18:11+0000 am335x-evm systemd[1]: session-c24.scope: Deactivated successfully.
+2026-11-27T06:18:11+0000 am335x-evm systemd-logind[305]: Removed session c24.
+2026-11-27T06:18:11+0000 am335x-evm dropbear[7945]: Exit (ops) from <192.168.2.136:54205>: Exited normally
+2026-11-27T06:18:12+0000 am335x-evm systemd[1]: dropbear@54-192.168.2.10:22-192.168.2.136:54205.service: Deactivated successfully.
+2026-11-27T06:18:12+0000 am335x-evm sh[7653]: [2026-11-27 06:18:12.144079] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1416.033]: master offset    -107158 s2 freq -1000000 path delay     18655|
+2026-11-27T06:18:13+0000 am335x-evm sh[7653]: [2026-11-27 06:18:13.145584] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1417.033]: master offset    -133705 s2 freq -1000000 path delay     18353|
+2026-11-27T06:18:13+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:14+0000 am335x-evm sh[7653]: [2026-11-27 06:18:14.147848] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1418.033]: master offset    -159969 s2 freq -1000000 path delay     17684|
+2026-11-27T06:18:15+0000 am335x-evm sh[7653]: [2026-11-27 06:18:15.149544] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1419.033]: master offset    -186894 s2 freq -1000000 path delay     17604|
+2026-11-27T06:18:16+0000 am335x-evm sh[7653]: [2026-11-27 06:18:16.151819] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1420.033]: master offset    -213660 s0 freq -1000000 path delay     17604|
+2026-11-27T06:18:16+0000 am335x-evm sh[7653]: [2026-11-27 06:18:16.152075] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1420.033]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:18:16+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:17+0000 am335x-evm sh[7653]: [2026-11-27 06:18:17.153629] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1421.033]: master offset    -240505 s0 freq -1000000 path delay     17604|
+2026-11-27T06:18:18+0000 am335x-evm sh[7653]: [2026-11-27 06:18:18.155226] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1422.034]: master offset    -267211 s1 freq -1000000 path delay     17781|
+2026-11-27T06:18:19+0000 am335x-evm sh[7653]: [2026-11-27 06:18:19.156861] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1423.034]: master offset     -27005 s2 freq -1000000 path delay     17781|
+2026-11-27T06:18:19+0000 am335x-evm sh[7653]: [2026-11-27 06:18:19.157146] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1423.035]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:18:19+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:20+0000 am335x-evm sh[7653]: [2026-11-27 06:18:20.158590] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1424.034]: master offset     -53766 s2 freq -1000000 path delay     17601|
+2026-11-27T06:18:21+0000 am335x-evm sh[7653]: [2026-11-27 06:18:21.160217] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1425.034]: master offset     -80631 s2 freq -1000000 path delay     17601|
+2026-11-27T06:18:22+0000 am335x-evm systemd[1]: Stopping User Manager for UID 0...
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Activating special unit Exit the Session...
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Stopped target Main User Target.
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Stopped target Basic System.
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Stopped target Paths.
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Stopped target Sockets.
+2026-11-27T06:18:22+0000 am335x-evm sh[7653]: [2026-11-27 06:18:22.161901] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1426.034]: master offset    -107595 s2 freq -1000000 path delay     17703|
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Stopped target Timers.
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Closed D-Bus User Message Bus Socket.
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Removed slice User Application Slice.
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Reached target Shutdown.
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Finished Exit the Session.
+2026-11-27T06:18:22+0000 am335x-evm systemd[7952]: Reached target Exit the Session.
+2026-11-27T06:18:22+0000 am335x-evm systemd[7953]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8004 service=[systemd-user] terminal=[<unknown>] user=[root] ruser=[<unknown>] rhost=[<unknown>]
+2026-11-27T06:18:22+0000 am335x-evm systemd[1]: user@0.service: Deactivated successfully.
+2026-11-27T06:18:22+0000 am335x-evm systemd[1]: Stopped User Manager for UID 0.
+2026-11-27T06:18:22+0000 am335x-evm systemd[1]: Stopping User Runtime Directory /run/user/0...
+2026-11-27T06:18:22+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:22+0000 am335x-evm systemd[1]: run-user-0.mount: Deactivated successfully.
+2026-11-27T06:18:22+0000 am335x-evm systemd[1]: user-runtime-dir@0.service: Deactivated successfully.
+2026-11-27T06:18:22+0000 am335x-evm systemd[1]: Stopped User Runtime Directory /run/user/0.
+2026-11-27T06:18:22+0000 am335x-evm systemd[1]: Removed slice User Slice of UID 0.
+2026-11-27T06:18:23+0000 am335x-evm sh[7653]: [2026-11-27 06:18:23.163977] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1427.034]: master offset    -134300 s2 freq -1000000 path delay     17703|
+2026-11-27T06:18:24+0000 am335x-evm sh[7653]: [2026-11-27 06:18:24.165575] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1428.035]: master offset    -160789 s2 freq -1000000 path delay     17243|
+2026-11-27T06:18:24+0000 am335x-evm sh[7653]: [2026-11-27 06:18:24.768872] [INFO] [InsertExceptionLog]: 告警信息插入成功（类型：警告，异常码：7072）
+2026-11-27T06:18:24+0000 am335x-evm sh[7653]: [2026-11-27 06:18:24.833290] [INFO] [InsertExceptionLog]: 告警信息插入成功（类型：警告，异常码：7104）
+2026-11-27T06:18:25+0000 am335x-evm sh[7653]: [2026-11-27 06:18:25.167069] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1429.035]: master offset    -187586 s2 freq -1000000 path delay     17243|
+2026-11-27T06:18:25+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:26+0000 am335x-evm sh[7653]: [2026-11-27 06:18:26.168714] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1430.035]: master offset    -214429 s0 freq -1000000 path delay     17208|
+2026-11-27T06:18:26+0000 am335x-evm sh[7653]: [2026-11-27 06:18:26.168903] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1430.035]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:18:26+0000 am335x-evm sh[7653]: [goose_sec_link] 等待 HELLO 超时
+2026-11-27T06:18:26+0000 am335x-evm sh[7653]: [goose_sec_link] 握手失败 —— 不启动收帧（fail-closed）
+2026-11-27T06:18:26+0000 am335x-evm sh[7653]: [2026-11-27 06:18:26.811114] [WARN] [GooseSecLinkConnectTask]: 与 EMS(发布端) 握手未成功，GOOSE 输入暂不可用（不影响其他功能），8 秒后重试
+2026-11-27T06:18:27+0000 am335x-evm sh[7653]: [2026-11-27 06:18:27.170475] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1431.035]: master offset    -241222 s0 freq -1000000 path delay     17208|
+2026-11-27T06:18:27+0000 am335x-evm systemd[1]: Starting TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）...
+2026-11-27T06:18:27+0000 am335x-evm systemd[1]: ts2500-secctl-guard.service: Deactivated successfully.
+2026-11-27T06:18:27+0000 am335x-evm systemd[1]: Finished TS2500 特权组件存在性守卫（备份/恢复/升级后自愈）.
+2026-11-27T06:18:28+0000 am335x-evm sh[7653]: [2026-11-27 06:18:28.172157] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1432.037]: master offset    -268473 s1 freq -1000000 path delay     17409|
+2026-11-27T06:18:28+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:29+0000 am335x-evm sh[7653]: [2026-11-27 06:18:29.173728] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1433.038]: master offset     -26809 s2 freq -1000000 path delay     17409|
+2026-11-27T06:18:29+0000 am335x-evm sh[7653]: [2026-11-27 06:18:29.174003] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1433.038]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:18:30+0000 am335x-evm sh[7653]: [2026-11-27 06:18:30.175315] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1434.038]: master offset     -53803 s2 freq -1000000 path delay     17453|
+2026-11-27T06:18:31+0000 am335x-evm sh[7653]: [2026-11-27 06:18:31.177603] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1435.038]: master offset     -80725 s2 freq -1000000 path delay     17575|
+2026-11-27T06:18:31+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:31+0000 am335x-evm sh[7653]: [2026-11-27 06:18:31.979049] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1436.038]: master offset    -107443 s2 freq -1000000 path delay     17575|
+2026-11-27T06:18:32+0000 am335x-evm sh[7653]: [2026-11-27 06:18:32.980732] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1437.038]: master offset    -134099 s2 freq -1000000 path delay     17281|
+2026-11-27T06:18:33+0000 am335x-evm sh[7653]: [2026-11-27 06:18:33.982223] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1438.038]: master offset    -161179 s2 freq -1000000 path delay     17561|
+2026-11-27T06:18:34+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:34+0000 am335x-evm sh[7653]: [goose_sec_link] 等待发布端握手（HELLO）…
+2026-11-27T06:18:34+0000 am335x-evm sh[7653]: [2026-11-27 06:18:34.983805] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1439.038]: master offset    -187976 s2 freq -1000000 path delay     17561|
+2026-11-27T06:18:35+0000 am335x-evm sh[7653]: [2026-11-27 06:18:35.985403] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1440.038]: master offset    -214308 s0 freq -1000000 path delay     16863|
+2026-11-27T06:18:35+0000 am335x-evm sh[7653]: [2026-11-27 06:18:35.985585] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1440.039]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:18:36+0000 am335x-evm sh[7653]: [2026-11-27 06:18:36.987025] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1441.039]: master offset    -241533 s0 freq -1000000 path delay     17215|
+2026-11-27T06:18:37+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:37+0000 am335x-evm sh[7653]: [2026-11-27 06:18:37.988625] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1442.039]: master offset    -268391 s1 freq -1000000 path delay     17120|
+2026-11-27T06:18:38+0000 am335x-evm sh[7653]: [2026-11-27 06:18:38.990078] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1443.039]: master offset     -26714 s2 freq -1000000 path delay     17120|
+2026-11-27T06:18:38+0000 am335x-evm sh[7653]: [2026-11-27 06:18:38.990260] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1443.039]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:18:39+0000 am335x-evm sh[7653]: [2026-11-27 06:18:39.992615] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1444.039]: master offset     -54090 s2 freq -1000000 path delay     17470|
+2026-11-27T06:18:40+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:40+0000 am335x-evm sh[7653]: [2026-11-27 06:18:40.994131] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1445.039]: master offset     -80672 s2 freq -1000000 path delay     17340|
+2026-11-27T06:18:41+0000 am335x-evm sh[7653]: [2026-11-27 06:18:41.995711] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1446.039]: master offset    -107405 s2 freq -1000000 path delay     17263|
+2026-11-27T06:18:42+0000 am335x-evm sh[7653]: [2026-11-27 06:18:42.997181] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1447.040]: master offset    -134536 s2 freq -1000000 path delay     17349|
+2026-11-27T06:18:43+0000 am335x-evm systemd[1]: SSH Key Generation was skipped because of a failed condition check (ConditionPathExists=!/etc/dropbear/dropbear_rsa_host_key).
+2026-11-27T06:18:43+0000 am335x-evm systemd[1]: Started SSH Per-Connection Server (192.168.2.136:60213).
+2026-11-27T06:18:43+0000 am335x-evm dropbear[8012]: Child connection from 192.168.2.136:60213
+2026-11-27T06:18:43+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:43+0000 am335x-evm dropbear[8012]: Password auth succeeded for 'ops' from 192.168.2.136:60213
+2026-11-27T06:18:43+0000 am335x-evm dropbear[8012]: Exit (ops) from <192.168.2.136:60213>: Disconnect received
+2026-11-27T06:18:43+0000 am335x-evm systemd[1]: dropbear@55-192.168.2.10:22-192.168.2.136:60213.service: Deactivated successfully.
+2026-11-27T06:18:43+0000 am335x-evm systemd[1]: SSH Key Generation was skipped because of a failed condition check (ConditionPathExists=!/etc/dropbear/dropbear_rsa_host_key).
+2026-11-27T06:18:43+0000 am335x-evm sh[7653]: [2026-11-27 06:18:43.999149] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1448.040]: master offset    -161429 s2 freq -1000000 path delay     17349|
+2026-11-27T06:18:44+0000 am335x-evm systemd[1]: Started SSH Per-Connection Server (192.168.2.136:60215).
+2026-11-27T06:18:44+0000 am335x-evm dropbear[8017]: Child connection from 192.168.2.136:60215
+2026-11-27T06:18:44+0000 am335x-evm dropbear[8017]: Password auth succeeded for 'ops' from 192.168.2.136:60215
+2026-11-27T06:18:45+0000 am335x-evm sh[7653]: [2026-11-27 06:18:45.000775] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1449.040]: master offset    -188432 s2 freq -1000000 path delay     17378|
+2026-11-27T06:18:45+0000 am335x-evm su[8021]: pam_ts2500auth(su:auth): ts2500auth: PBKDF2 校验通过 user=root
+2026-11-27T06:18:45+0000 am335x-evm su[8021]: Successful su for root by ops
+2026-11-27T06:18:45+0000 am335x-evm su[8021]: + /dev/tty ops:root
+2026-11-27T06:18:45+0000 am335x-evm su[8021]: pam_unix(su:session): session opened for user root(uid=0) by (uid=1001)
+2026-11-27T06:18:45+0000 am335x-evm systemd-logind[305]: New session c25 of user root.
+2026-11-27T06:18:45+0000 am335x-evm systemd[1]: Created slice User Slice of UID 0.
+2026-11-27T06:18:45+0000 am335x-evm systemd[1]: Starting User Runtime Directory /run/user/0...
+2026-11-27T06:18:45+0000 am335x-evm systemd[1]: Finished User Runtime Directory /run/user/0.
+2026-11-27T06:18:46+0000 am335x-evm sh[7653]: [2026-11-27 06:18:46.002814] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1450.040]: master offset    -215080 s0 freq -1000000 path delay     17378|
+2026-11-27T06:18:46+0000 am335x-evm sh[7653]: [2026-11-27 06:18:46.003322] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1450.040]: port 1: SLAVE to UNCALIBRATED on SYNCHRONIZATION_FAULT|
+2026-11-27T06:18:46+0000 am335x-evm systemd[1]: Starting User Manager for UID 0...
+2026-11-27T06:18:46+0000 am335x-evm systemd[8023]: pam_warn(systemd-user:setcred): function=[pam_sm_setcred] flags=0x8002 service=[systemd-user] terminal=[<unknown>] user=[root] ruser=[<unknown>] rhost=[<unknown>]
+2026-11-27T06:18:46+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:47+0000 am335x-evm sh[7653]: [2026-11-27 06:18:47.005706] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1451.040]: master offset    -241889 s0 freq -1000000 path delay     17378|
+2026-11-27T06:18:48+0000 am335x-evm sh[7653]: [2026-11-27 06:18:48.008600] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1452.040]: master offset    -269412 s1 freq -1000000 path delay     17939|
+2026-11-27T06:18:49+0000 am335x-evm sh[7653]: [2026-11-27 06:18:49.011713] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1453.046]: master offset     -26801 s2 freq -1000000 path delay     17939|
+2026-11-27T06:18:49+0000 am335x-evm sh[7653]: [2026-11-27 06:18:49.013196] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1453.055]: port 1: UNCALIBRATED to SLAVE on MASTER_CLOCK_SELECTED|
+2026-11-27T06:18:49+0000 am335x-evm sh[7653]: [2026-11-27 06:18:49.246800] [INFO] WriteToDb: 支路0 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:18:49+0000 am335x-evm sh[7653]: [2026-11-27 06:18:49.249484] [INFO] WriteToDb: 支路0 找到上一次记录（ID=753，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:18:49+0000 am335x-evm sh[7653]: [2026-11-27 06:18:49.287676] [INFO] WriteToDb: 支路0 更新上一次记录（ID=753，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:18:49+0000 am335x-evm sh[7653]: [2026-11-27 06:18:49.313299] [INFO] WriteToDb: 支路0 写入数据库成功
+2026-11-27T06:18:49+0000 am335x-evm sh[7653]: [2026-11-27 06:18:49.322815] [INFO] WriteToDb: 支路1 查询（时间戳=2026-11-27 06:00:00）
+2026-11-27T06:18:49+0000 am335x-evm sh[7653]: [2026-11-27 06:18:49.326371] [INFO] WriteToDb: 支路1 找到上一次记录（ID=754，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:18:49+0000 am335x-evm sh[7653]: [2026-11-27 06:18:49.333778] [INFO] WriteToDb: 支路1 更新上一次记录（ID=754，时间戳=2026-11-27 06:00:00）
+2026-11-27T06:18:49+0000 am335x-evm sh[7653]: [2026-11-27 06:18:49.357195] [INFO] WriteToDb: 支路1 写入数据库成功
+2026-11-27T06:18:49+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:50+0000 am335x-evm sh[7653]: [2026-11-27 06:18:50.025032] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1454.041]: master offset     -53580 s2 freq -1000000 path delay     17928|
+2026-11-27T06:18:51+0000 am335x-evm sh[7653]: [2026-11-27 06:18:51.026801] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1455.041]: master offset     -81064 s2 freq -1000000 path delay     18540|
+2026-11-27T06:18:52+0000 am335x-evm sh[7653]: [2026-11-27 06:18:52.028792] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1456.041]: master offset    -108084 s2 freq -1000000 path delay     18699|
+2026-11-27T06:18:52+0000 am335x-evm kernel: watchdog: watchdog0: watchdog did not stop!
+2026-11-27T06:18:53+0000 am335x-evm sh[7653]: [2026-11-27 06:18:53.030583] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1457.041]: master offset    -134835 s2 freq -1000000 path delay     18516|
+2026-11-27T06:18:54+0000 am335x-evm systemd[8023]: Queued start job for default target Main User Target.
+2026-11-27T06:18:54+0000 am335x-evm sh[7653]: [2026-11-27 06:18:54.032397] [INFO] [HandlePtp4lLine]: RAW4L |ptp4l[1458.041]: master offset    -162468 s2 freq -1000000 path delay     19220|
+2026-11-27T06:18:54+0000 am335x-evm systemd[8023]: Created slice User Application Slice.
+2026-11-27T06:18:54+0000 am335x-evm systemd[8023]: Reached target Paths.
+2026-11-27T06:18:54+0000 am335x-evm systemd[8023]: Reached target Timers.
+2026-11-27T06:18:54+0000 am335x-evm systemd[8023]: Starting D-Bus User Message Bus Socket...
+2026-11-27T06:18:54+0000 am335x-evm systemd[8023]: Listening on D-Bus User Message Bus Socket.
+2026-11-27T06:18:54+0000 am335x-evm systemd[8023]: Reached target Sockets.
+2026-11-27T06:18:54+0000 am335x-evm systemd[8023]: Reached target Basic System.
+2026-11-27T06:18:54+0000 am335x-evm systemd[1]: Started User Manager for UID 0.
+2026-11-27T06:18:54+0000 am335x-evm systemd[8023]: Reached target Main User Target.
+2026-11-27T06:18:54+0000 am335x-evm systemd[8023]: Startup finished in 8.032s.
+2026-11-27T06:18:54+0000 am335x-evm systemd[1]: Started Session c25 of User root.

@@ -1,0 +1,19 @@
+Wed Dec  9 05:39:09 UTC 2026
+6: net2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether 42:b2:cc:4b:b4:4c brd ff:ff:ff:ff:ff:ff promiscuity 0 allmulti 0 minmtu 64 maxmtu 1982 addrgenmode none numtxqueues 4 numrxqueues 4 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 gso_ipv4_max_size 65536 gro_ipv4_max_size 65536 portname p1 switchid 0000000000000000 parentbus platform parentdev icssg2-eth 
+    altname end1
+6:	net2
+	link  01:00:5e:00:00:01 users 2
+	link  01:0c:cd:01:00:00 users 2
+	link  33:33:00:00:00:01 users 2
+	link  33:33:ff:48:1c:f8 users 2
+	link  33:33:00:00:00:fb users 2
+	link  01:00:5e:00:00:fb users 2
+	inet  224.0.0.251
+	inet  224.0.0.1
+	inet6 ff02::fb
+	inet6 ff02::1:ff48:1cf8
+	inet6 ff02::1
+	inet6 ff01::1
+active
+42:b2:cc:4b:b4:4c

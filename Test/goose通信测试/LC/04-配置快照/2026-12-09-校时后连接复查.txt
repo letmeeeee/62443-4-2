@@ -1,0 +1,30 @@
+2026-12-09T03:24:12+00:00
+               Local time: Wed 2026-12-09 11:24:12 CST
+           Universal time: Wed 2026-12-09 03:24:12 UTC
+                 RTC time: Wed 2026-12-09 03:24:12
+                Time zone: Asia/Shanghai (CST, +0800)
+System clock synchronized: no
+              NTP service: active
+          RTC in local TZ: no
+State      Recv-Q Send-Q Local Address:Port   Peer Address:Port Process                                                                   
+ESTAB      0      0          127.0.0.1:1502  192.168.2.136:45814 users:(("tems",pid=5141,fd=15))                                          
+CLOSE-WAIT 1      0          127.0.0.1:39168     127.0.0.1:1502  users:(("goose_middle",pid=16254,fd=3))                                  
+ESTAB      12     0          127.0.0.1:45814     127.0.0.1:1502  users:(("python",pid=4103,fd=7))                                         
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+net1             DOWN           
+can0             DOWN           
+can1             DOWN           
+can2             DOWN           
+net2             UP             192.168.2.136/24 fe80::ccf2:222a:2f48:1cf8/64 
+net4             DOWN           
+net3             DOWN           
+MainPID=16254
+Id=goose_middle.service
+ActiveState=active
+SubState=running
+
+MainPID=5141
+Id=tems.service
+ActiveState=active
+SubState=running
+tail: cannot open '/mnt/nvme/goose_log/2026-12-09.log' for reading: No such file or directory
